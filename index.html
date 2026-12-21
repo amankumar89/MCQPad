@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="A keyboard-friendly answer sheet for multiple-choice practice. Record answers, flag questions and check your score against a pasted answer key." />
+  <meta name="theme-color" content="#f4faf7" />
+  <link rel="icon" href="./chakra.svg" />
+  <title>MCQPad · Practice. Improve. Achieve.</title>
+  <script>
+    let theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
+    try { theme = localStorage.getItem('mcqpad.theme') || theme } catch {}
+    document.documentElement.dataset.theme = theme === 'dark' ? 'dark' : 'light'
+  </script>
+</head>
+<body>
+  <div id="root"></div>
+  <script type="module" src="/src/main.jsx"></script>
+</body>
+</html>
