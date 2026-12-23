@@ -173,16 +173,43 @@ test("saves a standalone topic file and adds its path to index.json", async (t) 
     if (path.endsWith(`/contents/data/${topicPath}`)) return githubResponse(null, 404);
     assert.fail(`Unexpected GitHub request: ${url}`);
   });
-  const response = await requestBankFunction("", "POST", { bank });
+  const taggedBank = { ...bank, year: 2024 };
+  const response = await requestBankFunction("", "POST", { bank: taggedBank });
   const data = await response.json();
   assert.equal(response.status, 201);
   assert.equal(data.path, topicPath);
-  assert.deepEqual(JSON.parse(decodeContent(fileUpdate.content)), bank);
+  assert.deepEqual(JSON.parse(decodeContent(fileUpdate.content)), taggedBank);
   assert.equal(indexUpdate.sha, "index-sha");
   assert.deepEqual(
     JSON.parse(decodeContent(indexUpdate.content)),
     { ...manifest, "rrb-je": { "cbt-1": { mathematics: { "number-system": topicPath } } } },
   );
+});
+
+test("previews the next subject filename using existing indexed files", async (t) => {
+  const subjectPath = "rrb-je/cbt-1/mathematics/mathematics.json";
+  const occupiedManifest = {
+    ...manifest,
+    "rrb-je": {
+      "cbt-1": { mathematics: { algebra: subjectPath } },
+    },
+  };
+  configureBankFunction(t, async (url) => {
+    const path = new URL(url).pathname;
+    if (path.endsWith("/contents/data/index.json"))
+      return githubResponse(content(occupiedManifest));
+    if (path.endsWith("/contents/data/rrb-je/cbt-1/mathematics/001-mathematics.json"))
+      return githubResponse(null, 404);
+    assert.fail(`Unexpected GitHub request: ${url}`);
+  });
+  const response = await requestBankFunction("", "POST", {
+    action: "preview",
+    bank: subjectBank,
+  });
+  assert.equal(response.status, 200);
+  assert.deepEqual(await response.json(), {
+    path: "rrb-je/cbt-1/mathematics/001-mathematics.json",
+  });
 });
 
 test("saves all subject topics together and versions repeated subject uploads", async (t) => {

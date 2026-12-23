@@ -4,6 +4,7 @@ import {
   getExams,
   listBankSummaries,
   loadBank,
+  previewBank,
   removeExam,
   saveExams,
 } from "./lib/bankRepository.js";
@@ -74,6 +75,8 @@ export default async function handler(request) {
       const examName = EXAM_PRESETS.find((value) => value.toLowerCase().replace(/[^a-z0-9]+/g, "-") === exam);
       if (!examName || !exams.includes(examName))
         return json({ error: "That exam is no longer available. Choose another exam and try again." }, 409);
+      if (body.action === "preview")
+        return json({ path: await previewBank(owner, repo, branch, token, body.bank) });
       const path = await createBank(owner, repo, branch, token, body.bank);
       return json({ saved: true, path }, 201);
     }

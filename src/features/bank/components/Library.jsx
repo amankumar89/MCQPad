@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { BookOpen, CloudUpload } from "lucide-react";
 import {
   EXAM_PRESETS,
@@ -9,6 +9,7 @@ import {
   serializeSubjectBank,
 } from "../model.js";
 import {
+  previewBank,
   removeExam,
   restoreExamList,
   saveBank,
@@ -49,6 +50,34 @@ function bankSubjectNames(bank) {
     bank.category?.subject,
     ...bankSubjects(bank).map(sectionName),
   ]);
+}
+
+function prepareUploadBanks(upload, examChoice, stageChoice, selectedSubject) {
+  let normalized;
+  let exam;
+  let stage;
+  if (upload.layout === "topic" || upload.layout === "subject") {
+    normalized = normalizeBank(upload.content);
+    exam = normalized.category?.exam;
+    stage = normalized.category?.stage;
+  } else {
+    exam = examChoice;
+    stage = stageChoice;
+    if (!exam || !stage)
+      throw new Error("Choose an exam and test before saving this bank.");
+    const category = { exam, stage };
+    if (upload.layout === "questions" || upload.layout === "topics") {
+      if (!selectedSubject)
+        throw new Error("Choose a subject before saving this bank.");
+      category.subject = selectedSubject;
+    }
+    normalized = normalizeBank(upload.content, category);
+  }
+  if (!exam || !stage)
+    throw new Error("Choose an exam and test before saving this bank.");
+  return normalized.subjects.map((subject) => ({
+    content: serializeSubjectBank(exam, stage, subject),
+  }));
 }
 
 function CategoryField({
@@ -105,6 +134,11 @@ export function Library({
 }) {
   const [upload, setUpload] = useState(null);
   const [uploadError, setUploadError] = useState("");
+  const [uploadPreview, setUploadPreview] = useState([]);
+  const [previewLoading, setPreviewLoading] = useState(false);
+  const [previewError, setPreviewError] = useState("");
+  const [previewRetry, setPreviewRetry] = useState(0);
+  const [yearChoice, setYearChoice] = useState("");
   const [saving, setSaving] = useState(false);
   const [examChoice, setExamChoice] = useState("");
   const [stageChoice, setStageChoice] = useState("");
@@ -127,6 +161,11 @@ export function Library({
   const selectedStage = stageChoice;
   const selectedSubject =
     subjectChoice === CREATE_NEW ? customSubject.trim() : subjectChoice;
+  const currentYear = new Date().getFullYear();
+  const yearOptions = Array.from(
+    { length: currentYear - 1999 + 1 },
+    (_, index) => String(currentYear + 1 - index),
+  );
   const examOptions = EXAM_PRESETS.filter((exam) => exams.includes(exam));
   const stageOptions = EXAM_STAGE_PRESETS[selectedExam] || [];
   const subjectOptions = orderedUnique([
@@ -191,6 +230,55 @@ export function Library({
   const examsInUse = new Set(
     savedBanks.map((bank) => bank.category?.exam).filter(Boolean),
   );
+
+  useEffect(() => {
+    let cancelled = false;
+    setUploadPreview([]);
+    setPreviewError("");
+    if (!upload) {
+      setPreviewLoading(false);
+      return () => {
+        cancelled = true;
+      };
+    }
+
+    let subjectBanks;
+    try {
+      subjectBanks = prepareUploadBanks(
+        upload,
+        examChoice,
+        stageChoice,
+        selectedSubject,
+      );
+    } catch {
+      setPreviewLoading(false);
+      return () => {
+        cancelled = true;
+      };
+    }
+
+    setPreviewLoading(true);
+    Promise.all(
+      subjectBanks.map(({ content }) =>
+        previewBank(content).then(({ path }) => path),
+      ),
+    )
+      .then((paths) => {
+        if (!cancelled) setUploadPreview(paths);
+      })
+      .catch((reason) => {
+        if (!cancelled)
+          setPreviewError(
+            userMessage(reason, "We couldn't preview the saved filenames."),
+          );
+      })
+      .finally(() => {
+        if (!cancelled) setPreviewLoading(false);
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, [upload, examChoice, stageChoice, selectedSubject, previewRetry]);
 
   async function deleteExam(name) {
     if (deleteCandidate !== name) {
@@ -313,34 +401,18 @@ export function Library({
     setSaving(true);
     setUploadError("");
     try {
-      let normalized;
-      let exam;
-      let stage;
-      if (upload.layout === "topic" || upload.layout === "subject") {
-        normalized = normalizeBank(upload.content);
-        exam = normalized.category?.exam;
-        stage = normalized.category?.stage;
-      } else {
-        exam = selectedExam;
-        stage = selectedStage;
-        if (!exam || !stage)
-          throw new Error("Choose an exam and test before saving this bank.");
-        const category = { exam, stage };
-        if (upload.layout === "questions" || upload.layout === "topics") {
-          if (!selectedSubject)
-            throw new Error("Choose a subject before saving this bank.");
-          category.subject = selectedSubject;
-        }
-        normalized = normalizeBank(upload.content, category);
-      }
-      if (!exam || !stage)
-        throw new Error("Choose an exam and test before saving this bank.");
-      const subjectBanks = normalized.subjects.map((subject) => ({
-        content: serializeSubjectBank(exam, stage, subject),
-      }));
+      const subjectBanks = prepareUploadBanks(
+        upload,
+        selectedExam,
+        selectedStage,
+        selectedSubject,
+      );
       let last;
       for (const bank of subjectBanks) {
-        const { path } = await saveBank(bank.content);
+        const content = yearChoice
+          ? { ...bank.content, year: Number(yearChoice) }
+          : bank.content;
+        const { path } = await saveBank(content);
         const subjectId = bank.content.subject.id;
         const fileName = path?.split("/").at(-1);
         const expectedPrefix =
@@ -715,11 +787,55 @@ export function Library({
             accept=".json,application/json"
             onChange={(event) => readFile(event.target.files?.[0])}
           />
+          <label htmlFor="upload-year">Year tag (optional)</label>
+          <select
+            id="upload-year"
+            value={yearChoice}
+            onChange={(event) => setYearChoice(event.target.value)}
+          >
+            <option value="">No year</option>
+            {yearOptions.map((year) => (
+              <option key={year} value={year}>
+                {year}
+              </option>
+            ))}
+          </select>
           {upload && (
-            <p className="bank-hint">
-              Each subject is saved as one file containing all its topics.
-              Repeat uploads get numbered filenames.
-            </p>
+            <>
+              <p className="bank-hint">
+                Each subject is saved as one file containing all its topics.
+                Repeat uploads get numbered filenames.
+              </p>
+              {previewLoading && (
+                <p className="bank-hint">Checking saved filenames…</p>
+              )}
+              {uploadPreview.length > 0 && (
+                <>
+                  <p className="bank-hint">Files to be saved:</p>
+                  <ul className="bank-hint" aria-label="Files to be saved">
+                    {uploadPreview.map((path) => (
+                      <li key={path}>
+                        <code>data/{path}</code>
+                      </li>
+                    ))}
+                  </ul>
+                </>
+              )}
+            </>
+          )}
+          {previewError && (
+            <>
+              <p className="error" role="alert">
+                {previewError}
+              </p>
+              <button
+                className="link"
+                type="button"
+                onClick={() => setPreviewRetry((value) => value + 1)}
+              >
+                Retry filename preview
+              </button>
+            </>
           )}
           {uploadError && (
             <p className="error" role="alert">
@@ -733,7 +849,7 @@ export function Library({
           <button
             className="primary bank-full"
             type="submit"
-            disabled={!upload || saving}
+            disabled={!upload || saving || previewLoading || !!previewError}
           >
             <CloudUpload size={18} />
             {saving ? "Saving…" : "Save to Library"}

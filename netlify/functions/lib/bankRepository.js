@@ -366,6 +366,45 @@ function validateBankQuestions(questions) {
   }
 }
 
+async function findSubjectPath(
+  owner,
+  repo,
+  branch,
+  token,
+  manifest,
+  exam,
+  stage,
+  subjectId,
+) {
+  let version = 0;
+  while (version < 1000000) {
+    const fileName = version === 0
+      ? `${subjectId}.json`
+      : `${String(version).padStart(3, "0")}-${subjectId}.json`;
+    const path = `${exam}/${stage}/${subjectId}/${fileName}`;
+    const fileUrl = apiUrl(owner, repo, branch, `data/${path}`);
+    if (pathsInManifest(manifest).includes(path)) {
+      version++;
+      continue;
+    }
+    const existing = await githubRequest(fileUrl, token);
+    if (existing.response.status === 404) return { path, version };
+    if (!existing.response.ok) throw githubError(existing.payload, 502);
+    version++;
+  }
+  throw failure("No available filename could be found for this subject bank.", 409);
+}
+
+export async function previewBank(owner, repo, branch, token, bank) {
+  const exam = bank?.exam;
+  const stage = bank?.stage;
+  const subjectId = bank?.subject?.id;
+  if (!ID.test(exam || "") || !ID.test(stage || "") || !ID.test(subjectId || ""))
+    throw failure("Use valid exam, stage, and subject IDs.", 400);
+  const { manifest } = await readIndex(owner, repo, branch, token);
+  return (await findSubjectPath(owner, repo, branch, token, manifest, exam, stage, subjectId)).path;
+}
+
 async function createSubjectBank(owner, repo, branch, token, bank) {
   const exam = bank?.exam;
   const stage = bank?.stage;
@@ -397,26 +436,17 @@ async function createSubjectBank(owner, repo, branch, token, bank) {
 
   const index = await readIndex(owner, repo, branch, token);
   const subjectTopics = index.manifest[exam]?.[stage]?.[subjectId] || {};
-  let version = 0;
-  let path;
-  let fileUrl;
-  while (version < 1000000) {
-    const fileName = version === 0
-      ? `${subjectId}.json`
-      : `${String(version).padStart(3, "0")}-${subjectId}.json`;
-    path = `${exam}/${stage}/${subjectId}/${fileName}`;
-    fileUrl = apiUrl(owner, repo, branch, `data/${path}`);
-    if (pathsInManifest(index.manifest).includes(path)) {
-      version++;
-      continue;
-    }
-    const existing = await githubRequest(fileUrl, token);
-    if (existing.response.status === 404) break;
-    if (!existing.response.ok) throw githubError(existing.payload, 502);
-    version++;
-  }
-  if (version === 1000000)
-    throw failure("No available filename could be found for this subject bank.", 409);
+  const { path, version } = await findSubjectPath(
+    owner,
+    repo,
+    branch,
+    token,
+    index.manifest,
+    exam,
+    stage,
+    subjectId,
+  );
+  const fileUrl = apiUrl(owner, repo, branch, `data/${path}`);
 
   const savedBank = {
     ...bank,

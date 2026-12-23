@@ -36,6 +36,14 @@ export async function saveBank(bank) {
   }));
 }
 
+export async function previewBank(bank) {
+  return readResponse(await fetch(API, {
+    method: "POST",
+    headers: { "content-type": "application/json" },
+    body: JSON.stringify({ action: "preview", bank }),
+  }));
+}
+
 export async function removeExam(name) {
   return readResponse(await fetch(
     `${API}?action=exam&name=${encodeURIComponent(name)}`,
