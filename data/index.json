@@ -31,7 +31,24 @@
         "seating-arrangement": "rrb-je/cbt-1/reasoning/reasoning.json",
         "alphabet-word-test": "rrb-je/cbt-1/reasoning/reasoning.json",
         "data-interpretation": "rrb-je/cbt-1/reasoning/reasoning.json",
-        "ranking-order": "rrb-je/cbt-1/reasoning/reasoning.json"
+        "ranking-order": "rrb-je/cbt-1/reasoning/reasoning.json",
+        "coding-decoding-upload-001": "rrb-je/cbt-1/reasoning/001-reasoning.json",
+        "blood-relations-upload-001": "rrb-je/cbt-1/reasoning/001-reasoning.json",
+        "direction-distance-upload-001": "rrb-je/cbt-1/reasoning/001-reasoning.json",
+        "syllogism": "rrb-je/cbt-1/reasoning/001-reasoning.json",
+        "analogy-upload-001": "rrb-je/cbt-1/reasoning/001-reasoning.json",
+        "classification-odd-one-out-upload-001": "rrb-je/cbt-1/reasoning/001-reasoning.json",
+        "series-upload-001": "rrb-je/cbt-1/reasoning/001-reasoning.json",
+        "ranking-order-upload-001": "rrb-je/cbt-1/reasoning/001-reasoning.json",
+        "seating-arrangement-upload-001": "rrb-je/cbt-1/reasoning/001-reasoning.json",
+        "puzzle-upload-001": "rrb-je/cbt-1/reasoning/001-reasoning.json",
+        "order-sequence": "rrb-je/cbt-1/reasoning/001-reasoning.json",
+        "statement-conclusion-upload-001": "rrb-je/cbt-1/reasoning/001-reasoning.json",
+        "alphabet-word-test-upload-001": "rrb-je/cbt-1/reasoning/001-reasoning.json",
+        "mathematical-operations-upload-001": "rrb-je/cbt-1/reasoning/001-reasoning.json",
+        "venn-diagram-upload-001": "rrb-je/cbt-1/reasoning/001-reasoning.json",
+        "data-sufficiency-upload-001": "rrb-je/cbt-1/reasoning/001-reasoning.json",
+        "coding-in-fictitious-language": "rrb-je/cbt-1/reasoning/001-reasoning.json"
       }
     }
   },
