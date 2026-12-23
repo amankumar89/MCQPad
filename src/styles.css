@@ -387,13 +387,20 @@ td span{vertical-align:middle}
 .bank-heading p{margin-top:.3rem}
 .bank-library-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;padding-top:1.5rem}
 .bank-library-grid h3,.bank-upload>h3{font-size:1.02rem;font-weight:650;margin-bottom:.75rem}
+.bank-browser-filters{display:grid;gap:.6rem;margin:.9rem 0}
 .bank-saved-row{display:flex;align-items:center;gap:.65rem}
 .bank-saved-row .secondary{white-space:nowrap}
 .bank-refresh{margin-top:.55rem}
+.bank-exam-management{margin:.8rem 0 1rem;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:.65rem 0}
+.bank-exam-management summary{cursor:pointer;font-size:.92rem;font-weight:580}
+.bank-exam-management ul{list-style:none;padding:0;margin:.6rem 0}
+.bank-exam-management li{display:flex;align-items:center;justify-content:space-between;gap:.75rem;padding:.3rem 0;font-size:.88rem}
+.bank-delete-actions{display:flex;align-items:center;gap:.5rem}
 .bank-upload{border-left:1px solid var(--line);padding-left:2rem}
 .bank-upload label,.bank-setting>label,.bank-topics legend{display:block;font-size:.92rem;font-weight:580;margin:0 0 .45rem}
 .bank-upload input{margin-bottom:.85rem}
 .bank-upload input[type=file]{font-size:.88rem}
+.bank-custom-value{margin-top:.5rem}
 .bank-hint{font-size:.88rem;color:var(--hint);margin-top:.7rem}
 .bank-full{width:100%;margin-top:1rem}
 .bank-current{margin-bottom:1.5rem}

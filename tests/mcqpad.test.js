@@ -1,7 +1,41 @@
 import {test} from 'node:test'
 import assert from 'node:assert/strict'
 import {PRESETS, INITIAL, parseKey, createSession, practiceAction, restoreSession, isValidConfig, scoreSession, format} from '../src/model.js'
-import {normalizeBank, orderQuestions, summarizeAttempt, localizedText} from '../src/bankModel.js'
+import {normalizeBank, orderQuestions, summarizeAttempt, localizedText, EXAM_PRESETS, SUBJECT_PRESETS, MIXED_TOPIC} from '../src/bankModel.js'
+import banksHandler from '../netlify/functions/banks.js'
+
+function githubResponse(payload, status = 200) {
+  return new Response(payload === null ? null : JSON.stringify(payload), {
+    status,
+    headers: {'content-type': 'application/json'},
+  })
+}
+
+function configureBankFunction(t, fetchMock) {
+  const originalFetch = globalThis.fetch
+  const originalEnv = Object.fromEntries(
+    ['GITHUB_TOKEN', 'GITHUB_OWNER', 'GITHUB_REPO', 'GITHUB_BRANCH']
+      .map((key) => [key, process.env[key]]),
+  )
+  Object.assign(process.env, {
+    GITHUB_TOKEN: 'test-token',
+    GITHUB_OWNER: 'test-owner',
+    GITHUB_REPO: 'test-repo',
+    GITHUB_BRANCH: 'main',
+  })
+  globalThis.fetch = fetchMock
+  t.after(() => {
+    globalThis.fetch = originalFetch
+    for (const [key, value] of Object.entries(originalEnv)) {
+      if (value === undefined) delete process.env[key]
+      else process.env[key] = value
+    }
+  })
+}
+
+function requestBankFunction(query, method = 'GET') {
+  return banksHandler(new Request(`https://mcqpad.test/.netlify/functions/banks${query}`, {method}))
+}
 
 for (const raw of ['1. A\n2. B\n3. C\n4. A\n5. D', 'A, B, C, A, D',' A  b \tc\n A d ','ABCAD','1-A, 2-B, 3-C, 4-A, 5-D','3. C  4:a 1) A\n2 – b\n5 (d)']) {
   test('parse ' + JSON.stringify(raw), () => {
@@ -109,6 +143,19 @@ test('normalizes bilingual bank text, generated IDs, labels, and option keys',()
   assert.equal(localizedText('plain text','Both'),'plain text')
 })
 
+test('assigns question-list uploads to an exam, stage, subject, and topic or mixed bank',()=>{
+  const questions=[{question:'What is 2 + 2?',options:['3','4'],answer:'B'}]
+  const topicBank=normalizeBank({questions},{exam:'RRB-JE',stage:'CBT-1',subject:'Mathematics',topic:'Algebra'})
+  assert.deepEqual(topicBank.category,{exam:'RRB-JE',stage:'CBT-1',subject:'Mathematics',topic:'Algebra'})
+  assert.equal(topicBank.subjects[0].topics[0].name.en,'Algebra')
+  const mixedBank=normalizeBank({questions},{exam:'RRB-NTPC',stage:'CBT-2',subject:'Reasoning'})
+  assert.deepEqual(mixedBank.category,{exam:'RRB-NTPC',stage:'CBT-2',subject:'Reasoning'})
+  assert.equal(mixedBank.subjects[0].topics[0].name.en,MIXED_TOPIC)
+  assert.ok(EXAM_PRESETS.includes('RRB-Section-Controller'))
+  assert.ok(SUBJECT_PRESETS.includes('Current Affairs'))
+  assert.throws(()=>normalizeBank({questions}),/Choose an exam, test, and subject/)
+})
+
 test('rejects question banks with missing answers, invalid answers, or too few options',()=>{
   const base={subjects:[{name:'Science',topics:[{name:'Physics',questions:[]}]}]}
   for (const question of [
@@ -155,4 +202,108 @@ test('summarizes correct, incorrect, unattempted, and marked questions with expl
   assert.equal(result.rows[1].status,'Incorrect')
   assert.equal(result.rows[2].status,'Skipped')
   assert.equal(result.rows[2].question.explanation.en,'Third explanation')
+})
+
+test('lists the six default exams and excludes the reserved catalog file from banks',async(t)=>{
+  configureBankFunction(t,async(url)=>{
+    const path=new URL(url).pathname
+    if(path.endsWith('/contents/data')) return githubResponse([
+      {name:'exams.json',type:'file'},
+      {name:'legacy.json',type:'file'}
+    ])
+    if(path.endsWith('/contents/data/exams.json')) return githubResponse(null,404)
+    if(path.endsWith('/contents/data/legacy.json')) return githubResponse({
+      content:Buffer.from(JSON.stringify({subjects:[]})).toString('base64')
+    })
+    assert.fail(`Unexpected GitHub request: ${url}`)
+  })
+  const response=await requestBankFunction('?action=list')
+  const data=await response.json()
+  assert.equal(response.status,200)
+  assert.deepEqual(EXAM_PRESETS,[
+    'RRB-JE','RRB-NTPC','RRB-ALP','RRB-Technician','RRB-Section-Controller','RRB Group D'
+  ])
+  assert.deepEqual(data.exams,EXAM_PRESETS)
+  assert.deepEqual(data.banks.map((bank)=>bank.name),['legacy'])
+})
+
+test('refuses to remove an exam while a saved bank uses it',async(t)=>{
+  const storedExams=Buffer.from(JSON.stringify(EXAM_PRESETS)).toString('base64')
+  configureBankFunction(t,async(url)=>{
+    const path=new URL(url).pathname
+    if(path.endsWith('/contents/data/exams.json'))
+      return githubResponse({content:storedExams,sha:'exam-sha'})
+    if(path.endsWith('/contents/data'))
+      return githubResponse([{name:'used.json',type:'file'}])
+    if(path.endsWith('/contents/data/used.json'))
+      return githubResponse({content:Buffer.from(JSON.stringify({
+        category:{exam:'RRB-JE'},subjects:[]
+      })).toString('base64')})
+    assert.fail(`Unexpected GitHub request: ${url}`)
+  })
+  const response=await requestBankFunction('?action=exam&name=RRB-JE','DELETE')
+  assert.equal(response.status,409)
+  assert.match((await response.json()).error,/saved question banks/)
+})
+
+test('removes an unused exam from the shared GitHub catalog using its current SHA',async(t)=>{
+  const storedExams=Buffer.from(JSON.stringify(EXAM_PRESETS)).toString('base64')
+  let update
+  configureBankFunction(t,async(url,options={})=>{
+    const path=new URL(url).pathname
+    if(path.endsWith('/contents/data/exams.json') && options.method==='PUT') {
+      update=JSON.parse(options.body)
+      return githubResponse({content:update.content,sha:'new-sha'})
+    }
+    if(path.endsWith('/contents/data/exams.json'))
+      return githubResponse({content:storedExams,sha:'exam-sha'})
+    if(path.endsWith('/contents/data')) return githubResponse([])
+    assert.fail(`Unexpected GitHub request: ${url}`)
+  })
+  const response=await requestBankFunction('?action=exam&name=RRB-JE','DELETE')
+  const data=await response.json()
+  const updatedExams=JSON.parse(Buffer.from(update.content,'base64').toString('utf8'))
+  assert.equal(response.status,200)
+  assert.equal(update.sha,'exam-sha')
+  assert.deepEqual(updatedExams,EXAM_PRESETS.filter((exam)=>exam!=='RRB-JE'))
+  assert.deepEqual(data.exams,updatedExams)
+})
+
+test('restores the default shared exam list when the catalog file does not exist',async(t)=>{
+  let update
+  configureBankFunction(t,async(url,options={})=>{
+    const path=new URL(url).pathname
+    if(path.endsWith('/contents/data/exams.json') && options.method==='PUT') {
+      update=JSON.parse(options.body)
+      return githubResponse({content:update.content,sha:'new-sha'})
+    }
+    if(path.endsWith('/contents/data/exams.json')) return githubResponse(null,404)
+    assert.fail(`Unexpected GitHub request: ${url}`)
+  })
+  const response=await requestBankFunction('?action=restore-exams','POST')
+  const data=await response.json()
+  assert.equal(response.status,200)
+  assert.equal(update.sha,undefined)
+  assert.deepEqual(JSON.parse(Buffer.from(update.content,'base64').toString('utf8')),EXAM_PRESETS)
+  assert.deepEqual(data.exams,EXAM_PRESETS)
+})
+
+test('rejects uploads that use an exam removed from the shared list',async(t)=>{
+  const storedExams=Buffer.from(JSON.stringify(EXAM_PRESETS.filter((exam)=>exam!=='RRB-JE'))).toString('base64')
+  configureBankFunction(t,async(url)=>{
+    const path=new URL(url).pathname
+    if(path.endsWith('/contents/data/exams.json'))
+      return githubResponse({content:storedExams,sha:'exam-sha'})
+    assert.fail(`Unexpected GitHub request: ${url}`)
+  })
+  const response=await banksHandler(new Request('https://mcqpad.test/.netlify/functions/banks',{
+    method:'POST',
+    headers:{'content-type':'application/json'},
+    body:JSON.stringify({
+      name:'retired exam bank',
+      content:{category:{exam:'RRB-JE'},subjects:[]}
+    })
+  }))
+  assert.equal(response.status,409)
+  assert.match((await response.json()).error,/no longer available/)
 })

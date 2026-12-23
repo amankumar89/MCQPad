@@ -1,5 +1,29 @@
 import { OPTIONS, scoreSession } from "./model.js";
 
+export const EXAM_PRESETS = [
+  "RRB-JE",
+  "RRB-NTPC",
+  "RRB-ALP",
+  "RRB-Technician",
+  "RRB-Section-Controller",
+  "RRB Group D",
+];
+export const STAGE_PRESETS = ["CBT-1", "CBT-2", "Both CBT-1 and CBT-2"];
+export const SUBJECT_PRESETS = [
+  "Mathematics",
+  "Reasoning",
+  "Science",
+  "Physics",
+  "Science Physics",
+  "Chemistry",
+  "Biology",
+  "Static GK",
+  "Current Affairs",
+  "Computer",
+  "Environment",
+];
+export const MIXED_TOPIC = "Mixed Questions";
+
 function validationError(path, message) {
   const parts = [];
   const subject = path.match(/subjects\[(\d+)\]/);
@@ -86,8 +110,27 @@ function normalizeOptions(value, path) {
   return options;
 }
 
-export function normalizeBank(input) {
-  const rawSubjects = Array.isArray(input) ? input : input?.subjects;
+export function normalizeBank(input, selectedCategory) {
+  const categoryInput = selectedCategory ?? input?.category;
+  const category = categoryInput && typeof categoryInput === "object"
+    ? Object.fromEntries(
+      ["exam", "stage", "subject", "topic"]
+        .filter((key) => typeof categoryInput[key] === "string" && categoryInput[key].trim())
+        .map((key) => [key, categoryInput[key].trim()]),
+    )
+    : null;
+  const hasQuestionList = Array.isArray(input?.questions);
+  if (hasQuestionList && (!category?.exam || !category.stage || !category.subject))
+    throw new Error("Choose an exam, test, and subject before adding these questions.");
+  const rawSubjects = hasQuestionList
+    ? [{
+      name: category.subject,
+      topics: [{
+        name: category.topic || MIXED_TOPIC,
+        questions: input.questions,
+      }],
+    }]
+    : Array.isArray(input) ? input : input?.subjects;
   if (!Array.isArray(rawSubjects) || rawSubjects.length === 0)
     throw new Error("Add at least one subject to this question bank.");
 
@@ -153,7 +196,10 @@ export function normalizeBank(input) {
     };
   });
   assertUnique(subjects, "subjects");
-  return { subjects };
+  return {
+    ...(category && Object.keys(category).length ? { category } : {}),
+    subjects,
+  };
 }
 
 export function localizedText(value, language) {

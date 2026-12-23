@@ -15,11 +15,28 @@ For a Git-based deployment, put the extracted MCQPad project files at the reposi
 | `GITHUB_REPO` | The repository name |
 | `GITHUB_BRANCH` | The branch where banks should be saved |
 
-Keep the token only in Netlify's environment settings; it is never included in client code. Banks are saved as `data/<name>.json`. A name already in use is rejected rather than overwritten.
+Keep the token only in Netlify's environment settings; it is never included in client code. Banks are saved as `data/<name>.json`. A name already in use is rejected rather than overwritten. The shared exam list is stored in `data/exams.json`; it starts with the six RRB exams below. An exam can be removed only when no saved bank uses it, and the default list can be restored from the Question Bank screen.
 
 ## Question Bank JSON
 
-Upload a UTF-8 JSON file with a `subjects` array. Each subject contains topics, and each topic contains questions. Text fields accept a string or `{ "en": "...", "hi": "..." }`; option arrays receive A–D keys automatically, or options can be provided as an object keyed by A–D. Missing IDs and question labels are generated. Every question needs at least two options and a correct answer matching an option key.
+Organize banks as **Exam → Test/stage → Subject → Topic**. The six available exams are RRB-JE, RRB-NTPC, RRB-ALP, RRB-Technician, RRB-Section-Controller and RRB Group D. CBT-1, CBT-2 and a combined CBT-1/CBT-2 bank are available; add a custom test or stage when needed. Subject choices include Mathematics, Reasoning, Science, Physics, Chemistry, Biology, Static GK, Current Affairs, Computer and Environment. You can add custom subjects and topics while uploading. Choose **Mixed Questions** when a bank should not be assigned to a specific topic. Saved banks can be browsed by these sections.
+
+For a single subject/topic bank, upload a UTF-8 JSON file with a `questions` array; the selected sections are saved with it:
+
+```json
+{
+  "questions": [
+    {
+      "question": { "en": "Solve x + 2 = 5.", "hi": "x + 2 = 5 हल करें।" },
+      "options": ["1", "2", "3", "4"],
+      "answer": "C",
+      "explanation": { "en": "Subtract 2 from both sides.", "hi": "दोनों तरफ़ से 2 घटाएँ।" }
+    }
+  ]
+}
+```
+
+You can also upload a full `subjects` array, where each subject contains topics and each topic contains questions; those sections are read from the file. Text fields accept a string or `{ "en": "...", "hi": "..." }`. Option arrays receive A–D keys automatically, or options can be provided as an object keyed by A–D. Missing IDs and question labels are generated. Every question needs at least two options and a correct answer matching an option key.
 
 ```json
 {
@@ -44,7 +61,7 @@ Upload a UTF-8 JSON file with a `subjects` array. Each subject contains topics, 
 }
 ```
 
-Choose a subject and one or more topics, then set English, Hindi or both languages and sequential or random question order. Bank quizzes award one mark for a correct answer and zero for an incorrect or unattempted question. Results can be filtered by all, correct, incorrect, marked for review or unattempted questions, with explanations shown where provided. Text is rendered with line breaks preserved.
+Choose a saved bank by exam, test/stage, subject and topic. Then choose one or more topics, set English, Hindi or both languages, and select sequential or random question order. Bank quizzes award one mark for a correct answer and zero for an incorrect or unattempted question. Results can be filtered by all, correct, incorrect, marked for review or unattempted questions, with explanations shown where provided. Text is rendered with line breaks preserved.
 
 ## Practice
 
