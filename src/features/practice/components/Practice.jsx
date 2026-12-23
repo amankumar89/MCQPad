@@ -13,7 +13,7 @@ import { OPTIONS, practiceAction } from "../model.js";
 import { Stats } from "./ProgressStats.jsx";
 import { QuestionNavigator } from "./QuestionNavigator.jsx";
 
-export function Practice({ sheet, setSheet, reset, paused }) {
+export function Practice({ sheet, setSheet, reset, onFinish, paused }) {
   const { position: q, answers, flags, config } = sheet;
   const last = q === Number(config.count);
   const answer = answers[q];
@@ -67,7 +67,7 @@ export function Practice({ sheet, setSheet, reset, paused }) {
           <button className="link" disabled={last} onClick={() => action("next")}>Skip</button>
           <button className="secondary next" disabled={last} onClick={() => action("next")}>Next<ChevronRight size={17} /></button>
         </div>
-        <button className="primary finish w-full" onClick={() => setSheet({ ...sheet, page: "key" })}><CheckCheck size={20} />Finish practice</button>
+        <button className="primary finish w-full" onClick={onFinish}><CheckCheck size={20} />Finish practice</button>
       </section>
       <QuestionNavigator sheet={sheet} go={action} />
     </div>

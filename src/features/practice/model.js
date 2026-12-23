@@ -5,8 +5,6 @@ export { OPTIONS };
 export const MAX_COUNT = 100000;
 export const INITIAL = { count: "100", reward: "1", penalty: "0" };
 export const SESSION = "mcqpad.current.v1";
-export const ATTEMPT_HISTORY = "mcqpad.attempt-history.v1";
-export const MAX_ATTEMPTS = 30;
 export { format, scoreSession } from "../../shared/scoring.js";
 
 export function markValue(raw) {
@@ -27,10 +25,7 @@ export function isValidConfig({ count, reward, penalty }) {
 }
 
 export function createSession(config) {
-  const startedAt = Date.now();
   return {
-    id: `${startedAt}-${Math.random().toString(36).slice(2)}`,
-    startedAt,
     config,
     page: "practice",
     position: 1,
@@ -70,46 +65,10 @@ export function restoreSession(serialized) {
       return null;
     if (s.page === "results" && parseKey(s.key, Number(s.config.count)).error)
       s.page = "key";
-    s.id = typeof s.id === "string" && s.id ? s.id : `${Date.now()}-${Math.random().toString(36).slice(2)}`;
-    s.startedAt = Number.isFinite(s.startedAt) ? s.startedAt : Date.now();
     return s;
   } catch {
     return null;
   }
-}
-
-export function restoreAttemptHistory(serialized) {
-  try {
-    const entries = JSON.parse(serialized);
-    if (!Array.isArray(entries)) return [];
-    return entries.slice(0, MAX_ATTEMPTS).flatMap((entry) => {
-      if (!entry || typeof entry !== "object" || !entry.sheet) return [];
-      const sheet = restoreSession(JSON.stringify(entry.sheet));
-      if (!sheet) return [];
-      return [{
-        id: sheet.id,
-        startedAt: sheet.startedAt,
-        updatedAt: Number.isFinite(entry.updatedAt) ? entry.updatedAt : sheet.startedAt,
-        sheet,
-      }];
-    });
-  } catch {
-    return [];
-  }
-}
-
-export function upsertAttemptHistory(history, sheet, updatedAt = Date.now()) {
-  if (!sheet) return history;
-  const attempt = {
-    id: sheet.id,
-    startedAt: sheet.startedAt,
-    updatedAt,
-    sheet: { ...sheet },
-  };
-  return [
-    attempt,
-    ...history.filter((entry) => entry.id !== attempt.id),
-  ].slice(0, MAX_ATTEMPTS);
 }
 
 export function practiceAction(s, action) {

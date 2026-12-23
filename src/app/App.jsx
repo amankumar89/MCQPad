@@ -4,9 +4,11 @@ import {
   BookOpen, History,
 } from 'lucide-react'
 import {
-  ATTEMPT_HISTORY, INITIAL, SESSION, createSession, restoreAttemptHistory,
-  restoreSession, upsertAttemptHistory,
+  INITIAL, SESSION, createSession, restoreSession,
 } from '../features/practice/model.js'
+import {
+  attemptError, createAttempt, listAttempts, loadAttempt, updateAttempt,
+} from '../features/practice/services/attemptsApi.js'
 import {Practice} from '../features/practice/components/Practice.jsx'
 import {AnswerKey, Results} from '../features/practice/components/Grading.jsx'
 import {PracticeSetup} from '../features/practice/components/Setup.jsx'
@@ -55,7 +57,10 @@ const bindings = [
   ['Open shortcuts', '?']
 ]
 
-function Modal({name, close, reset, leave, saved}) {
+function Modal({
+  name, close, reset, leave, saved, saveAttempt, continueWithoutSaving,
+  savingAttempt, finishError,
+}) {
   const ref = useRef()
   useEffect(()=>{
     const dialog = ref.current
@@ -64,12 +69,17 @@ function Modal({name, close, reset, leave, saved}) {
   },[])
   const fresh = name === 'reset'
   const leaving = name === 'leave'
-  return <dialog ref={ref} aria-labelledby="dialog-title" onCancel={close}
-    onClick={e=>{if(e.target === ref.current) close()}}>
+  const finishing = name === 'finish'
+  return <dialog ref={ref} aria-labelledby="dialog-title" onCancel={e=>{
+    if(savingAttempt) e.preventDefault()
+    else close()
+  }}
+    onClick={e=>{if(e.target === ref.current && !savingAttempt) close()}}>
     <div className="modal-inner">
       <div className="flex items-center justify-between gap-2">
-        <h2 id="dialog-title">{fresh ? 'Start a new practice?' : leaving ? 'Leave this practice?' : 'Keyboard shortcuts'}</h2>
-        <button className="icon" onClick={close} aria-label="Close"><X size={20}/></button>
+        <h2 id="dialog-title">{fresh ? 'Start a new practice?' : leaving ? 'Leave this practice?' :
+          finishing ? 'Save this attempt?' : 'Keyboard shortcuts'}</h2>
+        <button className="icon" disabled={savingAttempt} onClick={close} aria-label="Close"><X size={20}/></button>
       </div>
       {fresh ? <>
         <p>This will clear the current answers, flags and answer key from this browser. Your theme and marking settings will stay the same.</p>
@@ -79,11 +89,21 @@ function Modal({name, close, reset, leave, saved}) {
         </div>
       </> : leaving ? <>
         <p>{saved
-          ? 'Your current practice is saved in Attempt History on this device. You can resume it later.'
-          : 'This browser could not save your attempt. Leaving may mean you lose this progress.'}</p>
+          ? 'Your current practice is saved in this browser. To keep it in Attempt History, choose Save to GitHub when you finish.'
+          : 'This browser could not save your current practice. Leaving may mean you lose this progress.'}</p>
         <div className="flex justify-end gap-3">
           <button className="secondary" onClick={close}>Stay here</button>
           <button className="primary" onClick={leave}>Leave practice</button>
+        </div>
+      </> : finishing ? <>
+        <p>Save this attempt to the GitHub repository configured for Question Bank? The saved attempt will be shared with people who can access that repository.</p>
+        {finishError && <p className="error" role="alert">{finishError}</p>}
+        <div className="finish-actions">
+          <button className="secondary finish-keep" disabled={savingAttempt} onClick={close}>Keep practicing</button>
+          <button className="secondary finish-discard" disabled={savingAttempt} onClick={continueWithoutSaving}>Continue without saving</button>
+          <button className="primary finish-save w-full" disabled={savingAttempt} onClick={saveAttempt}>
+            {savingAttempt ? "Saving…" : "Save History"}
+          </button>
         </div>
       </> : <>
         <p>Use these keys while your answer sheet is open. Selecting an answer moves you to the next question.</p>
@@ -104,7 +124,12 @@ function App() {
   const [mode,setMode] = useState('practice')
   const [modal,setModal] = useState(null)
   const [pendingMode,setPendingMode] = useState(null)
-  const [attempts,setAttempts] = useState(()=>restoreAttemptHistory(read(ATTEMPT_HISTORY)))
+  const [attempts,setAttempts] = useState([])
+  const [historyLoading,setHistoryLoading] = useState(false)
+  const [historyError,setHistoryError] = useState('')
+  const [openingAttempt,setOpeningAttempt] = useState(null)
+  const [savingAttempt,setSavingAttempt] = useState(false)
+  const [finishError,setFinishError] = useState('')
   const [saved,setSaved] = useState(true)
   const page = sheet?.page || 'setup'
   const switchMode = destination => {
@@ -125,16 +150,70 @@ function App() {
   },[theme])
   useEffect(()=>{
     try {
+      localStorage.removeItem('mcqpad.attempt-history.v1')
       if(sheet) localStorage.setItem(SESSION, JSON.stringify(sheet))
       else localStorage.removeItem(SESSION)
-      const history = sheet
-        ? upsertAttemptHistory(restoreAttemptHistory(read(ATTEMPT_HISTORY)), sheet)
-        : restoreAttemptHistory(read(ATTEMPT_HISTORY))
-      localStorage.setItem(ATTEMPT_HISTORY, JSON.stringify(history))
-      setAttempts(history)
       setSaved(true)
     } catch { setSaved(false) }
   },[sheet])
+  async function refreshAttempts() {
+    setHistoryLoading(true)
+    setHistoryError('')
+    try {
+      const data = await listAttempts()
+      if (!Array.isArray(data.attempts))
+        throw new Error("We couldn't read saved attempts. Please refresh and try again.")
+      setAttempts(data.attempts)
+    } catch (reason) {
+      setHistoryError(attemptError(reason, "We couldn't load Attempt History."))
+    } finally {
+      setHistoryLoading(false)
+    }
+  }
+  useEffect(()=>{
+    if(mode === 'history') refreshAttempts()
+  },[mode])
+  async function openSavedAttempt(id) {
+    setOpeningAttempt(id)
+    setHistoryError('')
+    try {
+      const data = await loadAttempt(id)
+      setSheet({...data.sheet,githubAttemptId:data.id})
+      setMode('practice')
+    } catch (reason) {
+      setHistoryError(attemptError(reason, "We couldn't open that saved attempt."))
+    } finally {
+      setOpeningAttempt(null)
+    }
+  }
+  function continueWithoutSaving() {
+    if (!sheet) return
+    const {githubAttemptId,...unsaved}=sheet
+    setSheet({...unsaved,page:'key'})
+    setModal(null)
+  }
+  async function finishAndSave() {
+    if (!sheet) return
+    setSavingAttempt(true)
+    setFinishError('')
+    const next={...sheet,page:'key'}
+    try {
+      let id=sheet.githubAttemptId
+      if (id) await updateAttempt(id,next)
+      else ({id}=await createAttempt(next))
+      setSheet({...next,githubAttemptId:id})
+      setModal(null)
+    } catch (reason) {
+      setFinishError(attemptError(reason, "We couldn't save this attempt to GitHub."))
+    } finally {
+      setSavingAttempt(false)
+    }
+  }
+  async function completePractice(completedSheet) {
+    if (completedSheet.githubAttemptId)
+      await updateAttempt(completedSheet.githubAttemptId,completedSheet)
+    setSheet(completedSheet)
+  }
   useEffect(()=>{
     window.scrollTo(0,0)
     document.title = (mode==='bank'?'Question Bank':mode==='history'?'Attempt History':
@@ -159,24 +238,26 @@ function App() {
       <TriangleAlert size={18}/>Local saving is unavailable. Keep this tab open to retain your attempt.
     </div>}
     {mode==='bank' ? <BankMode onBack={()=>switchMode('practice')}/> : mode==='history' ?
-      <AttemptHistory attempts={attempts} onBack={()=>setMode('practice')}
-        onOpen={savedSheet=>{setSheet(savedSheet);setMode('practice')}}/> : <>
+      <AttemptHistory attempts={attempts} loading={historyLoading} error={historyError}
+        opening={openingAttempt} onBack={()=>setMode('practice')} onOpen={openSavedAttempt}
+        onRefresh={refreshAttempts}/> : <>
       {page==='setup' && <PracticeSetup config={config} update={setConfig} start={()=>setSheet(createSession(config))}/>}
-      {page==='practice' && <Practice {...controls} paused={!!modal}/>}
-      {page==='key' && <AnswerKey {...controls}/>}
+      {page==='practice' && <Practice {...controls} onFinish={()=>{setFinishError('');setModal('finish')}} paused={!!modal}/>}
+      {page==='key' && <AnswerKey {...controls} onComplete={completePractice}/>}
       {page==='results' && <Results {...controls}/>}
     </>}
     <footer>
       {mode==='bank'
         ? <div className="flex items-center justify-center gap-2"><ShieldCheck size={17}/>Saved banks are stored in the configured GitHub repository.</div>
         : mode==='history'
-          ? saved && <div className="flex items-center justify-center gap-2"><ShieldCheck size={17}/>Attempt history is saved locally in this browser.</div>
+          ? <div className="flex items-center justify-center gap-2"><ShieldCheck size={17}/>Saved attempts are stored in the configured GitHub repository.</div>
         : saved && <div className="flex items-center justify-center gap-2"><ShieldCheck size={17}/>
           {page==='setup'?'Your progress is saved automatically on this device.':'Current practice saved in this browser.'}
         </div>}
     </footer>
-    {modal && <Modal name={modal} close={()=>setModal(null)} saved={saved} reset={()=>{setSheet(null);setModal(null)}}
-      leave={()=>{setMode(pendingMode);setPendingMode(null);setModal(null)}}/>}
+    {modal && <Modal name={modal} close={()=>setModal(null)} saved={saved} savingAttempt={savingAttempt}
+      finishError={finishError} saveAttempt={finishAndSave} continueWithoutSaving={continueWithoutSaving}
+      reset={()=>{setSheet(null);setModal(null)}} leave={()=>{setMode(pendingMode);setPendingMode(null);setModal(null)}}/>}
   </>
 }
 

@@ -1,0 +1,137 @@
+import { test } from "node:test";
+import assert from "node:assert/strict";
+import attemptsHandler from "../../netlify/functions/attempts.js";
+import { decodeContent, encodeContent } from "../../netlify/functions/lib/githubClient.js";
+
+function githubResponse(payload, status = 200) {
+  return new Response(payload === null ? null : JSON.stringify(payload), {
+    status,
+    headers: { "content-type": "application/json" },
+  });
+}
+
+function configureAttemptFunction(t, fetchMock) {
+  const originalFetch = globalThis.fetch;
+  const keys = ["GITHUB_TOKEN", "GITHUB_OWNER", "GITHUB_REPO", "GITHUB_BRANCH"];
+  const originalEnv = Object.fromEntries(keys.map((key) => [key, process.env[key]]));
+  Object.assign(process.env, {
+    GITHUB_TOKEN: "test-token",
+    GITHUB_OWNER: "test-owner",
+    GITHUB_REPO: "test-repo",
+    GITHUB_BRANCH: "main",
+  });
+  globalThis.fetch = fetchMock;
+  t.after(() => {
+    globalThis.fetch = originalFetch;
+    for (const [key, value] of Object.entries(originalEnv)) {
+      if (value === undefined) delete process.env[key];
+      else process.env[key] = value;
+    }
+  });
+}
+
+function requestAttempt(query, method = "GET", body) {
+  return attemptsHandler(new Request(
+    `https://mcqpad.test/.netlify/functions/attempts${query}`,
+    {
+      method,
+      headers: body === undefined ? {} : { "content-type": "application/json" },
+      body: body === undefined ? undefined : JSON.stringify(body),
+    },
+  ));
+}
+
+const sheet = {
+  config: { count: "2", reward: "1", penalty: "0" },
+  page: "key",
+  position: 2,
+  answers: { 1: "A" },
+  flags: {},
+  key: "",
+};
+
+test("saves attempt snapshots to a unique GitHub file", async (t) => {
+  let written;
+  configureAttemptFunction(t, async (url, options = {}) => {
+    assert.match(new URL(url).pathname, /\/contents\/data\/attempt-history\/\d{4}\/\d{2}\/\d{2}\/[0-9a-f]{2}\/\d+-[0-9a-f-]+\.json$/);
+    assert.equal(options.method, "PUT");
+    written = JSON.parse(options.body);
+    return githubResponse({ content: written.content, sha: "new-sha" }, 201);
+  });
+
+  const response = await requestAttempt("", "POST", { sheet });
+  const data = await response.json();
+  assert.equal(response.status, 201);
+  assert.match(data.id, /^\d{13}-[0-9a-f-]{36}$/);
+  assert.deepEqual(JSON.parse(decodeContent(written.content)), sheet);
+  assert.equal(written.branch, "main");
+  assert.equal(written.sha, undefined);
+});
+
+test("lists saved attempts and loads a validated snapshot", async (t) => {
+  const timestamp = 1766480000000;
+  const ids = Array.from({ length: 35 }, (_, index) =>
+    `${timestamp + index}-12345678-1234-4234-8234-${String(index).padStart(12, "0")}`,
+  );
+  const id = ids[0];
+  const [year, month, day] = new Date(timestamp).toISOString().slice(0, 10).split("-");
+  const shard = id.slice(14).replace(/-/g, "").slice(0, 2);
+  configureAttemptFunction(t, async (url) => {
+    const path = new URL(url).pathname;
+    const root = "/contents/data/attempt-history";
+    if (path.endsWith(root))
+      return githubResponse([{ name: year, type: "dir" }]);
+    if (path.endsWith(`${root}/${year}`))
+      return githubResponse([{ name: month, type: "dir" }]);
+    if (path.endsWith(`${root}/${year}/${month}`))
+      return githubResponse([{ name: day, type: "dir" }]);
+    if (path.endsWith(`${root}/${year}/${month}/${day}`))
+      return githubResponse([{ name: shard, type: "dir" }]);
+    if (path.endsWith(`${root}/${year}/${month}/${day}/${shard}`))
+      return githubResponse(ids.map((entry) => ({ name: `${entry}.json`, type: "file" })));
+    if (path.endsWith(`${root}/${year}/${month}/${day}/${shard}/${id}.json`))
+      return githubResponse({ content: encodeContent(JSON.stringify(sheet)), sha: "saved-sha" });
+    assert.fail(`Unexpected GitHub request: ${url}`);
+  });
+
+  const listResponse = await requestAttempt("?action=list");
+  const listed = (await listResponse.json()).attempts;
+  assert.equal(listed.length, 35);
+  assert.equal(listed[0].id, ids.at(-1));
+  const loadResponse = await requestAttempt(`?action=load&id=${id}`);
+  const data = await loadResponse.json();
+  assert.equal(loadResponse.status, 200);
+  assert.equal(data.id, id);
+  assert.deepEqual(data.sheet, sheet);
+});
+
+test("updates a saved attempt using the current GitHub content SHA", async (t) => {
+  const id = "1766480000000-12345678-1234-4234-8234-123456789abc";
+  const [year, month, day] = new Date(Number(id.slice(0, 13))).toISOString().slice(0, 10).split("-");
+  const shard = id.slice(14).replace(/-/g, "").slice(0, 2);
+  let update;
+  configureAttemptFunction(t, async (url, options = {}) => {
+    const path = new URL(url).pathname;
+    if (options.method === "PUT") {
+      update = JSON.parse(options.body);
+      return githubResponse({ content: update.content, sha: "updated-sha" });
+    }
+    if (path.endsWith(`/contents/data/attempt-history/${year}/${month}/${day}/${shard}/${id}.json`))
+      return githubResponse({ content: encodeContent(JSON.stringify(sheet)), sha: "current-sha" });
+    assert.fail(`Unexpected GitHub request: ${url}`);
+  });
+
+  const completed = { ...sheet, page: "results", key: "A B" };
+  const response = await requestAttempt(`?id=${id}`, "PUT", { sheet: completed });
+  assert.equal(response.status, 200);
+  assert.equal(update.sha, "current-sha");
+  assert.deepEqual(JSON.parse(decodeContent(update.content)), completed);
+});
+
+test("rejects invalid attempt data and malformed IDs before GitHub access", async (t) => {
+  configureAttemptFunction(t, async () => assert.fail("GitHub should not be called"));
+  const invalidAttempt = await requestAttempt("", "POST", { sheet: { page: "invalid" } });
+  assert.equal(invalidAttempt.status, 400);
+  const invalidId = await requestAttempt("?action=load&id=../secrets");
+  assert.equal(invalidId.status, 400);
+});

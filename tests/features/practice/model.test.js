@@ -1,9 +1,8 @@
 import {test} from 'node:test'
 import assert from 'node:assert/strict'
 import {
-  MAX_ATTEMPTS, PRESETS, INITIAL, parseKey, createSession,
-  practiceAction, restoreAttemptHistory, restoreSession, isValidConfig,
-  upsertAttemptHistory,
+  PRESETS, INITIAL, parseKey, createSession, practiceAction, restoreSession,
+  isValidConfig,
 } from '../../../src/features/practice/model.js'
 import {scoreSession, format} from '../../../src/shared/scoring.js'
 
@@ -87,32 +86,5 @@ test('custom decimal penalties and exact fractions',()=>{
   assert.equal(format(r.score),'2.5')
   assert.equal(r.total,6)
   assert.equal(format(r.percentage),'41.67')
-})
-
-test('attempt history stores answered and completed sessions, updating and limiting entries',()=>{
-  const empty=createSession({...INITIAL,count:'1'})
-  assert.equal(upsertAttemptHistory([],empty).length,1)
-
-  let history=[]
-  for(let i=0;i<MAX_ATTEMPTS+1;i++) {
-    const sheet=practiceAction(createSession({...INITIAL,count:'1'}),'A')
-    history=upsertAttemptHistory(history,sheet,i)
-  }
-  assert.equal(history.length,MAX_ATTEMPTS)
-  assert.equal(history[0].updatedAt,MAX_ATTEMPTS)
-
-  const updated=upsertAttemptHistory(history,history[5].sheet,MAX_ATTEMPTS+1)
-  assert.equal(updated.length,MAX_ATTEMPTS)
-  assert.equal(updated[0].id,history[5].id)
-  assert.equal(updated[0].updatedAt,MAX_ATTEMPTS+1)
-})
-
-test('attempt history restores valid sessions and records completed tests with no answers',()=>{
-  const completed={...createSession({...INITIAL,count:'1'}),page:'results',key:'A'}
-  const history=upsertAttemptHistory([],completed,123)
-  assert.equal(history.length,1)
-  assert.equal(restoreAttemptHistory(JSON.stringify(history))[0].sheet.page,'results')
-  assert.deepEqual(restoreAttemptHistory('broken'),[])
-  assert.equal(restoreAttemptHistory(JSON.stringify([{sheet:{page:'bogus'}}])).length,0)
 })
 

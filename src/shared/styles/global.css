@@ -157,6 +157,15 @@ dialog::backdrop{background:#091e2a70;backdrop-filter:blur(2px)}
 .modal-inner{padding:1.6rem}
 .modal-inner p{margin:1rem 0 1.4rem}
 .modal-inner .primary,.modal-inner .secondary{font-size:.9rem;min-height:44px}
+.finish-actions{display:grid;gap:.65rem}
+.finish-actions>*{width:100%}
+.finish-keep{border-color:var(--blue);color:var(--blue)}
+.finish-discard{border-color:var(--red);color:var(--red)}
+.finish-save{border-color:var(--green)}
+@media(hover:hover){
+  .finish-keep.secondary:not(:disabled):hover{border-color:var(--blue)}
+  .finish-discard.secondary:not(:disabled):hover{border-color:var(--red)}
+}
 .keyrow{padding:.72rem 0;font-size:.915rem;border-top:1px solid var(--line)}
 kbd{font-size:.87rem;padding:.12rem .44rem;min-width:1.7rem;text-align:center;border-radius:6px;border:1px solid var(--border);border-bottom-width:2px;background:var(--faint);font-family:inherit}
 /* Practice */

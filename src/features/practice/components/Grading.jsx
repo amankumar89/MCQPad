@@ -22,26 +22,39 @@ function MarkSummary({config}) {
   </div>
 }
 
-export function AnswerKey({sheet,setSheet}) {
+export function AnswerKey({sheet,setSheet,onComplete}) {
   const count = +sheet.config.count
   const parsed = useMemo(()=>parseKey(sheet.key,count), [sheet.key,count])
   const [tried,setTried] = useState(false)
+  const [saving,setSaving] = useState(false)
+  const [saveError,setSaveError] = useState('')
   return <main className="grade-page wrap">
     <div className="screen-heading flex items-center justify-between gap-2">
       <h1>Answer key</h1>
       <button className="link" onClick={()=>setSheet({...sheet,page:'practice'})}><ChevronLeft size={17}/>Back to practice</button>
     </div>
     <Stats sheet={sheet}/>
-    <form className="glass grading" onSubmit={e=>{
+    <form className="glass grading" onSubmit={async e=>{
       e.preventDefault()
       if(parsed.error) setTried(true)
-      else setSheet({...sheet,page:'results'})
+      else {
+        setSaving(true)
+        setSaveError('')
+        try {
+          if(onComplete) await onComplete({...sheet,page:'results'})
+          else setSheet({...sheet,page:'results'})
+        } catch(reason) {
+          setSaveError(reason instanceof Error ? reason.message : "The saved attempt couldn't be updated.")
+        } finally {
+          setSaving(false)
+        }
+      }
     }}>
       <h2 className="section-title"><ClipboardCheck/><label htmlFor="key">Paste the correct answers</label></h2>
       <p>Include all {count} {count===1?'answer':'answers'}, even for questions you skipped. Use A, B, C or D.</p>
       <textarea id="key" value={sheet.key} aria-describedby="key-status" spellCheck={false}
         placeholder="1. A&#10;2. B&#10;3. C&#10;4. A&#10;5. D" autoCapitalize="characters"
-        onChange={e=>setSheet({...sheet,key:e.target.value})}/>
+        onChange={e=>{setSaveError('');setSheet({...sheet,key:e.target.value})}}/>
       <div id="key-status" className="status flex items-start gap-2" aria-live="polite">
         {(!sheet.key.trim() && !tried) ? <span>0 of {count} answers</span> : parsed.error ?
           <span className="red flex items-start gap-2"><CircleAlert size={17}/>{parsed.error}</span> :
@@ -53,7 +66,14 @@ export function AnswerKey({sheet,setSheet}) {
         {samples.map(([label,value])=><div className="example flex flex-wrap gap-2" key={label}><span>{label}</span><code>{value}</code></div>)}
       </details>
       <MarkSummary config={sheet.config}/>
-      <button className="primary w-full" type="submit" disabled={!!parsed.error && !!sheet.key.trim()}><Calculator size={19}/>Calculate result</button>
+      {saveError && <p className="error" role="alert">{saveError}</p>}
+      <button className="primary w-full" type="submit" disabled={saving || (!!parsed.error && !!sheet.key.trim())}>
+        <Calculator size={19}/>{saving ? "Saving attempt…" : "Calculate result"}
+      </button>
+      {saveError && <button className="link" type="button" onClick={()=>{
+        const {githubAttemptId,...unsaved}=sheet
+        setSheet({...unsaved,page:'results'})
+      }}>Continue without updating GitHub</button>}
     </form>
   </main>
 }

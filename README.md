@@ -4,18 +4,18 @@ MCQPad is a browser-based answer sheet for MCQs from a book, PDF, website or moc
 
 ## Netlify
 
-For a manual deployment, extract the ZIP and open the MCQPad folder. Drag only the **dist** folder onto [Netlify Drop](https://app.netlify.com/drop). It contains the finished website, including index.html, JavaScript, CSS, fonts and the artwork. The original answer-sheet mode works without environment variables or a backend. The Question Bank mode needs the Netlify Functions from a Git-based deployment; it is not available from a static-only drag-and-drop deployment. Use a browser over HTTP or HTTPS, since opening the build directly from disk can block JavaScript modules.
+For a manual deployment, extract the ZIP and open the MCQPad folder. Drag only the **dist** folder onto [Netlify Drop](https://app.netlify.com/drop). It contains the finished website, including index.html, JavaScript, CSS, fonts and the artwork. The original answer-sheet mode works without environment variables or a backend. Question Bank and Attempt History need the Netlify Functions from a Git-based deployment and configured GitHub environment variables; they are not available from a static-only drag-and-drop deployment. Use a browser over HTTP or HTTPS, since opening the build directly from disk can block JavaScript modules.
 
 For a Git-based deployment, put the extracted MCQPad project files at the repository root, including package.json, package-lock.json and netlify.toml. Connect the repository to Netlify. The included configuration uses Node 22, runs `npm run build`, publishes `dist` and deploys functions from `netlify/functions`. Configure these Netlify environment variables for bank storage:
 
 | Variable | Value |
 | --- | --- |
-| `GITHUB_TOKEN` | A GitHub token with Contents read/write access to the bank repository |
+| `GITHUB_TOKEN` | A GitHub token with Contents read/write access to the bank and attempt-history repository |
 | `GITHUB_OWNER` | The GitHub account or organization that owns the repository |
 | `GITHUB_REPO` | The repository name |
 | `GITHUB_BRANCH` | The branch where banks should be saved |
 
-Keep the token only in Netlify's environment settings; it is never included in client code. Banks are saved as `data/<name>.json`. A name already in use is rejected rather than overwritten. The shared exam list is stored in `data/exams.json`; it starts with the six RRB exams below. An exam can be removed only when no saved bank uses it, and the default list can be restored from the Question Bank screen.
+Keep the token only in Netlify's environment settings; it is never included in client code. Banks are saved as `data/<name>.json`. A name already in use is rejected rather than overwritten. The shared exam list is stored in `data/exams.json`; it starts with the six RRB exams below. An exam can be removed only when no saved bank uses it, and the default list can be restored from the Question Bank screen. Attempts are saved as individual files in `data/attempt-history/` only after the user confirms; there is no application-level attempt-count limit.
 
 ## Question Bank JSON
 
@@ -68,7 +68,7 @@ Choose a saved bank by exam, test/stage, subject and topic. Then choose one or m
 1. Choose 10, 20, 30, 50, 100, 150, 200, 250, 300 or a custom count from 1 to 100,000. The initial choice is 100 questions with one mark for a correct answer and no penalty.
 2. Set the marks for a correct answer and the deduction for an incorrect answer. A custom deduction takes a positive amount such as 0.25 or 1/3. Choose zero to turn off negative marking. A skipped question earns zero.
 3. Start practice. Each answer moves to the next question. At the last question the app waits so you can review your work. Click a question number to revisit it. For longer sets you can jump to any question or move between groups of 40. When you flag questions, you can jump to the next flag.
-4. Choose Finish practice, paste **all** correct answers, including ones you skipped, and select Calculate result. Use Back to practice if you want to change answers first.
+4. Choose Finish practice and decide whether to save the attempt to the configured GitHub repository. Then paste **all** correct answers, including ones you skipped, and select Calculate result. Use Back to practice if you want to change answers first.
 5. Review the rows by status or flag. Edit answer key lets you correct the key and rescore. New practice asks before clearing the current session.
 
 ## Answer key examples
@@ -105,7 +105,7 @@ Percentage is net marks divided by the maximum marks, times 100. Accuracy is cor
 
 ## Storage and themes
 
-The app uses localStorage on the current browser and website. It saves the current sheet, flags, marking rules, position, answer key and stage. No timer, practice history, user accounts or server-side storage are included. Clearing site data removes saved progress. Use one tab per practice. The private preview and your Netlify deployment have separate storage. On a first visit the app follows the device theme. The sun and moon controls save your choice.
+The app uses localStorage on the current browser and website for the current sheet, flags, marking rules, position, answer key, stage and theme. Attempt History is stored in the configured GitHub repository only when the user confirms at Finish practice; saved attempts remain there if browser site data is cleared. People with access to that repository can access saved attempt data. The app has no user accounts. Use one tab per practice. The private preview and your Netlify deployment have separate browser storage.
 
 ## Development
 

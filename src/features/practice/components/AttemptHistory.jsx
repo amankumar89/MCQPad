@@ -1,15 +1,19 @@
-import { CalendarClock, History, Play, RotateCcw } from "lucide-react";
-import { format, parseKey, scoreSession } from "../model.js";
+import { CalendarClock, History, RotateCcw } from "lucide-react";
 
-function summary(entry) {
-  const { sheet } = entry;
-  const answered = Object.keys(sheet.answers).length;
-  if (sheet.page !== "results") return `${answered} of ${sheet.config.count} answered`;
-  const result = scoreSession(sheet, parseKey(sheet.key, Number(sheet.config.count)).answers);
-  return `${format(result.score)} / ${format(result.total)} · ${format(result.percentage)}%`;
+function attemptDate(id) {
+  const timestamp = Number(id.slice(0, id.indexOf("-")));
+  return Number.isFinite(timestamp) ? new Date(timestamp).toLocaleString() : "Saved attempt";
 }
 
-export function AttemptHistory({ attempts, onBack, onOpen }) {
+export function AttemptHistory({
+  attempts,
+  loading,
+  error,
+  opening,
+  onBack,
+  onOpen,
+  onRefresh,
+}) {
   return (
     <main className="wrap attempt-history-page">
       <div className="screen-heading flex items-center justify-between gap-2">
@@ -20,31 +24,33 @@ export function AttemptHistory({ attempts, onBack, onOpen }) {
         <div className="bank-heading">
           <History aria-hidden="true"/>
           <div>
-            <h2 id="attempt-history-title">Your last 30 attempts</h2>
-            <p>Saved on this device. In-progress attempts can be resumed.</p>
+            <h2 id="attempt-history-title">Saved attempts</h2>
+            <p>Stored in the configured GitHub repository.</p>
           </div>
         </div>
-        {attempts.length ? (
+        {error && <p className="error" role="alert">{error}</p>}
+        {loading ? (
+          <p className="attempt-history-empty" role="status">Loading saved attempts…</p>
+        ) : attempts.length ? (
           <ol className="attempt-history-list">
-            {attempts.map((entry) => {
-              const completed = entry.sheet.page === "results";
-              return (
-                <li className="attempt-history-entry" key={entry.id}>
-                  <div>
-                    <strong>{completed ? "Completed practice" : "Practice in progress"}</strong>
-                    <span><CalendarClock size={15}/>{new Date(entry.updatedAt).toLocaleString()}</span>
-                    <span>{entry.sheet.config.count} questions · {summary(entry)}</span>
-                  </div>
-                  <button className="secondary" onClick={() => onOpen(entry.sheet)}>
-                    <Play size={16}/>{completed ? "View results" : "Resume"}
-                  </button>
-                </li>
-              );
-            })}
+            {attempts.map(({ id }) => (
+              <li className="attempt-history-entry" key={id}>
+                <div>
+                  <strong>Saved practice</strong>
+                  <span><CalendarClock size={15}/>{attemptDate(id)}</span>
+                </div>
+                <button className="secondary" disabled={!!opening} onClick={() => onOpen(id)}>
+                  {opening === id ? "Opening…" : "Open attempt"}
+                </button>
+              </li>
+            ))}
           </ol>
-        ) : (
-          <p className="attempt-history-empty">Your attempts will appear here after you start a practice.</p>
-        )}
+        ) : !error ? (
+          <p className="attempt-history-empty">No attempts have been saved yet.</p>
+        ) : null}
+        <button className="link bank-refresh" type="button" onClick={onRefresh} disabled={loading}>
+          Refresh history
+        </button>
       </section>
     </main>
   );
