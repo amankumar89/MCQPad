@@ -1,15 +1,6 @@
 {
   "rrb-je": {
-    "cbt-2": {
-      "computer-awareness": {
-        "computer-fundamentals": "rrb-je/cbt-2/computer-awareness/computer-awareness.json",
-        "computer-hardware": "rrb-je/cbt-2/computer-awareness/computer-awareness.json",
-        "computer-software": "rrb-je/cbt-2/computer-awareness/computer-awareness.json",
-        "it-emerging-technology": "rrb-je/cbt-2/computer-awareness/computer-awareness.json",
-        "networking-internet": "rrb-je/cbt-2/computer-awareness/computer-awareness.json",
-        "shortcuts-computer-terms": "rrb-je/cbt-2/computer-awareness/computer-awareness.json"
-      }
-    },
+    "cbt-2": {},
     "cbt-1": {
       "reasoning": {
         "other-questions": "rrb-je/cbt-1/reasoning/reasoning.json",
@@ -70,11 +61,7 @@
     }
   },
   "rrb-ntpc-graduate": {
-    "cbt-1": {
-      "computer-awareness": {
-        "upload-saved-bank-check": "rrb-ntpc-graduate/cbt-1/computer-awareness/computer-awareness.json"
-      }
-    }
+    "cbt-1": {}
   },
   "rrb-ntpc-undergraduate": {},
   "rrb-alp": {},
