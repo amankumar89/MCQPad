@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useCallback, useEffect, useState } from "react";
 import {
   EXAM_PRESETS,
   combineTopicBanks,
@@ -6,21 +6,27 @@ import {
   orderQuestions,
   localizedText,
 } from "./model.js";
+import { createAttemptTimer } from "../../shared/attemptTimer.js";
+import { readBankAttempt, BANK_SESSION } from "./session.js";
 import { Library } from "./components/Library.jsx";
 import { Quiz, QuizResults, QuizSetup } from "./components/QuizFlow.jsx";
 import { listBanks, loadBank as requestBank, userMessage } from "./services/banksApi.js";
 
 export function BankMode({ onBack, onResumeChange }) {
+  const [savedAttempt] = useState(readBankAttempt);
   const [banks, setBanks] = useState([]);
   const [exams, setExams] = useState(EXAM_PRESETS);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState("");
-  const [active, setActive] = useState(null);
-  const [language, setLanguage] = useState("English");
-  const [order, setOrder] = useState("Sequential");
-  const [stage, setStage] = useState("library");
-  const [quiz, setQuiz] = useState(null);
-  const [position, setPosition] = useState(1);
+  const [active, setActive] = useState(() => savedAttempt?.active || null);
+  const [language, setLanguage] = useState(() => savedAttempt?.language || "English");
+  const [order, setOrder] = useState(() => savedAttempt?.order || "Sequential");
+  const [stage, setStage] = useState(() => savedAttempt ? "quiz" : "library");
+  const [quiz, setQuiz] = useState(() => savedAttempt?.quiz || null);
+  const [position, setPosition] = useState(() => savedAttempt?.position || 1);
+  const [timerMinutes, setTimerMinutes] = useState(0);
+  const [attemptTimer, setAttemptTimer] = useState(() => savedAttempt?.timer || null);
+  const [persistenceError, setPersistenceError] = useState("");
 
   async function refresh() {
     setLoading(true);
@@ -75,22 +81,42 @@ export function BankMode({ onBack, onResumeChange }) {
     }
   }
 
-  function startQuiz(questions, questionOrder) {
+  function startQuiz(questions, questionOrder, minutes) {
     setQuiz({
       questions: orderQuestions(questions, questionOrder),
       answers: {},
       flags: {},
     });
     setPosition(1);
+    setAttemptTimer(createAttemptTimer(minutes));
     setStage("quiz");
   }
 
   function backToLibrary() {
     setActive(null);
     setQuiz(null);
+    setAttemptTimer(null);
     setStage("library");
     refresh();
   }
+
+  const submitQuiz = useCallback(() => {
+    setAttemptTimer(null);
+    setStage("results");
+  }, []);
+
+  useEffect(() => {
+    try {
+      if (stage === "quiz" && active && quiz) {
+        localStorage.setItem(BANK_SESSION, JSON.stringify({
+          stage, active, quiz, position, language, order, timer: attemptTimer,
+        }));
+      } else localStorage.removeItem(BANK_SESSION);
+      setPersistenceError("");
+    } catch {
+      setPersistenceError("This question bank attempt could not be saved in this browser.");
+    }
+  }, [active, attemptTimer, language, order, position, quiz, stage]);
 
   useEffect(() => {
     if (stage === "quiz" && quiz) {
@@ -115,6 +141,7 @@ export function BankMode({ onBack, onResumeChange }) {
             refresh={refresh} loadBank={loadBank} loadAllTopics={loadAllTopics} error={error} />
         </main>
       )}
+      {persistenceError && <p className="error bank-persistence-error" role="alert">{persistenceError}</p>}
       {stage === "setup" && active && (
         <QuizSetup
           bank={active.bank}
@@ -127,6 +154,8 @@ export function BankMode({ onBack, onResumeChange }) {
           setLanguage={setLanguage}
           order={order}
           setOrder={setOrder}
+          timerMinutes={timerMinutes}
+          setTimerMinutes={setTimerMinutes}
         />
       )}
       {stage === "quiz" && quiz && (
@@ -135,7 +164,9 @@ export function BankMode({ onBack, onResumeChange }) {
           setQuiz={setQuiz}
           position={position}
           setPosition={setPosition}
-          onSubmit={() => setStage("results")}
+          timer={attemptTimer}
+          setTimer={setAttemptTimer}
+          onSubmit={submitQuiz}
           language={language}
           onHome={onBack}
         />

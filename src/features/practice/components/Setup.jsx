@@ -3,6 +3,8 @@ import {
   ListOrdered, Target, Play, CircleCheck, CircleX, ChevronDown, PencilLine, Check,
 } from "lucide-react";
 import { INITIAL, PRESETS, isValidConfig, markValue } from "../model.js";
+import { isValidTimerMinutes } from "../../../shared/attemptTimer.js";
+import { TimerSelector } from "../../../shared/AttemptTimer.jsx";
 
 function Banner() {
   return <div className="banner flex items-center relative isolate">
@@ -58,6 +60,7 @@ export function PracticeSetup({config, update, start, onHome}) {
   const [custom,setCustom] = useState(!PRESETS.includes(Number(config.count)))
   const [tried,setTried] = useState(false)
   const change = patch => update({...config,...patch})
+  const timerValid = isValidTimerMinutes(config.timerMinutes ?? 0)
   return <main className="setup wrap">
     <div className="screen-heading flex justify-end">
       <button className="link" onClick={onHome}>Home</button>
@@ -66,7 +69,7 @@ export function PracticeSetup({config, update, start, onHome}) {
       <Banner/>
       <form className="setup-form" onSubmit={e=>{
         e.preventDefault()
-        if(isValidConfig(config)) start()
+        if(isValidConfig(config) && timerValid) start()
         else setTried(true)
       }}>
         <section aria-labelledby="count-label">
@@ -97,6 +100,12 @@ export function PracticeSetup({config, update, start, onHome}) {
             <MarkField value={config.penalty} onChange={penalty=>change({penalty})}/>
           </div>
         </section>
+        <TimerSelector
+          value={config.timerMinutes ?? 0}
+          onChange={timerMinutes=>change({timerMinutes})}
+          showError={tried && !timerValid}
+          id="omr-attempt-timer"
+        />
         {tried && !isValidConfig(config) && <p className="error" role="alert">
           {!isValidConfig({...INITIAL,count:config.count})?'Enter a question count from 1 to 100,000.':'Use positive marks and a zero or positive penalty, up to 10,000. Decimals and fractions like 1/3 work.'}
         </p>}

@@ -1,9 +1,10 @@
 import { OPTIONS } from "../../../shared/questionBankConstants.js";
+import { createAttemptTimer, isValidAttemptTimer } from "../../shared/attemptTimer.js";
 
 export const PRESETS = [10, 20, 30, 50, 100, 150, 200, 250, 300];
 export { OPTIONS };
 export const MAX_COUNT = 100000;
-export const INITIAL = { count: "100", reward: "1", penalty: "0" };
+export const INITIAL = { count: "100", reward: "1", penalty: "0", timerMinutes: 0 };
 export const SESSION = "mcqpad.current.v1";
 export { format, scoreSession } from "../../shared/scoring.js";
 
@@ -32,6 +33,7 @@ export function createSession(config) {
     answers: {},
     flags: {},
     key: "",
+    timer: createAttemptTimer(config.timerMinutes ?? 0),
   };
 }
 
@@ -71,6 +73,9 @@ export function restoreSession(serialized) {
       !["practice", "key", "results"].includes(s.page)
     )
       return null;
+    if (s.timer !== undefined && s.timer !== null && !isValidAttemptTimer(s.timer))
+      return null;
+    if (s.timer === undefined) s.timer = null;
     const inBounds = (q) =>
       Number.isInteger(q) && q >= 1 && q <= Number(s.config.count);
     if (!inBounds(s.position) || typeof s.key !== "string") return null;

@@ -1,4 +1,4 @@
-import { useMemo, useState } from "react";
+import { useCallback, useMemo, useState } from "react";
 import {
   Check,
   ChevronLeft,
@@ -17,10 +17,15 @@ import {
   summarizeAttempt,
 } from "../model.js";
 import { BankText } from "./BankText.jsx";
+import { TimerDisplay, TimerSelector, TimeoutModal, useAttemptTimer } from "../../../shared/AttemptTimer.jsx";
+import { isValidTimerMinutes } from "../../../shared/attemptTimer.js";
 
 const FILTERS = ["All", "Correct", "Incorrect", "Marked for Review", "Unattempted"];
 
-export function QuizSetup({ bank, bankName, selection, onBack, onHome, onStart, language, setLanguage, order, setOrder }) {
+export function QuizSetup({
+  bank, bankName, selection, onBack, onHome, onStart, language, setLanguage,
+  order, setOrder, timerMinutes, setTimerMinutes,
+}) {
   const initialSubject = bank.subjects.find((item) =>
     localizedText(item.name, "English") === (selection?.subject || bank.category?.subject),
   ) || bank.subjects[0];
@@ -35,6 +40,8 @@ export function QuizSetup({ bank, bankName, selection, onBack, onHome, onStart, 
     return matching.length ? matching.map((topic) => topic.id) : topics.map((topic) => topic.id);
   });
   const [error, setError] = useState("");
+  const [tried, setTried] = useState(false);
+  const timerValid = isValidTimerMinutes(timerMinutes);
   const subject = bank.subjects.find((item) => item.id === subjectId);
   const questions = subject?.topics
     .filter((topic) => topicIds.includes(topic.id))
@@ -105,6 +112,12 @@ export function QuizSetup({ bank, bankName, selection, onBack, onHome, onStart, 
             <option>Sequential</option><option>Random</option>
           </select>
         </div>
+        <TimerSelector
+          value={timerMinutes}
+          onChange={setTimerMinutes}
+          showError={tried && !timerValid}
+          id="bank-attempt-timer"
+        />
         <p className="bank-hint">{questions.length} question{questions.length === 1 ? "" : "s"} selected.</p>
         {error && <p className="error" role="alert">{error}</p>}
         <button
@@ -112,11 +125,16 @@ export function QuizSetup({ bank, bankName, selection, onBack, onHome, onStart, 
           type="button"
           onClick={() => {
             if (!questions.length) {
+              setTried(true);
               setError("Choose at least one topic to start your quiz.");
               return;
             }
+            if (!timerValid) {
+              setTried(true);
+              return;
+            }
             setError("");
-            onStart(questions, order);
+            onStart(questions, order, timerMinutes);
           }}
         >
           Start quiz
@@ -126,7 +144,15 @@ export function QuizSetup({ bank, bankName, selection, onBack, onHome, onStart, 
   );
 }
 
-export function Quiz({ quiz, setQuiz, position, setPosition, onSubmit, onHome, language }) {
+export function Quiz({
+  quiz, setQuiz, position, setPosition, onSubmit, onHome, language, timer, setTimer,
+}) {
+  const updateTimer = useCallback((next) => setTimer(next), [setTimer]);
+  const { remainingMs, expired } = useAttemptTimer(timer, updateTimer);
+  const submitAttempt = () => {
+    updateTimer(null);
+    onSubmit();
+  };
   const question = quiz.questions[position - 1];
   const answer = quiz.answers[position];
   const flagged = !!quiz.flags[position];
@@ -138,17 +164,19 @@ export function Quiz({ quiz, setQuiz, position, setPosition, onSubmit, onHome, l
     )
     : [];
   return (
+    <>
     <main className="wrap bank-page bank-mode">
       <div className="screen-heading flex items-center justify-between gap-2">
         <h1>Question Bank</h1>
         <div className="flex items-center gap-2">
           <button className="link" onClick={onHome}>Home</button>
-          <button className="link" onClick={onSubmit}>Finish quiz</button>
+          <button className="link" onClick={submitAttempt}>Finish quiz</button>
         </div>
       </div>
       <section className="glass bank-question">
         <div className="bank-question-heading">
           <h2>{label}<span> / {quiz.questions.length}</span></h2>
+          <TimerDisplay remainingMs={remainingMs}/>
           <button className="review-btn" aria-pressed={flagged} onClick={() => setQuiz((current) => {
             const flags = { ...current.flags };
             if (flags[position]) delete flags[position];
@@ -183,10 +211,12 @@ export function Quiz({ quiz, setQuiz, position, setPosition, onSubmit, onHome, l
           <span>{Object.keys(quiz.answers).length} answered · {Object.keys(quiz.flags).length} marked</span>
           {position < quiz.questions.length
             ? <button className="secondary" onClick={() => setPosition(position + 1)}>Next<ChevronRight size={17} /></button>
-            : <button className="primary" onClick={onSubmit}>Submit quiz</button>}
+            : <button className="primary" onClick={submitAttempt}>Submit quiz</button>}
         </div>
       </section>
     </main>
+    {expired && <TimeoutModal timer={timer} onTimerChange={updateTimer} onSubmit={submitAttempt}/>}
+    </>
   );
 }
 

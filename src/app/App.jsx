@@ -14,6 +14,7 @@ import {AnswerKey, Results} from '../features/practice/components/Grading.jsx'
 import {PracticeSetup} from '../features/practice/components/Setup.jsx'
 import {AttemptHistory} from '../features/practice/components/AttemptHistory.jsx'
 import {BankMode} from '../features/bank/BankMode.jsx'
+import { bankResumeInfo, readBankAttempt } from '../features/bank/session.js'
 import {Home} from '../features/home/Home.jsx'
 
 function Header({theme, switchTheme, show, mode, openHistory}) {
@@ -134,8 +135,7 @@ function App() {
   const [mode,setMode] = useState('home')
   const [modal,setModal] = useState(null)
   const [pendingMode,setPendingMode] = useState(null)
-  const [bankVisited,setBankVisited] = useState(false)
-  const [bankResume,setBankResume] = useState(null)
+  const [bankResume,setBankResume] = useState(()=>bankResumeInfo(readBankAttempt()))
   const [resumeMode,setResumeMode] = useState(
     initialSession.sheet && initialSession.sheet.page !== 'results' ? 'practice' : null
   )
@@ -210,14 +210,14 @@ function App() {
   function continueWithoutSaving() {
     if (!sheet) return
     const {githubAttemptId,...unsaved}=sheet
-    setSheet({...unsaved,page:'key'})
+    setSheet({...unsaved,page:'key',timer:null})
     setModal(null)
   }
   async function finishAndSave() {
     if (!sheet) return
     setSavingAttempt(true)
     setFinishError('')
-    const next={...sheet,page:'key'}
+    const next={...sheet,page:'key',timer:null}
     try {
       let id=sheet.githubAttemptId
       if (id) await updateAttempt(id,next)
@@ -273,9 +273,9 @@ function App() {
       if (!resume) return
       setResumeMode(resume.mode)
       setMode(resume.mode)
-    }} onQuestionBank={()=>{setBankVisited(true);setMode('bank')}}
+    }} onQuestionBank={()=>setMode('bank')}
       onOmrSheet={()=>{setResumeMode('practice');setMode('practice')}}/>}
-    {bankVisited && <div hidden={mode!=='bank'}>
+    {mode==='bank' && <div>
       <BankMode onBack={goHome} onResumeChange={onBankResumeChange}/>
     </div>}
     {mode==='history' ?

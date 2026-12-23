@@ -162,6 +162,20 @@ dialog::backdrop{background:#091e2a70;backdrop-filter:blur(2px)}
 .finish-keep{border-color:var(--blue);color:var(--blue)}
 .finish-discard{border-color:var(--red);color:var(--red)}
 .finish-save{border-color:var(--green)}
+.timer-selector{display:grid;gap:.45rem;margin-top:1.35rem;min-width:0}
+.timer-selector label{font-size:.92rem;font-weight:580}
+.timer-selector input{margin-top:.15rem}
+.attempt-timer{
+  display:inline-flex;align-items:center;justify-content:center;flex:none;min-width:max-content;
+  padding:.42rem .72rem;border:1px solid var(--border);border-radius:999px;
+  background:var(--faint);color:var(--soft);font-size:.9rem;font-weight:650;
+  font-variant-numeric:tabular-nums;letter-spacing:.025em;white-space:nowrap
+}
+.attempt-timer-warning{background:var(--peach);border-color:var(--tan);color:var(--orange)}
+.timeout-dialog .modal-inner h2{margin:0}
+.timeout-extensions{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.1rem 0}
+.timeout-extensions button{flex:1 1 5rem}
+.timeout-dialog .primary{margin-top:.15rem}
 @media(hover:hover){
   .finish-keep.secondary:not(:disabled):hover{border-color:var(--blue)}
   .finish-discard.secondary:not(:disabled):hover{border-color:var(--red)}
@@ -488,6 +502,7 @@ td span{vertical-align:middle}
 .bank-topic input{width:1.05rem;height:1.05rem;margin:0;accent-color:var(--accent)}
 .bank-text{white-space:pre-wrap;overflow-wrap:anywhere}
 .bank-question-heading{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+.bank-question-heading .attempt-timer{margin-inline:auto}
 .bank-question-heading h2{font-size:1.45rem}
 .bank-question-heading h2 span{font-size:1rem;font-weight:500;color:var(--hint)}
 .bank-prompt{display:block;font-size:1.13rem;line-height:1.65;margin-top:1.8rem}

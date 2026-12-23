@@ -1,10 +1,15 @@
-import { useEffect } from "react";
+import { useCallback, useEffect } from "react";
 import { RotateCcw, CheckCheck, ChevronLeft, ChevronRight } from "lucide-react";
 import { OPTIONS, practiceAction } from "../model.js";
 import { QuestionNavigator } from "./QuestionNavigator.jsx";
+import { TimerDisplay, TimeoutModal, useAttemptTimer } from "../../../shared/AttemptTimer.jsx";
 
 export function Practice({ sheet, setSheet, reset, onFinish, onHome, paused }) {
   const { answers, config } = sheet;
+  const updateTimer = useCallback((timer) => {
+    setSheet((current) => current ? { ...current, timer } : current);
+  }, [setSheet]);
+  const { remainingMs, expired } = useAttemptTimer(sheet.timer, updateTimer, paused);
   const action = (value) => setSheet((s) => practiceAction(s, value));
   const answerQuestion = (q, option) => setSheet((s) => {
     const selected = practiceAction(practiceAction(s, q), option);
@@ -12,6 +17,9 @@ export function Practice({ sheet, setSheet, reset, onFinish, onHome, paused }) {
   });
   const count = Number(config.count);
   const answered = Object.keys(answers).length;
+  const submitAttempt = () => {
+    onFinish();
+  };
   useEffect(() => {
     if (paused) return;
     const handle = (e) => {
@@ -30,7 +38,8 @@ export function Practice({ sheet, setSheet, reset, onFinish, onHome, paused }) {
     window.addEventListener("keydown", handle);
     return () => window.removeEventListener("keydown", handle);
   }, [paused, setSheet]);
-  return <main className="workspace wrap">
+  return <>
+    <main className="workspace wrap">
     <div className="screen-heading flex items-center justify-between gap-2">
       <h1>OMR Sheet</h1>
       <div className="flex items-center gap-2">
@@ -44,6 +53,7 @@ export function Practice({ sheet, setSheet, reset, onFinish, onHome, paused }) {
           <h2>Select options</h2>
           <p>{answered} of {count} answered</p>
         </div>
+        <TimerDisplay remainingMs={remainingMs}/>
         <div className="omr-options" aria-hidden="true">
           {OPTIONS.map((option) => <span key={option}>{option}</span>)}
         </div>
@@ -60,7 +70,9 @@ export function Practice({ sheet, setSheet, reset, onFinish, onHome, paused }) {
           Next<ChevronRight size={17} />
         </button>
       </div>
-      <button className="primary finish w-full" onClick={onFinish}><CheckCheck size={20} />Finish practice</button>
+      <button className="primary finish w-full" onClick={submitAttempt}><CheckCheck size={20} />Finish practice</button>
     </section>
-  </main>;
+    </main>
+    {expired && <TimeoutModal timer={sheet.timer} onTimerChange={updateTimer} onSubmit={submitAttempt}/>}
+  </>;
 }
