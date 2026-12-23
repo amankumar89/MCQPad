@@ -385,11 +385,9 @@ async function findSubjectPath(owner, repo, branch, token, exam, stage, subjectI
   const fileNames = new Set(
     files.filter((file) => file.type === "file").map((file) => file.name),
   );
-  let version = 0;
+  let version = 1;
   while (version < 1000000) {
-    const fileName = version === 0
-      ? `${subjectId}.json`
-      : `${String(version).padStart(3, "0")}-${subjectId}.json`;
+    const fileName = `${String(version).padStart(3, "0")}-${subjectId}.json`;
     if (!fileNames.has(fileName))
       return { path: `${directoryPath}/${fileName}`, version, files };
     version++;

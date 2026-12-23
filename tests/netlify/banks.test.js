@@ -235,9 +235,8 @@ test("saves a standalone topic file without an index manifest", async (t) => {
   assert.equal((await listing.json()).banks[0].year, 2024);
 });
 
-test("previews the next subject filename by inspecting its folder", async (t) => {
-  const subjectPath = "rrb-je/cbt-1/mathematics/mathematics.json";
-  const files = createFiles(EXAM_STAGE_PRESETS, [[subjectPath, subjectBank]]);
+test("previews the first numbered subject filename when the folder is empty", async (t) => {
+  const files = createFiles();
   githubMock(files, t);
   const response = await requestBankFunction("", "POST", {
     action: "preview",
@@ -249,9 +248,26 @@ test("previews the next subject filename by inspecting its folder", async (t) =>
   });
 });
 
+test("skips existing legacy and numbered subject filenames", async (t) => {
+  const files = createFiles(EXAM_STAGE_PRESETS, [
+    ["rrb-je/cbt-1/mathematics/mathematics.json", subjectBank],
+    ["rrb-je/cbt-1/mathematics/001-mathematics.json", subjectBank],
+    ["rrb-je/cbt-1/mathematics/002-mathematics.json", subjectBank],
+  ]);
+  githubMock(files, t);
+  const response = await requestBankFunction("", "POST", {
+    action: "preview",
+    bank: subjectBank,
+  });
+  assert.equal(response.status, 200);
+  assert.deepEqual(await response.json(), {
+    path: "rrb-je/cbt-1/mathematics/003-mathematics.json",
+  });
+});
+
 test("saves subject banks and versions repeated uploads by scanning folder contents", async (t) => {
-  const subjectPath = "rrb-je/cbt-1/mathematics/mathematics.json";
-  const nextSubjectPath = "rrb-je/cbt-1/mathematics/001-mathematics.json";
+  const subjectPath = "rrb-je/cbt-1/mathematics/001-mathematics.json";
+  const nextSubjectPath = "rrb-je/cbt-1/mathematics/002-mathematics.json";
   const files = createFiles();
   githubMock(files, t);
 
@@ -269,14 +285,14 @@ test("saves subject banks and versions repeated uploads by scanning folder conte
   assert.equal((await second.json()).path, nextSubjectPath);
   assert.deepEqual(
     JSON.parse(files.get(`data/${nextSubjectPath}`)).topics.map((topic) => topic.id),
-    ["algebra-upload-001", "geometry-upload-001"],
+    ["algebra-upload-002", "geometry-upload-002"],
   );
 
   const listing = await requestBankFunction("?action=list");
   const listed = await listing.json();
   assert.equal(listing.status, 200);
   assert.equal(listed.banks.length, 4);
-  assert.deepEqual(listed.banks.map((item) => item.year), [undefined, undefined, 2023, 2023]);
+  assert.deepEqual(listed.banks.map((item) => item.year), [2023, 2023, undefined, undefined]);
   assert.deepEqual(
     listed.banks.map((item) => item.category.topic),
     ["Algebra", "Geometry", "Algebra", "Geometry"],

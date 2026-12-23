@@ -892,7 +892,7 @@ export function Library({
           )}
           <p className="bank-hint">
             Subject files are stored under
-            data/&lt;exam&gt;/&lt;stage&gt;/&lt;subject&gt;/&lt;subject&gt;.json.
+            data/&lt;exam&gt;/&lt;stage&gt;/&lt;subject&gt;/001-&lt;subject&gt;.json.
           </p>
           <button
             className="primary bank-full"
