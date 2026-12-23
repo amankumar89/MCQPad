@@ -5,7 +5,7 @@ import {
 import { INITIAL, PRESETS, isValidConfig, markValue } from "../model.js";
 
 function Banner() {
-  return <div className="banner flex items-center relative isolate overflow-hidden">
+  return <div className="banner flex items-center relative isolate">
     <div className="intro">
       <h1>New practice</h1>
       <p>Record answers from any book, PDF or mock test. Paste the answer key at the end to get your score.</p>
@@ -59,7 +59,7 @@ export function PracticeSetup({config, update, start}) {
   const [tried,setTried] = useState(false)
   const change = patch => update({...config,...patch})
   return <main className="setup wrap">
-    <div className="glass clipped">
+    <div className="glass">
       <Banner/>
       <form className="setup-form" onSubmit={e=>{
         e.preventDefault()

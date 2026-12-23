@@ -79,20 +79,22 @@ function AnswerReview({result}) {
       {Object.entries(counts).map(([k,num])=>
         <button key={k} aria-pressed={filter===k} onClick={()=>{setFilter(k);setPage(0)}}>{k} ({num})</button>)}
     </div>
-    <table className="w-full">
-      <thead><tr><th>Question</th><th>Your answer</th><th>Correct answer</th><th>Result</th></tr></thead>
-      <tbody>
-        {filtered.slice(start,end).map(r=>{
-          const Icon = icons[r.status]
-          return <tr key={r.q}>
-            <th scope="row">{r.q} {r.flagged && <Flag size={14} className="inline amber" aria-label="Flagged" fill="currentColor"/>}</th>
-            <td>{r.answer || '—'}</td><td>{r.expected}</td>
-            <td className={colors[r.status]}><span className="inline-flex items-center gap-2"><Icon size={16}/>{r.status}</span></td>
-          </tr>
-        })}
-        {filtered.length===0 && <tr><td colSpan="4">No {filter.toLowerCase()} answers.</td></tr>}
-      </tbody>
-    </table>
+    <div className="review-table-scroll">
+      <table className="w-full">
+        <thead><tr><th>Question</th><th>Your answer</th><th>Correct answer</th><th>Result</th></tr></thead>
+        <tbody>
+          {filtered.slice(start,end).map(r=>{
+            const Icon = icons[r.status]
+            return <tr key={r.q}>
+              <th scope="row">{r.q} {r.flagged && <Flag size={14} className="inline amber" aria-label="Flagged" fill="currentColor"/>}</th>
+              <td>{r.answer || '—'}</td><td>{r.expected}</td>
+              <td className={colors[r.status]}><span className="inline-flex items-center gap-2"><Icon size={16}/>{r.status}</span></td>
+            </tr>
+          })}
+          {filtered.length===0 && <tr><td colSpan="4">No {filter.toLowerCase()} answers.</td></tr>}
+        </tbody>
+      </table>
+    </div>
     {filtered.length>perPage && <div className="pagination flex items-center justify-between">
       <button className="icon" disabled={!page} aria-label="Previous results" onClick={()=>changePage(page-1)}><ChevronLeft size={19}/></button>
       <span>{start+1}–{end} of {filtered.length}</span>
