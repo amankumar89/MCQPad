@@ -207,8 +207,14 @@ export function normalizeBank(input, selectedCategory) {
     )
     : null;
   const hasQuestionList = Array.isArray(input?.questions);
-  if (hasQuestionList && (!category?.exam || !category.stage || !category.subject))
-    throw new Error("Choose an exam, test, and subject before adding these questions.");
+  const hasTopicList = Array.isArray(input?.topics);
+  if (hasQuestionList && hasTopicList)
+    throw new Error("Provide either a questions list or a topics list, not both.");
+  if (
+    (hasQuestionList || hasTopicList) &&
+    (!category?.exam || !category.stage || !category.subject)
+  )
+    throw new Error("Choose an exam, test, and subject before adding this bank.");
   const rawSubjects = hasQuestionList
     ? [{
       name: category.subject,
@@ -217,7 +223,9 @@ export function normalizeBank(input, selectedCategory) {
         questions: input.questions,
       }],
     }]
-    : Array.isArray(input) ? input : input?.subjects;
+    : hasTopicList
+      ? [{ name: category.subject, topics: input.topics }]
+      : Array.isArray(input) ? input : input?.subjects;
   if (!Array.isArray(rawSubjects) || rawSubjects.length === 0)
     throw new Error("Add at least one subject to this question bank.");
 

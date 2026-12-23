@@ -54,6 +54,36 @@ test('assigns question-list uploads to an exam, stage, subject, and topic or mix
   assert.throws(()=>normalizeBank({questions}),/Choose an exam, test, and subject/)
 })
 
+test('assigns topic-list uploads to the selected subject and preserves multiple questions',()=>{
+  const topics=[
+    {
+      id:'algebra',
+      name:'Algebra',
+      questions:[
+        {question:'Solve x + 2 = 5.',options:['2','3'],answer:'B'},
+        {question:'Solve x - 1 = 4.',options:['4','5'],answer:'B'}
+      ]
+    },
+    {
+      id:'geometry',
+      name:'Geometry',
+      questions:[{question:'How many sides has a triangle?',options:['2','3'],answer:'B'}]
+    }
+  ]
+  const bank=normalizeBank({topics},{
+    exam:'RRB-JE',
+    stage:'CBT-1',
+    subject:'Mathematics'
+  })
+
+  assert.equal(bank.subjects.length,1)
+  assert.equal(bank.subjects[0].name.en,'Mathematics')
+  assert.deepEqual(bank.subjects[0].topics.map(topic=>topic.name.en),['Algebra','Geometry'])
+  assert.deepEqual(bank.subjects[0].topics.map(topic=>topic.questions.length),[2,1])
+  assert.throws(()=>normalizeBank({topics}),/Choose an exam, test, and subject/)
+  assert.throws(()=>normalizeBank({topics:[],questions:[{}]}),/not both/)
+})
+
 test('normalizes and serializes a standalone bilingual topic bank at its folder path',()=>{
   const source={
     exam:'rrb-je',

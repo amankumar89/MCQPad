@@ -254,10 +254,21 @@ export function Library({
           ? "topic"
           : Array.isArray(parsed?.questions)
             ? "questions"
-            : "subjects";
+            : Array.isArray(parsed?.topics)
+              ? "topics"
+              : "subjects";
       if (layout === "topic") normalizeBank(parsed);
       if (layout === "questions" && parsed.questions.length === 0)
         throw new Error("Add at least one question to this file.");
+      if (layout === "topics") {
+        if (parsed.topics.length === 0)
+          throw new Error("Add at least one topic to this file.");
+        normalizeBank(parsed, {
+          exam: "Upload",
+          stage: "Upload",
+          subject: "Upload",
+        });
+      }
       if (layout === "subjects") {
         normalizeBank(parsed);
         setSubjectChoice("");
@@ -290,7 +301,7 @@ export function Library({
         if (!exam || !stage)
           throw new Error("Choose an exam and test before saving this bank.");
         const category = { exam, stage };
-        if (upload.layout === "questions") {
+        if (upload.layout === "questions" || upload.layout === "topics") {
           if (!selectedSubject)
             throw new Error("Choose a subject before saving this bank.");
           category.subject = selectedSubject;
@@ -677,7 +688,9 @@ export function Library({
                 ? "Ready to save this topic bank."
                 : upload.layout === "subjects"
                   ? "Each subject/topic in this file will be saved as its own topic bank."
-                  : "Ready to save these questions as one topic bank."}
+                  : upload.layout === "topics"
+                    ? "Each topic in this file will be saved under the selected subject."
+                    : "Ready to save these questions as one topic bank."}
             </p>
           )}
           {uploadError && (

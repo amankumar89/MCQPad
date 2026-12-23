@@ -63,7 +63,33 @@ Every topic file is standalone and follows this schema. `exam`, `stage`, `subjec
 }
 ```
 
-The Question Bank uploader also accepts the earlier compact `questions` format and nested `subjects`/`topics` format, validates and converts them into one standalone file per topic, then updates the manifest. No `syllabus.json` files are used. Choose a saved bank by exam, test/stage, subject and topic; set English, Hindi or both languages and select sequential or random question order. Bank quizzes award one mark for a correct answer and zero for an incorrect or unattempted question. Results can be filtered by all, correct, incorrect, marked for review or unattempted questions, with explanations shown where provided. Text is rendered with line breaks preserved.
+The Question Bank uploader also accepts a `topics` array when you select the exam, test/stage and subject in the form. Each topic can contain one or more questions; each topic is saved as its own bank. It also accepts the earlier compact `questions` format and nested `subjects`/`topics` format, validates and converts them into one standalone file per topic, then updates the manifest. No `syllabus.json` files are used. Choose a saved bank by exam, test/stage, subject and topic; set English, Hindi or both languages and select sequential or random question order. Bank quizzes award one mark for a correct answer and zero for an incorrect or unattempted question. Results can be filtered by all, correct, incorrect, marked for review or unattempted questions, with explanations shown where provided. Text is rendered with line breaks preserved.
+
+For a topics-only upload, use this shape after choosing the exam, test/stage and subject in the uploader. Use `{ "en": "...", "hi": "..." }` for bilingual topic names, questions, options and explanations; plain strings are also accepted:
+
+```json
+{
+  "topics": [
+    {
+      "name": { "en": "Algebra", "hi": "बीजगणित" },
+      "questions": [
+        {
+          "question": { "en": "What is 2 + 2?", "hi": "2 + 2 कितना होता है?" },
+          "options": [
+            { "en": "3", "hi": "३" },
+            { "en": "4", "hi": "४" }
+          ],
+          "answer": "B",
+          "explanation": {
+            "en": "Add the two numbers.",
+            "hi": "दोनों संख्याओं को जोड़ें।"
+          }
+        }
+      ]
+    }
+  ]
+}
+```
 
 ## Practice
 
