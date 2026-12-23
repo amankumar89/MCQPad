@@ -1,0 +1,907 @@
+{
+  "rrb-je": {
+    "cbt-1": {
+      "biology": {
+        "general-biology": {
+          "path": "rrb-je/cbt-1/biology/001-biology.json",
+          "topicName": {
+            "en": "General Biology",
+            "hi": "सामान्य जीव विज्ञान"
+          },
+          "subjectName": {
+            "id": "biology",
+            "en": "Biology",
+            "hi": ""
+          },
+          "year": 2018
+        },
+        "human-body-and-life-processes": {
+          "path": "rrb-je/cbt-1/biology/001-biology.json",
+          "topicName": {
+            "en": "Human Body and Life Processes",
+            "hi": "मानव शरीर एवं जैव प्रक्रम"
+          },
+          "subjectName": {
+            "id": "biology",
+            "en": "Biology",
+            "hi": ""
+          },
+          "year": 2018
+        },
+        "cells-genetics-and-reproduction": {
+          "path": "rrb-je/cbt-1/biology/001-biology.json",
+          "topicName": {
+            "en": "Cells, Genetics and Reproduction",
+            "hi": "कोशिका, आनुवंशिकी एवं जनन"
+          },
+          "subjectName": {
+            "id": "biology",
+            "en": "Biology",
+            "hi": ""
+          },
+          "year": 2018
+        },
+        "diversity-health-and-ecology": {
+          "path": "rrb-je/cbt-1/biology/001-biology.json",
+          "topicName": {
+            "en": "Diversity, Health and Ecology",
+            "hi": "जैव विविधता, स्वास्थ्य एवं पारिस्थितिकी"
+          },
+          "subjectName": {
+            "id": "biology",
+            "en": "Biology",
+            "hi": ""
+          },
+          "year": 2018
+        },
+        "plant-biology": {
+          "path": "rrb-je/cbt-1/biology/001-biology.json",
+          "topicName": {
+            "en": "Plant Biology",
+            "hi": "पादप जीवविज्ञान"
+          },
+          "subjectName": {
+            "id": "biology",
+            "en": "Biology",
+            "hi": ""
+          },
+          "year": 2018
+        },
+        "general-biology-upload-002": {
+          "path": "rrb-je/cbt-1/biology/002-biology.json",
+          "topicName": {
+            "en": "General Biology",
+            "hi": "सामान्य जीव विज्ञान"
+          },
+          "subjectName": {
+            "id": "biology",
+            "en": "Biology",
+            "hi": ""
+          },
+          "year": 2024
+        },
+        "cells-genetics-and-reproduction-upload-002": {
+          "path": "rrb-je/cbt-1/biology/002-biology.json",
+          "topicName": {
+            "en": "Cells, Genetics and Reproduction",
+            "hi": "कोशिका, आनुवंशिकी एवं जनन"
+          },
+          "subjectName": {
+            "id": "biology",
+            "en": "Biology",
+            "hi": ""
+          },
+          "year": 2024
+        },
+        "plant-biology-upload-002": {
+          "path": "rrb-je/cbt-1/biology/002-biology.json",
+          "topicName": {
+            "en": "Plant Biology",
+            "hi": "पादप जीवविज्ञान"
+          },
+          "subjectName": {
+            "id": "biology",
+            "en": "Biology",
+            "hi": ""
+          },
+          "year": 2024
+        },
+        "diversity-health-and-ecology-upload-002": {
+          "path": "rrb-je/cbt-1/biology/002-biology.json",
+          "topicName": {
+            "en": "Diversity, Health and Ecology",
+            "hi": "जैव विविधता, स्वास्थ्य एवं पारिस्थितिकी"
+          },
+          "subjectName": {
+            "id": "biology",
+            "en": "Biology",
+            "hi": ""
+          },
+          "year": 2024
+        },
+        "human-body-and-life-processes-upload-002": {
+          "path": "rrb-je/cbt-1/biology/002-biology.json",
+          "topicName": {
+            "en": "Human Body and Life Processes",
+            "hi": "मानव शरीर एवं जैव प्रक्रम"
+          },
+          "subjectName": {
+            "id": "biology",
+            "en": "Biology",
+            "hi": ""
+          },
+          "year": 2024
+        },
+        "general-biology-upload-003": {
+          "path": "rrb-je/cbt-1/biology/003-biology.json",
+          "topicName": {
+            "en": "General Biology",
+            "hi": "सामान्य जीव विज्ञान"
+          },
+          "subjectName": {
+            "id": "biology",
+            "en": "Biology",
+            "hi": ""
+          },
+          "year": 2025
+        },
+        "human-body-and-life-processes-upload-003": {
+          "path": "rrb-je/cbt-1/biology/003-biology.json",
+          "topicName": {
+            "en": "Human Body and Life Processes",
+            "hi": "मानव शरीर एवं जैव प्रक्रम"
+          },
+          "subjectName": {
+            "id": "biology",
+            "en": "Biology",
+            "hi": ""
+          },
+          "year": 2025
+        },
+        "diversity-health-and-ecology-upload-003": {
+          "path": "rrb-je/cbt-1/biology/003-biology.json",
+          "topicName": {
+            "en": "Diversity, Health and Ecology",
+            "hi": "जैव विविधता, स्वास्थ्य एवं पारिस्थितिकी"
+          },
+          "subjectName": {
+            "id": "biology",
+            "en": "Biology",
+            "hi": ""
+          },
+          "year": 2025
+        },
+        "cells-genetics-and-reproduction-upload-003": {
+          "path": "rrb-je/cbt-1/biology/003-biology.json",
+          "topicName": {
+            "en": "Cells, Genetics and Reproduction",
+            "hi": "कोशिका, आनुवंशिकी एवं जनन"
+          },
+          "subjectName": {
+            "id": "biology",
+            "en": "Biology",
+            "hi": ""
+          },
+          "year": 2025
+        },
+        "plant-biology-upload-003": {
+          "path": "rrb-je/cbt-1/biology/003-biology.json",
+          "topicName": {
+            "en": "Plant Biology",
+            "hi": "पादप जीवविज्ञान"
+          },
+          "subjectName": {
+            "id": "biology",
+            "en": "Biology",
+            "hi": ""
+          },
+          "year": 2025
+        }
+      },
+      "reasoning": {
+        "other-questions": {
+          "path": "rrb-je/cbt-1/reasoning/001-reasoning.json",
+          "topicName": {
+            "en": "Other Questions",
+            "hi": "अन्य प्रश्न"
+          },
+          "subjectName": {
+            "id": "reasoning",
+            "en": "Reasoning",
+            "hi": ""
+          },
+          "year": 2018
+        },
+        "direction-distance": {
+          "path": "rrb-je/cbt-1/reasoning/001-reasoning.json",
+          "topicName": {
+            "en": "Direction & Distance",
+            "hi": "दिशा और दूरी"
+          },
+          "subjectName": {
+            "id": "reasoning",
+            "en": "Reasoning",
+            "hi": ""
+          },
+          "year": 2018
+        },
+        "non-verbal-reasoning": {
+          "path": "rrb-je/cbt-1/reasoning/001-reasoning.json",
+          "topicName": {
+            "en": "Non-verbal Reasoning",
+            "hi": "अशाब्दिक तर्क"
+          },
+          "subjectName": {
+            "id": "reasoning",
+            "en": "Reasoning",
+            "hi": ""
+          },
+          "year": 2018
+        },
+        "general-science": {
+          "path": "rrb-je/cbt-1/reasoning/001-reasoning.json",
+          "topicName": {
+            "en": "General Science",
+            "hi": "सामान्य विज्ञान"
+          },
+          "subjectName": {
+            "id": "reasoning",
+            "en": "Reasoning",
+            "hi": ""
+          },
+          "year": 2018
+        },
+        "coding-decoding": {
+          "path": "rrb-je/cbt-1/reasoning/001-reasoning.json",
+          "topicName": {
+            "en": "Coding-Decoding",
+            "hi": "कूटलेखन और कूटवाचन"
+          },
+          "subjectName": {
+            "id": "reasoning",
+            "en": "Reasoning",
+            "hi": ""
+          },
+          "year": 2018
+        },
+        "venn-diagram": {
+          "path": "rrb-je/cbt-1/reasoning/001-reasoning.json",
+          "topicName": {
+            "en": "Venn Diagram",
+            "hi": "वेन आरेख"
+          },
+          "subjectName": {
+            "id": "reasoning",
+            "en": "Reasoning",
+            "hi": ""
+          },
+          "year": 2018
+        },
+        "mathematics": {
+          "path": "rrb-je/cbt-1/reasoning/001-reasoning.json",
+          "topicName": {
+            "en": "Mathematics",
+            "hi": "गणित"
+          },
+          "subjectName": {
+            "id": "reasoning",
+            "en": "Reasoning",
+            "hi": ""
+          },
+          "year": 2018
+        },
+        "classification-odd-one-out": {
+          "path": "rrb-je/cbt-1/reasoning/001-reasoning.json",
+          "topicName": {
+            "en": "Classification (Odd One Out)",
+            "hi": "वर्गीकरण और असंगत पद"
+          },
+          "subjectName": {
+            "id": "reasoning",
+            "en": "Reasoning",
+            "hi": ""
+          },
+          "year": 2018
+        },
+        "series": {
+          "path": "rrb-je/cbt-1/reasoning/001-reasoning.json",
+          "topicName": {
+            "en": "Series",
+            "hi": "श्रेणी"
+          },
+          "subjectName": {
+            "id": "reasoning",
+            "en": "Reasoning",
+            "hi": ""
+          },
+          "year": 2018
+        },
+        "analogy": {
+          "path": "rrb-je/cbt-1/reasoning/001-reasoning.json",
+          "topicName": {
+            "en": "Analogy",
+            "hi": "सादृश्य"
+          },
+          "subjectName": {
+            "id": "reasoning",
+            "en": "Reasoning",
+            "hi": ""
+          },
+          "year": 2018
+        },
+        "mathematical-operations": {
+          "path": "rrb-je/cbt-1/reasoning/001-reasoning.json",
+          "topicName": {
+            "en": "Mathematical Operations",
+            "hi": "गणितीय संक्रियाएँ"
+          },
+          "subjectName": {
+            "id": "reasoning",
+            "en": "Reasoning",
+            "hi": ""
+          },
+          "year": 2018
+        },
+        "puzzle": {
+          "path": "rrb-je/cbt-1/reasoning/001-reasoning.json",
+          "topicName": {
+            "en": "Puzzle",
+            "hi": "पहेली"
+          },
+          "subjectName": {
+            "id": "reasoning",
+            "en": "Reasoning",
+            "hi": ""
+          },
+          "year": 2018
+        },
+        "statement-conclusion": {
+          "path": "rrb-je/cbt-1/reasoning/001-reasoning.json",
+          "topicName": {
+            "en": "Statement & Conclusion",
+            "hi": "कथन और निष्कर्ष"
+          },
+          "subjectName": {
+            "id": "reasoning",
+            "en": "Reasoning",
+            "hi": ""
+          },
+          "year": 2018
+        },
+        "blood-relations": {
+          "path": "rrb-je/cbt-1/reasoning/001-reasoning.json",
+          "topicName": {
+            "en": "Blood Relations",
+            "hi": "रक्त संबंध"
+          },
+          "subjectName": {
+            "id": "reasoning",
+            "en": "Reasoning",
+            "hi": ""
+          },
+          "year": 2018
+        },
+        "clocks-calendars": {
+          "path": "rrb-je/cbt-1/reasoning/001-reasoning.json",
+          "topicName": {
+            "en": "Clocks & Calendars",
+            "hi": "घड़ी और कैलेंडर"
+          },
+          "subjectName": {
+            "id": "reasoning",
+            "en": "Reasoning",
+            "hi": ""
+          },
+          "year": 2018
+        },
+        "data-sufficiency": {
+          "path": "rrb-je/cbt-1/reasoning/001-reasoning.json",
+          "topicName": {
+            "en": "Data Sufficiency",
+            "hi": "आँकड़ों की पर्याप्तता"
+          },
+          "subjectName": {
+            "id": "reasoning",
+            "en": "Reasoning",
+            "hi": ""
+          },
+          "year": 2018
+        },
+        "seating-arrangement": {
+          "path": "rrb-je/cbt-1/reasoning/001-reasoning.json",
+          "topicName": {
+            "en": "Seating Arrangement",
+            "hi": "बैठने की व्यवस्था"
+          },
+          "subjectName": {
+            "id": "reasoning",
+            "en": "Reasoning",
+            "hi": ""
+          },
+          "year": 2018
+        },
+        "alphabet-word-test": {
+          "path": "rrb-je/cbt-1/reasoning/001-reasoning.json",
+          "topicName": {
+            "en": "Alphabet / Word Test",
+            "hi": "वर्णमाला और शब्द परीक्षण"
+          },
+          "subjectName": {
+            "id": "reasoning",
+            "en": "Reasoning",
+            "hi": ""
+          },
+          "year": 2018
+        },
+        "data-interpretation": {
+          "path": "rrb-je/cbt-1/reasoning/001-reasoning.json",
+          "topicName": {
+            "en": "Data Interpretation",
+            "hi": "आँकड़ों की व्याख्या"
+          },
+          "subjectName": {
+            "id": "reasoning",
+            "en": "Reasoning",
+            "hi": ""
+          },
+          "year": 2018
+        },
+        "ranking-order": {
+          "path": "rrb-je/cbt-1/reasoning/001-reasoning.json",
+          "topicName": {
+            "en": "Ranking & Order",
+            "hi": "क्रम और स्थान"
+          },
+          "subjectName": {
+            "id": "reasoning",
+            "en": "Reasoning",
+            "hi": ""
+          },
+          "year": 2018
+        },
+        "coding-decoding-upload-002": {
+          "path": "rrb-je/cbt-1/reasoning/002-reasoning.json",
+          "topicName": {
+            "en": "Coding-Decoding",
+            "hi": "कूटलेखन और कूटवाचन"
+          },
+          "subjectName": {
+            "id": "reasoning",
+            "en": "Reasoning",
+            "hi": ""
+          },
+          "year": 2024
+        },
+        "blood-relations-upload-002": {
+          "path": "rrb-je/cbt-1/reasoning/002-reasoning.json",
+          "topicName": {
+            "en": "Blood Relations",
+            "hi": "रक्त संबंध"
+          },
+          "subjectName": {
+            "id": "reasoning",
+            "en": "Reasoning",
+            "hi": ""
+          },
+          "year": 2024
+        },
+        "direction-distance-upload-002": {
+          "path": "rrb-je/cbt-1/reasoning/002-reasoning.json",
+          "topicName": {
+            "en": "Direction & Distance",
+            "hi": "दिशा और दूरी"
+          },
+          "subjectName": {
+            "id": "reasoning",
+            "en": "Reasoning",
+            "hi": ""
+          },
+          "year": 2024
+        },
+        "syllogism": {
+          "path": "rrb-je/cbt-1/reasoning/002-reasoning.json",
+          "topicName": {
+            "en": "Syllogism",
+            "hi": "न्यायवाक्य"
+          },
+          "subjectName": {
+            "id": "reasoning",
+            "en": "Reasoning",
+            "hi": ""
+          },
+          "year": 2024
+        },
+        "analogy-upload-002": {
+          "path": "rrb-je/cbt-1/reasoning/002-reasoning.json",
+          "topicName": {
+            "en": "Analogy",
+            "hi": "सादृश्य"
+          },
+          "subjectName": {
+            "id": "reasoning",
+            "en": "Reasoning",
+            "hi": ""
+          },
+          "year": 2024
+        },
+        "classification-odd-one-out-upload-002": {
+          "path": "rrb-je/cbt-1/reasoning/002-reasoning.json",
+          "topicName": {
+            "en": "Classification (Odd One Out)",
+            "hi": "वर्गीकरण और असंगत पद"
+          },
+          "subjectName": {
+            "id": "reasoning",
+            "en": "Reasoning",
+            "hi": ""
+          },
+          "year": 2024
+        },
+        "series-upload-002": {
+          "path": "rrb-je/cbt-1/reasoning/002-reasoning.json",
+          "topicName": {
+            "en": "Series",
+            "hi": "श्रेणी"
+          },
+          "subjectName": {
+            "id": "reasoning",
+            "en": "Reasoning",
+            "hi": ""
+          },
+          "year": 2024
+        },
+        "ranking-order-upload-002": {
+          "path": "rrb-je/cbt-1/reasoning/002-reasoning.json",
+          "topicName": {
+            "en": "Ranking & Order",
+            "hi": "क्रम और स्थान"
+          },
+          "subjectName": {
+            "id": "reasoning",
+            "en": "Reasoning",
+            "hi": ""
+          },
+          "year": 2024
+        },
+        "seating-arrangement-upload-002": {
+          "path": "rrb-je/cbt-1/reasoning/002-reasoning.json",
+          "topicName": {
+            "en": "Seating Arrangement",
+            "hi": "बैठने की व्यवस्था"
+          },
+          "subjectName": {
+            "id": "reasoning",
+            "en": "Reasoning",
+            "hi": ""
+          },
+          "year": 2024
+        },
+        "puzzle-upload-002": {
+          "path": "rrb-je/cbt-1/reasoning/002-reasoning.json",
+          "topicName": {
+            "en": "Puzzle",
+            "hi": "पहेली"
+          },
+          "subjectName": {
+            "id": "reasoning",
+            "en": "Reasoning",
+            "hi": ""
+          },
+          "year": 2024
+        },
+        "order-sequence": {
+          "path": "rrb-je/cbt-1/reasoning/002-reasoning.json",
+          "topicName": {
+            "en": "Order & Sequence",
+            "hi": "क्रम और अनुक्रम"
+          },
+          "subjectName": {
+            "id": "reasoning",
+            "en": "Reasoning",
+            "hi": ""
+          },
+          "year": 2024
+        },
+        "alphabet-word-test-upload-002": {
+          "path": "rrb-je/cbt-1/reasoning/002-reasoning.json",
+          "topicName": {
+            "en": "Alphabet / Word Test",
+            "hi": "वर्णमाला और शब्द परीक्षण"
+          },
+          "subjectName": {
+            "id": "reasoning",
+            "en": "Reasoning",
+            "hi": ""
+          },
+          "year": 2024
+        },
+        "mathematical-operations-upload-002": {
+          "path": "rrb-je/cbt-1/reasoning/002-reasoning.json",
+          "topicName": {
+            "en": "Mathematical Operations",
+            "hi": "गणितीय संक्रियाएँ"
+          },
+          "subjectName": {
+            "id": "reasoning",
+            "en": "Reasoning",
+            "hi": ""
+          },
+          "year": 2024
+        },
+        "venn-diagram-upload-002": {
+          "path": "rrb-je/cbt-1/reasoning/002-reasoning.json",
+          "topicName": {
+            "en": "Venn Diagram",
+            "hi": "वेन आरेख"
+          },
+          "subjectName": {
+            "id": "reasoning",
+            "en": "Reasoning",
+            "hi": ""
+          },
+          "year": 2024
+        },
+        "figure-series": {
+          "path": "rrb-je/cbt-1/reasoning/002-reasoning.json",
+          "topicName": {
+            "en": "Figure Series",
+            "hi": "आकृति श्रेणी"
+          },
+          "subjectName": {
+            "id": "reasoning",
+            "en": "Reasoning",
+            "hi": ""
+          },
+          "year": 2024
+        },
+        "data-sufficiency-upload-002": {
+          "path": "rrb-je/cbt-1/reasoning/002-reasoning.json",
+          "topicName": {
+            "en": "Data Sufficiency",
+            "hi": "आँकड़ों की पर्याप्तता"
+          },
+          "subjectName": {
+            "id": "reasoning",
+            "en": "Reasoning",
+            "hi": ""
+          },
+          "year": 2024
+        },
+        "coding-in-fictitious-language": {
+          "path": "rrb-je/cbt-1/reasoning/002-reasoning.json",
+          "topicName": {
+            "en": "Coding in Fictitious Language",
+            "hi": "काल्पनिक भाषा में कूट"
+          },
+          "subjectName": {
+            "id": "reasoning",
+            "en": "Reasoning",
+            "hi": ""
+          },
+          "year": 2024
+        },
+        "coding-decoding-upload-003": {
+          "path": "rrb-je/cbt-1/reasoning/003-reasoning.json",
+          "topicName": {
+            "en": "Coding-Decoding",
+            "hi": "कूटलेखन और कूटवाचन"
+          },
+          "subjectName": {
+            "id": "reasoning",
+            "en": "Reasoning",
+            "hi": ""
+          },
+          "year": 2025
+        },
+        "blood-relations-upload-003": {
+          "path": "rrb-je/cbt-1/reasoning/003-reasoning.json",
+          "topicName": {
+            "en": "Blood Relations",
+            "hi": "रक्त संबंध"
+          },
+          "subjectName": {
+            "id": "reasoning",
+            "en": "Reasoning",
+            "hi": ""
+          },
+          "year": 2025
+        },
+        "direction-distance-upload-003": {
+          "path": "rrb-je/cbt-1/reasoning/003-reasoning.json",
+          "topicName": {
+            "en": "Direction & Distance",
+            "hi": "दिशा और दूरी"
+          },
+          "subjectName": {
+            "id": "reasoning",
+            "en": "Reasoning",
+            "hi": ""
+          },
+          "year": 2025
+        },
+        "syllogism-upload-003": {
+          "path": "rrb-je/cbt-1/reasoning/003-reasoning.json",
+          "topicName": {
+            "en": "Syllogism",
+            "hi": "न्यायवाक्य"
+          },
+          "subjectName": {
+            "id": "reasoning",
+            "en": "Reasoning",
+            "hi": ""
+          },
+          "year": 2025
+        },
+        "analogy-upload-003": {
+          "path": "rrb-je/cbt-1/reasoning/003-reasoning.json",
+          "topicName": {
+            "en": "Analogy",
+            "hi": "सादृश्य"
+          },
+          "subjectName": {
+            "id": "reasoning",
+            "en": "Reasoning",
+            "hi": ""
+          },
+          "year": 2025
+        },
+        "classification-odd-one-out-upload-003": {
+          "path": "rrb-je/cbt-1/reasoning/003-reasoning.json",
+          "topicName": {
+            "en": "Classification (Odd One Out)",
+            "hi": "वर्गीकरण और असंगत पद"
+          },
+          "subjectName": {
+            "id": "reasoning",
+            "en": "Reasoning",
+            "hi": ""
+          },
+          "year": 2025
+        },
+        "series-upload-003": {
+          "path": "rrb-je/cbt-1/reasoning/003-reasoning.json",
+          "topicName": {
+            "en": "Series",
+            "hi": "श्रेणी"
+          },
+          "subjectName": {
+            "id": "reasoning",
+            "en": "Reasoning",
+            "hi": ""
+          },
+          "year": 2025
+        },
+        "ranking-order-upload-003": {
+          "path": "rrb-je/cbt-1/reasoning/003-reasoning.json",
+          "topicName": {
+            "en": "Ranking & Order",
+            "hi": "क्रम और स्थान"
+          },
+          "subjectName": {
+            "id": "reasoning",
+            "en": "Reasoning",
+            "hi": ""
+          },
+          "year": 2025
+        },
+        "seating-arrangement-upload-003": {
+          "path": "rrb-je/cbt-1/reasoning/003-reasoning.json",
+          "topicName": {
+            "en": "Seating Arrangement",
+            "hi": "बैठने की व्यवस्था"
+          },
+          "subjectName": {
+            "id": "reasoning",
+            "en": "Reasoning",
+            "hi": ""
+          },
+          "year": 2025
+        },
+        "puzzle-upload-003": {
+          "path": "rrb-je/cbt-1/reasoning/003-reasoning.json",
+          "topicName": {
+            "en": "Puzzle",
+            "hi": "पहेली"
+          },
+          "subjectName": {
+            "id": "reasoning",
+            "en": "Reasoning",
+            "hi": ""
+          },
+          "year": 2025
+        },
+        "order-sequence-upload-003": {
+          "path": "rrb-je/cbt-1/reasoning/003-reasoning.json",
+          "topicName": {
+            "en": "Order & Sequence",
+            "hi": "क्रम और अनुक्रम"
+          },
+          "subjectName": {
+            "id": "reasoning",
+            "en": "Reasoning",
+            "hi": ""
+          },
+          "year": 2025
+        },
+        "statement-conclusion-upload-003": {
+          "path": "rrb-je/cbt-1/reasoning/003-reasoning.json",
+          "topicName": {
+            "en": "Statement & Conclusion",
+            "hi": "कथन और निष्कर्ष"
+          },
+          "subjectName": {
+            "id": "reasoning",
+            "en": "Reasoning",
+            "hi": ""
+          },
+          "year": 2025
+        },
+        "alphabet-word-test-upload-003": {
+          "path": "rrb-je/cbt-1/reasoning/003-reasoning.json",
+          "topicName": {
+            "en": "Alphabet / Word Test",
+            "hi": "वर्णमाला और शब्द परीक्षण"
+          },
+          "subjectName": {
+            "id": "reasoning",
+            "en": "Reasoning",
+            "hi": ""
+          },
+          "year": 2025
+        },
+        "mathematical-operations-upload-003": {
+          "path": "rrb-je/cbt-1/reasoning/003-reasoning.json",
+          "topicName": {
+            "en": "Mathematical Operations",
+            "hi": "गणितीय संक्रियाएँ"
+          },
+          "subjectName": {
+            "id": "reasoning",
+            "en": "Reasoning",
+            "hi": ""
+          },
+          "year": 2025
+        },
+        "venn-diagram-upload-003": {
+          "path": "rrb-je/cbt-1/reasoning/003-reasoning.json",
+          "topicName": {
+            "en": "Venn Diagram",
+            "hi": "वेन आरेख"
+          },
+          "subjectName": {
+            "id": "reasoning",
+            "en": "Reasoning",
+            "hi": ""
+          },
+          "year": 2025
+        },
+        "data-sufficiency-upload-003": {
+          "path": "rrb-je/cbt-1/reasoning/003-reasoning.json",
+          "topicName": {
+            "en": "Data Sufficiency",
+            "hi": "आँकड़ों की पर्याप्तता"
+          },
+          "subjectName": {
+            "id": "reasoning",
+            "en": "Reasoning",
+            "hi": ""
+          },
+          "year": 2025
+        },
+        "coding-in-fictitious-language-upload-003": {
+          "path": "rrb-je/cbt-1/reasoning/003-reasoning.json",
+          "topicName": {
+            "en": "Coding in Fictitious Language",
+            "hi": "काल्पनिक भाषा में कूट"
+          },
+          "subjectName": {
+            "id": "reasoning",
+            "en": "Reasoning",
+            "hi": ""
+          },
+          "year": 2025
+        }
+      }
+    }
+  }
+}
