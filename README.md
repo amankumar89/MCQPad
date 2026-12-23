@@ -15,7 +15,7 @@ For a Git-based deployment, put the extracted MCQPad project files at the reposi
 | `GITHUB_REPO` | The repository name |
 | `GITHUB_BRANCH` | The branch where banks should be saved |
 
-Keep the token only in Netlify's environment settings; it is never included in client code. Each subject bank is saved as `data/<exam>/<stage>/<subject>/<subject>.json` and contains all topics for that subject. Later uploads for the same subject are saved separately as `001-<subject>.json`, `002-<subject>.json`, and so on. `data/index.json` maps each topic ID to its containing subject file. The index starts with the six RRB exams below; exams without banks have empty entries. An exam can be removed only when it has no saved banks, and the default entries can be restored from the Question Bank screen. Attempts are saved separately under `data/attempt-history/` only after the user confirms; there is no application-level attempt-count limit.
+Keep the token only in Netlify's environment settings; it is never included in client code. Each subject bank is saved as `data/<exam>/<stage>/<subject>/<subject>.json` and contains all topics for that subject. Later uploads for the same subject are saved separately as `001-<subject>.json`, `002-<subject>.json`, and so on. Saved banks are discovered by scanning these existing data folders; topic names and IDs are read from each JSON file. Available exams and stages come from `data/exam-stages.json`, and removing an exam updates that catalog after confirming it has no saved banks. Restore the default exam list from the Question Bank screen. Attempts are saved separately under `data/attempt-history/` only after the user confirms; there is no application-level attempt-count limit.
 
 ## Question Bank JSON
 
@@ -51,21 +51,6 @@ Every subject file contains one subject and its topics. `exam`, `stage`, `subjec
       ]
     }
   ]
-}
-```
-
-`data/index.json` maps topic IDs to paths relative to `data/`. Topics in one subject file point to the same path:
-
-```json
-{
-  "rrb-je": {
-    "cbt-1": {
-      "mathematics": {
-        "number-system": "rrb-je/cbt-1/mathematics/mathematics.json",
-        "algebra": "rrb-je/cbt-1/mathematics/mathematics.json"
-      }
-    }
-  }
 }
 ```
 
@@ -151,7 +136,7 @@ npm test
 npm run dev
 ```
 
-Vite serves the Netlify Functions locally at `/.netlify/functions/`. The handlers use GitHub storage, not the local `data/` folder, so put `GITHUB_TOKEN`, `GITHUB_OWNER`, `GITHUB_REPO` and `GITHUB_BRANCH` in an uncommitted `.env.local` file. Use a token with Contents access and a branch that contains `data/index.json`; Vite loads these settings for the local function handlers.
+Vite serves the Netlify Functions locally at `/.netlify/functions/`. The handlers use GitHub storage, not the local bank files, so put `GITHUB_TOKEN`, `GITHUB_OWNER`, `GITHUB_REPO` and `GITHUB_BRANCH` in an uncommitted `.env.local` file. Use a token with Contents access and a branch that contains `data/exam-stages.json` and the bank folders; Vite loads these settings for the local function handlers.
 
 Run `npm run build` to regenerate dist after edits. Run `npm run preview` to check the generated build locally. Use the local URL printed by Vite.
 

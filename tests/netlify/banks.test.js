@@ -1,8 +1,14 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import banksHandler from "../../netlify/functions/banks.js";
-import { EXAM_PRESETS } from "../../shared/questionBankConstants.js";
-import { decodeContent, encodeContent } from "../../netlify/functions/lib/githubClient.js";
+import {
+  EXAM_PRESETS,
+  EXAM_STAGE_PRESETS,
+} from "../../shared/questionBankConstants.js";
+import {
+  decodeContent,
+  encodeContent,
+} from "../../netlify/functions/lib/githubClient.js";
 
 const bank = {
   exam: "rrb-je",
@@ -61,18 +67,6 @@ const subjectBank = {
     },
   ],
 };
-const manifest = {
-  "rrb-je": {
-    "cbt-1": { mathematics: { "number-system": topicPath } },
-    "cbt-2": {},
-  },
-  "rrb-ntpc-graduate": {},
-  "rrb-ntpc-undergraduate": {},
-  "rrb-alp": {},
-  "rrb-technician": {},
-  "rrb-section-controller": {},
-  "rrb-group-d": {},
-};
 
 function githubResponse(payload, status = 200) {
   return new Response(payload === null ? null : JSON.stringify(payload), {
@@ -81,11 +75,17 @@ function githubResponse(payload, status = 200) {
   });
 }
 
-function content(value, sha = "index-sha") {
-  return { content: encodeContent(JSON.stringify(value)), sha };
+function createFiles(examStages = EXAM_STAGE_PRESETS, entries = []) {
+  return new Map([
+    ["data/exam-stages.json", JSON.stringify(examStages)],
+    ...entries.map(([path, content]) => [
+      `data/${path}`,
+      typeof content === "string" ? content : JSON.stringify(content),
+    ]),
+  ]);
 }
 
-function configureBankFunction(t, fetchMock) {
+function githubMock(files, t, rawFiles = new Map()) {
   const originalFetch = globalThis.fetch;
   const originalEnv = Object.fromEntries(
     ["GITHUB_TOKEN", "GITHUB_OWNER", "GITHUB_REPO", "GITHUB_BRANCH"]
@@ -97,7 +97,50 @@ function configureBankFunction(t, fetchMock) {
     GITHUB_REPO: "test-repo",
     GITHUB_BRANCH: "main",
   });
-  globalThis.fetch = fetchMock;
+  globalThis.fetch = async (url, options = {}) => {
+    const requestUrl = new URL(url);
+    if (requestUrl.origin === "https://raw.githubusercontent.com") {
+      const contents = rawFiles.get(String(url));
+      return contents === undefined
+        ? githubResponse(null, 404)
+        : new Response(contents);
+    }
+
+    const path = decodeURIComponent(
+      requestUrl.pathname.split("/contents/")[1] || "",
+    );
+    if (options.method === "PUT") {
+      const update = JSON.parse(options.body);
+      files.set(path, decodeContent(update.content));
+      return githubResponse({ content: { sha: `updated-${path}` } });
+    }
+    if (files.has(path)) {
+      const contents = files.get(path);
+      return githubResponse({
+        content: encodeContent(contents),
+        encoding: "base64",
+        sha: `sha-${path}`,
+        size: Buffer.byteLength(contents),
+      });
+    }
+
+    const prefix = `${path.replace(/\/$/, "")}/`;
+    const children = new Map();
+    for (const filePath of files.keys()) {
+      if (!filePath.startsWith(prefix)) continue;
+      const remainder = filePath.slice(prefix.length);
+      const [name, ...rest] = remainder.split("/");
+      children.set(name, rest.length ? "dir" : "file");
+    }
+    if (children.size) {
+      return githubResponse([...children].map(([name, type]) => ({
+        name,
+        type,
+      })));
+    }
+    return githubResponse(null, 404);
+  };
+
   t.after(() => {
     globalThis.fetch = originalFetch;
     for (const [key, value] of Object.entries(originalEnv)) {
@@ -122,15 +165,9 @@ test("GitHub content encoding preserves Hindi UTF-8 text", () => {
   assert.equal(decodeContent(encodeContent(text)), text);
 });
 
-test("lists standalone topic files using the nested manifest", async (t) => {
-  configureBankFunction(t, async (url) => {
-    const path = new URL(url).pathname;
-    if (path.endsWith("/contents/data/index.json"))
-      return githubResponse(content(manifest));
-    if (path.endsWith(`/contents/data/${topicPath}`))
-      return githubResponse(content(bank, "topic-sha"));
-    assert.fail(`Unexpected GitHub request: ${url}`);
-  });
+test("lists topic files by scanning existing data folders", async (t) => {
+  const files = createFiles(EXAM_STAGE_PRESETS, [[topicPath, bank]]);
+  githubMock(files, t);
   const response = await requestBankFunction("?action=list");
   const data = await response.json();
   assert.equal(response.status, 200);
@@ -141,67 +178,64 @@ test("lists standalone topic files using the nested manifest", async (t) => {
   assert.equal(data.banks[0].category.stage, "CBT 1");
 });
 
-test("loads only a topic registered in the manifest", async (t) => {
-  configureBankFunction(t, async (url) => {
-    const path = new URL(url).pathname;
-    if (path.endsWith("/contents/data/index.json"))
-      return githubResponse(content(manifest));
-    if (path.endsWith(`/contents/data/${topicPath}`))
-      return githubResponse(content(bank));
-    assert.fail(`Unexpected GitHub request: ${url}`);
-  });
-  const response = await requestBankFunction(`?action=load&path=${encodeURIComponent(topicPath)}`);
+test("loads an existing bank directly and rejects a missing file", async (t) => {
+  const files = createFiles(EXAM_STAGE_PRESETS, [[topicPath, bank]]);
+  githubMock(files, t);
+  const response = await requestBankFunction(
+    `?action=load&path=${encodeURIComponent(topicPath)}`,
+  );
+  assert.equal(response.status, 200);
+  assert.deepEqual((await response.json()).bank, bank);
+
+  const missing = await requestBankFunction(
+    "?action=load&path=rrb-je%2Fcbt-1%2Fmathematics%2Fmissing.json",
+  );
+  assert.equal(missing.status, 404);
+});
+
+test("loads a large topic bank using its raw GitHub download URL", async (t) => {
+  const rawUrl = `https://raw.githubusercontent.com/test-owner/test-repo/main/data/${topicPath}`;
+  const files = createFiles();
+  const rawFiles = new Map([[rawUrl, JSON.stringify(bank)]]);
+  githubMock(files, t, rawFiles);
+  const originalFetch = globalThis.fetch;
+  globalThis.fetch = async (url, options = {}) => {
+    if (String(url) === rawUrl) {
+      assert.equal(options.headers.authorization, "Bearer test-token");
+      return new Response(rawFiles.get(rawUrl));
+    }
+    const requestUrl = new URL(url);
+    if (requestUrl.pathname.endsWith(`/contents/data/${topicPath}`))
+      return githubResponse({
+        content: "",
+        encoding: "none",
+        download_url: rawUrl,
+      });
+    return originalFetch(url, options);
+  };
+  const response = await requestBankFunction(
+    `?action=load&path=${encodeURIComponent(topicPath)}`,
+  );
   assert.equal(response.status, 200);
   assert.deepEqual((await response.json()).bank, bank);
 });
 
-test("saves a standalone topic file and adds its path to index.json", async (t) => {
-  let fileUpdate;
-  let indexUpdate;
-  configureBankFunction(t, async (url, options = {}) => {
-    const path = new URL(url).pathname;
-    if (path.endsWith("/contents/data/index.json") && options.method === "PUT") {
-      indexUpdate = JSON.parse(options.body);
-      return githubResponse({ sha: "updated-index" });
-    }
-    if (path.endsWith("/contents/data/index.json"))
-      return githubResponse(content({ ...manifest, "rrb-je": {} }));
-    if (path.endsWith(`/contents/data/${topicPath}`) && options.method === "PUT") {
-      fileUpdate = JSON.parse(options.body);
-      return githubResponse({ sha: "topic-sha" });
-    }
-    if (path.endsWith(`/contents/data/${topicPath}`)) return githubResponse(null, 404);
-    assert.fail(`Unexpected GitHub request: ${url}`);
-  });
+test("saves a standalone topic file without an index manifest", async (t) => {
+  const files = createFiles();
+  githubMock(files, t);
   const taggedBank = { ...bank, year: 2024 };
   const response = await requestBankFunction("", "POST", { bank: taggedBank });
   const data = await response.json();
   assert.equal(response.status, 201);
   assert.equal(data.path, topicPath);
-  assert.deepEqual(JSON.parse(decodeContent(fileUpdate.content)), taggedBank);
-  assert.equal(indexUpdate.sha, "index-sha");
-  assert.deepEqual(
-    JSON.parse(decodeContent(indexUpdate.content)),
-    { ...manifest, "rrb-je": { "cbt-1": { mathematics: { "number-system": topicPath } } } },
-  );
+  assert.deepEqual(JSON.parse(files.get(`data/${topicPath}`)), taggedBank);
+  assert.equal(files.has("data/index.json"), false);
 });
 
-test("previews the next subject filename using existing indexed files", async (t) => {
+test("previews the next subject filename by inspecting its folder", async (t) => {
   const subjectPath = "rrb-je/cbt-1/mathematics/mathematics.json";
-  const occupiedManifest = {
-    ...manifest,
-    "rrb-je": {
-      "cbt-1": { mathematics: { algebra: subjectPath } },
-    },
-  };
-  configureBankFunction(t, async (url) => {
-    const path = new URL(url).pathname;
-    if (path.endsWith("/contents/data/index.json"))
-      return githubResponse(content(occupiedManifest));
-    if (path.endsWith("/contents/data/rrb-je/cbt-1/mathematics/001-mathematics.json"))
-      return githubResponse(null, 404);
-    assert.fail(`Unexpected GitHub request: ${url}`);
-  });
+  const files = createFiles(EXAM_STAGE_PRESETS, [[subjectPath, subjectBank]]);
+  githubMock(files, t);
   const response = await requestBankFunction("", "POST", {
     action: "preview",
     bank: subjectBank,
@@ -212,56 +246,25 @@ test("previews the next subject filename using existing indexed files", async (t
   });
 });
 
-test("saves all subject topics together and versions repeated subject uploads", async (t) => {
+test("saves subject banks and versions repeated uploads by scanning folder contents", async (t) => {
   const subjectPath = "rrb-je/cbt-1/mathematics/mathematics.json";
   const nextSubjectPath = "rrb-je/cbt-1/mathematics/001-mathematics.json";
-  let storedManifest = { ...manifest, "rrb-je": {} };
-  const storedBanks = new Map();
-  configureBankFunction(t, async (url, options = {}) => {
-    const path = new URL(url).pathname;
-    if (path.endsWith("/contents/data/index.json") && options.method === "PUT") {
-      const update = JSON.parse(options.body);
-      storedManifest = JSON.parse(decodeContent(update.content));
-      return githubResponse({ sha: "updated-index" });
-    }
-    if (path.endsWith("/contents/data/index.json"))
-      return githubResponse(content(storedManifest));
-    const filePath = [...storedBanks.keys(), subjectPath, nextSubjectPath]
-      .find((candidate) => path.endsWith(`/contents/data/${candidate}`));
-    if (!filePath) assert.fail(`Unexpected GitHub request: ${url}`);
-    if (options.method === "PUT") {
-      const update = JSON.parse(options.body);
-      storedBanks.set(filePath, JSON.parse(decodeContent(update.content)));
-      return githubResponse({ sha: "subject-sha" });
-    }
-    return storedBanks.has(filePath)
-      ? githubResponse(content(storedBanks.get(filePath), "subject-sha"))
-      : githubResponse(null, 404);
-  });
+  const files = createFiles();
+  githubMock(files, t);
 
   const first = await requestBankFunction("", "POST", { bank: subjectBank });
   assert.equal(first.status, 201);
   assert.equal((await first.json()).path, subjectPath);
-  assert.deepEqual(storedBanks.get(subjectPath).topics.map((topic) => topic.name.en), [
-    "Algebra",
-    "Geometry",
-  ]);
-  assert.deepEqual(storedManifest["rrb-je"]["cbt-1"].mathematics, {
-    algebra: subjectPath,
-    geometry: subjectPath,
-  });
+  assert.deepEqual(
+    JSON.parse(files.get(`data/${subjectPath}`)).topics.map((topic) => topic.name.en),
+    ["Algebra", "Geometry"],
+  );
 
   const second = await requestBankFunction("", "POST", { bank: subjectBank });
   assert.equal(second.status, 201);
   assert.equal((await second.json()).path, nextSubjectPath);
-  assert.deepEqual(storedManifest["rrb-je"]["cbt-1"].mathematics, {
-    algebra: subjectPath,
-    geometry: subjectPath,
-    "algebra-upload-001": nextSubjectPath,
-    "geometry-upload-001": nextSubjectPath,
-  });
   assert.deepEqual(
-    storedBanks.get(nextSubjectPath).topics.map((topic) => topic.id),
+    JSON.parse(files.get(`data/${nextSubjectPath}`)).topics.map((topic) => topic.id),
     ["algebra-upload-001", "geometry-upload-001"],
   );
 
@@ -273,129 +276,69 @@ test("saves all subject topics together and versions repeated subject uploads", 
     listed.banks.map((item) => item.category.topic),
     ["Algebra", "Geometry", "Algebra", "Geometry"],
   );
-  assert.deepEqual(
-    new Set(listed.banks.map((item) => item.path)),
-    new Set([subjectPath, nextSubjectPath]),
-  );
 
   const loaded = await requestBankFunction(
     `?action=load&path=${encodeURIComponent(subjectPath)}`,
   );
   assert.equal(loaded.status, 200);
-  assert.deepEqual((await loaded.json()).bank, storedBanks.get(subjectPath));
+  assert.deepEqual(
+    (await loaded.json()).bank,
+    JSON.parse(files.get(`data/${subjectPath}`)),
+  );
 });
 
-test("uploads a bank, lists it as saved, and loads it back", async (t) => {
-  let storedManifest = { ...manifest, "rrb-je": {} };
-  const storedBanks = new Map();
-  configureBankFunction(t, async (url, options = {}) => {
-    const path = new URL(url).pathname;
-    if (path.endsWith("/contents/data/index.json") && options.method === "PUT") {
-      const update = JSON.parse(options.body);
-      storedManifest = JSON.parse(decodeContent(update.content));
-      return githubResponse({ sha: "updated-index" });
-    }
-    if (path.endsWith("/contents/data/index.json"))
-      return githubResponse(content(storedManifest));
-    if (path.endsWith(`/contents/data/${topicPath}`) && options.method === "PUT") {
-      const update = JSON.parse(options.body);
-      storedBanks.set(topicPath, JSON.parse(decodeContent(update.content)));
-      return githubResponse({ sha: "topic-sha" });
-    }
-    if (path.endsWith(`/contents/data/${topicPath}`))
-      return storedBanks.has(topicPath)
-        ? githubResponse(content(storedBanks.get(topicPath), "topic-sha"))
-        : githubResponse(null, 404);
-    assert.fail(`Unexpected GitHub request: ${url}`);
-  });
-
+test("uploads, lists, and loads a bank without updating a manifest", async (t) => {
+  const files = createFiles();
+  githubMock(files, t);
   const upload = await requestBankFunction("", "POST", { bank });
   assert.equal(upload.status, 201);
   assert.equal((await upload.json()).path, topicPath);
 
   const listing = await requestBankFunction("?action=list");
-  const listedBanks = await listing.json();
+  const listed = await listing.json();
   assert.equal(listing.status, 200);
-  assert.ok(listedBanks.banks.some((saved) => saved.path === topicPath));
+  assert.ok(listed.banks.some((saved) => saved.path === topicPath));
 
-  const loaded = await requestBankFunction(`?action=load&path=${encodeURIComponent(topicPath)}`);
+  const loaded = await requestBankFunction(
+    `?action=load&path=${encodeURIComponent(topicPath)}`,
+  );
   assert.equal(loaded.status, 200);
   assert.deepEqual((await loaded.json()).bank, bank);
 });
 
-test("refuses to remove an exam that still contains topic banks", async (t) => {
-  configureBankFunction(t, async (url) => {
-    const path = new URL(url).pathname;
-    if (path.endsWith("/contents/data/index.json"))
-      return githubResponse(content(manifest));
-    assert.fail(`Unexpected GitHub request: ${url}`);
-  });
+test("refuses to remove an exam with banks in its data folders", async (t) => {
+  const files = createFiles(EXAM_STAGE_PRESETS, [[topicPath, bank]]);
+  githubMock(files, t);
   const response = await requestBankFunction("?action=exam&name=RRB JE", "DELETE");
   assert.equal(response.status, 409);
   assert.match((await response.json()).error, /saved topic question banks/);
 });
 
-test("removes an unused exam from index.json using its current SHA", async (t) => {
-  let indexUpdate;
-  const emptyStageManifest = { ...manifest, "rrb-je": { "cbt-1": {} } };
-  configureBankFunction(t, async (url, options = {}) => {
-    const path = new URL(url).pathname;
-    if (path.endsWith("/contents/data/index.json") && options.method === "PUT") {
-      indexUpdate = JSON.parse(options.body);
-      return githubResponse({ sha: "updated-index" });
-    }
-    if (path.endsWith("/contents/data/index.json"))
-      return githubResponse(content(emptyStageManifest));
-    assert.fail(`Unexpected GitHub request: ${url}`);
-  });
+test("removes an unused exam from the existing exam-stage catalog", async (t) => {
+  const files = createFiles(EXAM_STAGE_PRESETS);
+  githubMock(files, t);
   const response = await requestBankFunction("?action=exam&name=RRB JE", "DELETE");
   const data = await response.json();
   assert.equal(response.status, 200);
-  assert.equal(indexUpdate.sha, "index-sha");
-  assert.deepEqual(JSON.parse(decodeContent(indexUpdate.content)), {
-    "rrb-ntpc-graduate": {},
-    "rrb-ntpc-undergraduate": {},
-    "rrb-alp": {},
-    "rrb-technician": {},
-    "rrb-section-controller": {},
-    "rrb-group-d": {},
-  });
+  const updatedStages = JSON.parse(files.get("data/exam-stages.json"));
+  assert.equal(Object.hasOwn(updatedStages, "RRB JE"), false);
   assert.deepEqual(data.exams, EXAM_PRESETS.filter((exam) => exam !== "RRB JE"));
 });
 
-test("restores default exams by adding empty manifest entries", async (t) => {
-  let indexUpdate;
-  configureBankFunction(t, async (url, options = {}) => {
-    const path = new URL(url).pathname;
-    if (path.endsWith("/contents/data/index.json") && options.method === "PUT") {
-      indexUpdate = JSON.parse(options.body);
-      return githubResponse({ sha: "updated-index" });
-    }
-    if (path.endsWith("/contents/data/index.json"))
-      return githubResponse(content({ "rrb-je": {} }));
-    assert.fail(`Unexpected GitHub request: ${url}`);
-  });
+test("restores the default exam-stage catalog", async (t) => {
+  const files = createFiles({ "RRB JE": ["CBT 1"] });
+  githubMock(files, t);
   const response = await requestBankFunction("?action=restore-exams", "POST");
   assert.equal(response.status, 200);
   assert.deepEqual((await response.json()).exams, EXAM_PRESETS);
-  assert.deepEqual(
-    JSON.parse(decodeContent(indexUpdate.content)),
-    Object.fromEntries(EXAM_PRESETS.map((exam) => [
-      exam.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/-$/, ""),
-      {},
-    ])),
-  );
+  assert.deepEqual(JSON.parse(files.get("data/exam-stages.json")), EXAM_STAGE_PRESETS);
 });
 
-test("rejects a topic whose exam is absent from the manifest", async (t) => {
-  configureBankFunction(t, async (url) => {
-    const path = new URL(url).pathname;
-    if (path.endsWith("/contents/data/index.json"))
-      return githubResponse(content({ "rrb-je": {} }));
-    assert.fail(`Unexpected GitHub request: ${url}`);
-  });
+test("rejects a bank for an exam absent from the current catalog", async (t) => {
+  const files = createFiles({ "RRB JE": EXAM_STAGE_PRESETS["RRB JE"] });
+  githubMock(files, t);
   const response = await requestBankFunction("", "POST", {
-    bank: { ...bank, exam: "rrb-ntpc" },
+    bank: { ...bank, exam: "rrb-ntpc-graduate" },
   });
   assert.equal(response.status, 409);
   assert.match((await response.json()).error, /no longer available/);
