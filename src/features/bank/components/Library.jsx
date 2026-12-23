@@ -2,7 +2,6 @@ import { useState } from "react";
 import { BookOpen, CloudUpload } from "lucide-react";
 import {
   EXAM_PRESETS,
-  MIXED_TOPIC,
   STAGE_PRESETS,
   SUBJECT_PRESETS,
   localizedText,
@@ -113,8 +112,6 @@ export function Library({
   const [customStage, setCustomStage] = useState("");
   const [subjectChoice, setSubjectChoice] = useState("");
   const [customSubject, setCustomSubject] = useState("");
-  const [topicChoice, setTopicChoice] = useState("");
-  const [customTopic, setCustomTopic] = useState("");
   const [browseExam, setBrowseExam] = useState("");
   const [browseStage, setBrowseStage] = useState("");
   const [browseSubject, setBrowseSubject] = useState("");
@@ -133,8 +130,6 @@ export function Library({
     stageChoice === CREATE_NEW ? customStage.trim() : stageChoice;
   const selectedSubject =
     subjectChoice === CREATE_NEW ? customSubject.trim() : subjectChoice;
-  const selectedTopic =
-    topicChoice === CREATE_NEW ? customTopic.trim() : topicChoice;
   const examOptions = exams;
   const stageOptions = unique([
     ...STAGE_PRESETS,
@@ -155,32 +150,6 @@ export function Library({
         ...bankSubjects(bank).map(sectionName),
       ]),
   ]);
-  const topicOptions = unique([
-    MIXED_TOPIC,
-    ...savedBanks
-      .filter(
-        (bank) =>
-          bank.category?.exam === selectedExam &&
-          bank.category?.stage === selectedStage,
-      )
-      .flatMap((bank) => {
-        const categoryTopic = bank.category?.topic;
-        const nestedTopics = bankSubjects(bank)
-          .filter(
-            (subject) =>
-              !selectedSubject ||
-              bank.category?.subject === selectedSubject ||
-              sectionName(subject) === selectedSubject,
-          )
-          .flatMap((subject) =>
-            Array.isArray(subject?.topics)
-              ? subject.topics.map(sectionName)
-              : [],
-          );
-        return [categoryTopic, ...nestedTopics];
-      }),
-  ]);
-
   const bankExam = (bank) =>
     exams.includes(bank.category?.exam) ? bank.category.exam : OTHER_BANKS;
   const browserExams = unique(savedBanks.map(bankExam));
@@ -240,7 +209,6 @@ export function Library({
         setExamChoice("");
         setStageChoice("");
         setSubjectChoice("");
-        setTopicChoice("");
       }
       if (browseExam === name) {
         setBrowseExam("");
@@ -298,7 +266,6 @@ export function Library({
       if (layout === "subjects") {
         normalizeBank(parsed);
         setSubjectChoice("");
-        setTopicChoice("");
       }
       setUpload({ content: parsed, layout });
     } catch (reason) {
@@ -329,12 +296,9 @@ export function Library({
           throw new Error("Choose an exam and test before saving this bank.");
         const category = { exam, stage };
         if (upload.layout === "questions") {
-          if (!selectedSubject || !selectedTopic)
-            throw new Error(
-              "Choose a subject and topic, or select Mixed Questions.",
-            );
+          if (!selectedSubject)
+            throw new Error("Choose a subject before saving this bank.");
           category.subject = selectedSubject;
-          if (selectedTopic !== MIXED_TOPIC) category.topic = selectedTopic;
         }
         const normalized = normalizeBank(upload.content, category);
         topicBanks = normalized.subjects.flatMap((subject) =>
@@ -598,7 +562,6 @@ export function Library({
                   setExamChoice(value);
                   setStageChoice("");
                   setSubjectChoice("");
-                  setTopicChoice("");
                 }}
                 options={examOptions}
               />
@@ -681,7 +644,6 @@ export function Library({
                 onChange={(value) => {
                   setStageChoice(value);
                   setSubjectChoice("");
-                  setTopicChoice("");
                 }}
                 options={stageOptions}
                 newLabel="Add another test / stage"
@@ -695,24 +657,12 @@ export function Library({
                 value={subjectChoice}
                 onChange={(value) => {
                   setSubjectChoice(value);
-                  setTopicChoice("");
                 }}
                 options={subjectOptions}
                 newLabel="Add a new subject"
                 customValue={customSubject}
                 onCustomChange={setCustomSubject}
                 disabled={!selectedStage || containsTree}
-              />
-              <CategoryField
-                id="upload-topic"
-                label="Topic or question mix"
-                value={topicChoice}
-                onChange={setTopicChoice}
-                options={topicOptions}
-                newLabel="Add a new topic"
-                customValue={customTopic}
-                onCustomChange={setCustomTopic}
-                disabled={!selectedSubject || containsTree}
               />
               {containsTree && (
                 <p className="bank-hint">

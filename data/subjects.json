@@ -1,13 +1,24 @@
 [
-  "Electronics",
   "Mathematics",
   "Reasoning",
   "Science",
   "Physics",
   "Chemistry",
   "Biology",
-  "Computer",
   "Environment",
   "Static GK",
-  "Current Affairs"
+  "Current Affairs",
+  "Computer",
+  "Electronics",
+  "Electronic Components & Materials",
+  "Electronic Devices & Analog Circuits",
+  "Digital Electronics",
+  "Power Electronics & Linear ICs",
+  "Microprocessors & Microcontrollers",
+  "Communication Systems",
+  "Electrical Circuits & Network Theory",
+  "Electronic Measurements & Instrumentation",
+  "Control Systems",
+  "Computer Networks & Embedded Basics",
+  "PCB, Soldering & Workshop Practice"
 ]
