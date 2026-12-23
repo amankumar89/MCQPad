@@ -1,13 +1,20 @@
 import { scoreSession } from "../../shared/scoring.js";
 import {
   EXAM_PRESETS,
+  EXAM_STAGE_PRESETS,
   MIXED_TOPIC,
   OPTIONS,
   STAGE_PRESETS,
   SUBJECT_PRESETS,
 } from "../../../shared/questionBankConstants.js";
 
-export { EXAM_PRESETS, MIXED_TOPIC, STAGE_PRESETS, SUBJECT_PRESETS };
+export {
+  EXAM_PRESETS,
+  EXAM_STAGE_PRESETS,
+  MIXED_TOPIC,
+  STAGE_PRESETS,
+  SUBJECT_PRESETS,
+};
 
 export function topicBankId(value) {
   return String(value || "")

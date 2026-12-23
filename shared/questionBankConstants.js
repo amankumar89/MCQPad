@@ -1,15 +1,12 @@
 import subjects from "../data/subjects.json" with { type: "json" };
+import examStages from "../data/exam-stages.json" with { type: "json" };
 
 export const OPTIONS = ["A", "B", "C", "D"];
 
-export const EXAM_PRESETS = [
-  "RRB-JE",
-  "RRB-NTPC",
-  "RRB-ALP",
-  "RRB-Technician",
-  "RRB-Section-Controller",
-  "RRB Group D",
+export const EXAM_STAGE_PRESETS = examStages;
+export const EXAM_PRESETS = Object.keys(EXAM_STAGE_PRESETS);
+export const STAGE_PRESETS = [
+  ...new Set(Object.values(EXAM_STAGE_PRESETS).flat()),
 ];
-export const STAGE_PRESETS = ["CBT-1", "CBT-2", "CBT-1 and CBT-2"];
 export const SUBJECT_PRESETS = subjects;
 export const MIXED_TOPIC = "Mixed Questions";

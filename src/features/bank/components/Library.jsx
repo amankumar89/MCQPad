@@ -2,7 +2,7 @@ import { useState } from "react";
 import { BookOpen, CloudUpload } from "lucide-react";
 import {
   EXAM_PRESETS,
-  STAGE_PRESETS,
+  EXAM_STAGE_PRESETS,
   SUBJECT_PRESETS,
   localizedText,
   normalizeBank,
@@ -109,7 +109,6 @@ export function Library({
   const [saving, setSaving] = useState(false);
   const [examChoice, setExamChoice] = useState("");
   const [stageChoice, setStageChoice] = useState("");
-  const [customStage, setCustomStage] = useState("");
   const [subjectChoice, setSubjectChoice] = useState("");
   const [customSubject, setCustomSubject] = useState("");
   const [browseExam, setBrowseExam] = useState("");
@@ -126,17 +125,11 @@ export function Library({
       : bank,
   );
   const selectedExam = examChoice;
-  const selectedStage =
-    stageChoice === CREATE_NEW ? customStage.trim() : stageChoice;
+  const selectedStage = stageChoice;
   const selectedSubject =
     subjectChoice === CREATE_NEW ? customSubject.trim() : subjectChoice;
-  const examOptions = exams;
-  const stageOptions = unique([
-    ...STAGE_PRESETS,
-    ...savedBanks
-      .filter((bank) => bank.category?.exam === selectedExam)
-      .map((bank) => bank.category?.stage),
-  ]);
+  const examOptions = EXAM_PRESETS.filter((exam) => exams.includes(exam));
+  const stageOptions = EXAM_STAGE_PRESETS[selectedExam] || [];
   const subjectOptions = orderedUnique([
     ...SUBJECT_PRESETS,
     ...savedBanks
@@ -152,10 +145,12 @@ export function Library({
   ]);
   const bankExam = (bank) =>
     exams.includes(bank.category?.exam) ? bank.category.exam : OTHER_BANKS;
-  const browserExams = unique(savedBanks.map(bankExam));
+  const browserExams = EXAM_PRESETS.filter((exam) =>
+    savedBanks.some((bank) => bankExam(bank) === exam),
+  );
   const examBanks = savedBanks.filter((bank) => bankExam(bank) === browseExam);
-  const browserStages = unique(
-    examBanks.map((bank) => bank.category?.stage || "Other"),
+  const browserStages = (EXAM_STAGE_PRESETS[browseExam] || []).filter((stage) =>
+    examBanks.some((bank) => bank.category?.stage === stage),
   );
   const stageBanks = examBanks.filter(
     (bank) => (bank.category?.stage || "Other") === browseStage,
@@ -646,9 +641,6 @@ export function Library({
                   setSubjectChoice("");
                 }}
                 options={stageOptions}
-                newLabel="Add another test / stage"
-                customValue={customStage}
-                onCustomChange={setCustomStage}
                 disabled={!selectedExam}
               />
               <CategoryField

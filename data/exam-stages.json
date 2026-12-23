@@ -1,0 +1,30 @@
+{
+  "RRB JE": [
+    "CBT 1",
+    "CBT 2"
+  ],
+  "RRB NTPC (Graduate & Undergraduate)": [
+    "CBT 1",
+    "CBT 2"
+  ],
+  "RRB ALP": [
+    "CBT 1",
+    "CBT 2 – Part A",
+    "CBT 2 – Part B",
+    "CBAT"
+  ],
+  "RRB Technician (Grade I Signal)": [
+    "Single-Stage CBT"
+  ],
+  "RRB Technician (Grade III)": [
+    "Single-Stage CBT"
+  ],
+  "RRB Group D": [
+    "CBT",
+    "PET"
+  ],
+  "RRB Section Controller": [
+    "CBT",
+    "CBAT"
+  ]
+}

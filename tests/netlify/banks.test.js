@@ -99,8 +99,8 @@ test("lists standalone topic files using the nested manifest", async (t) => {
   assert.deepEqual(data.exams, EXAM_PRESETS);
   assert.deepEqual(data.banks.map((item) => item.path), [topicPath]);
   assert.equal(data.banks[0].name, "Number System");
-  assert.equal(data.banks[0].category.exam, "RRB-JE");
-  assert.equal(data.banks[0].category.stage, "CBT-1");
+  assert.equal(data.banks[0].category.exam, "RRB JE");
+  assert.equal(data.banks[0].category.stage, "CBT 1");
 });
 
 test("loads only a topic registered in the manifest", async (t) => {
@@ -192,7 +192,7 @@ test("refuses to remove an exam that still contains topic banks", async (t) => {
       return githubResponse(content(manifest));
     assert.fail(`Unexpected GitHub request: ${url}`);
   });
-  const response = await requestBankFunction("?action=exam&name=RRB-JE", "DELETE");
+  const response = await requestBankFunction("?action=exam&name=RRB JE", "DELETE");
   assert.equal(response.status, 409);
   assert.match((await response.json()).error, /saved topic question banks/);
 });
@@ -210,7 +210,7 @@ test("removes an unused exam from index.json using its current SHA", async (t) =
       return githubResponse(content(emptyStageManifest));
     assert.fail(`Unexpected GitHub request: ${url}`);
   });
-  const response = await requestBankFunction("?action=exam&name=RRB-JE", "DELETE");
+  const response = await requestBankFunction("?action=exam&name=RRB JE", "DELETE");
   const data = await response.json();
   assert.equal(response.status, 200);
   assert.equal(indexUpdate.sha, "index-sha");
@@ -221,7 +221,7 @@ test("removes an unused exam from index.json using its current SHA", async (t) =
     "rrb-section-controller": {},
     "rrb-group-d": {},
   });
-  assert.deepEqual(data.exams, EXAM_PRESETS.filter((exam) => exam !== "RRB-JE"));
+  assert.deepEqual(data.exams, EXAM_PRESETS.filter((exam) => exam !== "RRB JE"));
 });
 
 test("restores default exams by adding empty manifest entries", async (t) => {
@@ -242,8 +242,8 @@ test("restores default exams by adding empty manifest entries", async (t) => {
   assert.deepEqual(
     JSON.parse(decodeContent(indexUpdate.content)),
     Object.fromEntries(EXAM_PRESETS.map((exam) => [
-      exam.toLowerCase().replace(/[^a-z0-9]+/g, "-"),
-      exam === "RRB-JE" ? {} : {},
+      exam.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/-$/, ""),
+      {},
     ])),
   );
 });

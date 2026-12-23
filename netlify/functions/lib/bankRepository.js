@@ -37,11 +37,27 @@ function displayId(id) {
 }
 
 function displayExam(id) {
-  return EXAM_PRESETS.find((name) => slug(name) === id) || id;
+  const exact = EXAM_PRESETS.find((name) => slug(name) === id);
+  if (exact) return exact;
+  const legacy = {
+    "rrb-je": "RRB JE",
+    "rrb-ntpc": "RRB NTPC (Graduate & Undergraduate)",
+    "rrb-alp": "RRB ALP",
+    "rrb-technician": "RRB Technician (Grade I Signal)",
+    "rrb-section-controller": "RRB Section Controller",
+    "rrb-group-d": "RRB Group D",
+  };
+  return legacy[id] || id;
 }
 
 function displayStage(id) {
-  return STAGE_PRESETS.find((name) => slug(name) === id) || id;
+  const legacy = {
+    "cbt-1": "CBT 1",
+    "cbt-2": "CBT 2",
+  };
+  return legacy[id] ||
+    STAGE_PRESETS.find((name) => slug(name) === id) ||
+    id;
 }
 
 function validateManifest(manifest) {
@@ -170,10 +186,19 @@ export async function listBankSummaries(owner, repo, branch, token) {
 export async function getExams(owner, repo, branch, token) {
   const { manifest } = await readIndex(owner, repo, branch, token);
   const available = new Set(Object.keys(manifest));
-  return [
-    ...EXAM_PRESETS.filter((exam) => available.has(slug(exam))),
-    ...[...available].filter((id) => !EXAM_PRESETS.some((exam) => slug(exam) === id)),
-  ];
+  const legacyIds = {
+    "RRB JE": "rrb-je",
+    "RRB NTPC (Graduate & Undergraduate)": "rrb-ntpc",
+    "RRB ALP": "rrb-alp",
+    "RRB Technician (Grade I Signal)": "rrb-technician",
+    "RRB Technician (Grade III)": "rrb-technician",
+    "RRB Group D": "rrb-group-d",
+    "RRB Section Controller": "rrb-section-controller",
+  };
+  return EXAM_PRESETS.filter((exam) => {
+    const id = legacyIds[exam] || slug(exam);
+    return available.has(id) || available.has(slug(exam));
+  });
 }
 
 export async function saveExams(owner, repo, branch, token, exams) {

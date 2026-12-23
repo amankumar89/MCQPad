@@ -1,7 +1,7 @@
 import {test} from 'node:test'
 import assert from 'node:assert/strict'
 import {combineTopicBanks, normalizeBank, orderQuestions, summarizeAttempt, localizedText, SUBJECT_PRESETS, MIXED_TOPIC, serializeTopicBank, topicBankPath} from '../../../src/features/bank/model.js'
-import {EXAM_PRESETS} from '../../../shared/questionBankConstants.js'
+import {EXAM_PRESETS, EXAM_STAGE_PRESETS} from '../../../shared/questionBankConstants.js'
 
 test('normalizes bilingual bank text, generated IDs, labels, and option keys',()=>{
   const bank=normalizeBank({subjects:[{
@@ -45,7 +45,11 @@ test('assigns question-list uploads to an exam, stage, subject, and topic or mix
   const mixedBank=normalizeBank({questions},{exam:'RRB-NTPC',stage:'CBT-2',subject:'Reasoning'})
   assert.deepEqual(mixedBank.category,{exam:'RRB-NTPC',stage:'CBT-2',subject:'Reasoning'})
   assert.equal(mixedBank.subjects[0].topics[0].name.en,MIXED_TOPIC)
-  assert.ok(EXAM_PRESETS.includes('RRB-Section-Controller'))
+  assert.ok(EXAM_PRESETS.includes('RRB Section Controller'))
+  assert.deepEqual(EXAM_STAGE_PRESETS['RRB JE'],['CBT 1','CBT 2'])
+  assert.deepEqual(EXAM_STAGE_PRESETS['RRB ALP'],[
+    'CBT 1','CBT 2 – Part A','CBT 2 – Part B','CBAT'
+  ])
   assert.ok(SUBJECT_PRESETS.includes('Current Affairs'))
   assert.throws(()=>normalizeBank({questions}),/Choose an exam, test, and subject/)
 })
