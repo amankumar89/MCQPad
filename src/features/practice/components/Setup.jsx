@@ -7,8 +7,8 @@ import { INITIAL, PRESETS, isValidConfig, markValue } from "../model.js";
 function Banner() {
   return <div className="banner flex items-center relative isolate">
     <div className="intro">
-      <h1>New practice</h1>
-      <p>Record answers from any book, PDF or mock test. Paste the answer key at the end to get your score.</p>
+      <h1>OMR Sheet</h1>
+      <p>Choose options A, B, C or D for each question. Paste the answer key at the end to get your score.</p>
     </div>
     <svg className="ribbons" viewBox="0 0 520 214" preserveAspectRatio="none" aria-hidden="true">
       <defs>

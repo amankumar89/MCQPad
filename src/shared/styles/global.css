@@ -196,6 +196,25 @@ kbd{font-size:.87rem;padding:.12rem .44rem;min-width:1.7rem;text-align:center;bo
 .action-row .secondary{min-width:0;font-weight:570;padding:.5rem .88rem;gap:.35rem}
 .next{background:var(--peach);border-color:var(--tan);color:var(--orange)}
 .finish{margin-top:1.5rem}
+.omr-sheet{padding:2rem}
+.omr-heading{padding-bottom:1.15rem;border-bottom:1px solid var(--line)}
+.omr-heading h2{font-size:1.35rem}
+.omr-heading p{margin-top:.3rem;font-size:.9rem}
+.omr-options{display:grid;grid-template-columns:repeat(4,42px);gap:.65rem;color:var(--soft);font-size:.88rem;font-weight:700;text-align:center}
+.omr-navigator{margin-top:1.15rem}
+.omr-rows{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:.45rem 1.25rem;margin-top:1rem}
+.omr-column{display:grid;align-content:start;gap:.2rem;min-width:0}
+.omr-row{display:grid;grid-template-columns:44px minmax(0,1fr);align-items:center;gap:.65rem;min-height:44px;padding:.25rem;break-inside:avoid}
+.omr-row.current{background:#ef444414;border:1px solid #ef44442e;border-radius:10px}
+.omr-number{min-height:36px;border:1px solid var(--border);border-radius:8px;background:var(--white);color:var(--soft);font-size:.88rem;font-weight:650}
+.omr-bubbles{display:grid;grid-template-columns:repeat(4,minmax(38px,1fr));gap:.55rem}
+.omr-bubble{display:inline-flex;align-items:center;justify-content:center;justify-self:center;width:38px;height:38px;min-width:38px;min-height:38px;aspect-ratio:1;border:1.5px solid var(--border);border-radius:50%;background:var(--white);padding:0;line-height:1}
+.omr-bubble span{display:flex;align-items:center;justify-content:center;width:30px;height:30px;min-width:30px;min-height:30px;aspect-ratio:1;border-radius:50%;font-size:.82rem;line-height:1;font-weight:700;color:var(--soft)}
+.omr-bubble.selected{border:2px solid var(--accent);background:var(--light)}
+.omr-bubble.selected span{width:30px;height:30px;min-width:30px;min-height:30px;background:var(--green);color:var(--white)}
+.omr-footer{gap:.75rem;margin-top:1.25rem;padding-top:1.1rem;border-top:1px solid var(--line)}
+.omr-footer .link{margin-right:auto}
+.omr-footer .secondary{min-height:42px}
 .navigator{padding:1.55rem}
 .range{margin-top:1rem;font-size:.9rem;font-weight:550;color:var(--soft)}
 .numbers{grid-template-columns:repeat(8,minmax(0,1fr));gap:.48rem;margin-top:1rem}
@@ -315,6 +334,15 @@ td span{vertical-align:middle}
   .stat:nth-child(2) strong{color:var(--green)}
   .stat:nth-child(4) strong{color:var(--orange)}
   .practice-grid{margin-top:1rem}
+  .omr-sheet{padding:1.25rem}
+  .omr-options{grid-template-columns:repeat(4,36px);gap:.35rem}
+  .omr-row{grid-template-columns:36px minmax(0,1fr);gap:.45rem}
+  .omr-bubbles{grid-template-columns:repeat(4,minmax(36px,1fr));gap:.35rem}
+  .omr-bubble{width:36px;height:36px;min-width:36px;min-height:36px}
+  .omr-bubble span{width:28px;height:28px;min-width:28px;min-height:28px}
+  .omr-bubble.selected span{width:28px;height:28px;min-width:28px;min-height:28px}
+  .omr-footer{flex-wrap:wrap}
+  .omr-footer .link{flex-basis:100%}
   .question,.navigator,.answer-review,.result-card,.grading{padding:1.25rem}
   .question h2{font-size:1.23rem}
   .question h2 span{font-size:.95rem}
@@ -389,6 +417,23 @@ td span{vertical-align:middle}
   footer{padding-top:1rem}
   .screen-heading{margin-bottom:1rem}
   .progress-card{padding-block:1rem .8rem}
+}
+@media(min-width:1200px){
+  .workspace{max-width:1280px}
+  .omr-sheet{padding:2rem}
+  .omr-heading h2{font-size:1.55rem}
+  .omr-heading p{font-size:1.05rem}
+  .omr-options{grid-template-columns:repeat(4,42px);gap:.65rem;font-size:1rem}
+  .omr-rows{grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));column-gap:1rem}
+  .omr-row{grid-template-columns:44px minmax(0,1fr);gap:.5rem;min-height:48px}
+  .omr-number{min-height:44px;font-size:1rem}
+  .omr-bubbles{grid-template-columns:repeat(4,minmax(42px,1fr));gap:.375rem}
+  .omr-bubble{width:42px;height:42px;min-width:42px;min-height:42px}
+  .omr-bubble span{width:36px;height:36px;min-width:36px;min-height:36px;font-size:.95rem}
+  .omr-bubble.selected span{width:36px;height:36px;min-width:36px;min-height:36px}
+  .omr-footer .secondary,.omr-footer .link{font-size:1rem}
+  .screen-heading h1{font-size:2.1rem}
+  .screen-heading .link{font-size:1rem}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important}}
 .flag-jump{color:var(--orange);margin-top:.5rem}

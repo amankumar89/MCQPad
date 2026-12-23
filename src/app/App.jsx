@@ -4,7 +4,7 @@ import {
   BookOpen, History,
 } from 'lucide-react'
 import {
-  INITIAL, SESSION, createSession, restoreSession,
+  INITIAL, createSession,
 } from '../features/practice/model.js'
 import {
   attemptError, createAttempt, listAttempts, loadAttempt, updateAttempt,
@@ -14,10 +14,6 @@ import {AnswerKey, Results} from '../features/practice/components/Grading.jsx'
 import {PracticeSetup} from '../features/practice/components/Setup.jsx'
 import {AttemptHistory} from '../features/practice/components/AttemptHistory.jsx'
 import {BankMode} from '../features/bank/BankMode.jsx'
-
-function read(item) {
-  try { return localStorage.getItem(item) } catch { return null }
-}
 
 function Header({theme, switchTheme, show, mode, switchMode, openHistory}) {
   const dark = theme === 'dark'
@@ -33,8 +29,8 @@ function Header({theme, switchTheme, show, mode, switchMode, openHistory}) {
         </button>
         <div className="divider"/>
         <button className="link flex items-center gap-2" onClick={()=>switchMode(mode==='bank'?'practice':'bank')}
-          aria-label={mode==='bank'?'Back to practice':'Open question bank'}>
-          <BookOpen size={19}/><span>{mode==='bank'?'Practice':'Question Bank'}</span>
+          aria-label={mode==='bank'?'Back to OMR sheet':'Open question bank'}>
+          <BookOpen size={19}/><span>{mode==='bank'?'OMR Sheet':'Question Bank'}</span>
         </button>
         <div className="divider"/>
         <button className="link flex items-center gap-2" onClick={openHistory}
@@ -82,15 +78,13 @@ function Modal({
         <button className="icon" disabled={savingAttempt} onClick={close} aria-label="Close"><X size={20}/></button>
       </div>
       {fresh ? <>
-        <p>This will clear the current answers, flags and answer key from this browser. Your theme and marking settings will stay the same.</p>
+        <p>This will clear the current answers, flags and answer key. Your theme and marking settings will stay the same.</p>
         <div className="flex justify-end gap-3">
           <button className="secondary" onClick={close}>Cancel</button>
           <button className="primary" onClick={reset}>Clear and start over</button>
         </div>
       </> : leaving ? <>
-        <p>{saved
-          ? 'Your current practice is saved in this browser. To keep it in Attempt History, choose Save to GitHub when you finish.'
-          : 'This browser could not save your current practice. Leaving may mean you lose this progress.'}</p>
+        <p>Leaving this practice will discard the current answers and setup. Save it to Attempt History only after you finish.</p>
         <div className="flex justify-end gap-3">
           <button className="secondary" onClick={close}>Stay here</button>
           <button className="primary" onClick={leave}>Leave practice</button>
@@ -118,7 +112,7 @@ function Modal({
 }
 
 function App() {
-  const [sheet,setSheet] = useState(()=>restoreSession(read(SESSION)))
+  const [sheet,setSheet] = useState(null)
   const [config,setConfig] = useState(()=>sheet?.config || INITIAL)
   const [theme,setTheme] = useState(document.documentElement.dataset.theme)
   const [mode,setMode] = useState('practice')
@@ -148,14 +142,6 @@ function App() {
     document.documentElement.dataset.theme = theme
     document.querySelector('meta[name="theme-color"]').content = theme==='dark'?'#10221d':'#f4faf7'
   },[theme])
-  useEffect(()=>{
-    try {
-      localStorage.removeItem('mcqpad.attempt-history.v1')
-      if(sheet) localStorage.setItem(SESSION, JSON.stringify(sheet))
-      else localStorage.removeItem(SESSION)
-      setSaved(true)
-    } catch { setSaved(false) }
-  },[sheet])
   async function refreshAttempts() {
     setHistoryLoading(true)
     setHistoryError('')
@@ -217,7 +203,7 @@ function App() {
   useEffect(()=>{
     window.scrollTo(0,0)
     document.title = (mode==='bank'?'Question Bank':mode==='history'?'Attempt History':
-      ({setup:'New practice',practice:'Answer sheet',key:'Answer key',results:'Results'})[page])+' · MCQPad'
+      ({setup:'OMR Sheet',practice:'OMR Sheet',key:'Answer key',results:'Results'})[page])+' · MCQPad'
   },[page,mode])
   useEffect(()=>{
     function help(e) {
@@ -235,7 +221,7 @@ function App() {
     <Header theme={theme} switchTheme={changeTheme} show={setModal} mode={mode}
       switchMode={switchMode} openHistory={()=>switchMode('history')}/>
     {!saved && mode!=='bank' && <div role="alert" className="warning flex items-center justify-center gap-2">
-      <TriangleAlert size={18}/>Local saving is unavailable. Keep this tab open to retain your attempt.
+      <TriangleAlert size={18}/>Browser settings could not be saved.
     </div>}
     {mode==='bank' ? <BankMode onBack={()=>switchMode('practice')}/> : mode==='history' ?
       <AttemptHistory attempts={attempts} loading={historyLoading} error={historyError}
@@ -252,7 +238,7 @@ function App() {
         : mode==='history'
           ? <div className="flex items-center justify-center gap-2"><ShieldCheck size={17}/>Saved attempts are stored in the configured GitHub repository.</div>
         : saved && <div className="flex items-center justify-center gap-2"><ShieldCheck size={17}/>
-          {page==='setup'?'Your progress is saved automatically on this device.':'Current practice saved in this browser.'}
+          {page==='setup'?'Choose options for an OMR Sheet or open the Question Bank.':'This practice stays open until you leave or refresh.'}
         </div>}
     </footer>
     {modal && <Modal name={modal} close={()=>setModal(null)} saved={saved} savingAttempt={savingAttempt}

@@ -1,23 +1,17 @@
 import { useEffect } from "react";
-import {
-  Flag,
-  RotateCcw,
-  Check,
-  CheckCheck,
-  Eraser,
-  Keyboard,
-  ChevronLeft,
-  ChevronRight,
-} from "lucide-react";
+import { RotateCcw, CheckCheck, ChevronLeft, ChevronRight } from "lucide-react";
 import { OPTIONS, practiceAction } from "../model.js";
-import { Stats } from "./ProgressStats.jsx";
 import { QuestionNavigator } from "./QuestionNavigator.jsx";
 
 export function Practice({ sheet, setSheet, reset, onFinish, paused }) {
-  const { position: q, answers, flags, config } = sheet;
-  const last = q === Number(config.count);
-  const answer = answers[q];
+  const { answers, config } = sheet;
   const action = (value) => setSheet((s) => practiceAction(s, value));
+  const answerQuestion = (q, option) => setSheet((s) => {
+    const selected = practiceAction(practiceAction(s, q), option);
+    return { ...selected, position: q };
+  });
+  const count = Number(config.count);
+  const answered = Object.keys(answers).length;
   useEffect(() => {
     if (paused) return;
     const handle = (e) => {
@@ -38,38 +32,32 @@ export function Practice({ sheet, setSheet, reset, onFinish, paused }) {
   }, [paused, setSheet]);
   return <main className="workspace wrap">
     <div className="screen-heading flex items-center justify-between gap-2">
-      <h1>Answer sheet</h1>
-      <button className="link" onClick={reset}><RotateCcw size={16} />New practice</button>
+      <h1>OMR Sheet</h1>
+      <button className="link" onClick={reset}><RotateCcw size={16} />Reset</button>
     </div>
-    <Stats sheet={sheet} />
-    <div className="practice-grid grid">
-      <section className="glass question" id="question">
-        <div className="flex items-center justify-between gap-2 flex-wrap">
-          <h2 aria-live="polite" aria-atomic="true">Question {q}<span> / {config.count}</span></h2>
-          <button className="review-btn" onClick={() => action("flag")} aria-pressed={!!flags[q]}>
-            <Flag size={16} fill={flags[q] ? "currentColor" : "none"} />{flags[q] ? "Marked for review" : "Mark for review"}
-          </button>
+    <section className="glass omr-sheet" id="question">
+      <div className="omr-heading flex items-center justify-between gap-2">
+        <div>
+          <h2>Select options</h2>
+          <p>{answered} of {count} answered</p>
         </div>
-        <div className="answer-top flex items-center justify-between">
-          <p>Select your answer</p>
-          <button disabled={!answer} className="link" onClick={() => action("clear")}><Eraser size={16} />Clear</button>
+        <div className="omr-options" aria-hidden="true">
+          {OPTIONS.map((option) => <span key={option}>{option}</span>)}
         </div>
-        <div className="options grid grid-cols-4" role="group" aria-label={"Answer question " + q}>
-          {OPTIONS.map((a) => <button key={a} aria-pressed={answer === a} className="option" onClick={() => action(a)}>
-            {a}{answer === a && <Check size={17} className="opt-check" />}
-          </button>)}
-        </div>
-        <div className="help flex items-center gap-2">
-          <Keyboard size={18} /><span>{last ? "Last question. You can still change any answer." : "Press A–D or 1–4 to answer and advance."}</span>
-        </div>
-        <div className="action-row flex items-center justify-between">
-          <button className="secondary" disabled={q === 1} onClick={() => action("previous")}><ChevronLeft size={17} />Previous</button>
-          <button className="link" disabled={last} onClick={() => action("next")}>Skip</button>
-          <button className="secondary next" disabled={last} onClick={() => action("next")}>Next<ChevronRight size={17} /></button>
-        </div>
-        <button className="primary finish w-full" onClick={onFinish}><CheckCheck size={20} />Finish practice</button>
-      </section>
-      <QuestionNavigator sheet={sheet} go={action} />
-    </div>
+      </div>
+      <QuestionNavigator sheet={sheet} go={action} answer={answerQuestion} />
+      <div className="omr-footer flex items-center justify-between">
+        <button className="link" onClick={() => action("clear")} disabled={!answers[sheet.position]}>
+          Clear current
+        </button>
+        <button className="secondary" onClick={() => action("previous")} disabled={sheet.position === 1}>
+          <ChevronLeft size={17} />Previous
+        </button>
+        <button className="secondary" onClick={() => action("next")} disabled={sheet.position === count}>
+          Next<ChevronRight size={17} />
+        </button>
+      </div>
+      <button className="primary finish w-full" onClick={onFinish}><CheckCheck size={20} />Finish practice</button>
+    </section>
   </main>;
 }

@@ -2,7 +2,7 @@ import {test} from 'node:test'
 import assert from 'node:assert/strict'
 import {
   PRESETS, INITIAL, parseKey, createSession, practiceAction, restoreSession,
-  isValidConfig,
+  isValidConfig, groupQuestions,
 } from '../../../src/features/practice/model.js'
 import {scoreSession, format} from '../../../src/shared/scoring.js'
 
@@ -37,6 +37,11 @@ test('editing a previous answer, clearing and flagging do not shift the sheet',(
   assert.equal(updated.position,4)
   assert.equal(practiceAction(updated,0).position,1)
   assert.deepEqual(sheet.answers,{})
+})
+for (const count of [10,20,30,40,50,100,150]) test('groups all '+count+' questions in fives',()=>{
+  const groups=groupQuestions(count)
+  assert.deepEqual(groups.flat(),Array.from({length:count},(_,i)=>i+1))
+  assert.ok(groups.every(group=>group.length<=5))
 })
 test('real fractions, skipped questions and accuracy',()=>{
   const sheet=createSession({count:'5',reward:'2',penalty:'1/3'})

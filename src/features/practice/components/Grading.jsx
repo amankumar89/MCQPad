@@ -129,7 +129,7 @@ export function Results({sheet,setSheet,reset}) {
   return <main className="result-page wrap">
     <div className="screen-heading flex items-center justify-between gap-2">
       <h1>Practice results</h1>
-      <button className="primary" onClick={reset}><RotateCcw size={16}/>New practice</button>
+      <button className="primary" onClick={reset}><RotateCcw size={16}/>New OMR Sheet</button>
     </div>
     <section className="glass result-card">
       <div className="score-row flex items-center justify-between flex-wrap gap-4">

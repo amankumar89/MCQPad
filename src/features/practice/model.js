@@ -35,6 +35,16 @@ export function createSession(config) {
   };
 }
 
+export function groupQuestions(count, groupSize = 5) {
+  const groups = [];
+  for (let first = 1; first <= count; first += groupSize)
+    groups.push(Array.from(
+      { length: Math.min(groupSize, count - first + 1) },
+      (_, i) => first + i,
+    ));
+  return groups;
+}
+
 export function restoreSession(serialized) {
   try {
     const s = JSON.parse(serialized);
