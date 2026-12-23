@@ -313,7 +313,7 @@ export function Library({ banks, exams, setExams, loading, refresh, loadBank, lo
                   <h4>Choose an exam</h4>
                   <div className="bank-browser-tags" role="group" aria-label="Saved exams">
                     {browserExams.map((exam) => (
-                      <button className="bank-tag" key={exam} type="button"
+                      <button className="bank-tag bank-tag-exam" key={exam} type="button"
                         onClick={() => {
                           setBrowseExam(exam);
                           setBrowseStage("");
@@ -347,7 +347,7 @@ export function Library({ banks, exams, setExams, loading, refresh, loadBank, lo
                       <h4>Choose a test / stage</h4>
                       <div className="bank-browser-tags" role="group" aria-label="Saved tests">
                         {browserStages.map((stage) => (
-                          <button className="bank-tag" key={stage} type="button"
+                          <button className="bank-tag bank-tag-stage" key={stage} type="button"
                             onClick={() => {
                               setBrowseStage(stage);
                               setBrowseSubject("");
@@ -363,7 +363,7 @@ export function Library({ banks, exams, setExams, loading, refresh, loadBank, lo
                       <h4>Choose a subject</h4>
                       <div className="bank-browser-tags" role="group" aria-label="Saved subjects">
                         {browserSubjects.map((subject) => (
-                          <button className="bank-tag" key={subject} type="button"
+                          <button className="bank-tag bank-tag-subject" key={subject} type="button"
                             onClick={() => setBrowseSubject(subject)}>
                             {subject}
                           </button>
@@ -381,7 +381,7 @@ export function Library({ banks, exams, setExams, loading, refresh, loadBank, lo
                           {loadingSaved ? "Loading…" : `All topics (${browserTopics.length})`}
                         </button>
                         {browserTopics.map(({ name, bank }) => (
-                          <button className="bank-tag" key={`${bank.path || bank.name}:${name}`} type="button"
+                          <button className="bank-tag bank-tag-topic" key={`${bank.path || bank.name}:${name}`} type="button"
                             disabled={loadingSaved}
                             onClick={() => openSavedBank(bank, { subject: browseSubject, topic: name })}>
                             {name}
