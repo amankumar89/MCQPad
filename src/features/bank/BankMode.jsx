@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import {
   EXAM_PRESETS,
   combineTopicBanks,
@@ -12,7 +12,7 @@ import { Library } from "./components/Library.jsx";
 import { Quiz, QuizResults, QuizSetup } from "./components/QuizFlow.jsx";
 import { listBanks, loadBank as requestBank, userMessage } from "./services/banksApi.js";
 
-export function BankMode({ onBack, onResumeChange }) {
+export function BankMode({ onBack, onResumeChange, initialTarget = null }) {
   const [savedAttempt] = useState(readBankAttempt);
   const [banks, setBanks] = useState([]);
   const [exams, setExams] = useState(EXAM_PRESETS);
@@ -27,6 +27,7 @@ export function BankMode({ onBack, onResumeChange }) {
   const [timerMinutes, setTimerMinutes] = useState(0);
   const [attemptTimer, setAttemptTimer] = useState(() => savedAttempt?.timer || null);
   const [persistenceError, setPersistenceError] = useState("");
+  const handledTarget = useRef(null);
 
   async function refresh() {
     setLoading(true);
@@ -45,6 +46,26 @@ export function BankMode({ onBack, onResumeChange }) {
   }
 
   useEffect(() => { refresh(); }, []);
+
+  useEffect(() => {
+    if (!initialTarget || loading || error || handledTarget.current === initialTarget.key)
+      return;
+    handledTarget.current = initialTarget.key;
+    const matching = banks.filter((bank) => initialTarget.paths.includes(bank.path));
+    if (!matching.length) {
+      setError(`No saved question banks were found for ${initialTarget.displayName}.`);
+      return;
+    }
+    const category = matching[0].category;
+    loadAllTopics(
+      matching.map((bank) => bank.path),
+      {
+        exam: category.exam,
+        stage: category.stage,
+        subject: category.subject,
+      },
+    );
+  }, [banks, error, initialTarget, loading]);
 
   async function loadBank(name, alreadyNormalized, selection = null) {
     setError("");

@@ -16,6 +16,7 @@ import {AttemptHistory} from '../features/practice/components/AttemptHistory.jsx
 import {BankMode} from '../features/bank/BankMode.jsx'
 import { bankResumeInfo, readBankAttempt } from '../features/bank/session.js'
 import {Home} from '../features/home/Home.jsx'
+import {Syllabus} from '../features/syllabus/Syllabus.jsx'
 
 function Header({theme, switchTheme, show, mode, openHistory}) {
   const dark = theme === 'dark'
@@ -133,6 +134,7 @@ function App() {
   const [config,setConfig] = useState(()=>sheet?.config || INITIAL)
   const [theme,setTheme] = useState(document.documentElement.dataset.theme)
   const [mode,setMode] = useState('home')
+  const [bankTarget,setBankTarget] = useState(null)
   const [modal,setModal] = useState(null)
   const [pendingMode,setPendingMode] = useState(null)
   const [bankResume,setBankResume] = useState(()=>bankResumeInfo(readBankAttempt()))
@@ -238,6 +240,7 @@ function App() {
   useEffect(()=>{
     window.scrollTo(0,0)
     document.title = (mode==='home'?'Home':mode==='bank'?'Question Bank':mode==='history'?'Attempt History':
+      mode==='syllabus'?'Syllabus':
       ({setup:'OMR Sheet',practice:'OMR Sheet',key:'Answer key',results:'Results'})[page])+' · MCQPad'
   },[page,mode])
   useEffect(()=>{
@@ -260,7 +263,10 @@ function App() {
   } : null
   const resume = resumeMode === 'bank' ? bankResume || omrResume :
     resumeMode === 'practice' ? omrResume || bankResume : bankResume || omrResume
-  const goHome = () => switchMode('home')
+  const goHome = () => {
+    setBankTarget(null)
+    switchMode('home')
+  }
   const attempting = (mode === 'practice' && page === 'practice') ||
     (mode === 'bank' && bankResume !== null)
   return <>
@@ -271,12 +277,18 @@ function App() {
     </div>}
     {mode==='home' && <Home resume={resume} onResume={()=>{
       if (!resume) return
+      setBankTarget(null)
       setResumeMode(resume.mode)
       setMode(resume.mode)
-    }} onQuestionBank={()=>setMode('bank')}
-      onOmrSheet={()=>{setResumeMode('practice');setMode('practice')}}/>}
+    }} onQuestionBank={()=>{setBankTarget(null);setMode('bank')}}
+      onOmrSheet={()=>{setResumeMode('practice');setMode('practice')}}
+      onSyllabus={()=>setMode('syllabus')}/>}
+    {mode==='syllabus' && <Syllabus onHome={goHome} onPractice={target=>{
+      setBankTarget(target)
+      setMode('bank')
+    }}/>}
     {mode==='bank' && <div>
-      <BankMode onBack={goHome} onResumeChange={onBankResumeChange}/>
+      <BankMode onBack={goHome} onResumeChange={onBankResumeChange} initialTarget={bankTarget}/>
     </div>}
     {mode==='history' ?
       <AttemptHistory attempts={attempts} loading={historyLoading} error={historyError}

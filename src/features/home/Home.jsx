@@ -1,4 +1,4 @@
-import { BookOpen, ClipboardList, RotateCcw } from "lucide-react";
+import { BookOpen, ClipboardList, GraduationCap, RotateCcw } from "lucide-react";
 
 function ModeCard({ icon: Icon, title, description, metadata, onClick }) {
   return (
@@ -11,7 +11,7 @@ function ModeCard({ icon: Icon, title, description, metadata, onClick }) {
   );
 }
 
-export function Home({ resume, onResume, onQuestionBank, onOmrSheet }) {
+export function Home({ resume, onResume, onQuestionBank, onOmrSheet, onSyllabus }) {
   return (
     <main className="wrap home-page">
       <div className="home-heading">
@@ -39,6 +39,12 @@ export function Home({ resume, onResume, onQuestionBank, onOmrSheet }) {
           title="OMR Sheet"
           description="Practice with an answer sheet and grade your answers."
           onClick={onOmrSheet}
+        />
+        <ModeCard
+          icon={GraduationCap}
+          title="Syllabus"
+          description="Compare stages and subject-wise topics across six RRB exams."
+          onClick={onSyllabus}
         />
       </div>
     </main>
