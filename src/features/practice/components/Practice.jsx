@@ -3,7 +3,7 @@ import { RotateCcw, CheckCheck, ChevronLeft, ChevronRight } from "lucide-react";
 import { OPTIONS, practiceAction } from "../model.js";
 import { QuestionNavigator } from "./QuestionNavigator.jsx";
 
-export function Practice({ sheet, setSheet, reset, onFinish, paused }) {
+export function Practice({ sheet, setSheet, reset, onFinish, onHome, paused }) {
   const { answers, config } = sheet;
   const action = (value) => setSheet((s) => practiceAction(s, value));
   const answerQuestion = (q, option) => setSheet((s) => {
@@ -33,7 +33,10 @@ export function Practice({ sheet, setSheet, reset, onFinish, paused }) {
   return <main className="workspace wrap">
     <div className="screen-heading flex items-center justify-between gap-2">
       <h1>OMR Sheet</h1>
-      <button className="link" onClick={reset}><RotateCcw size={16} />Reset</button>
+      <div className="flex items-center gap-2">
+        <button className="link" onClick={onHome}>Home</button>
+        <button className="link" onClick={reset}><RotateCcw size={16} />Reset</button>
+      </div>
     </div>
     <section className="glass omr-sheet" id="question">
       <div className="omr-heading flex items-center justify-between gap-2">

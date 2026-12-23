@@ -1,10 +1,10 @@
-import {useEffect, useState, useRef} from 'react'
+import {useCallback, useEffect, useState, useRef} from 'react'
 import {
   Sun, Moon, Keyboard, X, ShieldCheck, TriangleAlert,
-  BookOpen, History,
+  BookOpen, History, House,
 } from 'lucide-react'
 import {
-  INITIAL, createSession,
+  INITIAL, SESSION, createSession, restoreSession,
 } from '../features/practice/model.js'
 import {
   attemptError, createAttempt, listAttempts, loadAttempt, updateAttempt,
@@ -14,8 +14,9 @@ import {AnswerKey, Results} from '../features/practice/components/Grading.jsx'
 import {PracticeSetup} from '../features/practice/components/Setup.jsx'
 import {AttemptHistory} from '../features/practice/components/AttemptHistory.jsx'
 import {BankMode} from '../features/bank/BankMode.jsx'
+import {Home} from '../features/home/Home.jsx'
 
-function Header({theme, switchTheme, show, mode, switchMode, openHistory}) {
+function Header({theme, switchTheme, show, mode, switchMode, openHistory, goHome}) {
   const dark = theme === 'dark'
   return <header className="mast">
     <div className="mast-inner flex items-center justify-between">
@@ -24,20 +25,26 @@ function Header({theme, switchTheme, show, mode, switchMode, openHistory}) {
         <span>MCQ<span>Pad</span></span>
       </div>
       <nav aria-label="Tools" className="flex items-center">
-        <button className="link flex items-center gap-2" onClick={()=>show('shortcuts')} aria-label="Keyboard shortcuts">
-          <Keyboard size={20}/><span>Shortcuts</span>
-        </button>
-        <div className="divider"/>
-        <button className="link flex items-center gap-2" onClick={()=>switchMode(mode==='bank'?'practice':'bank')}
-          aria-label={mode==='bank'?'Back to OMR sheet':'Open question bank'}>
-          <BookOpen size={19}/><span>{mode==='bank'?'OMR Sheet':'Question Bank'}</span>
-        </button>
-        <div className="divider"/>
-        <button className="link flex items-center gap-2" onClick={openHistory}
-          aria-label="Open attempt history">
-          <History size={19}/><span>Attempt History</span>
-        </button>
-        <div className="divider"/>
+        {mode !== 'home' && <>
+          <button className="link flex items-center gap-2" onClick={goHome} aria-label="Home">
+            <House size={18}/><span>Home</span>
+          </button>
+          <div className="divider"/>
+          <button className="link flex items-center gap-2" onClick={()=>show('shortcuts')} aria-label="Keyboard shortcuts">
+            <Keyboard size={20}/><span>Shortcuts</span>
+          </button>
+          <div className="divider"/>
+          <button className="link flex items-center gap-2" onClick={()=>switchMode(mode==='bank'?'practice':'bank')}
+            aria-label={mode==='bank'?'Back to OMR sheet':'Open question bank'}>
+            <BookOpen size={19}/><span>{mode==='bank'?'OMR Sheet':'Question Bank'}</span>
+          </button>
+          <div className="divider"/>
+          <button className="link flex items-center gap-2" onClick={openHistory}
+            aria-label="Open attempt history">
+            <History size={19}/><span>Attempt History</span>
+          </button>
+          <div className="divider"/>
+        </>}
         <div className="themes flex items-center" role="group" aria-label="Colour theme">
           <button onClick={()=>switchTheme('light')} aria-label="Light mode" title="Light mode" aria-pressed={!dark}><Sun size={18}/></button>
           <button onClick={()=>switchTheme('dark')} aria-label="Dark mode" title="Dark mode" aria-pressed={dark}><Moon size={17}/></button>
@@ -45,6 +52,14 @@ function Header({theme, switchTheme, show, mode, switchMode, openHistory}) {
       </nav>
     </div>
   </header>
+}
+
+function readCurrentSession() {
+  try {
+    return {sheet:restoreSession(localStorage.getItem(SESSION)), available:true}
+  } catch {
+    return {sheet:null, available:false}
+  }
 }
 
 const bindings = [
@@ -112,19 +127,25 @@ function Modal({
 }
 
 function App() {
-  const [sheet,setSheet] = useState(null)
+  const [initialSession] = useState(readCurrentSession)
+  const [sheet,setSheet] = useState(initialSession.sheet)
   const [config,setConfig] = useState(()=>sheet?.config || INITIAL)
   const [theme,setTheme] = useState(document.documentElement.dataset.theme)
-  const [mode,setMode] = useState('practice')
+  const [mode,setMode] = useState('home')
   const [modal,setModal] = useState(null)
   const [pendingMode,setPendingMode] = useState(null)
+  const [bankVisited,setBankVisited] = useState(false)
+  const [bankResume,setBankResume] = useState(null)
+  const [resumeMode,setResumeMode] = useState(
+    initialSession.sheet && initialSession.sheet.page !== 'results' ? 'practice' : null
+  )
   const [attempts,setAttempts] = useState([])
   const [historyLoading,setHistoryLoading] = useState(false)
   const [historyError,setHistoryError] = useState('')
   const [openingAttempt,setOpeningAttempt] = useState(null)
   const [savingAttempt,setSavingAttempt] = useState(false)
   const [finishError,setFinishError] = useState('')
-  const [saved,setSaved] = useState(true)
+  const [saved,setSaved] = useState(initialSession.available)
   const page = sheet?.page || 'setup'
   const switchMode = destination => {
     if (destination !== 'practice' && mode === 'practice' && sheet && sheet.page !== 'results') {
@@ -138,6 +159,20 @@ function App() {
     setTheme(t)
     try { localStorage.setItem('mcqpad.theme',t) } catch { setSaved(false) }
   }
+  const onBankResumeChange = useCallback(info => {
+    setBankResume(info)
+    if (info) setResumeMode('bank')
+  },[])
+  useEffect(()=>{
+    try {
+      if (sheet && sheet.page !== 'results')
+        localStorage.setItem(SESSION,JSON.stringify(sheet))
+      else localStorage.removeItem(SESSION)
+      setSaved(true)
+    } catch {
+      setSaved(false)
+    }
+  },[sheet])
   useEffect(()=>{
     document.documentElement.dataset.theme = theme
     document.querySelector('meta[name="theme-color"]').content = theme==='dark'?'#10221d':'#f4faf7'
@@ -202,7 +237,7 @@ function App() {
   }
   useEffect(()=>{
     window.scrollTo(0,0)
-    document.title = (mode==='bank'?'Question Bank':mode==='history'?'Attempt History':
+    document.title = (mode==='home'?'Home':mode==='bank'?'Question Bank':mode==='history'?'Attempt History':
       ({setup:'OMR Sheet',practice:'OMR Sheet',key:'Answer key',results:'Results'})[page])+' · MCQPad'
   },[page,mode])
   useEffect(()=>{
@@ -217,23 +252,46 @@ function App() {
     return ()=>window.removeEventListener('keydown',help)
   },[modal])
   const controls = {sheet,setSheet,reset:()=>setModal('reset')}
+  const omrResume = sheet && sheet.page !== 'results' ? {
+    mode:'practice',
+    title:'OMR Sheet',
+    progress:`Question ${sheet.position} / ${sheet.config.count}`,
+    detail:`${Object.keys(sheet.answers).length} answered`,
+  } : null
+  const resume = resumeMode === 'bank' ? bankResume || omrResume :
+    resumeMode === 'practice' ? omrResume || bankResume : bankResume || omrResume
+  const goHome = () => setMode('home')
   return <>
     <Header theme={theme} switchTheme={changeTheme} show={setModal} mode={mode}
-      switchMode={switchMode} openHistory={()=>switchMode('history')}/>
+      switchMode={switchMode} openHistory={()=>switchMode('history')} goHome={goHome}/>
     {!saved && mode!=='bank' && <div role="alert" className="warning flex items-center justify-center gap-2">
-      <TriangleAlert size={18}/>Browser settings could not be saved.
+      <TriangleAlert size={18}/>Browser settings or practice progress could not be saved.
     </div>}
-    {mode==='bank' ? <BankMode onBack={()=>switchMode('practice')}/> : mode==='history' ?
+    {mode==='home' && <Home resume={resume} onResume={()=>{
+      if (!resume) return
+      setResumeMode(resume.mode)
+      setMode(resume.mode)
+    }} onQuestionBank={()=>{setBankVisited(true);setMode('bank')}}
+      onOmrSheet={()=>{setResumeMode('practice');setMode('practice')}}/>}
+    {bankVisited && <div hidden={mode!=='bank'}>
+      <BankMode onBack={goHome} onResumeChange={onBankResumeChange}/>
+    </div>}
+    {mode==='history' ?
       <AttemptHistory attempts={attempts} loading={historyLoading} error={historyError}
         opening={openingAttempt} onBack={()=>setMode('practice')} onOpen={openSavedAttempt}
         onRefresh={refreshAttempts}/> : <>
-      {page==='setup' && <PracticeSetup config={config} update={setConfig} start={()=>setSheet(createSession(config))}/>}
-      {page==='practice' && <Practice {...controls} onFinish={()=>{setFinishError('');setModal('finish')}} paused={!!modal}/>}
-      {page==='key' && <AnswerKey {...controls} onComplete={completePractice}/>}
-      {page==='results' && <Results {...controls}/>}
+      {mode==='practice' && <>
+      {page==='setup' && <PracticeSetup config={config} update={setConfig}
+        start={()=>{setSheet(createSession(config));setResumeMode('practice');setMode('practice')}}
+        onHome={goHome}/>}
+      {page==='practice' && <Practice {...controls} onHome={goHome}
+        onFinish={()=>{setFinishError('');setModal('finish')}} paused={!!modal}/>}
+      {page==='key' && <AnswerKey {...controls} onHome={goHome} onComplete={completePractice}/>}
+      {page==='results' && <Results {...controls} onHome={goHome}/>}
+      </>}
     </>}
     <footer>
-      {mode==='bank'
+      {mode==='home' ? null : mode==='bank'
         ? <div className="flex items-center justify-center gap-2"><ShieldCheck size={17}/>Saved banks are stored in the configured GitHub repository.</div>
         : mode==='history'
           ? <div className="flex items-center justify-center gap-2"><ShieldCheck size={17}/>Saved attempts are stored in the configured GitHub repository.</div>

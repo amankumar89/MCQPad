@@ -20,7 +20,7 @@ import { BankText } from "./BankText.jsx";
 
 const FILTERS = ["All", "Correct", "Incorrect", "Marked for Review", "Unattempted"];
 
-export function QuizSetup({ bank, bankName, selection, onBack, onStart, language, setLanguage, order, setOrder }) {
+export function QuizSetup({ bank, bankName, selection, onBack, onHome, onStart, language, setLanguage, order, setOrder }) {
   const initialSubject = bank.subjects.find((item) =>
     localizedText(item.name, "English") === (selection?.subject || bank.category?.subject),
   ) || bank.subjects[0];
@@ -62,7 +62,10 @@ export function QuizSetup({ bank, bankName, selection, onBack, onStart, language
     <main className="wrap bank-page bank-mode">
       <div className="screen-heading flex items-center justify-between gap-2">
         <h1>Set up your quiz</h1>
-        <button className="link" onClick={onBack}><ChevronLeft size={17} />All banks</button>
+        <div className="flex items-center gap-2">
+          <button className="link" onClick={onHome}>Home</button>
+          <button className="link" onClick={onBack}><ChevronLeft size={17} />All banks</button>
+        </div>
       </div>
       <section className="glass bank-settings">
         <p className="bank-current">Bank: <strong>{bankName}</strong></p>
@@ -123,7 +126,7 @@ export function QuizSetup({ bank, bankName, selection, onBack, onStart, language
   );
 }
 
-export function Quiz({ quiz, setQuiz, position, setPosition, onSubmit, language }) {
+export function Quiz({ quiz, setQuiz, position, setPosition, onSubmit, onHome, language }) {
   const question = quiz.questions[position - 1];
   const answer = quiz.answers[position];
   const flagged = !!quiz.flags[position];
@@ -138,7 +141,10 @@ export function Quiz({ quiz, setQuiz, position, setPosition, onSubmit, language 
     <main className="wrap bank-page bank-mode">
       <div className="screen-heading flex items-center justify-between gap-2">
         <h1>Question Bank</h1>
-        <button className="link" onClick={onSubmit}>Finish quiz</button>
+        <div className="flex items-center gap-2">
+          <button className="link" onClick={onHome}>Home</button>
+          <button className="link" onClick={onSubmit}>Finish quiz</button>
+        </div>
       </div>
       <section className="glass bank-question">
         <div className="bank-question-heading">
@@ -184,7 +190,7 @@ export function Quiz({ quiz, setQuiz, position, setPosition, onSubmit, language 
   );
 }
 
-export function QuizResults({ quiz, onNewQuiz, language }) {
+export function QuizResults({ quiz, onNewQuiz, onHome, language }) {
   const result = useMemo(
     () => summarizeAttempt(quiz.questions, quiz.answers, quiz.flags),
     [quiz],
@@ -209,7 +215,10 @@ export function QuizResults({ quiz, onNewQuiz, language }) {
     <main className="wrap bank-page bank-mode">
       <div className="screen-heading flex items-center justify-between gap-2">
         <h1>Quiz results</h1>
-        <button className="primary" onClick={onNewQuiz}><RotateCcw size={16} />New quiz</button>
+        <div className="flex items-center gap-2">
+          <button className="link" onClick={onHome}>Home</button>
+          <button className="primary" onClick={onNewQuiz}><RotateCcw size={16} />New quiz</button>
+        </div>
       </div>
       <section className="glass bank-result">
         <div className="bank-score">

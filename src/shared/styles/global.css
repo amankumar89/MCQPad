@@ -501,10 +501,30 @@ td span{vertical-align:middle}
 .bank-explanation{border-top:1px solid var(--line);margin-top:.8rem;padding-top:.7rem;color:var(--soft);font-size:.92rem}
 .bank-explanation strong{display:block;color:var(--text);margin-bottom:.3rem}
 
+/* Home */
+.home-page{max-width:1060px}
+.home-heading{text-align:center}
+.home-heading p{margin-top:.55rem}
+.home-cards{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+  gap:1rem;max-width:900px;margin:1.75rem auto 0
+}
+.home-card{
+  display:flex;width:100%;min-height:190px;padding:1.5rem;text-align:left;
+  align-items:flex-start;flex-direction:column;gap:.65rem;overflow-wrap:anywhere
+}
+.home-card-icon{color:var(--green)}
+.home-card p{font-weight:450}
+.home-card-meta{color:var(--hint);font-size:.88rem;font-weight:550}
+@media(max-width:767px){
+  .home-cards{grid-template-columns:minmax(0,1fr);max-width:540px;margin-top:1.25rem}
+  .home-card{min-height:150px;padding:1.2rem}
+}
+
 /* Responsive layout */
 body,#root,main,section,article,form,nav,.wrap,.glass{min-width:0}
 :where(.flex,.grid,.section-title,.stat,.bank-heading,.bank-saved-row,.bank-question-heading,
-  .bank-quiz-actions,.bank-score,.bank-exam-management li,.bank-topic,.action-row,.range,
+  .bank-quiz-actions,.bank-score,.bank-exam-management li,.bank-topic,.action-row,.range,.home-card,
   .legend,.pagination,.answer-top,.jump)>*{min-width:0}
 h1,h2,h3,p,label,button,summary,th,td{white-space:pre-wrap;overflow-wrap:anywhere}
 :where(.flex){flex-wrap:wrap}

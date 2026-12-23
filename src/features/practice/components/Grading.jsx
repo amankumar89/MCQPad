@@ -22,7 +22,7 @@ function MarkSummary({config}) {
   </div>
 }
 
-export function AnswerKey({sheet,setSheet,onComplete}) {
+export function AnswerKey({sheet,setSheet,onComplete,onHome}) {
   const count = +sheet.config.count
   const parsed = useMemo(()=>parseKey(sheet.key,count), [sheet.key,count])
   const [tried,setTried] = useState(false)
@@ -31,7 +31,10 @@ export function AnswerKey({sheet,setSheet,onComplete}) {
   return <main className="grade-page wrap">
     <div className="screen-heading flex items-center justify-between gap-2">
       <h1>Answer key</h1>
-      <button className="link" onClick={()=>setSheet({...sheet,page:'practice'})}><ChevronLeft size={17}/>Back to practice</button>
+      <div className="flex items-center gap-2">
+        <button className="link" onClick={onHome}>Home</button>
+        <button className="link" onClick={()=>setSheet({...sheet,page:'practice'})}><ChevronLeft size={17}/>Back to practice</button>
+      </div>
     </div>
     <Stats sheet={sheet}/>
     <form className="glass grading" onSubmit={async e=>{
@@ -123,13 +126,16 @@ function AnswerReview({result}) {
   </section>
 }
 
-export function Results({sheet,setSheet,reset}) {
+export function Results({sheet,setSheet,reset,onHome}) {
   const result = useMemo(()=>scoreSession(sheet,parseKey(sheet.key,+sheet.config.count).answers), [sheet])
   const {count, total, attempted, correct, incorrect, skipped, score, percentage, accuracy} = result
   return <main className="result-page wrap">
     <div className="screen-heading flex items-center justify-between gap-2">
       <h1>Practice results</h1>
-      <button className="primary" onClick={reset}><RotateCcw size={16}/>New OMR Sheet</button>
+      <div className="flex items-center gap-2">
+        <button className="link" onClick={onHome}>Home</button>
+        <button className="primary" onClick={reset}><RotateCcw size={16}/>New OMR Sheet</button>
+      </div>
     </div>
     <section className="glass result-card">
       <div className="score-row flex items-center justify-between flex-wrap gap-4">

@@ -9,7 +9,7 @@ import { Library } from "./components/Library.jsx";
 import { Quiz, QuizResults, QuizSetup } from "./components/QuizFlow.jsx";
 import { listBanks, loadBank as requestBank, userMessage } from "./services/banksApi.js";
 
-export function BankMode({ onBack }) {
+export function BankMode({ onBack, onResumeChange }) {
   const [banks, setBanks] = useState([]);
   const [exams, setExams] = useState(EXAM_PRESETS);
   const [loading, setLoading] = useState(true);
@@ -73,13 +73,24 @@ export function BankMode({ onBack }) {
     refresh();
   }
 
+  useEffect(() => {
+    if (stage === "quiz" && quiz) {
+      onResumeChange?.({
+        mode: "bank",
+        title: active?.name || "Question Bank",
+        progress: `Question ${position} / ${quiz.questions.length}`,
+        detail: `${Object.keys(quiz.answers).length} answered`,
+      });
+    } else onResumeChange?.(null);
+  }, [active, onResumeChange, position, quiz, stage]);
+
   return (
     <div className="bank-mode">
       {stage === "library" && (
         <main className="wrap bank-page">
           <div className="screen-heading flex items-center justify-between gap-2">
             <h1>Question Bank</h1>
-            <button className="link" onClick={onBack}>Back to practice</button>
+            <button className="link" onClick={onBack}>Home</button>
           </div>
           <Library banks={banks} exams={exams} setExams={setExams} loading={loading}
             refresh={refresh} loadBank={loadBank} error={error} />
@@ -91,6 +102,7 @@ export function BankMode({ onBack }) {
           bankName={active.name}
           selection={active.selection}
           onBack={backToLibrary}
+          onHome={onBack}
           onStart={startQuiz}
           language={language}
           setLanguage={setLanguage}
@@ -106,13 +118,19 @@ export function BankMode({ onBack }) {
           setPosition={setPosition}
           onSubmit={() => setStage("results")}
           language={language}
+          onHome={onBack}
         />
       )}
       {stage === "results" && quiz && (
-        <QuizResults quiz={quiz} language={language} onNewQuiz={() => {
-          setStage("setup");
-          setQuiz(null);
-        }} />
+        <QuizResults
+          quiz={quiz}
+          language={language}
+          onHome={onBack}
+          onNewQuiz={() => {
+            setStage("setup");
+            setQuiz(null);
+          }}
+        />
       )}
     </div>
   );

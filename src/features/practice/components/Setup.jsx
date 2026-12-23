@@ -54,11 +54,14 @@ function MarkField({reward, value, onChange}) {
   </div>
 }
 
-export function PracticeSetup({config, update, start}) {
+export function PracticeSetup({config, update, start, onHome}) {
   const [custom,setCustom] = useState(!PRESETS.includes(Number(config.count)))
   const [tried,setTried] = useState(false)
   const change = patch => update({...config,...patch})
   return <main className="setup wrap">
+    <div className="screen-heading flex justify-end">
+      <button className="link" onClick={onHome}>Home</button>
+    </div>
     <div className="glass">
       <Banner/>
       <form className="setup-form" onSubmit={e=>{
