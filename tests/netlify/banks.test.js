@@ -147,6 +147,44 @@ test("saves a standalone topic file and adds its path to index.json", async (t) 
   );
 });
 
+test("uploads a bank, lists it as saved, and loads it back", async (t) => {
+  let storedManifest = { ...manifest, "rrb-je": {} };
+  const storedBanks = new Map();
+  configureBankFunction(t, async (url, options = {}) => {
+    const path = new URL(url).pathname;
+    if (path.endsWith("/contents/data/index.json") && options.method === "PUT") {
+      const update = JSON.parse(options.body);
+      storedManifest = JSON.parse(decodeContent(update.content));
+      return githubResponse({ sha: "updated-index" });
+    }
+    if (path.endsWith("/contents/data/index.json"))
+      return githubResponse(content(storedManifest));
+    if (path.endsWith(`/contents/data/${topicPath}`) && options.method === "PUT") {
+      const update = JSON.parse(options.body);
+      storedBanks.set(topicPath, JSON.parse(decodeContent(update.content)));
+      return githubResponse({ sha: "topic-sha" });
+    }
+    if (path.endsWith(`/contents/data/${topicPath}`))
+      return storedBanks.has(topicPath)
+        ? githubResponse(content(storedBanks.get(topicPath), "topic-sha"))
+        : githubResponse(null, 404);
+    assert.fail(`Unexpected GitHub request: ${url}`);
+  });
+
+  const upload = await requestBankFunction("", "POST", { bank });
+  assert.equal(upload.status, 201);
+  assert.equal((await upload.json()).path, topicPath);
+
+  const listing = await requestBankFunction("?action=list");
+  const listedBanks = await listing.json();
+  assert.equal(listing.status, 200);
+  assert.ok(listedBanks.banks.some((saved) => saved.path === topicPath));
+
+  const loaded = await requestBankFunction(`?action=load&path=${encodeURIComponent(topicPath)}`);
+  assert.equal(loaded.status, 200);
+  assert.deepEqual((await loaded.json()).bank, bank);
+});
+
 test("refuses to remove an exam that still contains topic banks", async (t) => {
   configureBankFunction(t, async (url) => {
     const path = new URL(url).pathname;

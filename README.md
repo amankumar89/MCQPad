@@ -117,6 +117,8 @@ npm test
 npm run dev
 ```
 
+Vite serves the Netlify Functions locally at `/.netlify/functions/`. The handlers use GitHub storage, not the local `data/` folder, so put `GITHUB_TOKEN`, `GITHUB_OWNER`, `GITHUB_REPO` and `GITHUB_BRANCH` in an uncommitted `.env.local` file. Use a token with Contents access and a branch that contains `data/index.json`; Vite loads these settings for the local function handlers.
+
 Run `npm run build` to regenerate dist after edits. Run `npm run preview` to check the generated build locally. Use the local URL printed by Vite.
 
 Practice parsing, session actions, and storage validation are in `src/features/practice/model.js`; shared scoring and formatting are in `src/shared/scoring.js`. Question-bank domain logic is in `src/features/bank/model.js`, with the browser API client in `src/features/bank/services/`. The Netlify handler delegates GitHub storage operations to `netlify/functions/lib/`. The test suite uses the built-in Node test runner and mirrors the practice, bank, and function modules. Third-party licensing notices are included in public and copied into dist during the build.
