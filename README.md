@@ -15,7 +15,7 @@ For a Git-based deployment, put the extracted MCQPad project files at the reposi
 | `GITHUB_REPO` | The repository name |
 | `GITHUB_BRANCH` | The branch where banks should be saved |
 
-Keep the token only in Netlify's environment settings; it is never included in client code. Each topic bank is saved as `data/<exam>/<stage>/<subject>/<topic>.json`; `data/index.json` is the single catalog mapping those IDs to topic file paths. A topic ID/path already in use is rejected rather than overwritten. The index starts with the six RRB exams below; exams without banks have empty entries. An exam can be removed only when it has no saved banks, and the default entries can be restored from the Question Bank screen. Attempts are saved separately under `data/attempt-history/` only after the user confirms; there is no application-level attempt-count limit.
+Keep the token only in Netlify's environment settings; it is never included in client code. Each subject bank is saved as `data/<exam>/<stage>/<subject>/<subject>.json` and contains all topics for that subject. Later uploads for the same subject are saved separately as `001-<subject>.json`, `002-<subject>.json`, and so on. `data/index.json` maps each topic ID to its containing subject file. The index starts with the six RRB exams below; exams without banks have empty entries. An exam can be removed only when it has no saved banks, and the default entries can be restored from the Question Bank screen. Attempts are saved separately under `data/attempt-history/` only after the user confirms; there is no application-level attempt-count limit.
 
 ## Question Bank JSON
 
@@ -23,47 +23,53 @@ Organize banks as **Exam → Test/stage → Subject → Topic**. The available e
 
 The subject choices are maintained in `data/subjects.json` in the requested display order. Custom subjects can still be added while uploading.
 
-Every topic file is standalone and follows this schema. `exam`, `stage`, `subject.id` and `topic.id` are lowercase IDs used in the folder path; localized names and question text are used for display. Each question has one correct answer in its `answers` array:
+Every subject file contains one subject and its topics. `exam`, `stage`, `subject.id` and each `topic.id` are lowercase IDs; localized names and question text are used for display. Each question has one correct answer in its `answers` array:
 
 ```json
 {
   "exam": "rrb-je",
   "stage": "cbt-1",
   "subject": { "id": "mathematics", "en": "Mathematics", "hi": "गणित" },
-  "topic": { "id": "number-system", "en": "Number System", "hi": "संख्या पद्धति" },
-  "questions": [
+  "topics": [
     {
-      "id": "je-cbt1-math-ns-001",
-      "label": "Q1",
-      "title": { "en": "What is 2 + 2?", "hi": "2 + 2 कितना है?" },
-      "options": [
-        { "key": "A", "en": "2", "hi": "२" },
-        { "key": "B", "en": "3", "hi": "३" },
-        { "key": "C", "en": "4", "hi": "४" },
-        { "key": "D", "en": "5", "hi": "५" }
-      ],
-      "answers": ["C"],
-      "explanation": { "en": "Add both values.", "hi": "दोनों संख्याओं को जोड़ें।" }
+      "id": "number-system",
+      "name": { "en": "Number System", "hi": "संख्या पद्धति" },
+      "questions": [
+        {
+          "id": "je-cbt1-math-ns-001",
+          "label": "Q1",
+          "title": { "en": "What is 2 + 2?", "hi": "2 + 2 कितना है?" },
+          "options": [
+            { "key": "A", "en": "2", "hi": "२" },
+            { "key": "B", "en": "3", "hi": "३" },
+            { "key": "C", "en": "4", "hi": "४" },
+            { "key": "D", "en": "5", "hi": "५" }
+          ],
+          "answers": ["C"],
+          "explanation": { "en": "Add both values.", "hi": "दोनों संख्याओं को जोड़ें।" }
+        }
+      ]
     }
   ]
 }
 ```
 
-`data/index.json` maps the IDs to paths relative to `data/`:
+`data/index.json` maps topic IDs to paths relative to `data/`. Topics in one subject file point to the same path:
 
 ```json
 {
   "rrb-je": {
     "cbt-1": {
       "mathematics": {
-        "number-system": "rrb-je/cbt-1/mathematics/number-system.json"
+        "number-system": "rrb-je/cbt-1/mathematics/mathematics.json",
+        "algebra": "rrb-je/cbt-1/mathematics/mathematics.json"
       }
     }
   }
 }
 ```
 
-The Question Bank uploader also accepts a `topics` array when you select the exam, test/stage and subject in the form. Each topic can contain one or more questions; each topic is saved as its own bank. It also accepts the earlier compact `questions` format and nested `subjects`/`topics` format, validates and converts them into one standalone file per topic, then updates the manifest. No `syllabus.json` files are used. Choose a saved bank by exam, test/stage, subject and topic; set English, Hindi or both languages and select sequential or random question order. Bank quizzes award one mark for a correct answer and zero for an incorrect or unattempted question. Results can be filtered by all, correct, incorrect, marked for review or unattempted questions, with explanations shown where provided. Text is rendered with line breaks preserved.
+The uploader accepts a `topics` array when you select the exam, test/stage and subject in the form, or a nested `subjects`/`topics` structure for one or more subjects. Each topic can contain one or more questions. All topics for a subject are saved together in one subject file; repeat uploads create the next numbered file. Older standalone topic files and compact `questions` uploads are still accepted and converted to this subject-file format. No `syllabus.json` files are used. Choose a saved bank by exam, test/stage, subject and topic; set English, Hindi or both languages and select sequential or random question order. Bank quizzes award one mark for a correct answer and zero for an incorrect or unattempted question. Results can be filtered by all, correct, incorrect, marked for review or unattempted questions, with explanations shown where provided. Text is rendered with line breaks preserved.
 
 For a topics-only upload, use this shape after choosing the exam, test/stage and subject in the uploader. Use `{ "en": "...", "hi": "..." }` for bilingual topic names, questions, options and explanations; plain strings are also accepted:
 

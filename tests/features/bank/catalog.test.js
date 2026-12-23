@@ -28,10 +28,18 @@ function allJsonFiles(directory) {
   });
 }
 
-test("the catalog points to standalone topic files matching the RRB schema", () => {
+test("the catalog maps subject topic IDs to grouped subject files", () => {
   const manifest = JSON.parse(fs.readFileSync(new URL("index.json", DATA), "utf8"));
   const entries = topicPaths(manifest);
-  const indexedFiles = new Set(entries.map(({ file }) => path.resolve(DATA.pathname, file)));
+  const filesByPath = new Map();
+  for (const entry of entries) {
+    const topics = filesByPath.get(entry.file) || [];
+    topics.push(entry.topic);
+    filesByPath.set(entry.file, topics);
+  }
+  const indexedFiles = new Set([...filesByPath.keys()].map((file) =>
+    path.resolve(DATA.pathname, file),
+  ));
   const nestedFiles = Object.keys(manifest)
     .flatMap((exam) => {
       const directory = path.join(DATA.pathname, exam);
@@ -41,22 +49,24 @@ test("the catalog points to standalone topic files matching the RRB schema", () 
 
   assert.ok(entries.length > 0);
   assert.deepEqual(nestedFiles.sort(), [...indexedFiles].sort());
-  for (const entry of entries) {
-    assert.equal(entry.file, `${entry.exam}/${entry.stage}/${entry.subject}/${entry.topic}.json`);
-    const bank = JSON.parse(fs.readFileSync(path.resolve(DATA.pathname, entry.file), "utf8"));
-    assert.deepEqual(Object.keys(bank), ["exam", "stage", "subject", "topic", "questions"]);
-    assert.equal(bank.exam, entry.exam);
-    assert.equal(bank.stage, entry.stage);
-    assert.equal(bank.subject.id, entry.subject);
-    assert.equal(bank.topic.id, entry.topic);
-    assert.ok(bank.questions.length > 0);
-    for (const question of bank.questions) {
-      assert.deepEqual(Object.keys(question), ["id", "label", "title", "options", "answers", "explanation"]);
-      assert.equal(question.answers.length, 1);
-      assert.ok(question.options.some(({ key }) => key === question.answers[0]));
-      assert.ok(question.options.every((option) =>
-        typeof option.en === "string" && typeof option.hi === "string",
-      ));
+  for (const [file, topicIds] of filesByPath) {
+    const bank = JSON.parse(fs.readFileSync(path.resolve(DATA.pathname, file), "utf8"));
+    const [exam, stage, subject] = file.split("/");
+    assert.deepEqual(Object.keys(bank), ["exam", "stage", "subject", "topics"]);
+    assert.equal(bank.exam, exam);
+    assert.equal(bank.stage, stage);
+    assert.equal(bank.subject.id, subject);
+    assert.deepEqual(bank.topics.map((topic) => topic.id).sort(), topicIds.sort());
+    for (const topic of bank.topics) {
+      assert.ok(topic.questions.length > 0);
+      for (const question of topic.questions) {
+        assert.deepEqual(Object.keys(question), ["id", "label", "title", "options", "answers", "explanation"]);
+        assert.equal(question.answers.length, 1);
+        assert.ok(question.options.some(({ key }) => key === question.answers[0]));
+        assert.ok(question.options.every((option) =>
+          typeof option.en === "string" && typeof option.hi === "string",
+        ));
+      }
     }
   }
 });

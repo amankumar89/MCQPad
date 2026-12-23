@@ -1,6 +1,6 @@
 import {test} from 'node:test'
 import assert from 'node:assert/strict'
-import {combineTopicBanks, normalizeBank, orderQuestions, summarizeAttempt, localizedText, SUBJECT_PRESETS, MIXED_TOPIC, serializeTopicBank, topicBankPath} from '../../../src/features/bank/model.js'
+import {combineTopicBanks, normalizeBank, orderQuestions, summarizeAttempt, localizedText, SUBJECT_PRESETS, MIXED_TOPIC, serializeTopicBank, serializeSubjectBank, topicBankPath} from '../../../src/features/bank/model.js'
 import {EXAM_PRESETS, EXAM_STAGE_PRESETS} from '../../../shared/questionBankConstants.js'
 
 test('normalizes bilingual bank text, generated IDs, labels, and option keys',()=>{
@@ -82,6 +82,45 @@ test('assigns topic-list uploads to the selected subject and preserves multiple 
   assert.deepEqual(bank.subjects[0].topics.map(topic=>topic.questions.length),[2,1])
   assert.throws(()=>normalizeBank({topics}),/Choose an exam, test, and subject/)
   assert.throws(()=>normalizeBank({topics:[],questions:[{}]}),/not both/)
+})
+
+test('serializes and normalizes a subject bank containing multiple topics',()=>{
+  const normalized=normalizeBank({
+    subjects:[{
+      name:{en:'Computer Awareness',hi:'कंप्यूटर जागरूकता'},
+      topics:[
+        {
+          name:{en:'Hardware',hi:'हार्डवेयर'},
+          questions:[{
+            question:{en:'What does CPU stand for?',hi:'CPU का पूरा नाम क्या है?'},
+            options:[
+              {en:'Central Processing Unit',hi:'सेंट्रल प्रोसेसिंग यूनिट'},
+              {en:'Computer Personal Unit',hi:'कंप्यूटर पर्सनल यूनिट'}
+            ],
+            answer:'A'
+          }]
+        },
+        {
+          name:{en:'Software',hi:'सॉफ्टवेयर'},
+          questions:[{
+            question:{en:'Which is an operating system?',hi:'ऑपरेटिंग सिस्टम कौन-सा है?'},
+            options:['Linux','Keyboard'],
+            answer:'A'
+          }]
+        }
+      ]
+    }]
+  },{exam:'RRB-JE',stage:'CBT-2'})
+  const serialized=serializeSubjectBank(
+    'RRB-JE','CBT-2',normalized.subjects[0]
+  )
+  const restored=normalizeBank(serialized)
+
+  assert.equal(serialized.subject.id,'computer-awareness')
+  assert.deepEqual(serialized.topics.map(topic=>topic.id),['hardware','software'])
+  assert.deepEqual(restored.subjects[0].topics.map(topic=>topic.name.en),['Hardware','Software'])
+  assert.equal(restored.subjects[0].topics[0].questions[0].options[0].text.hi,'सेंट्रल प्रोसेसिंग यूनिट')
+  assert.equal(restored.subjects[0].topics[1].questions[0].answer,'A')
 })
 
 test('normalizes and serializes a standalone bilingual topic bank at its folder path',()=>{

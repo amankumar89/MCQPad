@@ -58,7 +58,7 @@ export function BankMode({ onBack, onResumeChange, initialTarget = null }) {
     }
     const category = matching[0].category;
     loadAllTopics(
-      matching.map((bank) => bank.path),
+      [...new Set(matching.map((bank) => bank.path))],
       {
         exam: category.exam,
         stage: category.stage,
@@ -73,7 +73,11 @@ export function BankMode({ onBack, onResumeChange, initialTarget = null }) {
       const bank = alreadyNormalized
         ? alreadyNormalized
         : normalizeBank((await requestBank(name)).bank);
-      const topicName = bank.subjects[0]?.topics[0]?.name;
+      const selectedTopic = selection?.topicId
+        ? bank.subjects.flatMap((subject) => subject.topics)
+          .find((topic) => topic.id === selection.topicId)
+        : bank.subjects[0]?.topics[0];
+      const topicName = selectedTopic?.name;
       const displayName = localizedText(topicName, "English") ||
         banks.find((item) => item.path === name)?.name ||
         name;

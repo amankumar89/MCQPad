@@ -34,9 +34,11 @@ export function QuizSetup({
     const selectedTopic = selection?.topic || bank.category?.topic ||
       (bank.category?.subject ? MIXED_TOPIC : "");
     const topics = initialSubject?.topics || [];
-    const matching = selectedTopic
-      ? topics.filter((topic) => localizedText(topic.name, "English") === selectedTopic)
-      : [];
+    const matching = selection?.topicId
+      ? topics.filter((topic) => topic.id === selection.topicId)
+      : selectedTopic
+        ? topics.filter((topic) => localizedText(topic.name, "English") === selectedTopic)
+        : [];
     return matching.length ? matching.map((topic) => topic.id) : topics.map((topic) => topic.id);
   });
   const [error, setError] = useState("");

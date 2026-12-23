@@ -6,8 +6,7 @@ import {
   SUBJECT_PRESETS,
   localizedText,
   normalizeBank,
-  serializeTopicBank,
-  topicBankPath,
+  serializeSubjectBank,
 } from "../model.js";
 import {
   removeExam,
@@ -166,16 +165,25 @@ export function Library({
     bankSubjectNames(bank).includes(browseSubject),
   );
   const browserTopics = subjectBanks.flatMap((bank) => {
-    const nestedTopics = bankSubjects(bank)
+    const topics = bankSubjects(bank)
       .filter(
         (subject) =>
           !bank.category?.subject || sectionName(subject) === browseSubject,
       )
-      .flatMap((subject) =>
-        Array.isArray(subject?.topics) ? subject.topics.map(sectionName) : [],
+      .flatMap((subject) => Array.isArray(subject?.topics)
+        ? subject.topics.map((topic) => ({
+          id: topic.id,
+          name: sectionName(topic),
+        }))
+        : [],
       );
-    return unique([bank.category?.topic, ...nestedTopics]).map((name) => ({
-      name,
+    const availableTopics = topics.length
+      ? topics
+      : bank.category?.topic
+        ? [{ id: bank.topicId, name: bank.category.topic }]
+        : [];
+    return availableTopics.map((topic) => ({
+      ...topic,
       bank,
     }));
   });
@@ -244,20 +252,33 @@ export function Library({
     if (!file) return;
     try {
       const parsed = JSON.parse(await file.text());
-      const layout =
+      let layout;
+      if (
+        parsed &&
+        typeof parsed.exam === "string" &&
+        typeof parsed.stage === "string" &&
+        parsed.subject &&
+        Array.isArray(parsed.topics)
+      ) {
+        layout = "subject";
+      } else if (
         parsed &&
         typeof parsed.exam === "string" &&
         typeof parsed.stage === "string" &&
         parsed.subject &&
         parsed.topic &&
         Array.isArray(parsed.questions)
-          ? "topic"
-          : Array.isArray(parsed?.questions)
-            ? "questions"
-            : Array.isArray(parsed?.topics)
-              ? "topics"
-              : "subjects";
+      ) {
+        layout = "topic";
+      } else if (Array.isArray(parsed?.questions)) {
+        layout = "questions";
+      } else if (Array.isArray(parsed?.topics)) {
+        layout = "topics";
+      } else {
+        layout = "subjects";
+      }
       if (layout === "topic") normalizeBank(parsed);
+      if (layout === "subject") normalizeBank(parsed);
       if (layout === "questions" && parsed.questions.length === 0)
         throw new Error("Add at least one question to this file.");
       if (layout === "topics") {
@@ -292,12 +313,16 @@ export function Library({
     setSaving(true);
     setUploadError("");
     try {
-      let topicBanks;
-      if (upload.layout === "topic") {
-        topicBanks = [{ content: upload.content }];
+      let normalized;
+      let exam;
+      let stage;
+      if (upload.layout === "topic" || upload.layout === "subject") {
+        normalized = normalizeBank(upload.content);
+        exam = normalized.category?.exam;
+        stage = normalized.category?.stage;
       } else {
-        const exam = selectedExam;
-        const stage = selectedStage;
+        exam = selectedExam;
+        stage = selectedStage;
         if (!exam || !stage)
           throw new Error("Choose an exam and test before saving this bank.");
         const category = { exam, stage };
@@ -306,19 +331,26 @@ export function Library({
             throw new Error("Choose a subject before saving this bank.");
           category.subject = selectedSubject;
         }
-        const normalized = normalizeBank(upload.content, category);
-        topicBanks = normalized.subjects.flatMap((subject) =>
-          subject.topics.map((topic) => ({
-            content: serializeTopicBank(exam, stage, subject, topic),
-          })),
-        );
+        normalized = normalizeBank(upload.content, category);
       }
+      if (!exam || !stage)
+        throw new Error("Choose an exam and test before saving this bank.");
+      const subjectBanks = normalized.subjects.map((subject) => ({
+        content: serializeSubjectBank(exam, stage, subject),
+      }));
       let last;
-      for (const bank of topicBanks) {
+      for (const bank of subjectBanks) {
         const { path } = await saveBank(bank.content);
-        if (path !== topicBankPath(bank.content))
+        const subjectId = bank.content.subject.id;
+        const fileName = path?.split("/").at(-1);
+        const expectedPrefix =
+          `${bank.content.exam}/${bank.content.stage}/${subjectId}/`;
+        if (
+          !path?.startsWith(expectedPrefix) ||
+          !new RegExp(`^(?:\\d{3,}-)?${subjectId}\\.json$`).test(fileName || "")
+        )
           throw new Error(
-            "The topic bank was saved to an unexpected location. Refresh the list before continuing.",
+            "The subject bank was saved to an unexpected location. Refresh the list before continuing.",
           );
         last = { path, normalized: normalizeBank(bank.content) };
       }
@@ -509,16 +541,17 @@ export function Library({
                             ? "Loading…"
                             : `All topics (${browserTopics.length})`}
                         </button>
-                        {browserTopics.map(({ name, bank }) => (
+                        {browserTopics.map(({ name, topicId, bank }) => (
                           <button
                             className="bank-tag bank-tag-topic"
-                            key={`${bank.path || bank.name}:${name}`}
+                            key={`${bank.path || bank.name}:${topicId || name}`}
                             type="button"
                             disabled={loadingSaved}
                             onClick={() =>
                               openSavedBank(bank, {
                                 subject: browseSubject,
                                 topic: name,
+                                topicId,
                               })
                             }
                           >
@@ -553,10 +586,10 @@ export function Library({
         </section>
         <form className="bank-upload" onSubmit={saveUpload}>
           <h3>Upload a JSON bank</h3>
-          {upload?.layout === "topic" ? (
+          {upload?.layout === "topic" || upload?.layout === "subject" ? (
             <p className="bank-hint">
-              This topic file's exam, stage, subject and topic IDs determine its
-              saved folder.
+              This file's exam, stage and subject determine its saved location.
+              All of its topics are stored together.
             </p>
           ) : (
             <>
@@ -684,13 +717,8 @@ export function Library({
           />
           {upload && (
             <p className="bank-hint">
-              {upload.layout === "topic"
-                ? "Ready to save this topic bank."
-                : upload.layout === "subjects"
-                  ? "Each subject/topic in this file will be saved as its own topic bank."
-                  : upload.layout === "topics"
-                    ? "Each topic in this file will be saved under the selected subject."
-                    : "Ready to save these questions as one topic bank."}
+              Each subject is saved as one file containing all its topics.
+              Repeat uploads get numbered filenames.
             </p>
           )}
           {uploadError && (
@@ -699,8 +727,8 @@ export function Library({
             </p>
           )}
           <p className="bank-hint">
-            Topic files are stored under
-            data/&lt;exam&gt;/&lt;stage&gt;/&lt;subject&gt;/.
+            Subject files are stored under
+            data/&lt;exam&gt;/&lt;stage&gt;/&lt;subject&gt;/&lt;subject&gt;.json.
           </p>
           <button
             className="primary bank-full"

@@ -31,7 +31,7 @@ export function topicPath(bank) {
 }
 
 function displayId(id) {
-  return id.split("-").map((part) =>
+  return id.replace(/-upload-\d+$/, "").split("-").map((part) =>
     part ? `${part[0].toUpperCase()}${part.slice(1)}` : "",
   ).join(" ");
 }
@@ -75,8 +75,14 @@ function validateManifest(manifest) {
         if (!ID.test(subject) || !topics || typeof topics !== "object" || Array.isArray(topics))
           throw failure("The question bank index is damaged. Please contact the site administrator.");
         for (const [topic, path] of Object.entries(topics)) {
+          const legacyPath = `${exam}/${stage}/${subject}/${topic}.json`;
+          const subjectFilePath = typeof path === "string" &&
+            path.startsWith(`${exam}/${stage}/${subject}/`) &&
+            new RegExp(`^(?:\\d{3,}-)?${subject}\\.json$`).test(
+              path.slice(`${exam}/${stage}/${subject}/`.length),
+            );
           if (!ID.test(topic) || typeof path !== "string" ||
-            path !== `${exam}/${stage}/${subject}/${topic}.json`)
+            (path !== legacyPath && !subjectFilePath))
             throw failure("The question bank index contains an invalid topic path.");
         }
       }
@@ -122,6 +128,12 @@ async function writeIndex(owner, repo, branch, token, manifest, sha) {
   if (!response.ok) throw githubError(payload, 502);
 }
 
+function isSubjectFilePath(path, exam, stage, subject) {
+  const prefix = `${exam}/${stage}/${subject}/`;
+  return path.startsWith(prefix) &&
+    new RegExp(`^(?:\\d{3,}-)?${subject}\\.json$`).test(path.slice(prefix.length));
+}
+
 async function readTopic(owner, repo, branch, token, path) {
   const { response, payload } = await githubRequest(
     apiUrl(owner, repo, branch, `data/${path}`),
@@ -133,11 +145,34 @@ async function readTopic(owner, repo, branch, token, path) {
   if (typeof payload?.content !== "string") throw failure("We couldn't open that topic question bank.");
   try {
     const bank = JSON.parse(decodeContent(payload.content));
-    const parts = [bank?.exam, bank?.stage, bank?.subject?.id, bank?.topic?.id];
-    if (
-      parts.some((id) => typeof id !== "string" || !ID.test(id)) ||
-      `${parts.join("/")}.json` !== path
-    ) throw failure("That topic file does not match its manifest path.");
+    const subjectPath = isSubjectFilePath(
+      path,
+      bank?.exam,
+      bank?.stage,
+      bank?.subject?.id,
+    );
+    if (subjectPath && Array.isArray(bank?.topics)) {
+      if (
+        typeof bank.subject.en !== "string" ||
+        typeof bank.subject.hi !== "string" ||
+        !bank.subject.en.trim() ||
+        !Array.isArray(bank.topics) ||
+        !bank.topics.length ||
+        bank.topics.some((topic) =>
+          !ID.test(topic?.id || "") ||
+          typeof topic?.name?.en !== "string" ||
+          !topic.name.en.trim() ||
+          !Array.isArray(topic.questions) ||
+          !topic.questions.length,
+        )
+      ) throw failure("That subject file does not contain valid topics.");
+    } else {
+      const parts = [bank?.exam, bank?.stage, bank?.subject?.id, bank?.topic?.id];
+      if (
+        parts.some((id) => typeof id !== "string" || !ID.test(id)) ||
+        `${parts.join("/")}.json` !== path
+      ) throw failure("That topic file does not match its manifest path.");
+    }
     return bank;
   } catch {
     throw failure("That topic question bank can't be opened because its file is damaged.");
@@ -160,28 +195,97 @@ function hasTopics(stages) {
 
 export async function listBankSummaries(owner, repo, branch, token) {
   const { manifest } = await readIndex(owner, repo, branch, token);
-  const banks = pathsInManifest(manifest).map((path) => {
-    const [exam, stage, subjectId, topicFile] = path.split("/");
-    const topicId = topicFile.slice(0, -5);
-    const subjectName = displayId(subjectId);
-    const topicName = displayId(topicId);
-    const subject = {
-      id: subjectId,
-      name: { en: subjectName, hi: "" },
-      topics: [{ id: topicId, name: { en: topicName, hi: "" } }],
-    };
-    return {
-      name: topicName,
-      path,
-      category: {
-        exam: displayExam(exam),
-        stage: displayStage(stage),
-        subject: subjectName,
-        topic: topicName,
-      },
-      subjects: [subject],
-    };
-  });
+  const entriesByPath = new Map();
+  for (const [exam, stages] of Object.entries(manifest)) {
+    for (const [stage, subjects] of Object.entries(stages)) {
+      for (const [subject, topics] of Object.entries(subjects)) {
+        for (const [topic, path] of Object.entries(topics)) {
+          const entries = entriesByPath.get(path) || [];
+          entries.push({ exam, stage, subject, topic });
+          entriesByPath.set(path, entries);
+        }
+      }
+    }
+  }
+
+  const banks = [];
+  for (const [path, entries] of entriesByPath) {
+    const { exam, stage, subject: subjectId } = entries[0];
+    if (!isSubjectFilePath(path, exam, stage, subjectId)) {
+      for (const entry of entries) {
+        const subjectName = displayId(entry.subject);
+        const topicName = displayId(entry.topic);
+        const subject = {
+          id: entry.subject,
+          name: { en: subjectName, hi: "" },
+          topics: [{ id: entry.topic, name: { en: topicName, hi: "" } }],
+        };
+        banks.push({
+          name: topicName,
+          path,
+          topicId: entry.topic,
+          category: {
+            exam: displayExam(entry.exam),
+            stage: displayStage(entry.stage),
+            subject: subjectName,
+            topic: topicName,
+          },
+          subjects: [subject],
+        });
+      }
+      continue;
+    }
+
+    const bank = await readTopic(owner, repo, branch, token, path);
+    if (Array.isArray(bank.topics)) {
+      const topicIds = new Set(bank.topics.map((topic) => topic.id));
+      for (const entry of entries) {
+        if (!topicIds.has(entry.topic))
+          throw failure("The subject file does not contain a topic listed in the index.");
+        const topic = bank.topics.find((item) => item.id === entry.topic);
+        const topicName = topic.name.en;
+        const subjectName = bank.subject.en;
+        const subject = {
+          id: entry.subject,
+          name: bank.subject,
+          topics: [{ id: topic.id, name: topic.name }],
+        };
+        banks.push({
+          name: topicName,
+          path,
+          topicId: topic.id,
+          category: {
+            exam: displayExam(entry.exam),
+            stage: displayStage(entry.stage),
+            subject: subjectName,
+            topic: topicName,
+          },
+          subjects: [subject],
+        });
+      }
+    } else {
+      const entry = entries[0];
+      const topicName = bank.topic.en;
+      const subjectName = bank.subject.en;
+      const subject = {
+        id: entry.subject,
+        name: bank.subject,
+        topics: [{ id: bank.topic.id, name: bank.topic }],
+      };
+      banks.push({
+        name: topicName,
+        path,
+        topicId: bank.topic.id,
+        category: {
+          exam: displayExam(entry.exam),
+          stage: displayStage(entry.stage),
+          subject: subjectName,
+          topic: topicName,
+        },
+        subjects: [subject],
+      });
+    }
+  }
   return banks.sort((a, b) => a.path.localeCompare(b.path));
 }
 
@@ -232,7 +336,128 @@ export async function loadBank(owner, repo, branch, token, path) {
   return readTopic(owner, repo, branch, token, path);
 }
 
+function validateBankQuestions(questions) {
+  if (!Array.isArray(questions) || !questions.length)
+    throw failure("Add at least one question to every topic.", 400);
+  const questionIds = new Set();
+  for (const question of questions) {
+    const optionKeys = Array.isArray(question?.options)
+      ? question.options.map((option) => option?.key)
+      : [];
+    if (
+      typeof question?.id !== "string" || !question.id.trim() ||
+      questionIds.has(question.id) ||
+      typeof question?.label !== "string" || !question.label.trim() ||
+      typeof question?.title?.en !== "string" || typeof question?.title?.hi !== "string" ||
+      (!question.title.en.trim() && !question.title.hi.trim()) ||
+      optionKeys.length < 2 || optionKeys.length > 4 ||
+      optionKeys.some((key) => !["A", "B", "C", "D"].includes(key)) ||
+      new Set(optionKeys).size !== optionKeys.length ||
+      !Array.isArray(question.answers) || question.answers.length !== 1 ||
+      !optionKeys.includes(question.answers[0]) ||
+      question.options.some((option) =>
+        typeof option.en !== "string" || typeof option.hi !== "string" ||
+        (!option.en.trim() && !option.hi.trim()),
+      ) ||
+      typeof question.explanation?.en !== "string" ||
+      typeof question.explanation?.hi !== "string"
+    ) throw failure("A topic bank question has an invalid title, option, answer, or explanation.", 400);
+    questionIds.add(question.id);
+  }
+}
+
+async function createSubjectBank(owner, repo, branch, token, bank) {
+  const exam = bank?.exam;
+  const stage = bank?.stage;
+  const subjectId = bank?.subject?.id;
+  if (
+    !ID.test(exam || "") ||
+    !ID.test(stage || "") ||
+    !ID.test(subjectId || "") ||
+    !bank?.subject ||
+    typeof bank.subject.en !== "string" ||
+    typeof bank.subject.hi !== "string" ||
+    !bank.subject.en.trim() ||
+    !Array.isArray(bank.topics) ||
+    !bank.topics.length
+  ) throw failure("Add a valid exam, stage, subject and at least one topic.", 400);
+
+  const topicIds = new Set();
+  for (const topic of bank.topics) {
+    if (
+      !ID.test(topic?.id || "") ||
+      topicIds.has(topic.id) ||
+      typeof topic?.name?.en !== "string" ||
+      typeof topic?.name?.hi !== "string" ||
+      !topic.name.en.trim()
+    ) throw failure("Add a valid, unique ID and name to every topic.", 400);
+    topicIds.add(topic.id);
+    validateBankQuestions(topic.questions);
+  }
+
+  const index = await readIndex(owner, repo, branch, token);
+  const subjectTopics = index.manifest[exam]?.[stage]?.[subjectId] || {};
+  let version = 0;
+  let path;
+  let fileUrl;
+  while (version < 1000000) {
+    const fileName = version === 0
+      ? `${subjectId}.json`
+      : `${String(version).padStart(3, "0")}-${subjectId}.json`;
+    path = `${exam}/${stage}/${subjectId}/${fileName}`;
+    fileUrl = apiUrl(owner, repo, branch, `data/${path}`);
+    if (pathsInManifest(index.manifest).includes(path)) {
+      version++;
+      continue;
+    }
+    const existing = await githubRequest(fileUrl, token);
+    if (existing.response.status === 404) break;
+    if (!existing.response.ok) throw githubError(existing.payload, 502);
+    version++;
+  }
+  if (version === 1000000)
+    throw failure("No available filename could be found for this subject bank.", 409);
+
+  const savedBank = {
+    ...bank,
+    topics: bank.topics.map((topic) => ({ ...topic })),
+  };
+  const savedTopicIds = new Set(Object.keys(subjectTopics));
+  for (const topic of savedBank.topics) {
+    if (savedTopicIds.has(topic.id)) {
+      const uploadVersion = String(version || 1).padStart(3, "0");
+      let candidate = `${topic.id}-upload-${uploadVersion}`;
+      let suffix = 2;
+      while (savedTopicIds.has(candidate))
+        candidate = `${topic.id}-upload-${uploadVersion}-${suffix++}`;
+      topic.id = candidate;
+    }
+    savedTopicIds.add(topic.id);
+  }
+
+  const { response, payload } = await githubRequest(fileUrl, token, {
+    method: "PUT",
+    headers: { "content-type": "application/json" },
+    body: JSON.stringify({
+      message: `Add subject question bank: ${subjectId}`,
+      content: encodeContent(JSON.stringify(savedBank, null, 2)),
+      branch,
+    }),
+  });
+  if (!response.ok) throw githubError(payload, 502);
+
+  index.manifest[exam] ||= {};
+  index.manifest[exam][stage] ||= {};
+  index.manifest[exam][stage][subjectId] ||= {};
+  for (const topic of savedBank.topics)
+    index.manifest[exam][stage][subjectId][topic.id] = path;
+  await writeIndex(owner, repo, branch, token, index.manifest, index.sha);
+  return path;
+}
+
 export async function createBank(owner, repo, branch, token, bank) {
+  if (Array.isArray(bank?.topics))
+    return createSubjectBank(owner, repo, branch, token, bank);
   const path = topicPath(bank);
   if (
     typeof bank.subject?.en !== "string" || typeof bank.subject?.hi !== "string" ||

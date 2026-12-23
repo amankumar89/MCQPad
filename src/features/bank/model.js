@@ -70,6 +70,47 @@ export function serializeTopicBank(exam, stage, subject, topic) {
   };
 }
 
+export function serializeSubjectBank(exam, stage, subject) {
+  const toLocalized = (value) => ({
+    en: value?.en || "",
+    hi: value?.hi || "",
+  });
+  const usedTopicIds = new Set();
+  return {
+    exam: topicBankId(exam),
+    stage: topicBankId(stage),
+    subject: {
+      id: topicBankId(subject.name.en),
+      ...toLocalized(subject.name),
+    },
+    topics: subject.topics.map((topic, index) => {
+      const baseId =
+        topicBankId(topic.name.en) ||
+        topicBankId(topic.id) ||
+        `topic-${index + 1}`;
+      let id = baseId;
+      let suffix = 2;
+      while (!id || usedTopicIds.has(id)) id = `${baseId}-${suffix++}`;
+      usedTopicIds.add(id);
+      return {
+        id,
+        name: toLocalized(topic.name),
+        questions: topic.questions.map((question) => ({
+          id: question.id,
+          label: question.label,
+          title: toLocalized(question.text),
+          options: question.options.map((option) => ({
+            key: option.key,
+            ...toLocalized(option.text),
+          })),
+          answers: [question.answer],
+          explanation: toLocalized(question.explanation),
+        })),
+      };
+    }),
+  };
+}
+
 function validationError(path, message) {
   const parts = [];
   const subject = path.match(/subjects\[(\d+)\]/);
@@ -157,6 +198,35 @@ function normalizeOptions(value, path) {
 }
 
 export function normalizeBank(input, selectedCategory) {
+  if (
+    input && typeof input === "object" && !Array.isArray(input) &&
+    typeof input.exam === "string" && typeof input.stage === "string" &&
+    input.subject && typeof input.subject === "object" &&
+    Array.isArray(input.topics)
+  ) {
+    const subjects = [{
+      id: input.subject.id,
+      name: input.subject,
+      topics: input.topics.map((topic) => ({
+        ...topic,
+        questions: topic?.questions?.map((question) => ({
+          ...question,
+          question: question.title,
+          answer: Array.isArray(question.answers) && question.answers.length === 1
+            ? question.answers[0]
+            : undefined,
+        })),
+      })),
+    }];
+    return normalizeBank({
+      category: {
+        exam: EXAM_PRESETS.find((value) => topicBankId(value) === input.exam) || input.exam,
+        stage: STAGE_PRESETS.find((value) => topicBankId(value) === input.stage) || input.stage,
+        subject: input.subject.en,
+      },
+      subjects,
+    });
+  }
   if (
     input && typeof input === "object" && !Array.isArray(input) &&
     typeof input.exam === "string" && typeof input.stage === "string" &&

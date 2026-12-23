@@ -24,6 +24,43 @@ const bank = {
   }],
 };
 const topicPath = "rrb-je/cbt-1/mathematics/number-system.json";
+const subjectBank = {
+  exam: "rrb-je",
+  stage: "cbt-1",
+  subject: { id: "mathematics", en: "Mathematics", hi: "गणित" },
+  topics: [
+    {
+      id: "algebra",
+      name: { en: "Algebra", hi: "बीजगणित" },
+      questions: [{
+        id: "algebra-1",
+        label: "Q1",
+        title: { en: "What is 2 + 2?", hi: "2 + 2 कितना है?" },
+        options: [
+          { key: "A", en: "3", hi: "३" },
+          { key: "B", en: "4", hi: "४" },
+        ],
+        answers: ["B"],
+        explanation: { en: "Add both values.", hi: "दोनों संख्याओं को जोड़ें।" },
+      }],
+    },
+    {
+      id: "geometry",
+      name: { en: "Geometry", hi: "ज्यामिति" },
+      questions: [{
+        id: "geometry-1",
+        label: "Q2",
+        title: { en: "How many sides has a triangle?", hi: "त्रिभुज की कितनी भुजाएँ होती हैं?" },
+        options: [
+          { key: "A", en: "2", hi: "२" },
+          { key: "B", en: "3", hi: "३" },
+        ],
+        answers: ["B"],
+        explanation: { en: "A triangle has three sides.", hi: "त्रिभुज की तीन भुजाएँ होती हैं।" },
+      }],
+    },
+  ],
+};
 const manifest = {
   "rrb-je": {
     "cbt-1": { mathematics: { "number-system": topicPath } },
@@ -146,6 +183,79 @@ test("saves a standalone topic file and adds its path to index.json", async (t) 
     JSON.parse(decodeContent(indexUpdate.content)),
     { ...manifest, "rrb-je": { "cbt-1": { mathematics: { "number-system": topicPath } } } },
   );
+});
+
+test("saves all subject topics together and versions repeated subject uploads", async (t) => {
+  const subjectPath = "rrb-je/cbt-1/mathematics/mathematics.json";
+  const nextSubjectPath = "rrb-je/cbt-1/mathematics/001-mathematics.json";
+  let storedManifest = { ...manifest, "rrb-je": {} };
+  const storedBanks = new Map();
+  configureBankFunction(t, async (url, options = {}) => {
+    const path = new URL(url).pathname;
+    if (path.endsWith("/contents/data/index.json") && options.method === "PUT") {
+      const update = JSON.parse(options.body);
+      storedManifest = JSON.parse(decodeContent(update.content));
+      return githubResponse({ sha: "updated-index" });
+    }
+    if (path.endsWith("/contents/data/index.json"))
+      return githubResponse(content(storedManifest));
+    const filePath = [...storedBanks.keys(), subjectPath, nextSubjectPath]
+      .find((candidate) => path.endsWith(`/contents/data/${candidate}`));
+    if (!filePath) assert.fail(`Unexpected GitHub request: ${url}`);
+    if (options.method === "PUT") {
+      const update = JSON.parse(options.body);
+      storedBanks.set(filePath, JSON.parse(decodeContent(update.content)));
+      return githubResponse({ sha: "subject-sha" });
+    }
+    return storedBanks.has(filePath)
+      ? githubResponse(content(storedBanks.get(filePath), "subject-sha"))
+      : githubResponse(null, 404);
+  });
+
+  const first = await requestBankFunction("", "POST", { bank: subjectBank });
+  assert.equal(first.status, 201);
+  assert.equal((await first.json()).path, subjectPath);
+  assert.deepEqual(storedBanks.get(subjectPath).topics.map((topic) => topic.name.en), [
+    "Algebra",
+    "Geometry",
+  ]);
+  assert.deepEqual(storedManifest["rrb-je"]["cbt-1"].mathematics, {
+    algebra: subjectPath,
+    geometry: subjectPath,
+  });
+
+  const second = await requestBankFunction("", "POST", { bank: subjectBank });
+  assert.equal(second.status, 201);
+  assert.equal((await second.json()).path, nextSubjectPath);
+  assert.deepEqual(storedManifest["rrb-je"]["cbt-1"].mathematics, {
+    algebra: subjectPath,
+    geometry: subjectPath,
+    "algebra-upload-001": nextSubjectPath,
+    "geometry-upload-001": nextSubjectPath,
+  });
+  assert.deepEqual(
+    storedBanks.get(nextSubjectPath).topics.map((topic) => topic.id),
+    ["algebra-upload-001", "geometry-upload-001"],
+  );
+
+  const listing = await requestBankFunction("?action=list");
+  const listed = await listing.json();
+  assert.equal(listing.status, 200);
+  assert.equal(listed.banks.length, 4);
+  assert.deepEqual(
+    listed.banks.map((item) => item.category.topic),
+    ["Algebra", "Geometry", "Algebra", "Geometry"],
+  );
+  assert.deepEqual(
+    new Set(listed.banks.map((item) => item.path)),
+    new Set([subjectPath, nextSubjectPath]),
+  );
+
+  const loaded = await requestBankFunction(
+    `?action=load&path=${encodeURIComponent(subjectPath)}`,
+  );
+  assert.equal(loaded.status, 200);
+  assert.deepEqual((await loaded.json()).bank, storedBanks.get(subjectPath));
 });
 
 test("uploads a bank, lists it as saved, and loads it back", async (t) => {
