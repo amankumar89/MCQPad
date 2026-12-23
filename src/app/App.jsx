@@ -1,7 +1,7 @@
 import {useCallback, useEffect, useState, useRef} from 'react'
 import {
   Sun, Moon, Keyboard, X, ShieldCheck, TriangleAlert,
-  BookOpen, History, House,
+  History,
 } from 'lucide-react'
 import {
   INITIAL, SESSION, createSession, restoreSession,
@@ -16,7 +16,7 @@ import {AttemptHistory} from '../features/practice/components/AttemptHistory.jsx
 import {BankMode} from '../features/bank/BankMode.jsx'
 import {Home} from '../features/home/Home.jsx'
 
-function Header({theme, switchTheme, show, mode, switchMode, openHistory, goHome}) {
+function Header({theme, switchTheme, show, mode, openHistory}) {
   const dark = theme === 'dark'
   return <header className="mast">
     <div className="mast-inner flex items-center justify-between">
@@ -26,17 +26,8 @@ function Header({theme, switchTheme, show, mode, switchMode, openHistory, goHome
       </div>
       <nav aria-label="Tools" className="flex items-center">
         {mode !== 'home' && <>
-          <button className="link flex items-center gap-2" onClick={goHome} aria-label="Home">
-            <House size={18}/><span>Home</span>
-          </button>
-          <div className="divider"/>
           <button className="link flex items-center gap-2" onClick={()=>show('shortcuts')} aria-label="Keyboard shortcuts">
             <Keyboard size={20}/><span>Shortcuts</span>
-          </button>
-          <div className="divider"/>
-          <button className="link flex items-center gap-2" onClick={()=>switchMode(mode==='bank'?'practice':'bank')}
-            aria-label={mode==='bank'?'Back to OMR sheet':'Open question bank'}>
-            <BookOpen size={19}/><span>{mode==='bank'?'OMR Sheet':'Question Bank'}</span>
           </button>
           <div className="divider"/>
           <button className="link flex items-center gap-2" onClick={openHistory}
@@ -274,7 +265,7 @@ function App() {
     (mode === 'bank' && bankResume !== null)
   return <>
     {!attempting && <Header theme={theme} switchTheme={changeTheme} show={setModal} mode={mode}
-      switchMode={switchMode} openHistory={()=>switchMode('history')} goHome={goHome}/>}
+      openHistory={()=>switchMode('history')}/>}
     {!saved && mode!=='bank' && <div role="alert" className="warning flex items-center justify-center gap-2">
       <TriangleAlert size={18}/>Browser settings or practice progress could not be saved.
     </div>}
