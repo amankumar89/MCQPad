@@ -28,6 +28,14 @@ function unique(values) {
   ].sort((a, b) => a.localeCompare(b));
 }
 
+function orderedUnique(values) {
+  return [
+    ...new Set(
+      values.filter((value) => typeof value === "string" && value.trim()),
+    ),
+  ];
+}
+
 function bankSubjects(bank) {
   return Array.isArray(bank?.subjects) ? bank.subjects : [];
 }
@@ -134,7 +142,7 @@ export function Library({
       .filter((bank) => bank.category?.exam === selectedExam)
       .map((bank) => bank.category?.stage),
   ]);
-  const subjectOptions = unique([
+  const subjectOptions = orderedUnique([
     ...SUBJECT_PRESETS,
     ...savedBanks
       .filter(
@@ -183,7 +191,13 @@ export function Library({
   const stageBanks = examBanks.filter(
     (bank) => (bank.category?.stage || "Other") === browseStage,
   );
-  const browserSubjects = unique(stageBanks.flatMap(bankSubjectNames));
+  const browserSubjects = orderedUnique([
+    ...SUBJECT_PRESETS,
+    ...stageBanks.flatMap(bankSubjectNames),
+  ]).filter((subject) =>
+    !SUBJECT_PRESETS.includes(subject) ||
+    stageBanks.flatMap(bankSubjectNames).includes(subject),
+  );
   const subjectBanks = stageBanks.filter((bank) =>
     bankSubjectNames(bank).includes(browseSubject),
   );

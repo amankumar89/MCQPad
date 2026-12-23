@@ -1,3 +1,5 @@
+import subjects from "../data/subjects.json" with { type: "json" };
+
 export const OPTIONS = ["A", "B", "C", "D"];
 
 export const EXAM_PRESETS = [
@@ -8,18 +10,6 @@ export const EXAM_PRESETS = [
   "RRB-Section-Controller",
   "RRB Group D",
 ];
-export const STAGE_PRESETS = ["CBT-1", "CBT-2", "Both CBT-1 and CBT-2"];
-export const SUBJECT_PRESETS = [
-  "Mathematics",
-  "Reasoning",
-  "Science",
-  "Physics",
-  "Science Physics",
-  "Chemistry",
-  "Biology",
-  "Static GK",
-  "Current Affairs",
-  "Computer",
-  "Environment",
-];
+export const STAGE_PRESETS = ["CBT-1", "CBT-2", "CBT-1 and CBT-2"];
+export const SUBJECT_PRESETS = subjects;
 export const MIXED_TOPIC = "Mixed Questions";

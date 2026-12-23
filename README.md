@@ -21,6 +21,8 @@ Keep the token only in Netlify's environment settings; it is never included in c
 
 Organize banks as **Exam → Test/stage → Subject → Topic**. The six available exams are RRB-JE, RRB-NTPC, RRB-ALP, RRB-Technician, RRB-Section-Controller and RRB Group D. CBT-1, CBT-2 and a combined CBT-1/CBT-2 stage are available; add a custom stage, subject or topic while uploading. Saved banks can be browsed by these sections.
 
+The subject choices are maintained in `data/subjects.json` in the requested display order. Custom subjects can still be added while uploading.
+
 Every topic file is standalone and follows this schema. `exam`, `stage`, `subject.id` and `topic.id` are lowercase IDs used in the folder path; localized names and question text are used for display. Each question has one correct answer in its `answers` array:
 
 ```json

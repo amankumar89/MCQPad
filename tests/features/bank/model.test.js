@@ -29,6 +29,10 @@ test('normalizes bilingual bank text, generated IDs, labels, and option keys',()
 
 test('assigns question-list uploads to an exam, stage, subject, and topic or mixed bank',()=>{
   const questions=[{question:'What is 2 + 2?',options:['3','4'],answer:'B'}]
+  assert.deepEqual(SUBJECT_PRESETS,[
+    'Electronics','Mathematics','Reasoning','Science','Physics','Chemistry',
+    'Biology','Computer','Environment','Static GK','Current Affairs'
+  ])
   const topicBank=normalizeBank({questions},{exam:'RRB-JE',stage:'CBT-1',subject:'Mathematics',topic:'Algebra'})
   assert.deepEqual(topicBank.category,{exam:'RRB-JE',stage:'CBT-1',subject:'Mathematics',topic:'Algebra'})
   assert.equal(topicBank.subjects[0].topics[0].name.en,'Algebra')
