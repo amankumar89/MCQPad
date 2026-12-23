@@ -86,6 +86,7 @@ function createFiles(examStages = EXAM_STAGE_PRESETS, entries = []) {
 }
 
 function githubMock(files, t, rawFiles = new Map()) {
+  const requests = [];
   const originalFetch = globalThis.fetch;
   const originalEnv = Object.fromEntries(
     ["GITHUB_TOKEN", "GITHUB_OWNER", "GITHUB_REPO", "GITHUB_BRANCH"]
@@ -109,6 +110,7 @@ function githubMock(files, t, rawFiles = new Map()) {
     const path = decodeURIComponent(
       requestUrl.pathname.split("/contents/")[1] || "",
     );
+    requests.push({ path, method: options.method || "GET" });
     if (options.method === "PUT") {
       const update = JSON.parse(options.body);
       files.set(path, decodeContent(update.content));
@@ -148,6 +150,7 @@ function githubMock(files, t, rawFiles = new Map()) {
       else process.env[key] = value;
     }
   });
+  return requests;
 }
 
 function requestBankFunction(query, method = "GET", body) {
@@ -165,7 +168,7 @@ test("GitHub content encoding preserves Hindi UTF-8 text", () => {
   assert.equal(decodeContent(encodeContent(text)), text);
 });
 
-test("lists topic files by scanning existing data folders", async (t) => {
+test("builds an index for existing banks when the index is missing", async (t) => {
   const files = createFiles(EXAM_STAGE_PRESETS, [[topicPath, bank]]);
   githubMock(files, t);
   const response = await requestBankFunction("?action=list");
@@ -176,6 +179,73 @@ test("lists topic files by scanning existing data folders", async (t) => {
   assert.equal(data.banks[0].name, "Number System");
   assert.equal(data.banks[0].category.exam, "RRB JE");
   assert.equal(data.banks[0].category.stage, "CBT 1");
+  assert.deepEqual(
+    JSON.parse(files.get("data/index.json"))["rrb-je"]["cbt-1"].mathematics["number-system"],
+    {
+      path: topicPath,
+      topicName: { en: bank.topic.en, hi: bank.topic.hi },
+      subjectName: bank.subject,
+    },
+  );
+});
+
+test("lists indexed banks without fetching their question files", async (t) => {
+  const index = {
+    "rrb-je": {
+      "cbt-1": {
+        mathematics: {
+          "number-system": {
+            path: topicPath,
+            topicName: { en: bank.topic.en, hi: bank.topic.hi },
+            subjectName: bank.subject,
+            year: 2024,
+          },
+        },
+      },
+    },
+  };
+  const files = createFiles(EXAM_STAGE_PRESETS, [
+    [topicPath, bank],
+    ["index.json", index],
+  ]);
+  const requests = githubMock(files, t);
+  const response = await requestBankFunction("?action=list");
+  const data = await response.json();
+  assert.equal(response.status, 200);
+  assert.deepEqual(data.banks.map((item) => item.path), [topicPath]);
+  assert.equal(data.banks[0].year, 2024);
+  assert.deepEqual(
+    requests.map(({ path }) => path).sort(),
+    ["data/exam-stages.json", "data/index.json"],
+  );
+});
+
+test("upgrades path-only indexes with current bank display metadata", async (t) => {
+  const index = {
+    "rrb-je": {
+      "cbt-1": {
+        mathematics: {
+          "number-system": topicPath,
+        },
+      },
+    },
+  };
+  const files = createFiles(EXAM_STAGE_PRESETS, [
+    [topicPath, bank],
+    ["index.json", index],
+  ]);
+  githubMock(files, t);
+  const response = await requestBankFunction("?action=list");
+  assert.equal(response.status, 200);
+  assert.equal((await response.json()).banks[0].name, "Number System");
+  assert.deepEqual(
+    JSON.parse(files.get("data/index.json"))["rrb-je"]["cbt-1"].mathematics["number-system"],
+    {
+      path: topicPath,
+      topicName: { en: bank.topic.en, hi: bank.topic.hi },
+      subjectName: bank.subject,
+    },
+  );
 });
 
 test("loads an existing bank directly and rejects a missing file", async (t) => {
@@ -220,7 +290,7 @@ test("loads a large topic bank using its raw GitHub download URL", async (t) => 
   assert.deepEqual((await response.json()).bank, bank);
 });
 
-test("saves a standalone topic file without an index manifest", async (t) => {
+test("saves a standalone topic file and updates the index", async (t) => {
   const files = createFiles();
   githubMock(files, t);
   const taggedBank = { ...bank, year: 2024 };
@@ -229,7 +299,15 @@ test("saves a standalone topic file without an index manifest", async (t) => {
   assert.equal(response.status, 201);
   assert.equal(data.path, topicPath);
   assert.deepEqual(JSON.parse(files.get(`data/${topicPath}`)), taggedBank);
-  assert.equal(files.has("data/index.json"), false);
+  assert.deepEqual(
+    JSON.parse(files.get("data/index.json"))["rrb-je"]["cbt-1"].mathematics["number-system"],
+    {
+      path: topicPath,
+      topicName: { en: bank.topic.en, hi: bank.topic.hi },
+      subjectName: bank.subject,
+      year: 2024,
+    },
+  );
 
   const listing = await requestBankFunction("?action=list");
   assert.equal((await listing.json()).banks[0].year, 2024);
@@ -287,6 +365,12 @@ test("saves subject banks and versions repeated uploads by scanning folder conte
     JSON.parse(files.get(`data/${nextSubjectPath}`)).topics.map((topic) => topic.id),
     ["algebra-upload-002", "geometry-upload-002"],
   );
+  const indexedTopics = JSON.parse(files.get("data/index.json"))["rrb-je"]["cbt-1"].mathematics;
+  assert.equal(indexedTopics.algebra.path, subjectPath);
+  assert.equal(indexedTopics.geometry.path, subjectPath);
+  assert.equal(indexedTopics["algebra-upload-002"].path, nextSubjectPath);
+  assert.equal(indexedTopics["geometry-upload-002"].path, nextSubjectPath);
+  assert.equal(indexedTopics.algebra.year, 2023);
 
   const listing = await requestBankFunction("?action=list");
   const listed = await listing.json();
@@ -308,12 +392,16 @@ test("saves subject banks and versions repeated uploads by scanning folder conte
   );
 });
 
-test("uploads, lists, and loads a bank without updating a manifest", async (t) => {
+test("uploads, indexes, lists, and loads a bank", async (t) => {
   const files = createFiles();
   githubMock(files, t);
   const upload = await requestBankFunction("", "POST", { bank });
   assert.equal(upload.status, 201);
   assert.equal((await upload.json()).path, topicPath);
+  assert.equal(
+    JSON.parse(files.get("data/index.json"))["rrb-je"]["cbt-1"].mathematics["number-system"].path,
+    topicPath,
+  );
 
   const listing = await requestBankFunction("?action=list");
   const listed = await listing.json();

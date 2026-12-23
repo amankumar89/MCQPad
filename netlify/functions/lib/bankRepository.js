@@ -12,6 +12,7 @@ import {
 } from "./githubClient.js";
 
 const EXAM_STAGES_PATH = "data/exam-stages.json";
+const INDEX_PATH = "data/index.json";
 const ID = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const LEGACY_EXAM_IDS = {
   "RRB JE": "rrb-je",
@@ -26,6 +27,113 @@ const LEGACY_EXAM_IDS = {
 
 function failure(message, status = 502) {
   return Object.assign(new Error(message), { status });
+}
+
+function validateIndexEntry(entry, exam, stage, subject, topic) {
+  const path = typeof entry === "string" ? entry : entry?.path;
+  const legacyPath = `${exam}/${stage}/${subject}/${topic}.json`;
+  const subjectPath = typeof path === "string" &&
+    path.startsWith(`${exam}/${stage}/${subject}/`) &&
+    new RegExp(`^(?:\\d{3,}-)?${subject}\\.json$`).test(
+      path.slice(`${exam}/${stage}/${subject}/`.length),
+    );
+  if (typeof path !== "string" || (path !== legacyPath && !subjectPath))
+    throw failure("The question bank index contains an invalid topic path.");
+
+  if (typeof entry === "string") return;
+  if (
+    !entry || typeof entry !== "object" || Array.isArray(entry) ||
+    typeof entry.topicName?.en !== "string" || !entry.topicName.en.trim() ||
+    typeof entry.topicName?.hi !== "string" ||
+    typeof entry.subjectName?.en !== "string" || !entry.subjectName.en.trim() ||
+    typeof entry.subjectName?.hi !== "string" ||
+    (entry.year !== undefined && !Number.isInteger(entry.year))
+  ) throw failure("The question bank index contains invalid display information.");
+}
+
+function validateIndex(index) {
+  if (!index || typeof index !== "object" || Array.isArray(index))
+    throw failure("The question bank index is damaged. Please contact the site administrator.");
+  for (const [exam, stages] of Object.entries(index)) {
+    if (!ID.test(exam) || !stages || typeof stages !== "object" || Array.isArray(stages))
+      throw failure("The question bank index is damaged. Please contact the site administrator.");
+    for (const [stage, subjects] of Object.entries(stages)) {
+      if (!ID.test(stage) || !subjects || typeof subjects !== "object" || Array.isArray(subjects))
+        throw failure("The question bank index is damaged. Please contact the site administrator.");
+      for (const [subject, topics] of Object.entries(subjects)) {
+        if (!ID.test(subject) || !topics || typeof topics !== "object" || Array.isArray(topics))
+          throw failure("The question bank index is damaged. Please contact the site administrator.");
+        for (const [topic, entry] of Object.entries(topics)) {
+          if (!ID.test(topic))
+            throw failure("The question bank index contains an invalid topic ID.");
+          validateIndexEntry(entry, exam, stage, subject, topic);
+        }
+      }
+    }
+  }
+  return index;
+}
+
+async function readIndex(owner, repo, branch, token) {
+  const { response, payload } = await githubRequest(
+    apiUrl(owner, repo, branch, INDEX_PATH),
+    token,
+  );
+  if (response.status === 404) return { index: {}, sha: null, exists: false };
+  if (!response.ok) throw githubError(payload, 502);
+  if (typeof payload?.sha !== "string")
+    throw failure("We couldn't read the question bank index.");
+  let content;
+  if (typeof payload.content === "string") {
+    content = decodeContent(payload.content);
+  } else if (payload.encoding === "none") {
+    let downloadUrl;
+    try {
+      downloadUrl = new URL(payload.download_url);
+    } catch {
+      throw failure("We couldn't download the question bank index.");
+    }
+    if (downloadUrl.origin !== "https://raw.githubusercontent.com")
+      throw failure("We couldn't download the question bank index.");
+    const download = await fetch(downloadUrl, {
+      headers: { authorization: `Bearer ${token}` },
+    });
+    if (!download.ok)
+      throw failure("We couldn't download the question bank index.");
+    content = await download.text();
+  } else {
+    throw failure("We couldn't read the question bank index.");
+  }
+  let index;
+  try {
+    index = JSON.parse(content);
+  } catch {
+    throw failure("The question bank index can't be opened. Please contact the site administrator.");
+  }
+  return { index: validateIndex(index), sha: payload.sha, exists: true };
+}
+
+async function writeIndex(owner, repo, branch, token, index, sha) {
+  validateIndex(index);
+  const { response, payload } = await githubRequest(
+    apiUrl(owner, repo, branch, INDEX_PATH),
+    token,
+    {
+      method: "PUT",
+      headers: { "content-type": "application/json" },
+      body: JSON.stringify({
+        message: "Update saved question bank index",
+        content: encodeContent(JSON.stringify(index, null, 2)),
+        branch,
+        ...(sha ? { sha } : {}),
+      }),
+    },
+  );
+  if (!response.ok) {
+    const error = githubError(payload, 502);
+    error.status = response.status;
+    throw error;
+  }
 }
 
 function slug(value) {
@@ -142,6 +250,153 @@ function isSubjectFilePath(path, exam, stage, subject) {
     new RegExp(`^(?:\\d{3,}-)?${subject}\\.json$`).test(path.slice(prefix.length));
 }
 
+function bankTopics(bank) {
+  return Array.isArray(bank.topics)
+    ? bank.topics
+    : [bank.topic];
+}
+
+function topicIndexEntry(bank, path, topicId) {
+  const topic = bankTopics(bank).find((item) => item?.id === topicId);
+  if (!topic)
+    throw failure("The subject file does not contain a topic listed in the index.");
+  const topicName = topic.name || topic;
+  return {
+    path,
+    topicName: { en: topicName.en, hi: topicName.hi },
+    subjectName: bank.subject,
+    ...(Number.isInteger(bank.year) ? { year: bank.year } : {}),
+  };
+}
+
+function addBankToIndex(index, bank, path) {
+  const exam = bank.exam;
+  const stage = bank.stage;
+  const subject = bank.subject?.id;
+  const topics = bankTopics(bank);
+  for (const topic of topics) {
+    const topicName = topic?.name || topic;
+    if (
+      !topic?.id ||
+      typeof topicName?.en !== "string" ||
+      typeof topicName?.hi !== "string"
+    )
+      throw failure("The uploaded bank has invalid topic details.", 400);
+    index[exam] ||= {};
+    index[exam][stage] ||= {};
+    index[exam][stage][subject] ||= {};
+    index[exam][stage][subject][topic.id] = topicIndexEntry(bank, path, topic.id);
+  }
+  return index;
+}
+
+async function updateBankIndex(owner, repo, branch, token, bank, path) {
+  for (let attempt = 0; attempt < 3; attempt++) {
+    try {
+      let { index, sha, exists } = await readIndex(owner, repo, branch, token);
+      if (!exists)
+        index = await scanBankIndex(owner, repo, branch, token);
+      addBankToIndex(index, bank, path);
+      await writeIndex(owner, repo, branch, token, index, sha);
+      return;
+    } catch (error) {
+      if ((error.status === 409 || error.status === 422) && attempt < 2)
+        continue;
+      throw failure(
+        `The bank was uploaded, but the saved-bank index couldn't be updated. ${error.message}`,
+        502,
+      );
+    }
+  }
+  throw failure(
+    "The bank was uploaded, but the saved-bank index couldn't be updated after concurrent changes.",
+    502,
+  );
+}
+
+function bankSummariesFromIndex(index) {
+  const banks = [];
+  for (const [exam, stages] of Object.entries(index)) {
+    for (const [stage, subjects] of Object.entries(stages)) {
+      for (const [subjectId, topics] of Object.entries(subjects)) {
+        for (const [topicId, entry] of Object.entries(topics)) {
+          if (typeof entry === "string") continue;
+          const subject = {
+            id: subjectId,
+            name: entry.subjectName,
+            topics: [{ id: topicId, name: entry.topicName }],
+          };
+          banks.push({
+            name: entry.topicName.en,
+            path: entry.path,
+            topicId,
+            ...(Number.isInteger(entry.year) ? { year: entry.year } : {}),
+            category: {
+              exam: displayExam(exam),
+              stage: displayStage(stage),
+              subject: entry.subjectName.en,
+              topic: entry.topicName.en,
+            },
+            subjects: [subject],
+          });
+        }
+      }
+    }
+  }
+  return banks.sort((a, b) => a.path.localeCompare(b.path));
+}
+
+async function scanBankIndex(owner, repo, branch, token) {
+  const examDirectories = await listDirectory(owner, repo, branch, token, "");
+  const index = {};
+  for (const examDirectory of examDirectories) {
+    if (examDirectory.type !== "dir" || !ID.test(examDirectory.name)) continue;
+    const exam = displayExam(examDirectory.name);
+    if (!EXAM_PRESETS.includes(exam)) continue;
+    const stageDirectories = await listDirectory(
+      owner,
+      repo,
+      branch,
+      token,
+      examDirectory.name,
+    );
+    for (const stageDirectory of stageDirectories) {
+      if (stageDirectory.type !== "dir" || !ID.test(stageDirectory.name)) continue;
+      const stage = displayStage(stageDirectory.name);
+      if (!EXAM_STAGE_PRESETS[exam]?.includes(stage)) continue;
+      const subjectDirectories = await listDirectory(
+        owner,
+        repo,
+        branch,
+        token,
+        `${examDirectory.name}/${stageDirectory.name}`,
+      );
+      for (const subjectDirectory of subjectDirectories) {
+        if (subjectDirectory.type !== "dir" || !ID.test(subjectDirectory.name)) continue;
+        const directoryPath =
+          `${examDirectory.name}/${stageDirectory.name}/${subjectDirectory.name}`;
+        const files = await listDirectory(
+          owner,
+          repo,
+          branch,
+          token,
+          directoryPath,
+        );
+        for (const file of files) {
+          if (file.type !== "file" || !file.name.endsWith(".json")) continue;
+          const path = `${directoryPath}/${file.name}`;
+          addBankToIndex(
+            index,
+            await readTopic(owner, repo, branch, token, path),
+            path,
+          );
+        }
+      }
+    }
+  }
+  return index;
+}
+
 async function readTopic(owner, repo, branch, token, path) {
   const { response, payload } = await githubRequest(
     apiUrl(owner, repo, branch, `data/${path}`),
@@ -212,73 +467,35 @@ async function readTopic(owner, repo, branch, token, path) {
 }
 
 export async function listBankSummaries(owner, repo, branch, token) {
-  const examDirectories = await listDirectory(owner, repo, branch, token, "");
-  const banks = [];
-  for (const examDirectory of examDirectories) {
-    if (examDirectory.type !== "dir" || !ID.test(examDirectory.name)) continue;
-    const exam = displayExam(examDirectory.name);
-    if (!EXAM_PRESETS.includes(exam)) continue;
-    const stageDirectories = await listDirectory(
-      owner,
-      repo,
-      branch,
-      token,
-      examDirectory.name,
-    );
-    for (const stageDirectory of stageDirectories) {
-      if (stageDirectory.type !== "dir" || !ID.test(stageDirectory.name)) continue;
-      const stage = displayStage(stageDirectory.name);
-      if (!EXAM_STAGE_PRESETS[exam]?.includes(stage)) continue;
-      const subjectDirectories = await listDirectory(
-        owner,
-        repo,
-        branch,
-        token,
-        `${examDirectory.name}/${stageDirectory.name}`,
-      );
-      for (const subjectDirectory of subjectDirectories) {
-        if (subjectDirectory.type !== "dir" || !ID.test(subjectDirectory.name)) continue;
-        const directoryPath =
-          `${examDirectory.name}/${stageDirectory.name}/${subjectDirectory.name}`;
-        const files = await listDirectory(
-          owner,
-          repo,
-          branch,
-          token,
-          directoryPath,
-        );
-        for (const file of files) {
-          if (file.type !== "file" || !file.name.endsWith(".json")) continue;
-          const path = `${directoryPath}/${file.name}`;
-          const bank = await readTopic(owner, repo, branch, token, path);
-          const topics = Array.isArray(bank.topics)
-            ? bank.topics
-            : [{ id: bank.topic.id, name: bank.topic }];
-          for (const topic of topics) {
-            const subject = {
-              id: bank.subject.id,
-              name: bank.subject,
-              topics: [{ id: topic.id, name: topic.name }],
-            };
-            banks.push({
-              name: topic.name.en,
-              path,
-              topicId: topic.id,
-              ...(Number.isInteger(bank.year) ? { year: bank.year } : {}),
-              category: {
-                exam: displayExam(bank.exam),
-                stage: displayStage(bank.stage),
-                subject: bank.subject.en,
-                topic: topic.name.en,
-              },
-              subjects: [subject],
-            });
+  let { index, sha, exists } = await readIndex(owner, repo, branch, token);
+  if (!exists) {
+    index = await scanBankIndex(owner, repo, branch, token);
+    await writeIndex(owner, repo, branch, token, index, sha);
+  } else {
+    const entriesByPath = new Map();
+    for (const [exam, stages] of Object.entries(index)) {
+      for (const [stage, subjects] of Object.entries(stages)) {
+        for (const [subject, topics] of Object.entries(subjects)) {
+          for (const [topic, entry] of Object.entries(topics)) {
+            if (typeof entry !== "string") continue;
+            const entries = entriesByPath.get(entry) || [];
+            entries.push({ exam, stage, subject, topic });
+            entriesByPath.set(entry, entries);
           }
         }
       }
     }
+    if (entriesByPath.size) {
+      for (const [path, entries] of entriesByPath) {
+        const bank = await readTopic(owner, repo, branch, token, path);
+        for (const entry of entries)
+          index[entry.exam][entry.stage][entry.subject][entry.topic] =
+            topicIndexEntry(bank, path, entry.topic);
+      }
+      await writeIndex(owner, repo, branch, token, index, sha);
+    }
   }
-  return banks.sort((a, b) => a.path.localeCompare(b.path));
+  return bankSummariesFromIndex(index);
 }
 
 export async function getExams(owner, repo, branch, token) {
@@ -488,6 +705,7 @@ async function createSubjectBank(owner, repo, branch, token, bank) {
   });
   if (!response.ok) throw githubError(payload, 502);
 
+  await updateBankIndex(owner, repo, branch, token, savedBank, path);
   return path;
 }
 
@@ -569,5 +787,6 @@ export async function createBank(owner, repo, branch, token, bank) {
   });
   if (!response.ok) throw githubError(payload, 502);
 
+  await updateBankIndex(owner, repo, branch, token, bank, path);
   return path;
 }

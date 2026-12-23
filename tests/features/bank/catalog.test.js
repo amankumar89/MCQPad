@@ -24,6 +24,9 @@ test("exam, stage, subject and bank data use the existing catalogs and folders",
   const subjects = JSON.parse(
     fs.readFileSync(new URL("subjects.json", DATA), "utf8"),
   );
+  const index = JSON.parse(
+    fs.readFileSync(new URL("index.json", DATA), "utf8"),
+  );
   const bankFiles = allJsonFiles(DATA.pathname).filter((file) =>
     path.relative(DATA.pathname, file).split(path.sep).length === 4,
   );
@@ -31,7 +34,6 @@ test("exam, stage, subject and bank data use the existing catalogs and folders",
   assert.ok(Object.keys(examStages).length > 0);
   assert.ok(subjects.length > 0);
   assert.ok(bankFiles.length > 0);
-  assert.equal(fs.existsSync(new URL("index.json", DATA)), false);
 
   for (const file of bankFiles) {
     const bank = JSON.parse(fs.readFileSync(file, "utf8"));
@@ -54,6 +56,15 @@ test("exam, stage, subject and bank data use the existing catalogs and folders",
       assert.match(topic.id, ID);
       assert.ok(topic.name.en.trim());
       assert.ok(topic.questions.length > 0);
+      assert.deepEqual(
+        index[exam][stage][subject][topic.id],
+        {
+          path: path.relative(DATA.pathname, file).split(path.sep).join("/"),
+          topicName: topic.name || { en: topic.en, hi: topic.hi },
+          subjectName: bank.subject,
+          ...(Number.isInteger(bank.year) ? { year: bank.year } : {}),
+        },
+      );
       for (const question of topic.questions) {
         assert.deepEqual(
           Object.keys(question),
