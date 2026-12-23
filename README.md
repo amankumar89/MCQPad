@@ -65,7 +65,7 @@ Choose a saved bank by exam, test/stage, subject and topic. Then choose one or m
 
 ## Practice
 
-1. Choose 50, 100, 243, 340 or a custom count from 1 to 100,000. The initial choice is 100 questions with one mark for a correct answer and no penalty.
+1. Choose 10, 20, 30, 50, 100, 150, 200, 250, 300 or a custom count from 1 to 100,000. The initial choice is 100 questions with one mark for a correct answer and no penalty.
 2. Set the marks for a correct answer and the deduction for an incorrect answer. A custom deduction takes a positive amount such as 0.25 or 1/3. Choose zero to turn off negative marking. A skipped question earns zero.
 3. Start practice. Each answer moves to the next question. At the last question the app waits so you can review your work. Click a question number to revisit it. For longer sets you can jump to any question or move between groups of 40. When you flag questions, you can jump to the next flag.
 4. Choose Finish practice, paste **all** correct answers, including ones you skipped, and select Calculate result. Use Back to practice if you want to change answers first.
@@ -119,6 +119,6 @@ npm run dev
 
 Run `npm run build` to regenerate dist after edits. Run `npm run preview` to check the generated build locally. Use the local URL printed by Vite.
 
-The parser, practice actions, storage validation and scoring are in src/model.js. The test suite uses the built-in Node test runner. Third-party licensing notices are included in public and copied into dist during the build.
+Practice parsing, session actions, and storage validation are in `src/features/practice/model.js`; shared scoring and formatting are in `src/shared/scoring.js`. Question-bank domain logic is in `src/features/bank/model.js`, with the browser API client in `src/features/bank/services/`. The Netlify handler delegates GitHub storage operations to `netlify/functions/lib/`. The test suite uses the built-in Node test runner and mirrors the practice, bank, and function modules. Third-party licensing notices are included in public and copied into dist during the build.
 
 [Netlify deployment documentation](https://docs.netlify.com/deploy/create-deploys/#drag-and-drop)

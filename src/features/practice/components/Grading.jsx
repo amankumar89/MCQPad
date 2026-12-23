@@ -3,8 +3,8 @@ import {
   ChevronDown, ChevronLeft, ChevronRight, CircleAlert, CircleCheck, RotateCcw,
   CircleMinus, CircleX, Flag, PencilLine, Calculator, ClipboardCheck, ListFilter,
 } from 'lucide-react'
-import {parseKey, scoreSession, format} from './model'
-import {Stats} from './Practice'
+import {parseKey, scoreSession, format} from '../model.js'
+import {Stats} from './ProgressStats.jsx'
 
 const samples = [
   ['Numbered', '1. A   2. B   3. C   4. A   5. D'],

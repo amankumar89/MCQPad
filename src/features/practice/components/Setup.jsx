@@ -1,0 +1,105 @@
+import { useState } from "react";
+import {
+  ListOrdered, Target, Play, CircleCheck, CircleX, ChevronDown, PencilLine, Check,
+} from "lucide-react";
+import { INITIAL, PRESETS, isValidConfig, markValue } from "../model.js";
+
+function Banner() {
+  return <div className="banner flex items-center relative isolate overflow-hidden">
+    <div className="intro">
+      <h1>New practice</h1>
+      <p>Record answers from any book, PDF or mock test. Paste the answer key at the end to get your score.</p>
+    </div>
+    <svg className="ribbons" viewBox="0 0 520 214" preserveAspectRatio="none" aria-hidden="true">
+      <defs>
+        <linearGradient id="saffron"><stop stopColor="#ffc681" stopOpacity="0"/><stop offset=".56" stopColor="#ffc279"/><stop offset="1" stopColor="#ffb25c"/></linearGradient>
+        <linearGradient id="mint"><stop stopColor="#9de8cb" stopOpacity="0"/><stop offset=".58" stopColor="#8ce2ba"/><stop offset="1" stopColor="#52cd9a"/></linearGradient>
+      </defs>
+      <path d="M0 208C150 85 238 212 402 110Q480 60 520 27V67C333 204 230 130 0 220Z" fill="url(#saffron)"/>
+      <path d="M0 220C164 115 266 220 420 129L520 67V115C365 226 226 151 0 240Z" fill="var(--wave)"/>
+      <path d="M0 227C220 111 330 255 520 107V237H0Z" fill="url(#mint)"/>
+      <path d="M40 238C229 126 313 266 526 148" stroke="url(#mint)" fill="none" strokeWidth="2"/>
+      <path d="M56 180C276 94 351 200 530 0" stroke="url(#saffron)" fill="none" strokeWidth="1.3"/>
+    </svg>
+    <img src="./answers.webp" alt="" className="board"/>
+  </div>
+}
+
+const rewards = ['1', '2', '3', '4', '5']
+const penalties = ['0', '1/4', '1/3', '1/2', '2/3', '1', '2']
+const display = {'1/4':'0.25', '1/3':'1/3', '1/2':'0.5'}
+function MarkField({reward, value, onChange}) {
+  const opts = reward ? rewards : penalties
+  const [custom,setCustom] = useState(!opts.includes(value))
+  const label = reward ? 'Correct answer' : 'Incorrect answer'
+  const id = reward ? 'reward' : 'penalty'
+  return <div className="mark-field">
+    <label className="flex items-center gap-2" htmlFor={id}>
+      {reward ? <CircleCheck className="green" size={18}/> : <CircleX className="red" size={18}/>}{label}
+    </label>
+    <div className="relative">
+      <select id={id} value={custom?'custom':value} onChange={e=>{
+        setCustom(e.target.value==='custom')
+        onChange(e.target.value==='custom' ? '' : e.target.value)
+      }}>
+        {opts.map(x=><option key={x} value={x}>{x==='0'?'0 (No penalty)':(reward?'+':'−')+(display[x]||x)+(markValue(x)<=1?' mark':' marks')}</option>)}
+        <option value="custom">Custom</option>
+      </select>
+      <ChevronDown size={18} className="down"/>
+    </div>
+    {custom && <label className="custom-mark">{reward?'Marks earned':'Marks deducted'}
+      <input type="text" autoFocus inputMode="text" placeholder={reward?'e.g. 1.5':'e.g. 1/3'} value={value}
+        maxLength={12} onChange={e=>onChange(e.target.value.trim())}/>
+    </label>}
+  </div>
+}
+
+export function PracticeSetup({config, update, start}) {
+  const [custom,setCustom] = useState(!PRESETS.includes(Number(config.count)))
+  const [tried,setTried] = useState(false)
+  const change = patch => update({...config,...patch})
+  return <main className="setup wrap">
+    <div className="glass clipped">
+      <Banner/>
+      <form className="setup-form" onSubmit={e=>{
+        e.preventDefault()
+        if(isValidConfig(config)) start()
+        else setTried(true)
+      }}>
+        <section aria-labelledby="count-label">
+          <h2 id="count-label" className="section-title"><ListOrdered/>Number of questions</h2>
+          <div className="counts grid grid-cols-5">
+            {PRESETS.map(n=>{
+              const active = !custom && +config.count===n
+              return <button className="count" type="button" key={n} aria-pressed={active} onClick={()=>{
+                setCustom(false)
+                change({count:String(n)})
+              }}>{active && <span className="selected-dot"><Check size={12} strokeWidth={3.5}/></span>}{n}</button>
+            })}
+            <button className="count custom" type="button" aria-pressed={custom}
+              onClick={()=>{if(!custom) change({count:''});setCustom(true)}}><PencilLine size={17}/>Custom</button>
+          </div>
+          {custom && <label className="custom-count">Question count
+            <input autoFocus type="text" inputMode="numeric" value={config.count} placeholder="Enter a whole number from 1 to 100,000"
+              onChange={e=>change({count:e.target.value.trim()})}/>
+          </label>}
+        </section>
+        <section className="marking" aria-labelledby="mark-label">
+          <div className="flex items-center justify-between flex-wrap gap-2">
+            <h2 className="section-title" id="mark-label"><Target/>Marking scheme</h2>
+            <span className="hint">Skipped questions get 0 marks</span>
+          </div>
+          <div className="fields grid grid-cols-2">
+            <MarkField reward value={config.reward} onChange={reward=>change({reward})}/>
+            <MarkField value={config.penalty} onChange={penalty=>change({penalty})}/>
+          </div>
+        </section>
+        {tried && !isValidConfig(config) && <p className="error" role="alert">
+          {!isValidConfig({...INITIAL,count:config.count})?'Enter a question count from 1 to 100,000.':'Use positive marks and a zero or positive penalty, up to 10,000. Decimals and fractions like 1/3 work.'}
+        </p>}
+        <button type="submit" className="primary start w-full"><Play size={18} fill="currentColor" strokeWidth={1.5}/>Start practice</button>
+      </form>
+    </div>
+  </main>
+}
+

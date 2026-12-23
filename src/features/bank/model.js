@@ -1,28 +1,13 @@
-import { OPTIONS, scoreSession } from "./model.js";
+import { scoreSession } from "../../shared/scoring.js";
+import {
+  EXAM_PRESETS,
+  MIXED_TOPIC,
+  OPTIONS,
+  STAGE_PRESETS,
+  SUBJECT_PRESETS,
+} from "../../../shared/questionBankConstants.js";
 
-export const EXAM_PRESETS = [
-  "RRB-JE",
-  "RRB-NTPC",
-  "RRB-ALP",
-  "RRB-Technician",
-  "RRB-Section-Controller",
-  "RRB Group D",
-];
-export const STAGE_PRESETS = ["CBT-1", "CBT-2", "Both CBT-1 and CBT-2"];
-export const SUBJECT_PRESETS = [
-  "Mathematics",
-  "Reasoning",
-  "Science",
-  "Physics",
-  "Science Physics",
-  "Chemistry",
-  "Biology",
-  "Static GK",
-  "Current Affairs",
-  "Computer",
-  "Environment",
-];
-export const MIXED_TOPIC = "Mixed Questions";
+export { EXAM_PRESETS, MIXED_TOPIC, STAGE_PRESETS, SUBJECT_PRESETS };
 
 function validationError(path, message) {
   const parts = [];
