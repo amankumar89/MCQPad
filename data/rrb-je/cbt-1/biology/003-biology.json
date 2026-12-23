@@ -1,0 +1,2277 @@
+{
+  "exam": "rrb-je",
+  "stage": "cbt-1",
+  "subject": {
+    "id": "biology",
+    "en": "Biology",
+    "hi": ""
+  },
+  "topics": [
+    {
+      "id": "general-biology-upload-003",
+      "name": {
+        "en": "General Biology",
+        "hi": "सामान्य जीव विज्ञान"
+      },
+      "questions": [
+        {
+          "id": "question-1",
+          "label": "Q1",
+          "title": {
+            "en": "Refer to the two statements given below and choose the CORRECT option. Statement A: Mixed cropping helps reduce the risk of total crop failure under adverse environmental conditions. Statement B: In mixed cropping, different crops are grown in a definite row arrangement to minimise competition.",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Both statements A and B are incorrect.",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "Both statements A and B are correct.",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "Statement A is incorrect but B is correct.",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "Statement A is correct but B is incorrect.",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-2",
+          "label": "Q2",
+          "title": {
+            "en": "A farming community wants to maximize crop yield despite limited increase in cultivable land. Which set of practices should they prioritize to achieve this goal?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Farming without introducing modern technology or high-yielding varieties.",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "Solely expanding the use of traditional farming methods.",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "Crop variety improvement and crop production improvement only.",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "Crop variety improvement, crop production improvement, and crop protection management.",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-3",
+          "label": "Q3",
+          "title": {
+            "en": "Why are cross-breeding programmes between indigenous and exotic poultry breeds undertaken?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "To create hybrids showing similarity with their ancestors",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "To create hybrids with less attractive features",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "To increase only the egg size",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "To develop new varieties with desirable traits",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-4",
+          "label": "Q4",
+          "title": {
+            "en": "A farmer wants to improve both the quantity and taste of honey produced on his bee farm. Which of the following strategies should he adopt?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Move the apiary to an area with fewer flowers.",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "Use only local bee varieties for honey production.",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "Reduce the number of beehives and increase the number of bees.",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "Increase the variety and quantity of flowering plants near the beehives.",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-5",
+          "label": "Q5",
+          "title": {
+            "en": "Bee-keeping is suitable as an additional income because it:",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Requires low investment",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "Needs large land area",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "Depends on irrigation",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "Uses chemical fertilisers",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-6",
+          "label": "Q6",
+          "title": {
+            "en": "Which bee variety is commonly known as the Indian bee and is used for commercial honey production?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Apis mellifera",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "Apis dorsata",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "Apis cerana indica",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "Apis florae",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-7",
+          "label": "Q7",
+          "title": {
+            "en": "A low platelet count may lead to __________.",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Fever",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "Anemia",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "Excessive bleeding",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "Infection",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-8",
+          "label": "Q8",
+          "title": {
+            "en": "Where is perinuclear space present?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Within the nucleolus",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "Outside the nucleus",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "Inside of the nucleus",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "Between two layers of the nuclear envelope",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-9",
+          "label": "Q9",
+          "title": {
+            "en": "The fluid content inside the plasma membrane is named:",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Genes",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "Chromosomes",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "Chromatin",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "Cytoplasm",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-10",
+          "label": "Q10",
+          "title": {
+            "en": "How do check-dams help in improving agricultural water availability and soil quality?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "They divert water away from farms and increase soil erosion.",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "They store water only for city use, and reduce soil erosion.",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "They increase groundwater levels and reduce soil erosion.",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "They directly irrigate fields with river water and increase soil erosion.",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-11",
+          "label": "Q11",
+          "title": {
+            "en": "A farmer wants to grow wheat with better baking quality and resistance to drought. Which two characteristics should be targeted in variety improvement?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Higher yield and wider adaptability",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "Improved quality and biotic resistance",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "Wider adaptability and biotic resistance",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "Improved quality and abiotic resistance",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-12",
+          "label": "Q12",
+          "title": {
+            "en": "Which crop should a farmer consider for cultivation if he wants to increase protein content in his harvest?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Vegetables and spices",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "Pulses",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "Oilseeds",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "Cereals",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-13",
+          "label": "Q13",
+          "title": {
+            "en": "Why is it important to dry agricultural produce first in sunlight and then in shade before storage?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "To reduce moisture content and prevent growth of pests and fungi.",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "To improve the color and taste of the produce.",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "To make the grains easier to pack and prevent growth of weeds.",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "To increase the size and brightness of the grains.",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-14",
+          "label": "Q14",
+          "title": {
+            "en": "Refer to the two statements given below and choose the CORRECT option. Statement A: Poor storage conditions result in weight loss and discolouration of grains. Statement B: Poor storage conditions enhance seed viability and grain texture.",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Statement A is incorrect but B is correct.",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "Both statements A and B are incorrect.",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "Statement A is correct but B is incorrect.",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "Both statements A and B are correct.",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-15",
+          "label": "Q15",
+          "title": {
+            "en": "Why is it important to provide dairy cattle with a sloping floor in their sheds and balanced rations in their diet?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "To keep the shed dry and facilitate cleaning, and reduce roughage intake.",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "To protect from parasites, and increase fibre content.",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "To keep the shed dry and facilitate cleaning, and to support health and milk production.",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "To prevent diseases and to support health and milk production.",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-16",
+          "label": "Q16",
+          "title": {
+            "en": "Ribosomes are attached to the surface of the rough endoplasmic reticulum. What is the primary function of the rough endoplasmic reticulum?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Lipid synthesis",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "Energy production and cellular respiration",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "Protein synthesis and transport",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "DNA replication and transcription",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-17",
+          "label": "Q17",
+          "title": {
+            "en": "Which waste based difference between the renal artery and renal vein is directly related to excretory function?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "The renal vein has higher pressure",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "The renal artery contains more urea",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "The renal vein contains more oxygen",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "The renal artery has more valves",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-18",
+          "label": "Q18",
+          "title": {
+            "en": "Which of the following statements is correct regarding the storage of grains?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Abiotic factors responsible for losses in stored grains are temperature, rodents and fungi.",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "Storage losses in agriculture produce can be very low.",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "Biotic factors responsible for losses in stored grains are insects, rodents and moisture.",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "Biotic factors responsible for losses in stored grains are insects, rodents and fungi.",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-19",
+          "label": "Q19",
+          "title": {
+            "en": "Which of the following is a biotic factor causing storage losses in grains?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Moisture",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "Temperature",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "Sunlight",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "Insects",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-20",
+          "label": "Q20",
+          "title": {
+            "en": "Sonora-64 and Lerma Rojo are high-yielding varieties (HYVs) of which crop introduced during the Green Revolution in India?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Rice",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "Wheat",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "Maize",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "Barley",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-21",
+          "label": "Q21",
+          "title": {
+            "en": "Which two elements are primarily added to soil by green manure?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Nitrogen and phosphorus",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "Nitrogen and potassium",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "Potassium and magnesium",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "Phosphorus and calcium",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-22",
+          "label": "Q22",
+          "title": {
+            "en": "If the bicuspid (mitral) valve fails to close properly, which immediate effect is most likely during ventricular contraction?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Mixing of oxygenated and deoxygenated blood in the ventricles",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "Backflow of blood from the right ventricle to the right atrium",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "Backflow of blood from the left ventricle to the left atrium",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "Reduced flow of blood to the lungs",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-23",
+          "label": "Q23",
+          "title": {
+            "en": "Why are crops with different nutrient requirements chosen for inter-cropping?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "To increase the duration of crop growth",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "To prevent all pests and diseases completely",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "To ensure maximum utilisation of nutrients supplied to the field",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "To allow for crop rotation in succession",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-24",
+          "label": "Q24",
+          "title": {
+            "en": "Which of the following irrigation methods leads to the least wastage of water?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Drip irrigation",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "Sprinkler irrigation",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "Flood irrigation",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "Furrow irrigation",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-25",
+          "label": "Q25",
+          "title": {
+            "en": "What is the primary material used to develop vermicompost?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Bacteria and viruses",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "Earthworms",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "Yeast",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "Chemical fertilisers",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "human-body-and-life-processes-upload-003",
+      "name": {
+        "en": "Human Body and Life Processes",
+        "hi": "मानव शरीर एवं जैव प्रक्रम"
+      },
+      "questions": [
+        {
+          "id": "question-26",
+          "label": "Q26",
+          "title": {
+            "en": "Why do muscle cells sometimes respire anaerobically during heavy exercise?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Because the supply of oxygen is limited",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "Because the body wants to store energy",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "Because lactic acid is required",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "Because glucose is unavailable",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-27",
+          "label": "Q27",
+          "title": {
+            "en": "Which of the following types of connective tissue is present in the larynx of a human body?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Cartilage",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "Areolar",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "Ligament",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "Adipose",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-28",
+          "label": "Q28",
+          "title": {
+            "en": "Why is intracellular digestion suitable for unicellular organisms?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "They have large body cavities.",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "They lack specialized digestive organs.",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "They lack digestive enzymes.",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "They depend on external digestion.",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-29",
+          "label": "Q29",
+          "title": {
+            "en": "Which enzyme initiates carbohydrate digestion in the human mouth?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Trypsin released by pancreas",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "Lipase secreted by liver",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "Pepsin secreted by gastric glands",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "Salivary amylase present in saliva",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-30",
+          "label": "Q30",
+          "title": {
+            "en": "Which observation best supports the statement that humans have double circulation of blood?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Blood flows only once through the heart in one complete cycle",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "Oxygenated and deoxygenated blood mix in the heart",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "Blood passes through the heart twice in one complete circulation",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "Right side of the heart pumps oxygenated blood",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-31",
+          "label": "Q31",
+          "title": {
+            "en": "Which statement best explains why blood cells are NOT found in the urine of a healthy person?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "They are broken down in the kidneys",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "They are filtered and returned to the blood",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "They are too large to pass through glomerular pores",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "They are reabsorbed in tubules",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-32",
+          "label": "Q32",
+          "title": {
+            "en": "Systolic pressure is measured when the heart __________.",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Fills with blood",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "Contracts",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "Stops beating",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "Relaxes",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-33",
+          "label": "Q33",
+          "title": {
+            "en": "What is the function of the iris in the human eye?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Forms the image on the retina",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "Refracts incoming light rays",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "Controls the size of the pupil",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "Transmits signals to the brain",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-34",
+          "label": "Q34",
+          "title": {
+            "en": "Refer to the two statements given below and choose the CORRECT option. Statement A: Selective reabsorption in nephrons helps maintain water and salt balance in the body. Statement B: Selective reabsorption prevents nitrogenous wastes from entering the filtrate.",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Statement A is correct but B is incorrect.",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "Both statements A and B are correct.",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "Statement A is incorrect but B is correct.",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "Both statements A and B are incorrect.",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-35",
+          "label": "Q35",
+          "title": {
+            "en": "Why is it important to keep the level of vitamins A and K high in poultry feeds for broilers?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "To reduce the size of eggs",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "To make broilers resistant to external parasites",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "To ensure proper nutrition for healthy growth and development",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "To increase their tolerance to cold weather",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-36",
+          "label": "Q36",
+          "title": {
+            "en": "During aerobic respiration, each pyruvate molecule is broken down to give ______ molecules of carbon dioxide.",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Four",
+              "hi": "चार"
+            },
+            {
+              "key": "B",
+              "en": "One",
+              "hi": "एक"
+            },
+            {
+              "key": "C",
+              "en": "Three",
+              "hi": "तीन"
+            },
+            {
+              "key": "D",
+              "en": "Two",
+              "hi": "दो"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-37",
+          "label": "Q37",
+          "title": {
+            "en": "Match the tobacco practice with the long-term consequences of consuming it. Column A Column B (a) Cigarette smoking (i) Oral cancer (b) Chewing tobacco (ii) Emphysema (c) Passive smoking (iii) Respiratory infections (d) Long-term nicotine exposure (iv) Cardiovascular disorders",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "a–ii, b–i, c–iii, d–iv",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "a–ii, b–i, c–iv, d–iii",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "a–iv, b–ii, c–i, d–iii",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "a–i, b–iii, c–ii, d–iv",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "diversity-health-and-ecology-upload-003",
+      "name": {
+        "en": "Diversity, Health and Ecology",
+        "hi": "जैव विविधता, स्वास्थ्य एवं पारिस्थितिकी"
+      },
+      "questions": [
+        {
+          "id": "question-38",
+          "label": "Q38",
+          "title": {
+            "en": "What is the main purpose of giving vaccinations to farm animals?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "To improve the quality of animal feed",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "To protect them from major viral and bacterial diseases",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "To prevent attacks from external parasites",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "To increase milk production",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-39",
+          "label": "Q39",
+          "title": {
+            "en": "Refer to the two statements given below and choose the CORRECT option. Statement A: Milch animals are reared primarily for the production of milk. Statement B: Milch animals are mainly used for ploughing agricultural fields.",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Both statements A and B are correct.",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "Both statements A and B are incorrect.",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "Statement A is incorrect but B is correct.",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "Statement A is correct but B is incorrect.",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-40",
+          "label": "Q40",
+          "title": {
+            "en": "Which process is responsible for the removal of waste byproducts from the body in living organisms?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Nutrition",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "Transportation",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "Excretion",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "Respiration",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-41",
+          "label": "Q41",
+          "title": {
+            "en": "Which combination best represents essential life processes for maintaining an individual organism?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Growth, movement, reproduction and response",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "Reproduction, variation, heredity and adaptation",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "Locomotion, feeding, communication and defence",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "Nutrition, respiration, transportation and excretion",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-42",
+          "label": "Q42",
+          "title": {
+            "en": "In which of the following organisms are chromoplasts present?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Hydra",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "Star fish",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "Rose",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "Amoeba",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-43",
+          "label": "Q43",
+          "title": {
+            "en": "Which statement is INCORRECT regarding prokaryotic organism?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Membrane-bound organelles are absent",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "Single chromosome is present",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "Nuclear region is defined",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "Primitive form of organism",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "cells-genetics-and-reproduction-upload-003",
+      "name": {
+        "en": "Cells, Genetics and Reproduction",
+        "hi": "कोशिका, आनुवंशिकी एवं जनन"
+      },
+      "questions": [
+        {
+          "id": "question-44",
+          "label": "Q44",
+          "title": {
+            "en": "Which cell organelle is responsible for the manufacture of lipids in the cell?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Rough Endoplasmic Reticulum",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "Golgi Apparatus",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "Smooth Endoplasmic Reticulum",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "Mitochondria",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-45",
+          "label": "Q45",
+          "title": {
+            "en": "A large central vacuole is a characteristic feature of which of the following cells?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Protozoan cells",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "Animal cells",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "Bacterial cells",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "Plant cells",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-46",
+          "label": "Q46",
+          "title": {
+            "en": "Which of the following is an example of membrane bound little structures present in a cell?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Lysosome",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "Ribosome",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "Nucleoplasm",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "Cytoplasm",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-47",
+          "label": "Q47",
+          "title": {
+            "en": "Chloroplast is present in which of the following parts of a cell?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Endoplasmic reticulum",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "Cytoplasm",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "Nucleoplasm",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "Peroxisome",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-48",
+          "label": "Q48",
+          "title": {
+            "en": "The nucleus contains chromosomes, which appear as rod- shaped structures only when the cell is about to divide. These chromosomes are composed of _____.",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "DNA and proteins",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "RNA and lipids",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "Glucose and enzymes",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "Amino acids and carbohydrates",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-49",
+          "label": "Q49",
+          "title": {
+            "en": "Why is using compost or vermi-compost preferable to excessive use of fertilizers for increasing soil fertility?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "It replaces the need for irrigation and weeding.",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "It supplies only micro-nutrients and avoids macronutrients.",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "It recycles biological waste and avoids environmental harm.",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "It eliminates bacterial and viral plant diseases.",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-50",
+          "label": "Q50",
+          "title": {
+            "en": "A scientist is designing an artificial multi-cellular organism. What must they include to ensure all cells receive nutrients and remove wastes effectively?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Simple diffusion through the entire surface",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "A transportation system for food, oxygen, and waste",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "Only specialised tissues for nutrition",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "Direct contact of every cell with the environment",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "plant-biology-upload-003",
+      "name": {
+        "en": "Plant Biology",
+        "hi": "पादप जीवविज्ञान"
+      },
+      "questions": [
+        {
+          "id": "question-51",
+          "label": "Q51",
+          "title": {
+            "en": "What is a key difference between chemical fertilisers and manures in terms of nutrient release to plants?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Chemical fertilisers enhance biological activity.",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "Manures have higher and less variable nutrient concentrations.",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "Conventional chemical fertilisers release nutrients gradually.",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "Manures release nutrients gradually.",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-52",
+          "label": "Q52",
+          "title": {
+            "en": "Why is potassium hydroxide used in the bell-jar experiment involving photosynthesis?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "To absorb carbon dioxide",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "To supply oxygen",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "To remove water",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "To provide sunlight",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-53",
+          "label": "Q53",
+          "title": {
+            "en": "Which of the following is NOT correctly matched, with regard to plant and animal cells?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Plastids - Present in plant cells",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "Cell wall - Present in animal cells",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "Vacuoles - Very large and present in plant cells",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "Plastids - Absent in animal cells",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-54",
+          "label": "Q54",
+          "title": {
+            "en": "Which of the following is present only in plant cell?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Cell wall",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "Nucleus",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "Endoplasmic reticulum",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "Vacuoles",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-55",
+          "label": "Q55",
+          "title": {
+            "en": "Plant diseases are caused by pathogens transmitted through:",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Sunlight exposure",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "Soil, water and air",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "Fertilisers and manure only",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "Crop residues alone",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-56",
+          "label": "Q56",
+          "title": {
+            "en": "A plant sheds its leaves and bark to remove stored waste products. How does this strategy differ from the way animals excrete wastes?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Plants have a single organ system for waste removal, unlike animals.",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "Plants use parts that will be shed, while animals have specialized organs for excretion.",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "Plants use blood circulation for excretion, unlike animals.",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "Plants use digestive systems to remove waste, unlike animals.",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-57",
+          "label": "Q57",
+          "title": {
+            "en": "A gardener notices fallen leaves under a tree. Which strategy of plant excretion does this illustrate, and what type of waste handling is involved?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Releasing waste as oxygen only.",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "Converting waste into fruits.",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "Excreting waste through roots only.",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "Storing waste in leaves that fall off.",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-58",
+          "label": "Q58",
+          "title": {
+            "en": "Which of the following tissues ensures that food made in the leaves is delivered to all plant parts?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Epidermis",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "Mesophyll",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "Xylem",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "Phloem",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-59",
+          "label": "Q59",
+          "title": {
+            "en": "Animal tissues differ from plant tissues because animal tissues:",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Show unlimited growth",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "Lack specialized functions",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "Possess rigid cell walls",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "Are mostly living and flexible",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-60",
+          "label": "Q60",
+          "title": {
+            "en": "Which structural feature primarily enables upward movement of water against gravity in plants?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Large intercellular spaces in spongy mesophyll",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "Thin-walled sieve tubes with companion cells",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "Actively dividing meristematic tissues",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "Lignified xylem vessels forming continuous columns",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        }
+      ]
+    }
+  ],
+  "year": 2025
+}
