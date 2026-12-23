@@ -292,11 +292,11 @@ export function Syllabus({ onHome, onPractice }) {
   return (
     <main className="wrap syllabus-page">
       <div className="screen-heading syllabus-screen-heading">
-        <button className="link" type="button" onClick={onHome}>Home</button>
         <div>
           <h1>Railway (RRB) Exam Syllabus</h1>
           <p>All major exam stages, subject weightage, and Electronics &amp; Allied topics.</p>
         </div>
+        <button className="link" type="button" onClick={onHome}>Home</button>
       </div>
 
       <section className="syllabus-hero">

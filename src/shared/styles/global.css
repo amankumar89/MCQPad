@@ -570,9 +570,10 @@ td span{vertical-align:middle}
 
 /* RRB syllabus */
 .syllabus-page{max-width:1440px}
-.syllabus-screen-heading{display:flex;align-items:center;gap:1rem}
+.syllabus-screen-heading{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:start;gap:.5rem 1rem}
 .syllabus-screen-heading>div{min-width:0}
 .syllabus-screen-heading p{margin-top:.45rem}
+.syllabus-screen-heading .link{margin-top:0}
 .syllabus-hero{
   display:grid;grid-template-columns:minmax(0,1fr) auto;gap:1rem 2rem;
   padding:clamp(1.25rem,3vw,2rem);border:1px solid var(--edge);border-radius:20px;
@@ -602,7 +603,7 @@ td span{vertical-align:middle}
 .syllabus-filters{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:.5rem}
 .syllabus-filters button{border-color:var(--border);background:var(--white)}
 .syllabus-results{margin:-.4rem 0 .75rem;color:var(--hint);font-size:.85rem}
-.syllabus-exam-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+.syllabus-exam-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:1rem}
 .syllabus-exam-card{min-width:0;padding:1.2rem;border:1px solid var(--border);border-radius:18px;background:var(--glass);box-shadow:var(--subtle-shadow)}
 .syllabus-exam-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:.75rem;padding-bottom:.9rem;border-bottom:1px solid var(--line)}
 .syllabus-exam-heading h2{font-size:1.2rem}
@@ -654,10 +655,9 @@ td span{vertical-align:middle}
 .syllabus-table-electronics ul{columns:2;padding-left:1.1rem;color:var(--soft);font-size:.76rem}
 .syllabus-table .no-marking{color:var(--green)}
 @media(max-width:900px){
-  .syllabus-exam-grid{grid-template-columns:minmax(0,1fr)}
 }
 @media(max-width:680px){
-  .syllabus-screen-heading{align-items:flex-start;flex-direction:column;gap:.5rem}
+  .syllabus-screen-heading{align-items:start;gap:.5rem}
   .syllabus-hero{grid-template-columns:minmax(0,1fr);gap:.8rem}
   .syllabus-stats{justify-content:flex-start}
   .syllabus-hero-note{grid-column:auto}
