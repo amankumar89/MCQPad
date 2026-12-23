@@ -11,13 +11,14 @@
       }
     }
   },
-  "rrb-ntpc": {
+  "rrb-ntpc-graduate": {
     "cbt-1": {
       "computer-awareness": {
-        "upload-saved-bank-check": "rrb-ntpc/cbt-1/computer-awareness/upload-saved-bank-check.json"
+        "upload-saved-bank-check": "rrb-ntpc-graduate/cbt-1/computer-awareness/upload-saved-bank-check.json"
       }
     }
   },
+  "rrb-ntpc-undergraduate": {},
   "rrb-alp": {},
   "rrb-technician": {},
   "rrb-section-controller": {},

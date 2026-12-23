@@ -6,14 +6,15 @@ import {
   RRB_EXAMS,
 } from "../../../src/data/rrbSyllabus.js";
 
-test("syllabus data includes the six RRB exam filters and all requested stages", () => {
-  assert.equal(RRB_EXAMS.length, 6);
-  assert.equal(EXAM_FILTERS.length, 7);
+test("syllabus data includes the RRB exam filters and all requested stages", () => {
+  assert.equal(RRB_EXAMS.length, 7);
+  assert.equal(EXAM_FILTERS.length, 8);
   assert.deepEqual(
     RRB_EXAMS.map(({ id }) => id),
     [
       "rrb-je",
-      "rrb-ntpc",
+      "rrb-ntpc-graduate",
+      "rrb-ntpc-undergraduate",
       "rrb-alp",
       "rrb-technician",
       "rrb-group-d",

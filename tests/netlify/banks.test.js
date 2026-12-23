@@ -29,7 +29,8 @@ const manifest = {
     "cbt-1": { mathematics: { "number-system": topicPath } },
     "cbt-2": {},
   },
-  "rrb-ntpc": {},
+  "rrb-ntpc-graduate": {},
+  "rrb-ntpc-undergraduate": {},
   "rrb-alp": {},
   "rrb-technician": {},
   "rrb-section-controller": {},
@@ -215,7 +216,8 @@ test("removes an unused exam from index.json using its current SHA", async (t) =
   assert.equal(response.status, 200);
   assert.equal(indexUpdate.sha, "index-sha");
   assert.deepEqual(JSON.parse(decodeContent(indexUpdate.content)), {
-    "rrb-ntpc": {},
+    "rrb-ntpc-graduate": {},
+    "rrb-ntpc-undergraduate": {},
     "rrb-alp": {},
     "rrb-technician": {},
     "rrb-section-controller": {},

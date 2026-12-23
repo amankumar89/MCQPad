@@ -41,7 +41,9 @@ function displayExam(id) {
   if (exact) return exact;
   const legacy = {
     "rrb-je": "RRB JE",
-    "rrb-ntpc": "RRB NTPC (Graduate & Undergraduate)",
+    "rrb-ntpc": "RRB NTPC (Graduate)",
+    "rrb-ntpc-graduate": "RRB NTPC (Graduate)",
+    "rrb-ntpc-undergraduate": "RRB NTPC (Undergraduate)",
     "rrb-alp": "RRB ALP",
     "rrb-technician": "RRB Technician (Grade I Signal)",
     "rrb-section-controller": "RRB Section Controller",
@@ -188,7 +190,8 @@ export async function getExams(owner, repo, branch, token) {
   const available = new Set(Object.keys(manifest));
   const legacyIds = {
     "RRB JE": "rrb-je",
-    "RRB NTPC (Graduate & Undergraduate)": "rrb-ntpc",
+    "RRB NTPC (Graduate)": "rrb-ntpc-graduate",
+    "RRB NTPC (Undergraduate)": "rrb-ntpc-undergraduate",
     "RRB ALP": "rrb-alp",
     "RRB Technician (Grade I Signal)": "rrb-technician",
     "RRB Technician (Grade III)": "rrb-technician",

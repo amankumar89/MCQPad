@@ -61,9 +61,38 @@ export const RRB_EXAMS = [
     ],
   },
   {
-    id: "rrb-ntpc",
+    id: "rrb-ntpc-graduate",
     name: "RRB NTPC",
-    subtitle: "Graduate & Undergraduate",
+    subtitle: "Graduate",
+    stages: [
+      {
+        id: "cbt-1",
+        name: "CBT 1",
+        label: "Screening",
+        details: "100 Qs · 90 Mins",
+        subjects: [
+          { id: "general-awareness", name: "General Awareness", questions: 40 },
+          { id: "mathematics", name: "Mathematics", questions: 30 },
+          { id: "reasoning", name: "General Intelligence & Reasoning", questions: 30 },
+        ],
+      },
+      {
+        id: "cbt-2",
+        name: "CBT 2",
+        label: "Merit",
+        details: "120 Qs · 90 Mins",
+        subjects: [
+          { id: "general-awareness", name: "General Awareness", questions: 50 },
+          { id: "mathematics", name: "Mathematics", questions: 35 },
+          { id: "reasoning", name: "General Intelligence & Reasoning", questions: 35 },
+        ],
+      },
+    ],
+  },
+  {
+    id: "rrb-ntpc-undergraduate",
+    name: "RRB NTPC",
+    subtitle: "Undergraduate",
     stages: [
       {
         id: "cbt-1",
@@ -268,7 +297,8 @@ export const RRB_EXAMS = [
 export const EXAM_FILTERS = [
   { id: "all", label: "All Exams" },
   { id: "rrb-je", label: "RRB JE" },
-  { id: "rrb-ntpc", label: "RRB NTPC" },
+  { id: "rrb-ntpc-graduate", label: "RRB NTPC (Graduate)" },
+  { id: "rrb-ntpc-undergraduate", label: "RRB NTPC (Undergraduate)" },
   { id: "rrb-alp", label: "RRB ALP" },
   { id: "rrb-technician", label: "Technician" },
   { id: "rrb-group-d", label: "Group D" },

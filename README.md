@@ -19,7 +19,7 @@ Keep the token only in Netlify's environment settings; it is never included in c
 
 ## Question Bank JSON
 
-Organize banks as **Exam → Test/stage → Subject → Topic**. The six available exams are RRB-JE, RRB-NTPC, RRB-ALP, RRB-Technician, RRB-Section-Controller and RRB Group D. CBT-1, CBT-2 and a combined CBT-1/CBT-2 stage are available; add a custom stage, subject or topic while uploading. Saved banks can be browsed by these sections.
+Organize banks as **Exam → Test/stage → Subject → Topic**. The available exams are RRB-JE, RRB-NTPC Graduate, RRB-NTPC Undergraduate, RRB-ALP, RRB-Technician, RRB-Section-Controller and RRB Group D. CBT-1 and CBT-2 are available for both NTPC categories, along with the stages used by the other exams; add a custom stage, subject or topic while uploading. Saved banks can be browsed by these sections.
 
 The subject choices are maintained in `data/subjects.json` in the requested display order. Custom subjects can still be added while uploading.
 
