@@ -1,6 +1,6 @@
 import {test} from 'node:test'
 import assert from 'node:assert/strict'
-import {combineTopicBanks, normalizeBank, orderQuestions, summarizeAttempt, localizedText, SUBJECT_PRESETS, MIXED_TOPIC, serializeTopicBank, serializeSubjectBank, topicBankPath} from '../../../src/features/bank/model.js'
+import {combineTopicBanks, normalizeBank, orderQuestions, summarizeAttempt, localizedText, SUBJECT_PRESETS, MIXED_TOPIC, serializeTopicBank, serializeSubjectBank, topicBankPath, omitWithdrawnQuestions} from '../../../src/features/bank/model.js'
 import {EXAM_PRESETS, EXAM_STAGE_PRESETS} from '../../../shared/questionBankConstants.js'
 
 test('normalizes bilingual bank text, generated IDs, labels, and option keys',()=>{
@@ -25,6 +25,20 @@ test('normalizes bilingual bank text, generated IDs, labels, and option keys',()
   assert.equal(localizedText(undefined,'Both'),'')
   assert.equal(localizedText({en:null,hi:undefined},'Both'),'')
   assert.equal(localizedText('plain text','Both'),'plain text')
+})
+
+test('omits only unanswered questions explicitly marked as dropped by RRB',()=>{
+  const bank={topics:[{questions:[
+    {question:'Withdrawn',answer:null,explanation:{en:'Dropped by RRB.'}},
+    {question:'Missing answer',explanation:{en:'No answer supplied.'}},
+    {question:'Answered',answer:'A',explanation:{en:'Dropped by RRB.'}}
+  ]}]}
+
+  assert.equal(omitWithdrawnQuestions(bank),1)
+  assert.deepEqual(
+    bank.topics[0].questions.map(question=>question.question),
+    ['Missing answer','Answered']
+  )
 })
 
 test('assigns question-list uploads to an exam, stage, subject, and topic or mixed bank',()=>{

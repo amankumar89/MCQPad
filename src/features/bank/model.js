@@ -111,6 +111,45 @@ export function serializeSubjectBank(exam, stage, subject) {
   };
 }
 
+export function omitWithdrawnQuestions(input) {
+  let omitted = 0;
+  const visit = (value) => {
+    if (Array.isArray(value)) {
+      value.forEach(visit);
+      return;
+    }
+    if (!value || typeof value !== "object") return;
+    for (const [key, child] of Object.entries(value)) {
+      if (key !== "questions" || !Array.isArray(child)) {
+        visit(child);
+        continue;
+      }
+      value.questions = child.filter((question) => {
+        const answer = question?.answer ?? question?.correctAnswer;
+        const hasAnswer = typeof answer === "string"
+          ? !!answer.trim()
+          : answer != null;
+        const explanation = typeof question?.explanation === "string"
+          ? question.explanation
+          : Object.values(question?.explanation || {})
+            .filter((text) => typeof text === "string")
+            .join(" ");
+        if (
+          !hasAnswer &&
+          /dropped by rrb|आरआरबी ने यह प्रश्न रद्द किया था/i.test(explanation)
+        ) {
+          omitted++;
+          return false;
+        }
+        return true;
+      });
+      visit(value.questions);
+    }
+  };
+  visit(input);
+  return omitted;
+}
+
 function validationError(path, message) {
   const parts = [];
   const subject = path.match(/subjects\[(\d+)\]/);

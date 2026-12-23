@@ -6,6 +6,7 @@ import {
   SUBJECT_PRESETS,
   localizedText,
   normalizeBank,
+  omitWithdrawnQuestions,
   serializeSubjectBank,
 } from "../model.js";
 import {
@@ -340,6 +341,7 @@ export function Library({
     if (!file) return;
     try {
       const parsed = JSON.parse(await file.text());
+      const omittedQuestions = omitWithdrawnQuestions(parsed);
       let layout;
       if (
         parsed &&
@@ -382,7 +384,7 @@ export function Library({
         normalizeBank(parsed);
         setSubjectChoice("");
       }
-      setUpload({ content: parsed, layout });
+      setUpload({ content: parsed, layout, omittedQuestions });
     } catch (reason) {
       setUploadError(
         reason instanceof SyntaxError
@@ -787,6 +789,13 @@ export function Library({
             accept=".json,application/json"
             onChange={(event) => readFile(event.target.files?.[0])}
           />
+          {upload?.omittedQuestions > 0 && (
+            <p className="bank-hint" role="status">
+              {upload.omittedQuestions} question
+              {upload.omittedQuestions === 1 ? "" : "s"} marked “Dropped by
+              RRB” without an answer will be omitted.
+            </p>
+          )}
           <label htmlFor="upload-year">Year tag (optional)</label>
           <select
             id="upload-year"
