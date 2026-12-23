@@ -264,6 +264,7 @@ export async function listBankSummaries(owner, repo, branch, token) {
               name: topic.name.en,
               path,
               topicId: topic.id,
+              ...(Number.isInteger(bank.year) ? { year: bank.year } : {}),
               category: {
                 exam: displayExam(bank.exam),
                 stage: displayStage(bank.stage),

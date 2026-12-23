@@ -19,6 +19,7 @@ import {
 
 const CREATE_NEW = "__create_new__";
 const OTHER_BANKS = "Other saved banks";
+const NO_YEAR = "__no_year__";
 
 function unique(values) {
   return [
@@ -147,6 +148,7 @@ export function Library({
   const [customSubject, setCustomSubject] = useState("");
   const [browseExam, setBrowseExam] = useState("");
   const [browseStage, setBrowseStage] = useState("");
+  const [browseYear, setBrowseYear] = useState("");
   const [browseSubject, setBrowseSubject] = useState("");
   const [loadingSaved, setLoadingSaved] = useState(false);
   const [deleteCandidate, setDeleteCandidate] = useState("");
@@ -194,14 +196,26 @@ export function Library({
   const stageBanks = examBanks.filter(
     (bank) => (bank.category?.stage || "Other") === browseStage,
   );
+  const browserYears = [
+    ...unique(stageBanks
+      .filter((bank) => Number.isInteger(bank.year))
+      .map((bank) => String(bank.year)))
+      .sort((a, b) => Number(b) - Number(a)),
+    ...(stageBanks.some((bank) => !Number.isInteger(bank.year)) ? [NO_YEAR] : []),
+  ];
+  const yearBanks = browseYear
+    ? stageBanks.filter((bank) => browseYear === NO_YEAR
+      ? !Number.isInteger(bank.year)
+      : String(bank.year) === browseYear)
+    : stageBanks;
   const browserSubjects = orderedUnique([
     ...SUBJECT_PRESETS,
-    ...stageBanks.flatMap(bankSubjectNames),
+    ...yearBanks.flatMap(bankSubjectNames),
   ]).filter((subject) =>
     !SUBJECT_PRESETS.includes(subject) ||
-    stageBanks.flatMap(bankSubjectNames).includes(subject),
+    yearBanks.flatMap(bankSubjectNames).includes(subject),
   );
-  const subjectBanks = stageBanks.filter((bank) =>
+  const subjectBanks = yearBanks.filter((bank) =>
     bankSubjectNames(bank).includes(browseSubject),
   );
   const browserTopics = subjectBanks.flatMap((bank) => {
@@ -305,6 +319,7 @@ export function Library({
       if (browseExam === name) {
         setBrowseExam("");
         setBrowseStage("");
+        setBrowseYear("");
         setBrowseSubject("");
       }
       await refresh();
@@ -500,6 +515,7 @@ export function Library({
                         onClick={() => {
                           setBrowseExam(exam);
                           setBrowseStage("");
+                          setBrowseYear("");
                           setBrowseSubject("");
                         }}
                       >
@@ -520,6 +536,7 @@ export function Library({
                       onClick={() => {
                         setBrowseExam("");
                         setBrowseStage("");
+                        setBrowseYear("");
                         setBrowseSubject("");
                       }}
                     >
@@ -535,6 +552,7 @@ export function Library({
                           type="button"
                           onClick={() => {
                             setBrowseStage("");
+                            setBrowseYear("");
                             setBrowseSubject("");
                           }}
                         >
@@ -564,6 +582,7 @@ export function Library({
                             type="button"
                             onClick={() => {
                               setBrowseStage(stage);
+                              setBrowseYear("");
                               setBrowseSubject("");
                             }}
                           >
@@ -572,6 +591,26 @@ export function Library({
                         ))}
                       </div>
                     </>
+                  )}
+                  {browseStage && (
+                    <div className="bank-setting">
+                      <label htmlFor="saved-bank-year">Filter by year</label>
+                      <select
+                        id="saved-bank-year"
+                        value={browseYear}
+                        onChange={(event) => {
+                          setBrowseYear(event.target.value);
+                          setBrowseSubject("");
+                        }}
+                      >
+                        <option value="">All years</option>
+                        {browserYears.map((year) => (
+                          <option key={year} value={year}>
+                            {year === NO_YEAR ? "No year" : year}
+                          </option>
+                        ))}
+                      </select>
+                    </div>
                   )}
                   {browseStage && !browseSubject && (
                     <>

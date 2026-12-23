@@ -230,6 +230,9 @@ test("saves a standalone topic file without an index manifest", async (t) => {
   assert.equal(data.path, topicPath);
   assert.deepEqual(JSON.parse(files.get(`data/${topicPath}`)), taggedBank);
   assert.equal(files.has("data/index.json"), false);
+
+  const listing = await requestBankFunction("?action=list");
+  assert.equal((await listing.json()).banks[0].year, 2024);
 });
 
 test("previews the next subject filename by inspecting its folder", async (t) => {
@@ -252,7 +255,8 @@ test("saves subject banks and versions repeated uploads by scanning folder conte
   const files = createFiles();
   githubMock(files, t);
 
-  const first = await requestBankFunction("", "POST", { bank: subjectBank });
+  const taggedSubjectBank = { ...subjectBank, year: 2023 };
+  const first = await requestBankFunction("", "POST", { bank: taggedSubjectBank });
   assert.equal(first.status, 201);
   assert.equal((await first.json()).path, subjectPath);
   assert.deepEqual(
@@ -272,6 +276,7 @@ test("saves subject banks and versions repeated uploads by scanning folder conte
   const listed = await listing.json();
   assert.equal(listing.status, 200);
   assert.equal(listed.banks.length, 4);
+  assert.deepEqual(listed.banks.map((item) => item.year), [undefined, undefined, 2023, 2023]);
   assert.deepEqual(
     listed.banks.map((item) => item.category.topic),
     ["Algebra", "Geometry", "Algebra", "Geometry"],
