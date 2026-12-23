@@ -518,6 +518,21 @@ dialog{overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
   .bank-exam-management summary{min-height:44px;display:flex;align-items:center}
 }
 
+/* Attempt history */
+.attempt-history-page{max-width:900px}
+.attempt-history-card{padding:2rem}
+.attempt-history-list{list-style:none;padding:0;margin:0}
+.attempt-history-entry{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1rem 0;border-bottom:1px solid var(--line)}
+.attempt-history-entry:last-child{border-bottom:0}
+.attempt-history-entry>div{display:grid;gap:.22rem}
+.attempt-history-entry strong{font-weight:640}
+.attempt-history-entry span{display:flex;align-items:center;gap:.4rem;color:var(--hint);font-size:.875rem}
+.attempt-history-empty{padding:1.5rem 0}
+@media(max-width:479px){
+  .attempt-history-card{padding:1.25rem}
+  .attempt-history-entry{align-items:flex-start;flex-direction:column}
+}
+
 @media(max-width:479px){
   .wrap{width:100%;padding-inline:.625rem;margin-top:1.25rem}
   .mast-inner{min-height:64px;width:calc(100% - 1.25rem);gap:.4rem;flex-wrap:wrap;padding-block:.45rem}

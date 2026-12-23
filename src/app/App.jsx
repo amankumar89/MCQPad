@@ -1,19 +1,23 @@
 import {useEffect, useState, useRef} from 'react'
 import {
   Sun, Moon, Keyboard, X, ShieldCheck, TriangleAlert,
-  BookOpen,
+  BookOpen, History,
 } from 'lucide-react'
-import {INITIAL, createSession, restoreSession, SESSION} from '../features/practice/model.js'
+import {
+  ATTEMPT_HISTORY, INITIAL, SESSION, createSession, restoreAttemptHistory,
+  restoreSession, upsertAttemptHistory,
+} from '../features/practice/model.js'
 import {Practice} from '../features/practice/components/Practice.jsx'
 import {AnswerKey, Results} from '../features/practice/components/Grading.jsx'
 import {PracticeSetup} from '../features/practice/components/Setup.jsx'
+import {AttemptHistory} from '../features/practice/components/AttemptHistory.jsx'
 import {BankMode} from '../features/bank/BankMode.jsx'
 
 function read(item) {
   try { return localStorage.getItem(item) } catch { return null }
 }
 
-function Header({theme, switchTheme, show, mode, switchMode}) {
+function Header({theme, switchTheme, show, mode, switchMode, openHistory}) {
   const dark = theme === 'dark'
   return <header className="mast">
     <div className="mast-inner flex items-center justify-between">
@@ -26,9 +30,14 @@ function Header({theme, switchTheme, show, mode, switchMode}) {
           <Keyboard size={20}/><span>Shortcuts</span>
         </button>
         <div className="divider"/>
-        <button className="link flex items-center gap-2" onClick={switchMode}
+        <button className="link flex items-center gap-2" onClick={()=>switchMode(mode==='bank'?'practice':'bank')}
           aria-label={mode==='bank'?'Back to practice':'Open question bank'}>
           <BookOpen size={19}/><span>{mode==='bank'?'Practice':'Question Bank'}</span>
+        </button>
+        <div className="divider"/>
+        <button className="link flex items-center gap-2" onClick={openHistory}
+          aria-label="Open attempt history">
+          <History size={19}/><span>Attempt History</span>
         </button>
         <div className="divider"/>
         <div className="themes flex items-center" role="group" aria-label="Colour theme">
@@ -46,7 +55,7 @@ const bindings = [
   ['Open shortcuts', '?']
 ]
 
-function Modal({name, close, reset}) {
+function Modal({name, close, reset, leave, saved}) {
   const ref = useRef()
   useEffect(()=>{
     const dialog = ref.current
@@ -54,11 +63,12 @@ function Modal({name, close, reset}) {
     return ()=>dialog.close()
   },[])
   const fresh = name === 'reset'
+  const leaving = name === 'leave'
   return <dialog ref={ref} aria-labelledby="dialog-title" onCancel={close}
     onClick={e=>{if(e.target === ref.current) close()}}>
     <div className="modal-inner">
       <div className="flex items-center justify-between gap-2">
-        <h2 id="dialog-title">{fresh ? 'Start a new practice?' : 'Keyboard shortcuts'}</h2>
+        <h2 id="dialog-title">{fresh ? 'Start a new practice?' : leaving ? 'Leave this practice?' : 'Keyboard shortcuts'}</h2>
         <button className="icon" onClick={close} aria-label="Close"><X size={20}/></button>
       </div>
       {fresh ? <>
@@ -66,6 +76,14 @@ function Modal({name, close, reset}) {
         <div className="flex justify-end gap-3">
           <button className="secondary" onClick={close}>Cancel</button>
           <button className="primary" onClick={reset}>Clear and start over</button>
+        </div>
+      </> : leaving ? <>
+        <p>{saved
+          ? 'Your current practice is saved in Attempt History on this device. You can resume it later.'
+          : 'This browser could not save your attempt. Leaving may mean you lose this progress.'}</p>
+        <div className="flex justify-end gap-3">
+          <button className="secondary" onClick={close}>Stay here</button>
+          <button className="primary" onClick={leave}>Leave practice</button>
         </div>
       </> : <>
         <p>Use these keys while your answer sheet is open. Selecting an answer moves you to the next question.</p>
@@ -85,8 +103,18 @@ function App() {
   const [theme,setTheme] = useState(document.documentElement.dataset.theme)
   const [mode,setMode] = useState('practice')
   const [modal,setModal] = useState(null)
+  const [pendingMode,setPendingMode] = useState(null)
+  const [attempts,setAttempts] = useState(()=>restoreAttemptHistory(read(ATTEMPT_HISTORY)))
   const [saved,setSaved] = useState(true)
   const page = sheet?.page || 'setup'
+  const switchMode = destination => {
+    if (destination !== 'practice' && mode === 'practice' && sheet && sheet.page !== 'results') {
+      setPendingMode(destination)
+      setModal('leave')
+      return
+    }
+    setMode(destination)
+  }
   const changeTheme = t => {
     setTheme(t)
     try { localStorage.setItem('mcqpad.theme',t) } catch { setSaved(false) }
@@ -99,12 +127,18 @@ function App() {
     try {
       if(sheet) localStorage.setItem(SESSION, JSON.stringify(sheet))
       else localStorage.removeItem(SESSION)
+      const history = sheet
+        ? upsertAttemptHistory(restoreAttemptHistory(read(ATTEMPT_HISTORY)), sheet)
+        : restoreAttemptHistory(read(ATTEMPT_HISTORY))
+      localStorage.setItem(ATTEMPT_HISTORY, JSON.stringify(history))
+      setAttempts(history)
       setSaved(true)
     } catch { setSaved(false) }
   },[sheet])
   useEffect(()=>{
     window.scrollTo(0,0)
-    document.title = (mode==='bank'?'Question Bank':({setup:'New practice',practice:'Answer sheet',key:'Answer key',results:'Results'})[page])+' · MCQPad'
+    document.title = (mode==='bank'?'Question Bank':mode==='history'?'Attempt History':
+      ({setup:'New practice',practice:'Answer sheet',key:'Answer key',results:'Results'})[page])+' · MCQPad'
   },[page,mode])
   useEffect(()=>{
     function help(e) {
@@ -120,9 +154,13 @@ function App() {
   const controls = {sheet,setSheet,reset:()=>setModal('reset')}
   return <>
     <Header theme={theme} switchTheme={changeTheme} show={setModal} mode={mode}
-      switchMode={()=>setMode(current=>current==='bank'?'practice':'bank')}/>
-    {mode==='bank' ? <BankMode onBack={()=>setMode('practice')}/> : <>
-      {!saved && <div role="alert" className="warning flex items-center justify-center gap-2"><TriangleAlert size={18}/>Saving is unavailable. Keep this tab open to retain your work.</div>}
+      switchMode={switchMode} openHistory={()=>switchMode('history')}/>
+    {!saved && mode!=='bank' && <div role="alert" className="warning flex items-center justify-center gap-2">
+      <TriangleAlert size={18}/>Local saving is unavailable. Keep this tab open to retain your attempt.
+    </div>}
+    {mode==='bank' ? <BankMode onBack={()=>switchMode('practice')}/> : mode==='history' ?
+      <AttemptHistory attempts={attempts} onBack={()=>setMode('practice')}
+        onOpen={savedSheet=>{setSheet(savedSheet);setMode('practice')}}/> : <>
       {page==='setup' && <PracticeSetup config={config} update={setConfig} start={()=>setSheet(createSession(config))}/>}
       {page==='practice' && <Practice {...controls} paused={!!modal}/>}
       {page==='key' && <AnswerKey {...controls}/>}
@@ -131,11 +169,14 @@ function App() {
     <footer>
       {mode==='bank'
         ? <div className="flex items-center justify-center gap-2"><ShieldCheck size={17}/>Saved banks are stored in the configured GitHub repository.</div>
+        : mode==='history'
+          ? saved && <div className="flex items-center justify-center gap-2"><ShieldCheck size={17}/>Attempt history is saved locally in this browser.</div>
         : saved && <div className="flex items-center justify-center gap-2"><ShieldCheck size={17}/>
           {page==='setup'?'Your progress is saved automatically on this device.':'Current practice saved in this browser.'}
         </div>}
     </footer>
-    {modal && <Modal name={modal} close={()=>setModal(null)} reset={()=>{setSheet(null);setModal(null)}}/>}
+    {modal && <Modal name={modal} close={()=>setModal(null)} saved={saved} reset={()=>{setSheet(null);setModal(null)}}
+      leave={()=>{setMode(pendingMode);setPendingMode(null);setModal(null)}}/>}
   </>
 }
 
