@@ -1,0 +1,2536 @@
+{
+  "exam": "rrb-je",
+  "stage": "cbt-1",
+  "subject": {
+    "id": "biology",
+    "en": "Biology",
+    "hi": ""
+  },
+  "topics": [
+    {
+      "id": "general-biology-upload-002",
+      "name": {
+        "en": "General Biology",
+        "hi": "सामान्य जीव विज्ञान"
+      },
+      "questions": [
+        {
+          "id": "question-1",
+          "label": "Q1",
+          "title": {
+            "en": "Which of the following statements about AIDS is FALSE?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "AIDS affects the immune system of the body.",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "AIDS is caused by the HIV virus.",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "AIDS can be prevented by practising safe sex.",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "AIDS can be transmitted through mosquito bites.",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-2",
+          "label": "Q2",
+          "title": {
+            "en": "In Amoeba, the splitting during fission can occur _______.",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "only along a fixed plane",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "in a definite orientation related to a structure",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "only in one specific plane",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "in any plane",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-3",
+          "label": "Q3",
+          "title": {
+            "en": "Which of the following is NOT true about fragmentation?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "It involves breaking of the organism into parts.",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "It is a form of sexual reproduction.",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "Each fragment can grow into a complete individual.",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "It requires the organism to be multicellular.",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-4",
+          "label": "Q4",
+          "title": {
+            "en": "How do hormonal contraceptives prevent pregnancy?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "By creating a physical barrier",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "By increasing sperm production",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "By blocking the fallopian tubes",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "By changing the hormonal balance to prevent egg release",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-5",
+          "label": "Q5",
+          "title": {
+            "en": "In surgical procedures for contraception in males, sperm transfer gets prevented if which of the following is blocked?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Testes",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "Fallopian tubes",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "Vas deferens",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "Ovary",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-6",
+          "label": "Q6",
+          "title": {
+            "en": "Besides being a barrier method of contraception, condoms also serve which of the following purposes?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Prevent transmission of STDs such as gonorrhoea",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "Decrease sexual desire",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "Prevent diseases that spread through skin-to-skin contact",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "Help in transmission of STDs such as gonorrhoea",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-7",
+          "label": "Q7",
+          "title": {
+            "en": "What is the purpose of using devices like Copper-T in family planning?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "To alter hormonal levels in women",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "To block sperm transfer in males",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "To prevent fertilised eggs from implanting in the uterus",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "To act as a physical barrier to sperm",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-8",
+          "label": "Q8",
+          "title": {
+            "en": "The first fundamental factor for evolution is:",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "genetic variation",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "healthy offsprings",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "competition among individuals",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "cell division for growth",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-9",
+          "label": "Q9",
+          "title": {
+            "en": "Why might surgical family planning methods be risky if not done correctly?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "They can increase fertility.",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "They may cause hormonal side effects.",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "They might prevent ovulation.",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "They can lead to infections or complications.",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-10",
+          "label": "Q10",
+          "title": {
+            "en": "Nita is pregnant, but loves to eat junk food. Her doctor advised her to eat salads and fruits. The reason for this advice is:",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "junk food is tasty, but leads to obesity",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "the mother's blood has no role in the growth of a baby",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "junk food is costly in comparison to salad and fruits",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "the nutrients in the mother's blood nourishes the growing baby",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-11",
+          "label": "Q11",
+          "title": {
+            "en": "Which of the following is true regarding the bud development process in Hydra?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Formation of spore",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "Splitting of cytoplasm",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "Cell divisions at one site",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "Splitting of nucleus",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-12",
+          "label": "Q12",
+          "title": {
+            "en": "What are the units of inheritance, which Mendel referred to as 'factors,' now called?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Genes",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "Traits",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "Chromosomes",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "DNA",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-13",
+          "label": "Q13",
+          "title": {
+            "en": "The knowledge of which two subjects played key role in formulating laws of Inheritance?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Geography and Philosophy",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "Maths and Science",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "Philosophy and Science",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "Maths and History",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-14",
+          "label": "Q14",
+          "title": {
+            "en": "Which scientist(s) established the laws of Inheritance?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Thomas Hunt Morgan",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "Charles Darwin",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "Gregor Johann Mendel",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "Watson and Crick",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-15",
+          "label": "Q15",
+          "title": {
+            "en": "Mendel had selected garden pea for certain favourable reasons. Which of the following is NOT a reason for his choice required for his experiments?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "They have easily observable traits.",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "They can be self-pollinated and cross-pollinated.",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "They have a long generation time.",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "They produce many offsprings.",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-16",
+          "label": "Q16",
+          "title": {
+            "en": "Which of the following is NOT a method of pollination?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Water pollination",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "Self-pollination",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "Wind pollination",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "Asexual pollination",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-17",
+          "label": "Q17",
+          "title": {
+            "en": "Contraception is one of the main goals of which health care programme?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Indradhanush Immunisation Programme",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "Reproductive Health Programme",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "Pulse Polio Programme",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "Mental Health Programme",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-18",
+          "label": "Q18",
+          "title": {
+            "en": "What does Family Planning aim at?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Population growth",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "Preventing all pregnancies by recommending abortion",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "Population control",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "Increasing pollution",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-19",
+          "label": "Q19",
+          "title": {
+            "en": "What is the thread-like structure in Rhizopus?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Blobs",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "Sporangia",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "Spores",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "Hyphae",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-20",
+          "label": "Q20",
+          "title": {
+            "en": "Which of the following is NOT an agent of dispersal of seeds?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Sunlight",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "Animal",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "Wind",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "Water",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-21",
+          "label": "Q21",
+          "title": {
+            "en": "Self pollination is possible only in:",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "bisexual flowers with both stamens and pistil maturing at the different time",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "unisexual flowers with pistil maturing first",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "bisexual flowers with both stamens and pistil maturing at the same time",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "unisexual flowers with stamen maturing first",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-22",
+          "label": "Q22",
+          "title": {
+            "en": "Which of the following is a viral infection that can be transmitted through sexual contact?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "HIV-AIDS",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "Tuberculosis",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "Gonorrhoea",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "Syphilis",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "cells-genetics-and-reproduction-upload-002",
+      "name": {
+        "en": "Cells, Genetics and Reproduction",
+        "hi": "कोशिका, आनुवंशिकी एवं जनन"
+      },
+      "questions": [
+        {
+          "id": "question-23",
+          "label": "Q23",
+          "title": {
+            "en": "What are the two versions of a gene controlling a trait called?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Chromosomes",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "Proteins",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "Alleles",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "Mutations",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-24",
+          "label": "Q24",
+          "title": {
+            "en": "Which of the following is true about asexual reproduction?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "It results in offspring genetically identical to the parent.",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "It requires fertilisation.",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "It involves two parent organisms.",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "It requires complex reproductive organs.",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-25",
+          "label": "Q25",
+          "title": {
+            "en": "Which of the following modes of asexual reproduction is used by unicellular organisms exclusively?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Fragmentation",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "Regeneration",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "Sporulation",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "Binary fission",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-26",
+          "label": "Q26",
+          "title": {
+            "en": "Why is asexual reproduction advantageous for single- celled organisms?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "It allows rapid reproduction in favourable conditions.",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "It prevents overcrowding.",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "It requires a mate.",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "It increases genetic variability.",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-27",
+          "label": "Q27",
+          "title": {
+            "en": "Which process ensures half the amount of DNA in reproductive cells as compared to non-reproductive cells?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Meiosis",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "Cytokinesis",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "Amitosis",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "Mitosis",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-28",
+          "label": "Q28",
+          "title": {
+            "en": "In which process multicellular organisms break into smaller pieces upon maturation?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Sporulation",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "Fission",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "Regeneration",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "Fragmentation",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-29",
+          "label": "Q29",
+          "title": {
+            "en": "Which of the following is a primary reason why all multi- cellular organisms do not reproduce by fragmentation?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Their cells are loosely organised.",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "They have a random arrangement of cells.",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "They are unicellular.",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "They have specialised cells organised into tissues and organs.",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-30",
+          "label": "Q30",
+          "title": {
+            "en": "What develops into fruit after fertilisation?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Anther",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "Style",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "Ovary",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "Stigma",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-31",
+          "label": "Q31",
+          "title": {
+            "en": "The special reproductive structures in fungi like Rhizopus, which germinate to form new individuals, are called:",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Pollens",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "Spores",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "Anthers",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "Gemmules",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-32",
+          "label": "Q32",
+          "title": {
+            "en": "What are regenerative cells used by Hydra for?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Hydra uses regenerative cells for reproduction by fragmentation.",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "Hydra uses regenerative cells for reproduction by sexual reproduction.",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "Hydra uses regenerative cells for reproduction by spore formation.",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "Hydra uses regenerative cells for reproduction by budding.",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-33",
+          "label": "Q33",
+          "title": {
+            "en": "Leishmania reproduces by:",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "binary fission in two equal halves",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "binary fission in only vertical planes",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "binary fission in any plane",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "binary fission in a definite plane",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-34",
+          "label": "Q34",
+          "title": {
+            "en": "Which of the following is called a motile germ cell?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Female gamete",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "Male gamete",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "Embryo",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "Zygote",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-35",
+          "label": "Q35",
+          "title": {
+            "en": "Which among the following organisms reproduce by regeneration method?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Bryophyllum",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "Rhizopus",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "Yeast",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "Planaria",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-36",
+          "label": "Q36",
+          "title": {
+            "en": "If a child inherits an Y chromosome from the father, what will be the sex of the child?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Hermaphrodite",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "Male",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "Cannot be determined",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "Female",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-37",
+          "label": "Q37",
+          "title": {
+            "en": "The genetic constitution of a child getting an X bearing sperm from the father will be:",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "44+XY",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "46+XY",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "44+XX",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "46+XX",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-38",
+          "label": "Q38",
+          "title": {
+            "en": "What is the role of the stigma in the process of fertilisation?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Developing into a seed",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "Fusing with the egg cell",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "Serving as the site where pollen lands",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "Producing pollen",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-39",
+          "label": "Q39",
+          "title": {
+            "en": "Yeast reproduces through which asexual mode of reproduction?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Fusion",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "Vegetative propagation",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "Fission",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "Budding",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "plant-biology-upload-002",
+      "name": {
+        "en": "Plant Biology",
+        "hi": "पादप जीवविज्ञान"
+      },
+      "questions": [
+        {
+          "id": "question-40",
+          "label": "Q40",
+          "title": {
+            "en": "Which of the following is a method of reproduction in plants, where only a single parent is involved?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Pollination",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "Fertilisation",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "Sexual reproduction",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "Asexual reproduction",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-41",
+          "label": "Q41",
+          "title": {
+            "en": "In the process of vegetative propagation, which part of the plant is used in grafting?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Leaf",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "Stem",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "Root",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "Seed",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-42",
+          "label": "Q42",
+          "title": {
+            "en": "Why is variation in plants important for their survival and evolution?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "It ensures that all plants produce identical offspring.",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "It allows plants to adapt to changing environmental conditions.",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "It reduces competition among plants.",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "It helps plants to grow taller and stronger.",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-43",
+          "label": "Q43",
+          "title": {
+            "en": "According to Mendel, which trait appeared in F1 progeny on crossing tall pea plants with short pea plants?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Medium",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "Tall",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "Short",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "Dwarf",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-44",
+          "label": "Q44",
+          "title": {
+            "en": "Mendel studied traits such as flower colour and seed shape in pea plants. These traits are called as:",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "progeny units",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "dominant characteristics",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "visible characters",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "genetic codes",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-45",
+          "label": "Q45",
+          "title": {
+            "en": "Suppose a gardener wants to plant pea which should be of the dwarf varieties. What do you suggest for the choice of the parent plant seeds by the gardener?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Any kind of seed can be used.",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "All seeds should be of mixed varieties.",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "All seeds should be of tall varieties.",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "All seeds should be of dwarf varieties.",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-46",
+          "label": "Q46",
+          "title": {
+            "en": "What is the role of the ovary in the process of fertilisation in plants?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "To produce pollen",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "To produce the egg cell",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "To store the male gametes",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "To provide nutrients to the pollen grains",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-47",
+          "label": "Q47",
+          "title": {
+            "en": "What is the process of fusion of the male and female gametes called in plants?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Fertilisation",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "Propagation",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "Germination",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "Pollination",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-48",
+          "label": "Q48",
+          "title": {
+            "en": "Which of the following is the female germ cell in plants?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Cells outside the ovule",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "Cell opposite to egg cell in an ovule",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "Cells in the centre of ovule",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "Egg cell",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-49",
+          "label": "Q49",
+          "title": {
+            "en": "What is the final product of sexual reproduction in plants?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Flowers",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "Seeds",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "Fruits",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "Leaves",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-50",
+          "label": "Q50",
+          "title": {
+            "en": "A tube like structure grows down from the pollen grain to the style and reaches the ovule. This pollen tube is responsible for:",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "carrying the male germ cell to the female germ cell in the ovary",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "carrying oxygen to the female germ cell in the ovary",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "carrying nutrition to the female germ cell in the ovary",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "carrying carbon dioxide to the female germ cell in the ovary",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-51",
+          "label": "Q51",
+          "title": {
+            "en": "Pollen grains are transferred to which part of pistil?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Style",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "Ovule",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "Stigma",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "Ovary",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-52",
+          "label": "Q52",
+          "title": {
+            "en": "Rose flower pollen has reached Sunflower stigma through pollination. The pollen will be rejected by the stigma because:",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "pollen was of rose flower",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "pollen has nothing to do with stigma",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "pollen was not of sunflower",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "stigma has nothing to do with pollen",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-53",
+          "label": "Q53",
+          "title": {
+            "en": "Which of the following is an example of regeneration in plants?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Binary fission in bacteria",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "Reproduction in humans",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "Growth of a new plant from a cutting",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "Budding in hydra",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-54",
+          "label": "Q54",
+          "title": {
+            "en": "In plants, spore formation is a mode of reproduction that involves the production of spores. Which of the following statements about spore formation is true?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Spores are formed through sexual reproduction in plants.",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "Spores are produced by non-flowering plants like ferns and mosses, and they grow into new plants.",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "Spores are a form of vegetative propagation in angiosperms only.",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "Spores are produced by flowers, and they grow into seeds.",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-55",
+          "label": "Q55",
+          "title": {
+            "en": "Which part of the Bryophyllum plant develops new plants via vegetative propagation?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Roots",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "Flowers",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "Leaves",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "Stems",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-56",
+          "label": "Q56",
+          "title": {
+            "en": "A gardener wants to grow potato plants. He had put a potato with buds (eyes) in the soil. He succeeded to get a new potato plant because:",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "there was no animal to eat the potato buds",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "vegetative propagation is by buds (eyes)",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "potatoes can be grown by root cuttings",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "there are no other plant species in that area",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-57",
+          "label": "Q57",
+          "title": {
+            "en": "Which of the following plants propagates through runners?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Jasmine",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "Strawberry",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "Rose",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "Potato",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-58",
+          "label": "Q58",
+          "title": {
+            "en": "A rose plant with white flowers was planted in soil by stem cutting without any grafting. The new plant produced similar white flowers. What does it indicate?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "White flowers look good so gardeners plant such roses.",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "Stem cutting is a type of asexual reproduction, so there was no variation.",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "White flowers are the only type of variety available in rose.",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "Stem cutting is a type of sexual reproduction, so there was no variation.",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-59",
+          "label": "Q59",
+          "title": {
+            "en": "After fertilisation, the zygote divides multiple times to form which structure within the ovule?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Fruit",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "Seed",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "Style",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "Embryo",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "diversity-health-and-ecology-upload-002",
+      "name": {
+        "en": "Diversity, Health and Ecology",
+        "hi": "जैव विविधता, स्वास्थ्य एवं पारिस्थितिकी"
+      },
+      "questions": [
+        {
+          "id": "question-60",
+          "label": "Q60",
+          "title": {
+            "en": "Which of the following diseases can be prevented by using a mechanical barrier contraceptive method?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "AIDS",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "Typhoid",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "TB",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "Malaria",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-61",
+          "label": "Q61",
+          "title": {
+            "en": "Which of the following bacterial infections is considered a sexually transmitted disease (STD)?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Typhoid",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "Tuberculosis",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "Pneumonia",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "Gonorrhoea",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-62",
+          "label": "Q62",
+          "title": {
+            "en": "Seeds that are dispersed by animals often:",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "have hooks or edible flesh",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "have wings or parachutes",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "can float easily in water",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "are very small and light weight",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-63",
+          "label": "Q63",
+          "title": {
+            "en": "Which of the following factors is primarily responsible for survival of species?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Niche",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "Temperature",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "Mutation",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "Variations",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "human-body-and-life-processes-upload-002",
+      "name": {
+        "en": "Human Body and Life Processes",
+        "hi": "मानव शरीर एवं जैव प्रक्रम"
+      },
+      "questions": [
+        {
+          "id": "question-64",
+          "label": "Q64",
+          "title": {
+            "en": "Which of the following helps a developing embryo to expel waste products in case of humans?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Oviduct",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "Placenta",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "Ovary",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "Cervix",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-65",
+          "label": "Q65",
+          "title": {
+            "en": "What are the number of chromosomes in a human male germ cell?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "23 Chromosomes",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "46 Chromosomes",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "46 pairs of Chromosomes",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "23 pairs of Chromosomes",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-66",
+          "label": "Q66",
+          "title": {
+            "en": "What determines the sex of a child in humans?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "The fate of the embryo",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "The temperature at which fertilised eggs are placed",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "Environmental cues",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "Genetic constitution",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        },
+        {
+          "id": "question-67",
+          "label": "Q67",
+          "title": {
+            "en": "What unique feature do the sex chromosomes in humans have compared to other chromosomes?",
+            "hi": ""
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "They are not always a perfect pair in males.",
+              "hi": ""
+            },
+            {
+              "key": "B",
+              "en": "They are always perfectly paired.",
+              "hi": ""
+            },
+            {
+              "key": "C",
+              "en": "They are the largest chromosomes in the body.",
+              "hi": ""
+            },
+            {
+              "key": "D",
+              "en": "They are identical in males and females.",
+              "hi": ""
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "",
+            "hi": ""
+          }
+        }
+      ]
+    }
+  ],
+  "year": 2024
+}
