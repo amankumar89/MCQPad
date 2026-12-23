@@ -9,6 +9,30 @@
         "networking-internet": "rrb-je/cbt-2/computer-awareness/computer-awareness.json",
         "shortcuts-computer-terms": "rrb-je/cbt-2/computer-awareness/computer-awareness.json"
       }
+    },
+    "cbt-1": {
+      "reasoning": {
+        "other-questions": "rrb-je/cbt-1/reasoning/reasoning.json",
+        "direction-distance": "rrb-je/cbt-1/reasoning/reasoning.json",
+        "non-verbal-reasoning": "rrb-je/cbt-1/reasoning/reasoning.json",
+        "general-science": "rrb-je/cbt-1/reasoning/reasoning.json",
+        "coding-decoding": "rrb-je/cbt-1/reasoning/reasoning.json",
+        "venn-diagram": "rrb-je/cbt-1/reasoning/reasoning.json",
+        "mathematics": "rrb-je/cbt-1/reasoning/reasoning.json",
+        "classification-odd-one-out": "rrb-je/cbt-1/reasoning/reasoning.json",
+        "series": "rrb-je/cbt-1/reasoning/reasoning.json",
+        "analogy": "rrb-je/cbt-1/reasoning/reasoning.json",
+        "mathematical-operations": "rrb-je/cbt-1/reasoning/reasoning.json",
+        "puzzle": "rrb-je/cbt-1/reasoning/reasoning.json",
+        "statement-conclusion": "rrb-je/cbt-1/reasoning/reasoning.json",
+        "blood-relations": "rrb-je/cbt-1/reasoning/reasoning.json",
+        "clocks-calendars": "rrb-je/cbt-1/reasoning/reasoning.json",
+        "data-sufficiency": "rrb-je/cbt-1/reasoning/reasoning.json",
+        "seating-arrangement": "rrb-je/cbt-1/reasoning/reasoning.json",
+        "alphabet-word-test": "rrb-je/cbt-1/reasoning/reasoning.json",
+        "data-interpretation": "rrb-je/cbt-1/reasoning/reasoning.json",
+        "ranking-order": "rrb-je/cbt-1/reasoning/reasoning.json"
+      }
     }
   },
   "rrb-ntpc-graduate": {
