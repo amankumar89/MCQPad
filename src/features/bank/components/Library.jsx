@@ -136,6 +136,7 @@ export function Library({
 }) {
   const [upload, setUpload] = useState(null);
   const [uploadError, setUploadError] = useState("");
+  const [uploadSuccess, setUploadSuccess] = useState("");
   const [uploadPreview, setUploadPreview] = useState([]);
   const [previewLoading, setPreviewLoading] = useState(false);
   const [previewError, setPreviewError] = useState("");
@@ -353,6 +354,7 @@ export function Library({
   async function readFile(file) {
     setUpload(null);
     setUploadError("");
+    setUploadSuccess("");
     if (!file) return;
     try {
       const parsed = JSON.parse(await file.text());
@@ -417,6 +419,7 @@ export function Library({
     if (!upload) return;
     setSaving(true);
     setUploadError("");
+    setUploadSuccess("");
     try {
       const subjectBanks = prepareUploadBanks(
         upload,
@@ -424,7 +427,7 @@ export function Library({
         selectedStage,
         selectedSubject,
       );
-      let last;
+      let lastPath;
       for (const bank of subjectBanks) {
         const content = yearChoice
           ? { ...bank.content, year: Number(yearChoice) }
@@ -441,12 +444,12 @@ export function Library({
           throw new Error(
             "The subject bank was saved to an unexpected location. Refresh the list before continuing.",
           );
-        last = { path, normalized: normalizeBank(bank.content) };
+        lastPath = path;
       }
-      if (!last)
+      if (!lastPath)
         throw new Error("Add at least one topic before saving this bank.");
       await refresh();
-      loadBank(last.path, last.normalized);
+      setUploadSuccess("Question bank saved successfully.");
     } catch (reason) {
       setUploadError(
         userMessage(reason, "We couldn't save this question bank."),
@@ -888,6 +891,11 @@ export function Library({
           {uploadError && (
             <p className="error" role="alert">
               {uploadError}
+            </p>
+          )}
+          {uploadSuccess && (
+            <p className="bank-hint" role="status">
+              {uploadSuccess}
             </p>
           )}
           <p className="bank-hint">
