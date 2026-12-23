@@ -2,7 +2,7 @@ import {test} from 'node:test'
 import assert from 'node:assert/strict'
 import {
   PRESETS, INITIAL, parseKey, createSession, practiceAction, restoreSession,
-  isValidConfig, groupQuestions,
+  isValidConfig, groupQuestions, questionPage, questionPageSize,
 } from '../../../src/features/practice/model.js'
 import {scoreSession, format} from '../../../src/shared/scoring.js'
 
@@ -42,6 +42,16 @@ for (const count of [10,20,30,40,50,100,150]) test('groups all '+count+' questio
   const groups=groupQuestions(count)
   assert.deepEqual(groups.flat(),Array.from({length:count},(_,i)=>i+1))
   assert.ok(groups.every(group=>group.length<=5))
+})
+test('question pages fit the requested size and include a partial last page',()=>{
+  assert.deepEqual(questionPage(30,1,20),{start:1,end:20,page:0,totalPages:2})
+  assert.deepEqual(questionPage(30,21,20),{start:21,end:30,page:1,totalPages:2})
+  assert.deepEqual(questionPage(30,16,5),{start:16,end:20,page:3,totalPages:6})
+})
+test('question page size adapts at small, medium, and wide viewport boundaries',()=>{
+  for (const width of [320,680]) assert.equal(questionPageSize(width),5)
+  for (const width of [681,1024,1200]) assert.equal(questionPageSize(width),10)
+  for (const width of [1201,1202,1543]) assert.equal(questionPageSize(width),20)
 })
 test('real fractions, skipped questions and accuracy',()=>{
   const sheet=createSession({count:'5',reward:'2',penalty:'1/3'})

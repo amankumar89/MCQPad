@@ -202,7 +202,10 @@ kbd{font-size:.87rem;padding:.12rem .44rem;min-width:1.7rem;text-align:center;bo
 .omr-heading p{margin-top:.3rem;font-size:.9rem}
 .omr-options{display:grid;grid-template-columns:repeat(4,42px);gap:.65rem;color:var(--soft);font-size:.88rem;font-weight:700;text-align:center}
 .omr-navigator{margin-top:1.15rem}
-.omr-rows{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:.45rem 1.25rem;margin-top:1rem}
+.omr-pagination{flex-wrap:wrap;color:var(--hint);font-size:.9rem}
+.omr-pages{flex-wrap:wrap}
+.omr-pages .secondary{min-height:40px;padding:.5rem .75rem;font-size:.88rem}
+.omr-rows{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:.45rem 1.25rem;margin-top:1rem}
 .omr-column{display:grid;align-content:start;gap:.2rem;min-width:0}
 .omr-row{display:grid;grid-template-columns:44px minmax(0,1fr);align-items:center;gap:.65rem;min-height:44px;padding:.25rem;break-inside:avoid}
 .omr-row.current{background:#ef444414;border:1px solid #ef44442e;border-radius:10px}
@@ -343,6 +346,10 @@ td span{vertical-align:middle}
   .omr-bubble.selected span{width:28px;height:28px;min-width:28px;min-height:28px}
   .omr-footer{flex-wrap:wrap}
   .omr-footer .link{flex-basis:100%}
+  .omr-pagination{align-items:flex-start}
+  .omr-pages{width:100%;justify-content:space-between;gap:.4rem}
+  .omr-pages .secondary{padding:.45rem .55rem;font-size:.8rem}
+  .omr-pages>span{font-size:.8rem}
   .question,.navigator,.answer-review,.result-card,.grading{padding:1.25rem}
   .question h2{font-size:1.23rem}
   .question h2 span{font-size:.95rem}

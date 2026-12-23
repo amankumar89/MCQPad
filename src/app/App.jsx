@@ -69,7 +69,7 @@ const bindings = [
 ]
 
 function Modal({
-  name, close, reset, leave, saved, saveAttempt, continueWithoutSaving,
+  name, close, reset, leave, practicePage, saved, saveAttempt, continueWithoutSaving,
   savingAttempt, finishError,
 }) {
   const ref = useRef()
@@ -81,6 +81,15 @@ function Modal({
   const fresh = name === 'reset'
   const leaving = name === 'leave'
   const finishing = name === 'finish'
+  const leaveTitle = practicePage === 'setup' ? 'Leave OMR setup?' :
+    practicePage === 'results' ? 'Leave results?' : 'Leave this practice?'
+  const leavePrompt = practicePage === 'setup'
+    ? 'Leaving setup returns you to Home. Your selected options remain in place until you refresh.'
+    : practicePage === 'results'
+      ? 'Leaving these results returns you to Home. You can reopen them from OMR Sheet until you refresh.'
+      : 'Leaving this practice will save your progress in this browser. You can resume it from Home; finished attempts can be saved to Attempt History.'
+  const leaveLabel = practicePage === 'setup' ? 'Leave setup' :
+    practicePage === 'results' ? 'Leave results' : 'Leave practice'
   return <dialog ref={ref} aria-labelledby="dialog-title" onCancel={e=>{
     if(savingAttempt) e.preventDefault()
     else close()
@@ -88,7 +97,7 @@ function Modal({
     onClick={e=>{if(e.target === ref.current && !savingAttempt) close()}}>
     <div className="modal-inner">
       <div className="flex items-center justify-between gap-2">
-        <h2 id="dialog-title">{fresh ? 'Start a new practice?' : leaving ? 'Leave this practice?' :
+        <h2 id="dialog-title">{fresh ? 'Start a new practice?' : leaving ? leaveTitle :
           finishing ? 'Save this attempt?' : 'Keyboard shortcuts'}</h2>
         <button className="icon" disabled={savingAttempt} onClick={close} aria-label="Close"><X size={20}/></button>
       </div>
@@ -99,10 +108,10 @@ function Modal({
           <button className="primary" onClick={reset}>Clear and start over</button>
         </div>
       </> : leaving ? <>
-        <p>Leaving this practice will discard the current answers and setup. Save it to Attempt History only after you finish.</p>
+        <p>{leavePrompt}</p>
         <div className="flex justify-end gap-3">
           <button className="secondary" onClick={close}>Stay here</button>
-          <button className="primary" onClick={leave}>Leave practice</button>
+          <button className="primary" onClick={leave}>{leaveLabel}</button>
         </div>
       </> : finishing ? <>
         <p>Save this attempt to the GitHub repository configured for Question Bank? The saved attempt will be shared with people who can access that repository.</p>
@@ -148,7 +157,7 @@ function App() {
   const [saved,setSaved] = useState(initialSession.available)
   const page = sheet?.page || 'setup'
   const switchMode = destination => {
-    if (destination !== 'practice' && mode === 'practice' && sheet && sheet.page !== 'results') {
+    if (destination !== 'practice' && mode === 'practice') {
       setPendingMode(destination)
       setModal('leave')
       return
@@ -260,10 +269,12 @@ function App() {
   } : null
   const resume = resumeMode === 'bank' ? bankResume || omrResume :
     resumeMode === 'practice' ? omrResume || bankResume : bankResume || omrResume
-  const goHome = () => setMode('home')
+  const goHome = () => switchMode('home')
+  const attempting = (mode === 'practice' && page === 'practice') ||
+    (mode === 'bank' && bankResume !== null)
   return <>
-    <Header theme={theme} switchTheme={changeTheme} show={setModal} mode={mode}
-      switchMode={switchMode} openHistory={()=>switchMode('history')} goHome={goHome}/>
+    {!attempting && <Header theme={theme} switchTheme={changeTheme} show={setModal} mode={mode}
+      switchMode={switchMode} openHistory={()=>switchMode('history')} goHome={goHome}/>}
     {!saved && mode!=='bank' && <div role="alert" className="warning flex items-center justify-center gap-2">
       <TriangleAlert size={18}/>Browser settings or practice progress could not be saved.
     </div>}
@@ -300,6 +311,7 @@ function App() {
         </div>}
     </footer>
     {modal && <Modal name={modal} close={()=>setModal(null)} saved={saved} savingAttempt={savingAttempt}
+      practicePage={page}
       finishError={finishError} saveAttempt={finishAndSave} continueWithoutSaving={continueWithoutSaving}
       reset={()=>{setSheet(null);setModal(null)}} leave={()=>{setMode(pendingMode);setPendingMode(null);setModal(null)}}/>}
   </>

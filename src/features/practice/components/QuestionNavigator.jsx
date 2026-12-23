@@ -1,18 +1,51 @@
-import { useState } from "react";
-import { OPTIONS, groupQuestions } from "../model.js";
+import { useEffect, useState } from "react";
+import { ChevronLeft, ChevronRight } from "lucide-react";
+import { OPTIONS, groupQuestions, questionPage, questionPageSize } from "../model.js";
 
 export function QuestionNavigator({ sheet, go, answer }) {
   const { position, answers } = sheet;
   const count = Number(sheet.config.count);
   const [jump, setJump] = useState("");
-  const columns = groupQuestions(count);
+  const [pageSize, setPageSize] = useState(() => questionPageSize(window.innerWidth));
+  const page = questionPage(count, position, pageSize);
+  const columns = groupQuestions(page.end - page.start + 1)
+    .map((group) => group.map((q) => q + page.start - 1));
+  useEffect(() => {
+    const resize = () => setPageSize(questionPageSize(window.innerWidth));
+    window.addEventListener("resize", resize);
+    return () => window.removeEventListener("resize", resize);
+  }, []);
+  useEffect(() => {
+    document.getElementById("omr-question-" + page.start)?.scrollIntoView({ block: "nearest" });
+  }, [page.start]);
   const navigate = (q) => {
     go(q);
     setJump("");
     if (window.matchMedia("(max-width: 850px)").matches)
       document.getElementById("omr-question-" + q)?.scrollIntoView({ block: "nearest" });
   };
-  return <section className="omr-navigator">
+  const changePage = (q) => {
+    go(q);
+    setJump("");
+    document.getElementById("omr-navigator")?.scrollIntoView({ block: "start" });
+  };
+  return <section className="omr-navigator" id="omr-navigator">
+    <div className="omr-pagination flex items-center justify-between gap-2">
+      <p aria-live="polite">Questions {page.start}–{page.end} of {count}</p>
+      {page.totalPages > 1 && <div className="omr-pages flex items-center gap-2">
+        <button
+          className="secondary"
+          onClick={() => changePage(Math.max(1, page.start - pageSize))}
+          disabled={page.page === 0}
+        >
+          <ChevronLeft size={17} />Previous page
+        </button>
+        <span>Page {page.page + 1} of {page.totalPages}</span>
+        <button className="secondary" onClick={() => changePage(page.end + 1)} disabled={page.end === count}>
+          Next page<ChevronRight size={17} />
+        </button>
+      </div>}
+    </div>
     <div className="omr-rows">
       {columns.map((questions) => <div className="omr-column" key={questions[0]}>
         {questions.map((q) => <div id={"omr-question-" + q} className={"omr-row" + (position === q ? " current" : "")} key={q}>

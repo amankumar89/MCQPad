@@ -45,6 +45,23 @@ export function groupQuestions(count, groupSize = 5) {
   return groups;
 }
 
+export function questionPage(count, position, pageSize) {
+  const page = Math.floor((position - 1) / pageSize);
+  const start = page * pageSize + 1;
+  return {
+    start,
+    end: Math.min(count, start + pageSize - 1),
+    page,
+    totalPages: Math.ceil(count / pageSize),
+  };
+}
+
+export function questionPageSize(width) {
+  if (width <= 680) return 5;
+  if (width <= 1200) return 10;
+  return 20;
+}
+
 export function restoreSession(serialized) {
   try {
     const s = JSON.parse(serialized);
