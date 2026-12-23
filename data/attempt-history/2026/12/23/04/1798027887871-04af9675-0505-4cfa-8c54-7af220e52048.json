@@ -1,0 +1,13 @@
+{
+  "config": {
+    "count": "10",
+    "reward": "1",
+    "penalty": "0",
+    "timerMinutes": 10
+  },
+  "page": "key",
+  "position": 1,
+  "answers": {},
+  "flags": {},
+  "key": ""
+}
