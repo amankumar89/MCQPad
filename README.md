@@ -4,9 +4,47 @@ MCQPad is a browser-based answer sheet for MCQs from a book, PDF, website or moc
 
 ## Netlify
 
-For a manual deployment, extract the ZIP and open the MCQPad folder. Drag only the **dist** folder onto [Netlify Drop](https://app.netlify.com/drop). It contains the finished website, including index.html, JavaScript, CSS, fonts and the artwork. No environment variables or backend are needed. Use a browser over HTTP or HTTPS, since opening the build directly from disk can block JavaScript modules.
+For a manual deployment, extract the ZIP and open the MCQPad folder. Drag only the **dist** folder onto [Netlify Drop](https://app.netlify.com/drop). It contains the finished website, including index.html, JavaScript, CSS, fonts and the artwork. The original answer-sheet mode works without environment variables or a backend. The Question Bank mode needs the Netlify Functions from a Git-based deployment; it is not available from a static-only drag-and-drop deployment. Use a browser over HTTP or HTTPS, since opening the build directly from disk can block JavaScript modules.
 
-For a Git-based deployment, put the extracted MCQPad project files at the repository root, including package.json, package-lock.json and netlify.toml. Connect the repository to Netlify. The included configuration uses Node 22, runs `npm run build` and publishes `dist`. The source and the already built copy are bundled separately within this folder. Deploy only the build output for a manual upload.
+For a Git-based deployment, put the extracted MCQPad project files at the repository root, including package.json, package-lock.json and netlify.toml. Connect the repository to Netlify. The included configuration uses Node 22, runs `npm run build`, publishes `dist` and deploys functions from `netlify/functions`. Configure these Netlify environment variables for bank storage:
+
+| Variable | Value |
+| --- | --- |
+| `GITHUB_TOKEN` | A GitHub token with Contents read/write access to the bank repository |
+| `GITHUB_OWNER` | The GitHub account or organization that owns the repository |
+| `GITHUB_REPO` | The repository name |
+| `GITHUB_BRANCH` | The branch where banks should be saved |
+
+Keep the token only in Netlify's environment settings; it is never included in client code. Banks are saved as `data/<name>.json`. A name already in use is rejected rather than overwritten.
+
+## Question Bank JSON
+
+Upload a UTF-8 JSON file with a `subjects` array. Each subject contains topics, and each topic contains questions. Text fields accept a string or `{ "en": "...", "hi": "..." }`; option arrays receive A–D keys automatically, or options can be provided as an object keyed by A–D. Missing IDs and question labels are generated. Every question needs at least two options and a correct answer matching an option key.
+
+```json
+{
+  "subjects": [
+    {
+      "name": { "en": "Mathematics", "hi": "गणित" },
+      "topics": [
+        {
+          "name": "Algebra",
+          "questions": [
+            {
+              "question": { "en": "Solve x + 2 = 5.", "hi": "x + 2 = 5 हल करें।" },
+              "options": ["1", "2", "3", "4"],
+              "answer": "C",
+              "explanation": { "en": "Subtract 2 from both sides.", "hi": "दोनों तरफ़ से 2 घटाएँ।" }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
+```
+
+Choose a subject and one or more topics, then set English, Hindi or both languages and sequential or random question order. Bank quizzes award one mark for a correct answer and zero for an incorrect or unattempted question. Results can be filtered by all, correct, incorrect, marked for review or unattempted questions, with explanations shown where provided. Text is rendered with line breaks preserved.
 
 ## Practice
 

@@ -1,6 +1,7 @@
 import {test} from 'node:test'
 import assert from 'node:assert/strict'
 import {PRESETS, INITIAL, parseKey, createSession, practiceAction, restoreSession, isValidConfig, scoreSession, format} from '../src/model.js'
+import {normalizeBank, orderQuestions, summarizeAttempt, localizedText} from '../src/bankModel.js'
 
 for (const raw of ['1. A\n2. B\n3. C\n4. A\n5. D', 'A, B, C, A, D',' A  b \tc\n A d ','ABCAD','1-A, 2-B, 3-C, 4-A, 5-D','3. C  4:a 1) A\n2 – b\n5 (d)']) {
   test('parse ' + JSON.stringify(raw), () => {
@@ -82,4 +83,76 @@ test('custom decimal penalties and exact fractions',()=>{
   assert.equal(format(r.score),'2.5')
   assert.equal(r.total,6)
   assert.equal(format(r.percentage),'41.67')
+})
+
+test('normalizes bilingual bank text, generated IDs, labels, and option keys',()=>{
+  const bank=normalizeBank({subjects:[{
+    name:{en:'Mathematics',hi:'गणित'},
+    topics:[{name:'Algebra',questions:[
+      {question:{en:'Solve x + 2 = 5\nShow your work.',hi:'x + 2 = 5 हल करें'},options:['1','3','5','7'],answer:'b'},
+      {text:'What is 2 × 2?',options:{A:'3',B:{en:'4',hi:'४'}},correctAnswer:'B'}
+    ]}]
+  }]})
+  assert.equal(bank.subjects[0].id,'subject-1')
+  assert.equal(bank.subjects[0].topics[0].id,'topic-1-1')
+  assert.deepEqual(bank.subjects[0].topics[0].questions.map(q=>q.id),['question-1','question-2'])
+  assert.deepEqual(bank.subjects[0].topics[0].questions.map(q=>q.label),['Q1','Q2'])
+  assert.deepEqual(bank.subjects[0].topics[0].questions[0].options.map(o=>o.key),['A','B','C','D'])
+  assert.equal(bank.subjects[0].topics[0].questions[0].answer,'B')
+  assert.equal(bank.subjects[0].topics[0].questions[0].text.en,'Solve x + 2 = 5\nShow your work.')
+  assert.equal(localizedText(bank.subjects[0].topics[0].questions[0].text,'Both'),'Solve x + 2 = 5\nShow your work.\nx + 2 = 5 हल करें')
+  assert.equal(localizedText(bank.subjects[0].topics[0].questions[1].options[1].text,'Hindi'),'४')
+  assert.equal(Object.hasOwn(bank.subjects[0].topics[0].questions[0],'explanation'),false)
+  assert.equal(localizedText(null,'Both'),'')
+  assert.equal(localizedText(undefined,'Both'),'')
+  assert.equal(localizedText({en:null,hi:undefined},'Both'),'')
+  assert.equal(localizedText('plain text','Both'),'plain text')
+})
+
+test('rejects question banks with missing answers, invalid answers, or too few options',()=>{
+  const base={subjects:[{name:'Science',topics:[{name:'Physics',questions:[]}]}]}
+  for (const question of [
+    {question:'Missing answer',options:['A','B']},
+    {question:'Bad answer',options:['A','B'],answer:'C'},
+    {question:'Missing options',answer:'A'}
+  ]) {
+    const input=structuredClone(base)
+    input.subjects[0].topics[0].questions=[question]
+    assert.throws(()=>normalizeBank(input),Error)
+  }
+})
+
+test('shows a readable location when bank validation fails',()=>{
+  assert.throws(()=>normalizeBank({subjects:[{
+    name:'Science',
+    topics:[{name:'Physics',questions:[{question:'What is gravity?',options:[],answer:'A'}]}]
+  }]}),/Subject 1, Topic 1, Question 1, options: add at least two options/)
+})
+
+test('orders question copies sequentially or with deterministic Fisher-Yates random order',()=>{
+  const questions=[{id:'a'},{id:'b'},{id:'c'},{id:'d'}]
+  assert.deepEqual(orderQuestions(questions,'Sequential'),questions)
+  assert.deepEqual(orderQuestions(questions,'Random',()=>0).map(q=>q.id),['b','c','d','a'])
+  assert.deepEqual(questions.map(q=>q.id),['a','b','c','d'])
+  assert.throws(()=>orderQuestions(questions,'Random',()=>1),RangeError)
+})
+
+test('summarizes correct, incorrect, unattempted, and marked questions with explanations',()=>{
+  const questions=[
+    {id:'one',label:'Q1',answer:'A',options:[],explanation:{en:'First explanation',hi:''}},
+    {id:'two',label:'Q2',answer:'B',options:[],explanation:{en:'Second explanation',hi:''}},
+    {id:'three',label:'Q3',answer:'C',options:[],explanation:{en:'Third explanation',hi:''}},
+    {id:'four',label:'Q4',answer:'A',options:[],explanation:{en:'Fourth explanation',hi:''}}
+  ]
+  const result=summarizeAttempt(questions,{1:'A',2:'A',4:'B'},{2:true,3:true})
+  assert.equal(result.correct,1)
+  assert.equal(result.incorrect,2)
+  assert.equal(result.unattempted,1)
+  assert.equal(result.markedForReview,2)
+  assert.equal(result.score,1)
+  assert.equal(result.total,4)
+  assert.equal(result.rows[0].status,'Correct')
+  assert.equal(result.rows[1].status,'Incorrect')
+  assert.equal(result.rows[2].status,'Skipped')
+  assert.equal(result.rows[2].question.explanation.en,'Third explanation')
 })

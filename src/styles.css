@@ -378,3 +378,71 @@ td span{vertical-align:middle}
 .flag-jump{color:var(--orange);margin-top:.5rem}
 .mark-summary>span:first-child{font-weight:650;color:var(--text)}
 @media(max-width:680px){.mark-summary>span:first-child{flex-basis:100%}}
+
+/* Question bank */
+.bank-page{max-width:900px}
+.bank-card,.bank-settings,.bank-question,.bank-result,.bank-summary{padding:2rem}
+.bank-heading{display:flex;align-items:center;gap:1rem;padding-bottom:1.4rem;border-bottom:1px solid var(--line)}
+.bank-heading>svg{width:28px;height:28px;color:var(--green)}
+.bank-heading p{margin-top:.3rem}
+.bank-library-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;padding-top:1.5rem}
+.bank-library-grid h3,.bank-upload>h3{font-size:1.02rem;font-weight:650;margin-bottom:.75rem}
+.bank-saved-row{display:flex;align-items:center;gap:.65rem}
+.bank-saved-row .secondary{white-space:nowrap}
+.bank-refresh{margin-top:.55rem}
+.bank-upload{border-left:1px solid var(--line);padding-left:2rem}
+.bank-upload label,.bank-setting>label,.bank-topics legend{display:block;font-size:.92rem;font-weight:580;margin:0 0 .45rem}
+.bank-upload input{margin-bottom:.85rem}
+.bank-upload input[type=file]{font-size:.88rem}
+.bank-hint{font-size:.88rem;color:var(--hint);margin-top:.7rem}
+.bank-full{width:100%;margin-top:1rem}
+.bank-current{margin-bottom:1.5rem}
+.bank-current strong{color:var(--text)}
+.bank-setting{margin-top:1.2rem}
+.bank-topics{border:0;border-top:1px solid var(--line);padding:1.1rem 0 0}
+.bank-topics legend{padding:0 .45rem 0 0}
+.bank-topic-list{display:flex;flex-wrap:wrap;gap:.65rem}
+.bank-topic{display:flex;align-items:center;gap:.45rem;border:1px solid var(--border);border-radius:10px;background:var(--white);padding:.55rem .7rem}
+.bank-topic input{width:1.05rem;height:1.05rem;margin:0;accent-color:var(--accent)}
+.bank-text{white-space:pre-wrap;overflow-wrap:anywhere}
+.bank-question-heading{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.bank-question-heading h2{font-size:1.45rem}
+.bank-question-heading h2 span{font-size:1rem;font-weight:500;color:var(--hint)}
+.bank-prompt{display:block;font-size:1.13rem;line-height:1.65;margin-top:1.8rem}
+.bank-options{display:grid;grid-template-columns:1fr 1fr;gap:.75rem;margin-top:1.25rem}
+.bank-option{height:auto;min-height:3.55rem;justify-content:flex-start;text-align:left;gap:.6rem;padding:.8rem 1rem;color:var(--text);font-size:1rem;letter-spacing:0}
+.bank-option .bank-text{font-weight:500}
+.bank-check{margin-left:auto;color:var(--green)}
+.bank-quiz-actions{display:flex;align-items:center;justify-content:space-between;gap:.8rem;border-top:1px solid var(--line);padding-top:1.2rem;margin-top:1.5rem}
+.bank-quiz-actions>span{color:var(--hint);font-size:.88rem;text-align:center}
+.bank-score{display:flex;justify-content:space-between;align-items:center;gap:1rem}
+.bank-score span{display:block;color:var(--soft);font-size:.88rem}
+.bank-score strong,.bank-score b{display:block;color:var(--green);font-size:1.45rem;line-height:1.3;margin-top:.18rem}
+.bank-score strong{font-size:2rem;letter-spacing:-.04em}
+.bank-score small{font-size:1.15rem;color:var(--soft);font-weight:500}
+.bank-result-counts{display:flex;flex-wrap:wrap;gap:.65rem 1.2rem;border-top:1px solid var(--line);padding-top:1rem;margin-top:1.2rem}
+.bank-result-counts span,.bank-review-heading>span{display:inline-flex;align-items:center;gap:.4rem;font-size:.9rem;font-weight:560}
+.bank-summary{margin-top:1.2rem}
+.bank-summary h2{font-size:1.2rem}
+.bank-review-list{display:grid;gap:.85rem}
+.bank-review-row{border:1px solid var(--line);border-radius:12px;padding:1rem}
+.bank-review-heading{display:flex;align-items:center;flex-wrap:wrap;gap:.5rem 1rem;margin-bottom:.65rem}
+.bank-review-heading h3{font-size:1rem;margin-right:auto}
+.bank-review-row>p{margin-top:.55rem;font-size:.92rem}
+.bank-review-row>p .bank-text{color:var(--text)}
+.bank-explanation{border-top:1px solid var(--line);margin-top:.8rem;padding-top:.7rem;color:var(--soft);font-size:.92rem}
+.bank-explanation strong{display:block;color:var(--text);margin-bottom:.3rem}
+@media(max-width:680px){
+  .bank-card,.bank-settings,.bank-question,.bank-result,.bank-summary{padding:1.25rem}
+  .bank-library-grid{grid-template-columns:1fr;gap:1.5rem}
+  .bank-upload{border-left:0;border-top:1px solid var(--line);padding:1.4rem 0 0}
+  .bank-saved-row{align-items:stretch;flex-direction:column}
+  .bank-saved-row .secondary{width:100%}
+  .bank-options{grid-template-columns:1fr;gap:.55rem}
+  .bank-prompt{font-size:1.04rem;margin-top:1.25rem}
+  .bank-question-heading h2{font-size:1.2rem}
+  .bank-quiz-actions{flex-wrap:wrap}
+  .bank-quiz-actions>span{order:3;flex-basis:100%}
+  .bank-score{display:grid;grid-template-columns:1fr 1fr}
+  .bank-score strong{font-size:1.7rem}
+}

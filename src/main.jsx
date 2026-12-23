@@ -2,18 +2,19 @@ import React, {useEffect, useState, useRef} from 'react'
 import { createRoot } from 'react-dom/client'
 import {
   Sun, Moon, Keyboard, X, ShieldCheck, TriangleAlert,
-  ListOrdered, Target, Play, CircleCheck, CircleX, ChevronDown, PencilLine, Check,
+  ListOrdered, Target, Play, CircleCheck, CircleX, ChevronDown, PencilLine, Check, BookOpen,
 } from 'lucide-react'
 import {INITIAL, PRESETS, createSession, restoreSession, isValidConfig, markValue, SESSION} from './model'
 import {Practice} from './Practice'
 import {AnswerKey, Results} from './Grading'
+import {BankMode} from './BankMode'
 import './styles.css'
 
 function read(item) {
   try { return localStorage.getItem(item) } catch { return null }
 }
 
-function Header({theme, switchTheme, show}) {
+function Header({theme, switchTheme, show, mode, switchMode}) {
   const dark = theme === 'dark'
   return <header className="mast">
     <div className="mast-inner flex items-center justify-between">
@@ -24,6 +25,11 @@ function Header({theme, switchTheme, show}) {
       <nav aria-label="Tools" className="flex items-center">
         <button className="link flex items-center gap-2" onClick={()=>show('shortcuts')} aria-label="Keyboard shortcuts">
           <Keyboard size={20}/><span>Shortcuts</span>
+        </button>
+        <div className="divider"/>
+        <button className="link flex items-center gap-2" onClick={switchMode}
+          aria-label={mode==='bank'?'Back to practice':'Open question bank'}>
+          <BookOpen size={19}/><span>{mode==='bank'?'Practice':'Question Bank'}</span>
         </button>
         <div className="divider"/>
         <div className="themes flex items-center" role="group" aria-label="Colour theme">
@@ -177,6 +183,7 @@ function App() {
   const [sheet,setSheet] = useState(()=>restoreSession(read(SESSION)))
   const [config,setConfig] = useState(()=>sheet?.config || INITIAL)
   const [theme,setTheme] = useState(document.documentElement.dataset.theme)
+  const [mode,setMode] = useState('practice')
   const [modal,setModal] = useState(null)
   const [saved,setSaved] = useState(true)
   const page = sheet?.page || 'setup'
@@ -197,8 +204,8 @@ function App() {
   },[sheet])
   useEffect(()=>{
     window.scrollTo(0,0)
-    document.title = ({setup:'New practice',practice:'Answer sheet',key:'Answer key',results:'Results'})[page]+' · MCQPad'
-  },[page])
+    document.title = (mode==='bank'?'Question Bank':({setup:'New practice',practice:'Answer sheet',key:'Answer key',results:'Results'})[page])+' · MCQPad'
+  },[page,mode])
   useEffect(()=>{
     function help(e) {
       if(!modal && e.key==='?' && !e.ctrlKey && !e.metaKey && !e.altKey &&
@@ -212,16 +219,21 @@ function App() {
   },[modal])
   const controls = {sheet,setSheet,reset:()=>setModal('reset')}
   return <>
-    <Header theme={theme} switchTheme={changeTheme} show={setModal}/>
-    {!saved && <div role="alert" className="warning flex items-center justify-center gap-2"><TriangleAlert size={18}/>Saving is unavailable. Keep this tab open to retain your work.</div>}
-    {page==='setup' && <Setup config={config} update={setConfig} start={()=>setSheet(createSession(config))}/>}
-    {page==='practice' && <Practice {...controls} paused={!!modal}/>}
-    {page==='key' && <AnswerKey {...controls}/>}
-    {page==='results' && <Results {...controls}/>}
+    <Header theme={theme} switchTheme={changeTheme} show={setModal} mode={mode}
+      switchMode={()=>setMode(current=>current==='bank'?'practice':'bank')}/>
+    {mode==='bank' ? <BankMode onBack={()=>setMode('practice')}/> : <>
+      {!saved && <div role="alert" className="warning flex items-center justify-center gap-2"><TriangleAlert size={18}/>Saving is unavailable. Keep this tab open to retain your work.</div>}
+      {page==='setup' && <Setup config={config} update={setConfig} start={()=>setSheet(createSession(config))}/>}
+      {page==='practice' && <Practice {...controls} paused={!!modal}/>}
+      {page==='key' && <AnswerKey {...controls}/>}
+      {page==='results' && <Results {...controls}/>}
+    </>}
     <footer>
-      {saved && <div className="flex items-center justify-center gap-2"><ShieldCheck size={17}/>
-        {page==='setup'?'Your progress is saved automatically on this device.':'Current practice saved in this browser.'}
-      </div>}
+      {mode==='bank'
+        ? <div className="flex items-center justify-center gap-2"><ShieldCheck size={17}/>Saved banks are stored in the configured GitHub repository.</div>
+        : saved && <div className="flex items-center justify-center gap-2"><ShieldCheck size={17}/>
+          {page==='setup'?'Your progress is saved automatically on this device.':'Current practice saved in this browser.'}
+        </div>}
     </footer>
     {modal && <Modal name={modal} close={()=>setModal(null)} reset={()=>{setSheet(null);setModal(null)}}/>}
   </>
