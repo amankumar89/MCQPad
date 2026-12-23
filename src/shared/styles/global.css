@@ -477,7 +477,10 @@ td span{vertical-align:middle}
 .bank-heading{display:flex;align-items:center;flex-wrap:wrap;gap:1rem;padding-bottom:1.4rem;border-bottom:1px solid var(--line)}
 .bank-heading>svg{width:28px;height:28px;color:var(--green)}
 .bank-heading p{margin-top:.3rem}
-.bank-library-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:2rem;padding-top:1.5rem}
+.bank-library-tabs{display:flex;gap:.4rem;border-bottom:1px solid var(--line);margin-top:1.25rem}
+.bank-library-tabs button{border:0;border-bottom:2px solid transparent;background:transparent;padding:.65rem 1rem;color:var(--hint);font:inherit;font-weight:580;cursor:pointer}
+.bank-library-tabs button[aria-selected="true"]{border-bottom-color:var(--accent);color:var(--accent)}
+.bank-library-grid{display:block;padding-top:1.5rem}
 .bank-library-grid h3,.bank-upload>h3{font-size:1.02rem;font-weight:650;margin-bottom:.75rem}
 .bank-browser{margin-top:1rem}
 .bank-browser h4{font-size:.92rem;font-weight:600;margin:.95rem 0 .55rem}
@@ -502,7 +505,12 @@ td span{vertical-align:middle}
 .bank-exam-management ul{list-style:none;padding:0;margin:.6rem 0}
 .bank-exam-management li{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.75rem;padding:.3rem 0;font-size:.88rem}
 .bank-delete-actions{display:flex;align-items:center;flex-wrap:wrap;gap:.5rem}
-.bank-upload{border-left:1px solid var(--line);padding-left:2rem}
+.bank-library-grid .bank-upload{border:0;padding:0}
+.bank-upload-file{padding:.75rem 0 1rem;border-bottom:1px solid var(--line)}
+.bank-upload-file h4{font-size:.92rem;font-weight:600;margin:.25rem 0 0}
+.bank-upload-file-fields{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.9rem}
+.bank-upload-file-fields .bank-setting{min-width:0;margin-top:.85rem}
+.bank-upload-file-fields select{width:100%}
 .bank-upload label,.bank-setting>label,.bank-topics legend{display:block;font-size:.92rem;font-weight:580;margin:0 0 .45rem}
 .bank-upload input{margin-bottom:.85rem}
 .bank-upload input[type=file]{font-size:.88rem}
@@ -830,6 +838,7 @@ dialog{overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
 }
 @media(max-width:680px){
   .bank-card,.bank-settings,.bank-question,.bank-result,.bank-summary{padding:1.25rem}
+  .bank-upload-file-fields{grid-template-columns:repeat(2,minmax(0,1fr))}
   .bank-library-grid{grid-template-columns:1fr;gap:1.5rem}
   .bank-upload{border-left:0;border-top:1px solid var(--line);padding:1.4rem 0 0}
   .bank-browser-tags{gap:.45rem}

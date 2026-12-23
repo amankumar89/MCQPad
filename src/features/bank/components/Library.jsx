@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { BookOpen, CloudUpload } from "lucide-react";
 import {
   EXAM_PRESETS,
@@ -54,32 +54,124 @@ function bankSubjectNames(bank) {
   ]);
 }
 
-function prepareUploadBanks(upload, examChoice, stageChoice, selectedSubject) {
+function prepareUploadBanks(upload) {
   let normalized;
   let exam;
   let stage;
+  const selectedSubject = upload.subjectChoice === CREATE_NEW
+    ? upload.customSubject.trim()
+    : upload.subjectChoice;
   if (upload.layout === "topic" || upload.layout === "subject") {
     normalized = normalizeBank(upload.content);
-    exam = normalized.category?.exam;
-    stage = normalized.category?.stage;
+    exam = upload.examChoice;
+    stage = upload.stageChoice;
+    if (!selectedSubject)
+      throw new Error("Choose a subject for each selected bank file.");
+    normalized.subjects = normalized.subjects.map((subject) =>
+      localizedText(subject.name, "English") === selectedSubject
+        ? subject
+        : { ...subject, name: { en: selectedSubject, hi: "" } },
+    );
   } else {
-    exam = examChoice;
-    stage = stageChoice;
+    exam = upload.examChoice;
+    stage = upload.stageChoice;
     if (!exam || !stage)
-      throw new Error("Choose an exam and test before saving this bank.");
+      throw new Error(`Choose an exam and test for ${upload.name}.`);
     const category = { exam, stage };
     if (upload.layout === "questions" || upload.layout === "topics") {
       if (!selectedSubject)
-        throw new Error("Choose a subject before saving this bank.");
+        throw new Error(`Choose a subject for ${upload.name}.`);
       category.subject = selectedSubject;
     }
     normalized = normalizeBank(upload.content, category);
   }
   if (!exam || !stage)
-    throw new Error("Choose an exam and test before saving this bank.");
+    throw new Error(`Choose an exam and test for ${upload.name}.`);
   return normalized.subjects.map((subject) => ({
     content: serializeSubjectBank(exam, stage, subject),
+    yearChoice: upload.yearChoice,
   }));
+}
+
+async function parseUploadFile(file) {
+  const parsed = JSON.parse(await file.text());
+  const omittedQuestions = omitWithdrawnQuestions(parsed);
+  let normalized;
+  let layout;
+  if (
+    parsed &&
+    typeof parsed.exam === "string" &&
+    typeof parsed.stage === "string" &&
+    parsed.subject &&
+    Array.isArray(parsed.topics)
+  ) {
+    layout = "subject";
+  } else if (
+    parsed &&
+    typeof parsed.exam === "string" &&
+    typeof parsed.stage === "string" &&
+    parsed.subject &&
+    parsed.topic &&
+    Array.isArray(parsed.questions)
+  ) {
+    layout = "topic";
+  } else if (Array.isArray(parsed?.questions)) {
+    layout = "questions";
+  } else if (Array.isArray(parsed?.topics)) {
+    layout = "topics";
+  } else {
+    layout = "subjects";
+  }
+  if (layout === "topic" || layout === "subject" || layout === "subjects") {
+    normalized = normalizeBank(parsed);
+  }
+  if (layout === "questions" && parsed.questions.length === 0)
+    throw new Error("Add at least one question to this file.");
+  if (layout === "topics") {
+    if (parsed.topics.length === 0)
+      throw new Error("Add at least one topic to this file.");
+    normalizeBank(parsed, {
+      exam: "Upload",
+      stage: "Upload",
+      subject: "Upload",
+    });
+  }
+  const category = normalized?.category || parsed?.category || {};
+  const embeddedSubject = layout === "topic" || layout === "subject"
+    ? normalized?.category?.subject
+    : typeof category.subject === "string"
+      ? category.subject
+      : category.subject?.en || "";
+  return {
+    content: parsed,
+    layout,
+    omittedQuestions,
+    name: file.name,
+    examChoice: category.exam || "",
+    stageChoice: category.stage || "",
+    subjectChoice: layout === "subjects" ? "" : embeddedSubject,
+    customSubject: "",
+    yearChoice: Number.isInteger(parsed?.year) ? String(parsed.year) : "",
+    subjectNames: layout === "subjects"
+      ? normalized.subjects.map((subject) => localizedText(subject.name, "English"))
+      : [],
+  };
+}
+
+function reservePreviewPath(path, reservedPaths) {
+  const match = path.match(/^(.*\/)(\d{3,})-(.+)\.json$/);
+  if (!match) {
+    reservedPaths.add(path);
+    return path;
+  }
+  let version = Number(match[2]);
+  let candidate = path;
+  while (reservedPaths.has(candidate)) {
+    version++;
+    candidate = `${match[1]}${String(version).padStart(3, "0")}-${match[3]}.json`;
+  }
+  reservedPaths.add(candidate);
+  return candidate;
 }
 
 function CategoryField({
@@ -134,19 +226,15 @@ export function Library({
   loadAllTopics,
   error,
 }) {
-  const [upload, setUpload] = useState(null);
+  const [uploads, setUploads] = useState([]);
+  const [activeTab, setActiveTab] = useState("saved");
   const [uploadError, setUploadError] = useState("");
   const [uploadSuccess, setUploadSuccess] = useState("");
   const [uploadPreview, setUploadPreview] = useState([]);
   const [previewLoading, setPreviewLoading] = useState(false);
   const [previewError, setPreviewError] = useState("");
   const [previewRetry, setPreviewRetry] = useState(0);
-  const [yearChoice, setYearChoice] = useState("");
   const [saving, setSaving] = useState(false);
-  const [examChoice, setExamChoice] = useState("");
-  const [stageChoice, setStageChoice] = useState("");
-  const [subjectChoice, setSubjectChoice] = useState("");
-  const [customSubject, setCustomSubject] = useState("");
   const [browseExam, setBrowseExam] = useState("");
   const [browseStage, setBrowseStage] = useState("");
   const [browseYear, setBrowseYear] = useState("");
@@ -155,36 +243,19 @@ export function Library({
   const [deleteCandidate, setDeleteCandidate] = useState("");
   const [deletingExam, setDeletingExam] = useState("");
   const [examError, setExamError] = useState("");
+  const fileReadId = useRef(0);
 
   const savedBanks = banks.map((bank) =>
     typeof bank === "string"
       ? { name: bank, category: null, subjects: [] }
       : bank,
   );
-  const selectedExam = examChoice;
-  const selectedStage = stageChoice;
-  const selectedSubject =
-    subjectChoice === CREATE_NEW ? customSubject.trim() : subjectChoice;
   const currentYear = new Date().getFullYear();
   const yearOptions = Array.from(
     { length: currentYear - 1999 + 1 },
     (_, index) => String(currentYear + 1 - index),
   );
   const examOptions = EXAM_PRESETS.filter((exam) => exams.includes(exam));
-  const stageOptions = EXAM_STAGE_PRESETS[selectedExam] || [];
-  const subjectOptions = orderedUnique([
-    ...SUBJECT_PRESETS,
-    ...savedBanks
-      .filter(
-        (bank) =>
-          bank.category?.exam === selectedExam &&
-          bank.category?.stage === selectedStage,
-      )
-      .flatMap((bank) => [
-        bank.category?.subject,
-        ...bankSubjects(bank).map(sectionName),
-      ]),
-  ]);
   const bankExam = (bank) =>
     exams.includes(bank.category?.exam) ? bank.category.exam : OTHER_BANKS;
   const browserExams = EXAM_PRESETS.filter((exam) =>
@@ -242,7 +313,10 @@ export function Library({
       bank,
     }));
   });
-  const containsTree = upload?.layout === "subjects";
+  const omittedQuestionCount = uploads.reduce(
+    (total, upload) => total + upload.omittedQuestions,
+    0,
+  );
   const examsInUse = new Set(
     savedBanks.map((bank) => bank.category?.exam).filter(Boolean),
   );
@@ -251,7 +325,7 @@ export function Library({
     let cancelled = false;
     setUploadPreview([]);
     setPreviewError("");
-    if (!upload) {
+    if (!uploads.length) {
       setPreviewLoading(false);
       return () => {
         cancelled = true;
@@ -260,11 +334,8 @@ export function Library({
 
     let subjectBanks;
     try {
-      subjectBanks = prepareUploadBanks(
-        upload,
-        examChoice,
-        stageChoice,
-        selectedSubject,
+      subjectBanks = uploads.flatMap((upload) =>
+        prepareUploadBanks(upload),
       );
     } catch {
       setPreviewLoading(false);
@@ -280,7 +351,14 @@ export function Library({
       ),
     )
       .then((paths) => {
-        if (!cancelled) setUploadPreview(paths);
+        if (!cancelled) {
+          const reservedPaths = new Set(
+            savedBanks.map((bank) => bank.path).filter(Boolean),
+          );
+          setUploadPreview(paths.map((path) =>
+            reservePreviewPath(path, reservedPaths),
+          ));
+        }
       })
       .catch((reason) => {
         if (!cancelled)
@@ -294,7 +372,7 @@ export function Library({
     return () => {
       cancelled = true;
     };
-  }, [upload, examChoice, stageChoice, selectedSubject, previewRetry]);
+  }, [uploads, previewRetry, banks]);
 
   async function deleteExam(name) {
     if (deleteCandidate !== name) {
@@ -312,11 +390,17 @@ export function Library({
         );
       setExams(data.exams);
       setDeleteCandidate("");
-      if (examChoice === name) {
-        setExamChoice("");
-        setStageChoice("");
-        setSubjectChoice("");
-      }
+      setUploads((current) => current.map((upload) =>
+        upload.examChoice === name
+          ? {
+            ...upload,
+            examChoice: "",
+            stageChoice: "",
+            subjectChoice: "",
+            customSubject: "",
+          }
+          : upload,
+      ));
       if (browseExam === name) {
         setBrowseExam("");
         setBrowseStage("");
@@ -351,88 +435,62 @@ export function Library({
     }
   }
 
-  async function readFile(file) {
-    setUpload(null);
+  async function readFiles(files) {
+    const currentReadId = ++fileReadId.current;
+    setUploads([]);
     setUploadError("");
     setUploadSuccess("");
-    if (!file) return;
+    if (!files.length) return;
     try {
-      const parsed = JSON.parse(await file.text());
-      const omittedQuestions = omitWithdrawnQuestions(parsed);
-      let layout;
-      if (
-        parsed &&
-        typeof parsed.exam === "string" &&
-        typeof parsed.stage === "string" &&
-        parsed.subject &&
-        Array.isArray(parsed.topics)
-      ) {
-        layout = "subject";
-      } else if (
-        parsed &&
-        typeof parsed.exam === "string" &&
-        typeof parsed.stage === "string" &&
-        parsed.subject &&
-        parsed.topic &&
-        Array.isArray(parsed.questions)
-      ) {
-        layout = "topic";
-      } else if (Array.isArray(parsed?.questions)) {
-        layout = "questions";
-      } else if (Array.isArray(parsed?.topics)) {
-        layout = "topics";
-      } else {
-        layout = "subjects";
+      const parsedUploads = [];
+      for (const file of files) {
+        try {
+          parsedUploads.push(await parseUploadFile(file));
+        } catch (reason) {
+          const message = reason instanceof SyntaxError
+            ? "This file isn't valid JSON. Please check it and try again."
+            : userMessage(
+                reason,
+                "We couldn't open this file. Please choose a UTF-8 JSON file.",
+              );
+          throw new Error(`${file.name}: ${message}`);
+        }
       }
-      if (layout === "topic") normalizeBank(parsed);
-      if (layout === "subject") normalizeBank(parsed);
-      if (layout === "questions" && parsed.questions.length === 0)
-        throw new Error("Add at least one question to this file.");
-      if (layout === "topics") {
-        if (parsed.topics.length === 0)
-          throw new Error("Add at least one topic to this file.");
-        normalizeBank(parsed, {
-          exam: "Upload",
-          stage: "Upload",
-          subject: "Upload",
-        });
-      }
-      if (layout === "subjects") {
-        normalizeBank(parsed);
-        setSubjectChoice("");
-      }
-      setUpload({ content: parsed, layout, omittedQuestions });
+      if (currentReadId !== fileReadId.current) return;
+      setUploads(parsedUploads);
     } catch (reason) {
+      if (currentReadId !== fileReadId.current) return;
       setUploadError(
-        reason instanceof SyntaxError
-          ? "This file isn't valid JSON. Please check it and try again."
-          : userMessage(
-              reason,
-              "We couldn't open this file. Please choose a UTF-8 JSON file.",
-            ),
+        userMessage(reason, "We couldn't open the selected JSON files."),
       );
     }
   }
 
+  function updateUpload(index, updates) {
+    setUploads((current) => current.map((upload, uploadIndex) =>
+      uploadIndex === index ? { ...upload, ...updates } : upload,
+    ));
+  }
+
   async function saveUpload(event) {
     event.preventDefault();
-    if (!upload) return;
+    if (!uploads.length) return;
     setSaving(true);
     setUploadError("");
     setUploadSuccess("");
+    let savedCount = 0;
     try {
-      const subjectBanks = prepareUploadBanks(
-        upload,
-        selectedExam,
-        selectedStage,
-        selectedSubject,
+      const subjectBanks = uploads.flatMap((upload) =>
+        prepareUploadBanks(upload),
       );
-      let lastPath;
+      if (!subjectBanks.length)
+        throw new Error("Add at least one topic before saving these files.");
       for (const bank of subjectBanks) {
-        const content = yearChoice
-          ? { ...bank.content, year: Number(yearChoice) }
+        const content = bank.yearChoice
+          ? { ...bank.content, year: Number(bank.yearChoice) }
           : bank.content;
         const { path } = await saveBank(content);
+        savedCount++;
         const subjectId = bank.content.subject.id;
         const fileName = path?.split("/").at(-1);
         const expectedPrefix =
@@ -444,16 +502,16 @@ export function Library({
           throw new Error(
             "The subject bank was saved to an unexpected location. Refresh the list before continuing.",
           );
-        lastPath = path;
       }
-      if (!lastPath)
-        throw new Error("Add at least one topic before saving this bank.");
       await refresh();
-      setUploadSuccess("Question bank saved successfully.");
-    } catch (reason) {
-      setUploadError(
-        userMessage(reason, "We couldn't save this question bank."),
+      setUploadSuccess(
+        `${savedCount} bank file${savedCount === 1 ? "" : "s"} saved successfully.`,
       );
+    } catch (reason) {
+      const message = userMessage(reason, "We couldn't save these question banks.");
+      setUploadError(savedCount
+        ? `Saved ${savedCount} bank file${savedCount === 1 ? "" : "s"} before the error. ${message} Refresh the list to see saved files.`
+        : message);
     } finally {
       setSaving(false);
     }
@@ -496,8 +554,40 @@ export function Library({
           <p>Choose a saved bank or add a JSON question bank.</p>
         </div>
       </div>
+      <div
+        className="bank-library-tabs"
+        role="tablist"
+        aria-label="Question bank sections"
+      >
+        <button
+          type="button"
+          role="tab"
+          id="saved-banks-tab"
+          aria-selected={activeTab === "saved"}
+          aria-controls="saved-banks-panel"
+          onClick={() => setActiveTab("saved")}
+        >
+          Saved
+        </button>
+        <button
+          type="button"
+          role="tab"
+          id="upload-banks-tab"
+          aria-selected={activeTab === "upload"}
+          aria-controls="upload-banks-panel"
+          onClick={() => setActiveTab("upload")}
+        >
+          Upload
+        </button>
+      </div>
       <div className="bank-library-grid">
-        <section aria-labelledby="saved-bank-title">
+        <section
+          id="saved-banks-panel"
+          role="tabpanel"
+          aria-labelledby="saved-banks-tab"
+          tabIndex={0}
+          hidden={activeTab !== "saved"}
+        >
           <h3 id="saved-bank-title">Saved banks</h3>
           <p className="bank-hint">Browse by exam, test, subject, and topic.</p>
           {!loading && browserExams.length > 0 && (
@@ -700,162 +790,231 @@ export function Library({
             </p>
           )}
         </section>
-        <form className="bank-upload" onSubmit={saveUpload}>
-          <h3>Upload a JSON bank</h3>
-          {upload?.layout === "topic" || upload?.layout === "subject" ? (
+        <form
+          id="upload-banks-panel"
+          className="bank-upload"
+          role="tabpanel"
+          aria-labelledby="upload-banks-tab"
+          tabIndex={0}
+          hidden={activeTab !== "upload"}
+          onSubmit={saveUpload}
+        >
+          <h3>Upload JSON files</h3>
+          <p className="bank-hint">
+            Choose the exam, stage, subject and year separately for each file.
+            Values found in a file are preselected.
+          </p>
+          <details className="bank-exam-management">
+            <summary>Manage exam list</summary>
             <p className="bank-hint">
-              This file's exam, stage and subject determine its saved location.
-              All of its topics are stored together.
+              An exam can only be removed when no saved question bank uses it.
             </p>
-          ) : (
-            <>
-              <CategoryField
-                id="upload-exam"
-                label="Exam"
-                value={examChoice}
-                onChange={(value) => {
-                  setExamChoice(value);
-                  setStageChoice("");
-                  setSubjectChoice("");
-                }}
-                options={examOptions}
-              />
-              <details className="bank-exam-management">
-                <summary>Manage exam list</summary>
-                <p className="bank-hint">
-                  An exam can only be removed when no saved question bank uses
-                  it.
-                </p>
-                {!exams.length && (
-                  <p className="bank-hint">
-                    No exams are available. Restore the default list to upload
-                    new banks.
-                  </p>
-                )}
-                {exams.length !== EXAM_PRESETS.length && (
-                  <button
-                    className="link"
-                    type="button"
-                    disabled={!!deletingExam}
-                    onClick={restoreExams}
-                  >
-                    {deletingExam === "restore"
-                      ? "Restoring…"
-                      : "Restore default exams"}
-                  </button>
-                )}
-                <ul>
-                  {exams.map((exam) => {
-                    const inUse = examsInUse.has(exam);
-                    const confirming = deleteCandidate === exam;
-                    return (
-                      <li key={exam}>
-                        <span>
-                          {exam} —{" "}
-                          {inUse ? "has saved banks" : "no saved banks"}
-                        </span>
-                        {confirming ? (
-                          <div className="bank-delete-actions">
-                            <button
-                              className="link"
-                              type="button"
-                              onClick={() => setDeleteCandidate("")}
-                            >
-                              Cancel
-                            </button>
-                            <button
-                              className="secondary"
-                              type="button"
-                              disabled={!!deletingExam}
-                              onClick={() => deleteExam(exam)}
-                            >
-                              {deletingExam === exam ? "Removing…" : "Confirm"}
-                            </button>
-                          </div>
-                        ) : (
-                          <button
-                            className="link bank-delete"
-                            type="button"
-                            disabled={inUse || !!deletingExam}
-                            onClick={() => deleteExam(exam)}
-                          >
-                            Delete
-                          </button>
-                        )}
-                      </li>
-                    );
-                  })}
-                </ul>
-                {examError && (
-                  <p className="error" role="alert">
-                    {examError}
-                  </p>
-                )}
-              </details>
-              <CategoryField
-                id="upload-stage"
-                label="Test / stage"
-                value={stageChoice}
-                onChange={(value) => {
-                  setStageChoice(value);
-                  setSubjectChoice("");
-                }}
-                options={stageOptions}
-                disabled={!selectedExam}
-              />
-              <CategoryField
-                id="upload-subject"
-                label="Subject"
-                value={subjectChoice}
-                onChange={(value) => {
-                  setSubjectChoice(value);
-                }}
-                options={subjectOptions}
-                newLabel="Add a new subject"
-                customValue={customSubject}
-                onCustomChange={setCustomSubject}
-                disabled={!selectedStage || containsTree}
-              />
-              {containsTree && (
-                <p className="bank-hint">
-                  This file already has its own subjects and topics. They will
-                  be kept as they are.
-                </p>
-              )}
-            </>
-          )}
+            {!exams.length && (
+              <p className="bank-hint">
+                No exams are available. Restore the default list to upload new
+                banks.
+              </p>
+            )}
+            {exams.length !== EXAM_PRESETS.length && (
+              <button
+                className="link"
+                type="button"
+                disabled={!!deletingExam}
+                onClick={restoreExams}
+              >
+                {deletingExam === "restore"
+                  ? "Restoring…"
+                  : "Restore default exams"}
+              </button>
+            )}
+            <ul>
+              {exams.map((exam) => {
+                const inUse = examsInUse.has(exam);
+                const confirming = deleteCandidate === exam;
+                return (
+                  <li key={exam}>
+                    <span>
+                      {exam} — {inUse ? "has saved banks" : "no saved banks"}
+                    </span>
+                    {confirming ? (
+                      <div className="bank-delete-actions">
+                        <button
+                          className="link"
+                          type="button"
+                          onClick={() => setDeleteCandidate("")}
+                        >
+                          Cancel
+                        </button>
+                        <button
+                          className="secondary"
+                          type="button"
+                          disabled={!!deletingExam}
+                          onClick={() => deleteExam(exam)}
+                        >
+                          {deletingExam === exam ? "Removing…" : "Confirm"}
+                        </button>
+                      </div>
+                    ) : (
+                      <button
+                        className="link bank-delete"
+                        type="button"
+                        disabled={inUse || !!deletingExam}
+                        onClick={() => deleteExam(exam)}
+                      >
+                        Delete
+                      </button>
+                    )}
+                  </li>
+                );
+              })}
+            </ul>
+            {examError && (
+              <p className="error" role="alert">
+                {examError}
+              </p>
+            )}
+          </details>
           <label htmlFor="bank-file">JSON file</label>
           <input
             id="bank-file"
             type="file"
             accept=".json,application/json"
-            onChange={(event) => readFile(event.target.files?.[0])}
+            multiple
+            onChange={(event) =>
+              readFiles(Array.from(event.target.files || []))
+            }
           />
-          {upload?.omittedQuestions > 0 && (
+          {!!uploads.length && (
+            <div className="bank-hint" role="status">
+              <p>
+                {uploads.length} JSON file{uploads.length === 1 ? "" : "s"} selected:
+              </p>
+              <ul>
+                {uploads.map((upload, index) => (
+                  <li key={`${upload.name}-${index}`}>{upload.name}</li>
+                ))}
+              </ul>
+            </div>
+          )}
+          {uploads.map((upload, index) => {
+            const fileExamOptions = orderedUnique([
+              ...examOptions,
+              upload.examChoice,
+            ]);
+            const fileStageOptions = orderedUnique([
+              ...(EXAM_STAGE_PRESETS[upload.examChoice] || []),
+              upload.stageChoice,
+            ]);
+            const fileSubjectOptions = orderedUnique([
+              ...SUBJECT_PRESETS,
+              ...savedBanks
+                .filter((bank) =>
+                  bank.category?.exam === upload.examChoice &&
+                  bank.category?.stage === upload.stageChoice,
+                )
+                .flatMap((bank) => [
+                  bank.category?.subject,
+                  ...bankSubjects(bank).map(sectionName),
+                ]),
+              upload.subjectChoice === CREATE_NEW ? "" : upload.subjectChoice,
+            ]);
+            const fileYearOptions = upload.yearChoice &&
+              !yearOptions.includes(upload.yearChoice)
+              ? [upload.yearChoice, ...yearOptions]
+              : yearOptions;
+            return (
+              <section className="bank-upload-file" key={`${upload.name}-${index}`}>
+                <h4>{upload.name}</h4>
+                <div className="bank-upload-file-fields">
+                  <CategoryField
+                    id={`upload-exam-${index}`}
+                    label="Exam"
+                    value={upload.examChoice}
+                    onChange={(value) => updateUpload(index, {
+                      examChoice: value,
+                      stageChoice: "",
+                      subjectChoice: "",
+                      customSubject: "",
+                    })}
+                    options={fileExamOptions}
+                  />
+                  <CategoryField
+                    id={`upload-stage-${index}`}
+                    label="Test / stage"
+                    value={upload.stageChoice}
+                    onChange={(value) => updateUpload(index, {
+                      stageChoice: value,
+                      subjectChoice: "",
+                      customSubject: "",
+                    })}
+                    options={fileStageOptions}
+                    disabled={!upload.examChoice}
+                  />
+                  {upload.layout === "subjects" ? (
+                    <div className="bank-setting">
+                      <label htmlFor={`upload-subject-${index}`}>Subject</label>
+                      <select id={`upload-subject-${index}`} disabled value="">
+                        <option value="">Included in JSON</option>
+                      </select>
+                    </div>
+                  ) : (
+                    <CategoryField
+                      id={`upload-subject-${index}`}
+                      label="Subject"
+                      value={upload.subjectChoice}
+                      onChange={(value) => updateUpload(index, {
+                        subjectChoice: value,
+                        ...(value === CREATE_NEW ? {} : { customSubject: "" }),
+                      })}
+                      options={fileSubjectOptions}
+                      newLabel="Add a new subject"
+                      customValue={upload.customSubject}
+                      onCustomChange={(value) =>
+                        updateUpload(index, { customSubject: value })
+                      }
+                      disabled={!upload.stageChoice}
+                    />
+                  )}
+                  <div className="bank-setting">
+                    <label htmlFor={`upload-year-${index}`}>
+                      Year tag (optional)
+                    </label>
+                    <select
+                      id={`upload-year-${index}`}
+                      value={upload.yearChoice}
+                      onChange={(event) =>
+                        updateUpload(index, { yearChoice: event.target.value })
+                      }
+                    >
+                      <option value="">No year</option>
+                      {fileYearOptions.map((year) => (
+                        <option key={year} value={year}>
+                          {year}
+                        </option>
+                      ))}
+                    </select>
+                  </div>
+                </div>
+                {upload.layout === "subjects" && (
+                  <p className="bank-hint">
+                    Subjects in this file: {upload.subjectNames.join(", ")}
+                  </p>
+                )}
+              </section>
+            );
+          })}
+          {omittedQuestionCount > 0 && (
             <p className="bank-hint" role="status">
-              {upload.omittedQuestions} question
-              {upload.omittedQuestions === 1 ? "" : "s"} marked “Dropped by
-              RRB” without an answer will be omitted.
+              {omittedQuestionCount} question
+              {omittedQuestionCount === 1 ? "" : "s"} marked
+              “Dropped by RRB” without an answer will be omitted.
             </p>
           )}
-          <label htmlFor="upload-year">Year tag (optional)</label>
-          <select
-            id="upload-year"
-            value={yearChoice}
-            onChange={(event) => setYearChoice(event.target.value)}
-          >
-            <option value="">No year</option>
-            {yearOptions.map((year) => (
-              <option key={year} value={year}>
-                {year}
-              </option>
-            ))}
-          </select>
-          {upload && (
+          {!!uploads.length && (
             <>
               <p className="bank-hint">
-                Each subject is saved as one file containing all its topics.
-                Repeat uploads get numbered filenames.
+                Each selected JSON is saved separately. Files for the same
+                subject receive the next available numbered filenames.
               </p>
               {previewLoading && (
                 <p className="bank-hint">Checking saved filenames…</p>
@@ -905,10 +1064,14 @@ export function Library({
           <button
             className="primary bank-full"
             type="submit"
-            disabled={!upload || saving || previewLoading || !!previewError}
+            disabled={!uploads.length || saving || previewLoading || !!previewError}
           >
             <CloudUpload size={18} />
-            {saving ? "Saving…" : "Save to Library"}
+            {saving
+              ? "Saving…"
+              : uploads.length > 1
+                ? `Save ${uploads.length} files to Library`
+                : "Save to Library"}
           </button>
         </form>
       </div>
