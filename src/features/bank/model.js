@@ -291,6 +291,26 @@ export function localizedText(value, language) {
   return language === "Hindi" ? hi : en;
 }
 
+export function combineTopicBanks(banks, category, subjectName) {
+  const subjects = banks.flatMap((bank) => bank.subjects)
+    .filter((subject) => localizedText(subject.name, "English") === subjectName);
+  if (!subjects.length)
+    throw new Error(`No saved topics were found for ${subjectName}. Refresh the list and try again.`);
+
+  const topics = subjects.flatMap((subject) => subject.topics);
+  if (new Set(topics.map((topic) => topic.id)).size !== topics.length)
+    throw new Error("These saved banks contain duplicate topic IDs and can't be combined.");
+
+  return {
+    category,
+    subjects: [{
+      id: subjects[0].id,
+      name: subjects[0].name,
+      topics,
+    }],
+  };
+}
+
 export function orderQuestions(questions, order, random = Math.random) {
   const ordered = [...questions];
   if (order === "Sequential") return ordered;

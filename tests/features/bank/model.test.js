@@ -1,6 +1,6 @@
 import {test} from 'node:test'
 import assert from 'node:assert/strict'
-import {normalizeBank, orderQuestions, summarizeAttempt, localizedText, SUBJECT_PRESETS, MIXED_TOPIC, serializeTopicBank, topicBankPath} from '../../../src/features/bank/model.js'
+import {combineTopicBanks, normalizeBank, orderQuestions, summarizeAttempt, localizedText, SUBJECT_PRESETS, MIXED_TOPIC, serializeTopicBank, topicBankPath} from '../../../src/features/bank/model.js'
 import {EXAM_PRESETS} from '../../../shared/questionBankConstants.js'
 
 test('normalizes bilingual bank text, generated IDs, labels, and option keys',()=>{
@@ -69,6 +69,36 @@ test('normalizes and serializes a standalone bilingual topic bank at its folder 
   assert.equal(topicBankPath(serialized),'rrb-je/cbt-1/mathematics/number-system.json')
   assert.deepEqual(serialized,source)
   assert.throws(()=>normalizeBank({...source,questions:[{...source.questions[0],answers:['A','B']}]}),/exactly one correct option/)
+})
+
+test('combines saved topic banks into all topics for one subject',()=>{
+  const createBank=(id,name)=>normalizeBank({
+    subjects:[{
+      id:'computer-awareness',
+      name:{en:'Computer Awareness',hi:'कंप्यूटर जागरूकता'},
+      topics:[{
+        id,
+        name:{en:name,hi:name},
+        questions:[{question:`Question for ${name}`,options:['One','Two'],answer:'A'}]
+      }]
+    }]
+  },{exam:'RRB-JE',stage:'CBT-1',subject:'Computer Awareness'})
+  const banks=[
+    createBank('computer-fundamentals','Computer Fundamentals'),
+    createBank('computer-hardware','Computer Hardware')
+  ]
+  const combined=combineTopicBanks(
+    banks,
+    {exam:'RRB-JE',stage:'CBT-1',subject:'Computer Awareness'},
+    'Computer Awareness'
+  )
+  assert.deepEqual(combined.subjects[0].topics.map(topic=>topic.name.en),[
+    'Computer Fundamentals',
+    'Computer Hardware'
+  ])
+  assert.equal(combined.subjects[0].topics.flatMap(topic=>topic.questions).length,2)
+  assert.throws(()=>combineTopicBanks([],{},'Computer Awareness'),/No saved topics/)
+  assert.throws(()=>combineTopicBanks([banks[0],banks[0]],{},'Computer Awareness'),/duplicate topic IDs/)
 })
 
 test('rejects question banks with missing answers, invalid answers, or too few options',()=>{

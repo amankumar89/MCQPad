@@ -455,9 +455,16 @@ td span{vertical-align:middle}
 .bank-heading p{margin-top:.3rem}
 .bank-library-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:2rem;padding-top:1.5rem}
 .bank-library-grid h3,.bank-upload>h3{font-size:1.02rem;font-weight:650;margin-bottom:.75rem}
-.bank-browser-filters{display:grid;gap:.6rem;margin:.9rem 0}
-.bank-saved-row{display:flex;align-items:center;flex-wrap:wrap;gap:.65rem}
-.bank-saved-row .secondary{white-space:normal}
+.bank-browser{margin-top:1rem}
+.bank-browser h4{font-size:.92rem;font-weight:600;margin:.95rem 0 .55rem}
+.bank-browser-tags{display:flex;flex-wrap:wrap;gap:.55rem}
+.bank-tag{min-height:40px;border:1px solid var(--border);border-radius:999px;background:var(--white);padding:.5rem .9rem;color:var(--text);font-size:.9rem;font-weight:550}
+.bank-tag:hover:not(:disabled){border-color:var(--accent);color:var(--accent)}
+.bank-tag:disabled{opacity:.6;cursor:wait}
+.bank-tag-all{border-color:var(--accent);background:var(--accent);color:var(--white)}
+.bank-tag-all:hover:not(:disabled){color:var(--white);filter:brightness(.94)}
+.bank-browser-crumbs{display:flex;align-items:center;flex-wrap:wrap;gap:.45rem;margin:.5rem 0 .85rem;font-size:.9rem}
+.bank-browser-crumbs strong{font-weight:600}
 .bank-refresh{margin-top:.55rem}
 .bank-exam-management{margin:.8rem 0 1rem;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:.65rem 0}
 .bank-exam-management summary{cursor:pointer;font-size:.92rem;font-weight:580}
@@ -530,7 +537,7 @@ td span{vertical-align:middle}
 
 /* Responsive layout */
 body,#root,main,section,article,form,nav,.wrap,.glass{min-width:0}
-:where(.flex,.grid,.section-title,.stat,.bank-heading,.bank-saved-row,.bank-question-heading,
+:where(.flex,.grid,.section-title,.stat,.bank-heading,.bank-question-heading,
   .bank-quiz-actions,.bank-score,.bank-exam-management li,.bank-topic,.action-row,.range,.home-card,
   .legend,.pagination,.answer-top,.jump)>*{min-width:0}
 h1,h2,h3,p,label,button,summary,th,td{white-space:pre-wrap;overflow-wrap:anywhere}
@@ -583,8 +590,7 @@ dialog{overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
   .workspace,.bank-page,.grade-page,.result-page{max-width:600px}
   .practice-grid,.bank-library-grid{grid-template-columns:minmax(0,1fr)}
   .bank-upload{border-left:0;border-top:1px solid var(--line);padding:1.4rem 0 0}
-  .bank-saved-row{align-items:stretch;flex-direction:column}
-  .bank-saved-row .secondary{width:100%}
+  .bank-tag{min-height:44px}
   .bank-options{grid-template-columns:minmax(0,1fr)}
   .fields{grid-template-columns:repeat(2,minmax(0,1fr))}
   .counts{grid-template-columns:repeat(4,minmax(0,1fr))}
@@ -664,9 +670,7 @@ dialog{overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
   .bank-heading>svg{width:24px}
   .bank-library-grid{grid-template-columns:minmax(0,1fr);gap:1.4rem}
   .bank-upload{border-left:0;border-top:1px solid var(--line);padding:1.25rem 0 0}
-  .bank-browser-filters{grid-template-columns:minmax(0,1fr)}
-  .bank-saved-row{align-items:stretch;flex-direction:column}
-  .bank-saved-row .secondary{width:100%}
+  .bank-browser-tags{gap:.45rem}
   .bank-options{grid-template-columns:minmax(0,1fr)}
   .bank-question-heading{align-items:flex-start;flex-wrap:wrap}
   .bank-quiz-actions{flex-wrap:wrap}
@@ -690,8 +694,7 @@ dialog{overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
   .bank-card,.bank-settings,.bank-question,.bank-result,.bank-summary{padding:1.25rem}
   .bank-library-grid{grid-template-columns:1fr;gap:1.5rem}
   .bank-upload{border-left:0;border-top:1px solid var(--line);padding:1.4rem 0 0}
-  .bank-saved-row{align-items:stretch;flex-direction:column}
-  .bank-saved-row .secondary{width:100%}
+  .bank-browser-tags{gap:.45rem}
   .bank-options{grid-template-columns:1fr;gap:.55rem}
   .bank-prompt{font-size:1.04rem;margin-top:1.25rem}
   .bank-question-heading h2{font-size:1.2rem}

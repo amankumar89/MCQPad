@@ -35,19 +35,11 @@ function sectionName(value) {
     : localizedText(value?.name ?? value?.subject ?? value?.topic, "English");
 }
 
-function bankPath(bank) {
-  const parts = [bank.category?.exam, bank.category?.stage];
-  if (bank.category?.subject) parts.push(bank.category.subject);
-  else if (bankSubjects(bank).length === 1)
-    parts.push(sectionName(bankSubjects(bank)[0]));
-  if (bank.category?.topic) parts.push(bank.category.topic);
-  else {
-    const topics = bankSubjects(bank).flatMap((subject) =>
-      Array.isArray(subject?.topics) ? subject.topics.map(sectionName) : [],
-    );
-    if (topics.length === 1) parts.push(topics[0]);
-  }
-  return parts.filter(Boolean).join(" › ") || "Uncategorized bank";
+function bankSubjectNames(bank) {
+  return unique([
+    bank.category?.subject,
+    ...bankSubjects(bank).map(sectionName),
+  ]);
 }
 
 function CategoryField({ id, label, value, onChange, options, newLabel, customValue, onCustomChange, disabled }) {
@@ -73,8 +65,7 @@ function CategoryField({ id, label, value, onChange, options, newLabel, customVa
   );
 }
 
-export function Library({ banks, exams, setExams, loading, refresh, loadBank, error }) {
-  const [selected, setSelected] = useState("");
+export function Library({ banks, exams, setExams, loading, refresh, loadBank, loadAllTopics, error }) {
   const [upload, setUpload] = useState(null);
   const [uploadError, setUploadError] = useState("");
   const [saving, setSaving] = useState(false);
@@ -88,7 +79,7 @@ export function Library({ banks, exams, setExams, loading, refresh, loadBank, er
   const [browseExam, setBrowseExam] = useState("");
   const [browseStage, setBrowseStage] = useState("");
   const [browseSubject, setBrowseSubject] = useState("");
-  const [browseTopic, setBrowseTopic] = useState("");
+  const [loadingSaved, setLoadingSaved] = useState(false);
   const [deleteCandidate, setDeleteCandidate] = useState("");
   const [deletingExam, setDeletingExam] = useState("");
   const [examError, setExamError] = useState("");
@@ -133,66 +124,28 @@ export function Library({ banks, exams, setExams, loading, refresh, loadBank, er
       }),
   ]);
 
-  const bankExam = (bank) => exams.includes(bank.category?.exam) ? bank.category.exam : OTHER_BANKS;
-  const browserExams = [
-    ...exams,
-    ...(savedBanks.some((bank) => !exams.includes(bank.category?.exam)) ? [OTHER_BANKS] : []),
-  ];
-  const browserStages = unique(savedBanks
-    .filter((bank) => !browseExam || bankExam(bank) === browseExam)
-    .map((bank) => bank.category?.stage || "Other"));
-  const browserSubjects = unique(savedBanks
-    .filter((bank) =>
-      (!browseExam || bankExam(bank) === browseExam) &&
-      (!browseStage || (bank.category?.stage || "Other") === browseStage),
-    )
-    .flatMap((bank) => [
-      bank.category?.subject,
-      ...bankSubjects(bank).map(sectionName),
-    ]));
-  const browserTopics = unique(savedBanks
-    .filter((bank) =>
-      (!browseExam || bankExam(bank) === browseExam) &&
-      (!browseStage || (bank.category?.stage || "Other") === browseStage) &&
-      (!browseSubject ||
-        bank.category?.subject === browseSubject ||
-        bankSubjects(bank).some((subject) =>
-          sectionName(subject) === browseSubject,
-        )),
-    )
-    .flatMap((bank) => [
-      bank.category?.topic || (bank.category?.subject ? MIXED_TOPIC : ""),
-      ...bankSubjects(bank)
-        .filter((subject) =>
-          !browseSubject ||
-          bank.category?.subject === browseSubject ||
-          sectionName(subject) === browseSubject,
-        )
-        .flatMap((subject) => Array.isArray(subject?.topics)
-          ? subject.topics.map(sectionName)
-          : []),
-    ]));
-  const visibleBanks = savedBanks.filter((bank) => {
-    if (browseExam && bankExam(bank) !== browseExam) return false;
-    if (browseStage && (bank.category?.stage || "Other") !== browseStage) return false;
-    if (browseSubject &&
-      bank.category?.subject !== browseSubject &&
-      !bankSubjects(bank).some((subject) =>
-        sectionName(subject) === browseSubject,
-      )) return false;
-    if (browseTopic) {
-      const hasCategoryTopic = bank.category?.topic === browseTopic;
-      const hasNestedTopic = bankSubjects(bank).some((subject) =>
-        (!browseSubject || bank.category?.subject === browseSubject ||
-          sectionName(subject) === browseSubject) &&
-        (browseTopic === MIXED_TOPIC && !subject?.topics?.length ||
-          subject?.topics?.some((topic) =>
-            sectionName(topic) === browseTopic,
-          )),
+  const bankExam = (bank) =>
+    exams.includes(bank.category?.exam) ? bank.category.exam : OTHER_BANKS;
+  const browserExams = unique(savedBanks.map(bankExam));
+  const examBanks = savedBanks.filter((bank) => bankExam(bank) === browseExam);
+  const browserStages = unique(examBanks.map((bank) => bank.category?.stage || "Other"));
+  const stageBanks = examBanks.filter(
+    (bank) => (bank.category?.stage || "Other") === browseStage,
+  );
+  const browserSubjects = unique(stageBanks.flatMap(bankSubjectNames));
+  const subjectBanks = stageBanks.filter((bank) =>
+    bankSubjectNames(bank).includes(browseSubject),
+  );
+  const browserTopics = subjectBanks.flatMap((bank) => {
+    const nestedTopics = bankSubjects(bank)
+      .filter((subject) =>
+        !bank.category?.subject || sectionName(subject) === browseSubject,
+      )
+      .flatMap((subject) =>
+        Array.isArray(subject?.topics) ? subject.topics.map(sectionName) : [],
       );
-      if (!hasCategoryTopic && !hasNestedTopic) return false;
-    }
-    return true;
+    return unique([bank.category?.topic, ...nestedTopics])
+      .map((name) => ({ name, bank }));
   });
   const containsTree = upload?.layout === "subjects";
   const examsInUse = new Set(savedBanks.map((bank) => bank.category?.exam).filter(Boolean));
@@ -221,7 +174,6 @@ export function Library({ banks, exams, setExams, loading, refresh, loadBank, er
         setBrowseExam("");
         setBrowseStage("");
         setBrowseSubject("");
-        setBrowseTopic("");
       }
       await refresh();
     } catch (reason) {
@@ -318,6 +270,29 @@ export function Library({ banks, exams, setExams, loading, refresh, loadBank, er
     }
   }
 
+  async function openSavedBank(bank, selection) {
+    setLoadingSaved(true);
+    try {
+      await loadBank(bank.path || bank.name, undefined, selection);
+    } finally {
+      setLoadingSaved(false);
+    }
+  }
+
+  async function openAllTopics() {
+    setLoadingSaved(true);
+    try {
+      await loadAllTopics(
+        [...new Set(subjectBanks.map((bank) => bank.path).filter(Boolean))],
+        { exam: browseExam === OTHER_BANKS ? subjectBanks[0]?.category?.exam : browseExam,
+          stage: subjectBanks[0]?.category?.stage || browseStage,
+          subject: browseSubject },
+      );
+    } finally {
+      setLoadingSaved(false);
+    }
+  }
+
   return (
     <section className="glass bank-card">
       <div className="bank-heading">
@@ -331,69 +306,100 @@ export function Library({ banks, exams, setExams, loading, refresh, loadBank, er
         <section aria-labelledby="saved-bank-title">
           <h3 id="saved-bank-title">Saved banks</h3>
           <p className="bank-hint">Browse by exam, test, subject, and topic.</p>
-          <div className="bank-browser-filters">
-            <select aria-label="Filter by exam" value={browseExam} onChange={(event) => {
-              setBrowseExam(event.target.value);
-              setBrowseStage("");
-              setBrowseSubject("");
-              setBrowseTopic("");
-              setSelected("");
-            }}>
-              <option value="">All exams</option>
-              {browserExams.map((value) => <option key={value}>{value}</option>)}
-            </select>
-            <select aria-label="Filter by test" value={browseStage} disabled={!browseExam} onChange={(event) => {
-              setBrowseStage(event.target.value);
-              setBrowseSubject("");
-              setBrowseTopic("");
-              setSelected("");
-            }}>
-              <option value="">All tests</option>
-              {browserStages.map((value) => <option key={value}>{value}</option>)}
-            </select>
-            <select aria-label="Filter by subject" value={browseSubject} disabled={!browseStage} onChange={(event) => {
-              setBrowseSubject(event.target.value);
-              setBrowseTopic("");
-              setSelected("");
-            }}>
-              <option value="">All subjects</option>
-              {browserSubjects.map((value) => <option key={value}>{value}</option>)}
-            </select>
-            <select aria-label="Filter by topic" value={browseTopic} disabled={!browseSubject} onChange={(event) => {
-              setBrowseTopic(event.target.value);
-              setSelected("");
-            }}>
-              <option value="">All topics</option>
-              {browserTopics.map((value) => <option key={value}>{value}</option>)}
-            </select>
-          </div>
-          <div className="bank-saved-row">
-            <select
-              aria-label="Saved question banks"
-              value={selected}
-              onChange={(event) => setSelected(event.target.value)}
-              disabled={loading || !visibleBanks.length}
-            >
-              <option value="">Select a saved bank</option>
-              {visibleBanks.map((bank) => (
-                <option key={bank.path || bank.name} value={bank.path || bank.name}>{bank.name} — {bankPath(bank)}</option>
-              ))}
-            </select>
-            <button
-              className="secondary"
-              type="button"
-              disabled={!selected || loading || !visibleBanks.some((bank) => (bank.path || bank.name) === selected)}
-              onClick={() => loadBank(selected, undefined, { subject: browseSubject, topic: browseTopic })}
-            >
-              Load bank
-            </button>
-          </div>
+          {!loading && browserExams.length > 0 && (
+            <div className="bank-browser">
+              {!browseExam ? (
+                <>
+                  <h4>Choose an exam</h4>
+                  <div className="bank-browser-tags" role="group" aria-label="Saved exams">
+                    {browserExams.map((exam) => (
+                      <button className="bank-tag" key={exam} type="button"
+                        onClick={() => {
+                          setBrowseExam(exam);
+                          setBrowseStage("");
+                          setBrowseSubject("");
+                        }}>
+                        {exam}
+                      </button>
+                    ))}
+                  </div>
+                </>
+              ) : (
+                <>
+                  <nav className="bank-browser-crumbs" aria-label="Saved bank location">
+                    <button className="link" type="button" onClick={() => {
+                      setBrowseExam("");
+                      setBrowseStage("");
+                      setBrowseSubject("");
+                    }}>Exams</button>
+                    <span>›</span><strong>{browseExam}</strong>
+                    {browseStage && <>
+                      <span>›</span>
+                      <button className="link" type="button" onClick={() => {
+                        setBrowseStage("");
+                        setBrowseSubject("");
+                      }}>{browseStage}</button>
+                    </>}
+                    {browseSubject && <><span>›</span><strong>{browseSubject}</strong></>}
+                  </nav>
+                  {!browseStage && (
+                    <>
+                      <h4>Choose a test / stage</h4>
+                      <div className="bank-browser-tags" role="group" aria-label="Saved tests">
+                        {browserStages.map((stage) => (
+                          <button className="bank-tag" key={stage} type="button"
+                            onClick={() => {
+                              setBrowseStage(stage);
+                              setBrowseSubject("");
+                            }}>
+                            {stage}
+                          </button>
+                        ))}
+                      </div>
+                    </>
+                  )}
+                  {browseStage && !browseSubject && (
+                    <>
+                      <h4>Choose a subject</h4>
+                      <div className="bank-browser-tags" role="group" aria-label="Saved subjects">
+                        {browserSubjects.map((subject) => (
+                          <button className="bank-tag" key={subject} type="button"
+                            onClick={() => setBrowseSubject(subject)}>
+                            {subject}
+                          </button>
+                        ))}
+                      </div>
+                    </>
+                  )}
+                  {browseSubject && (
+                    <>
+                      <h4>Choose a topic</h4>
+                      <div className="bank-browser-tags" role="group" aria-label="Saved topics">
+                        <button className="bank-tag bank-tag-all" type="button"
+                          disabled={loadingSaved || !subjectBanks.some((bank) => bank.path)}
+                          onClick={openAllTopics}>
+                          {loadingSaved ? "Loading…" : `All topics (${browserTopics.length})`}
+                        </button>
+                        {browserTopics.map(({ name, bank }) => (
+                          <button className="bank-tag" key={`${bank.path || bank.name}:${name}`} type="button"
+                            disabled={loadingSaved}
+                            onClick={() => openSavedBank(bank, { subject: browseSubject, topic: name })}>
+                            {name}
+                          </button>
+                        ))}
+                      </div>
+                    </>
+                  )}
+                </>
+              )}
+            </div>
+          )}
           <button className="link bank-refresh" type="button" onClick={refresh} disabled={loading}>
             {loading ? "Loading banks…" : "Refresh list"}
           </button>
           {error && <p className="error" role="alert">{error}</p>}
-          {!loading && !visibleBanks.length && !error && (
-            <p className="bank-hint">No banks match these sections yet. Upload questions for this section to create one.</p>
+          {!loading && !browserExams.length && !error && (
+            <p className="bank-hint">No saved banks yet. Upload a JSON bank to create one.</p>
           )}
         </section>
         <form className="bank-upload" onSubmit={saveUpload}>

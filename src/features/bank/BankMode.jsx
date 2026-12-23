@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import {
   EXAM_PRESETS,
+  combineTopicBanks,
   normalizeBank,
   orderQuestions,
   localizedText,
@@ -56,6 +57,24 @@ export function BankMode({ onBack, onResumeChange }) {
     }
   }
 
+  async function loadAllTopics(paths, category) {
+    setError("");
+    try {
+      const banks = await Promise.all(paths.map(async (path) =>
+        normalizeBank((await requestBank(path)).bank),
+      ));
+      const bank = combineTopicBanks(banks, category, category.subject);
+      setActive({
+        name: `${category.subject} — All topics`,
+        bank,
+        selection: { subject: category.subject },
+      });
+      setStage("setup");
+    } catch (reason) {
+      setError(userMessage(reason, "We couldn't open these saved topics. Refresh the list and try again."));
+    }
+  }
+
   function startQuiz(questions, questionOrder) {
     setQuiz({
       questions: orderQuestions(questions, questionOrder),
@@ -93,7 +112,7 @@ export function BankMode({ onBack, onResumeChange }) {
             <button className="link" onClick={onBack}>Home</button>
           </div>
           <Library banks={banks} exams={exams} setExams={setExams} loading={loading}
-            refresh={refresh} loadBank={loadBank} error={error} />
+            refresh={refresh} loadBank={loadBank} loadAllTopics={loadAllTopics} error={error} />
         </main>
       )}
       {stage === "setup" && active && (
