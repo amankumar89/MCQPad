@@ -1,0 +1,460 @@
+{
+  "exam": "rrb-je",
+  "stage": "cbt-2",
+  "subject": {
+    "id": "computer-awareness",
+    "en": "Computer Awareness",
+    "hi": "कंप्यूटर जागरूकता"
+  },
+  "topic": {
+    "id": "networking-internet",
+    "en": "Networking & Internet",
+    "hi": "नेटवर्किंग और इंटरनेट"
+  },
+  "questions": [
+    {
+      "id": "question-24",
+      "label": "Q24",
+      "title": {
+        "en": "What does LAN stand for?",
+        "hi": "LAN का पूर्ण रूप क्या है?"
+      },
+      "options": [
+        {
+          "key": "A",
+          "en": "Large Area Network",
+          "hi": "लार्ज एरिया नेटवर्क"
+        },
+        {
+          "key": "B",
+          "en": "Local Area Network",
+          "hi": "लोकल एरिया नेटवर्क"
+        },
+        {
+          "key": "C",
+          "en": "Limited Access Node",
+          "hi": "लिमिटेड एक्सेस नोड"
+        },
+        {
+          "key": "D",
+          "en": "Linked Access Network",
+          "hi": "लिंक्ड एक्सेस नेटवर्क"
+        }
+      ],
+      "answers": [
+        "B"
+      ],
+      "explanation": {
+        "en": "LAN means Local Area Network. It connects devices within a limited area such as a home or office.",
+        "hi": "LAN का पूरा नाम Local Area Network है। यह घर या कार्यालय जैसे सीमित क्षेत्र के उपकरणों को जोड़ता है।"
+      }
+    },
+    {
+      "id": "question-25",
+      "label": "Q25",
+      "title": {
+        "en": "What is the typical range of a Local Area Network (LAN)?",
+        "hi": "लोकल एरिया नेटवर्क (LAN) की सामान्य सीमा कितनी है?"
+      },
+      "options": [
+        {
+          "key": "A",
+          "en": "More than 50 km",
+          "hi": "50 km से अधिक"
+        },
+        {
+          "key": "B",
+          "en": "Up to 5 km",
+          "hi": "5 km तक"
+        },
+        {
+          "key": "C",
+          "en": "Up to 1 km",
+          "hi": "1 km तक"
+        },
+        {
+          "key": "D",
+          "en": "Up to 10 km",
+          "hi": "10 km तक"
+        }
+      ],
+      "answers": [
+        "C"
+      ],
+      "explanation": {
+        "en": "The source key marks C (up to 1 km). A LAN covers a local area, but its actual reach depends on the network design. There is no universal 1 km limit.",
+        "hi": "स्रोत की उत्तर कुंजी में C (1 km तक) अंकित है। LAN का वास्तविक विस्तार नेटवर्क की संरचना पर निर्भर करता है। 1 km की सीमा सभी LAN पर लागू नहीं होती।"
+      }
+    },
+    {
+      "id": "question-26",
+      "label": "Q26",
+      "title": {
+        "en": "Which of the following is an example of a WAN?",
+        "hi": "WAN का उदाहरण कौन-सा है?"
+      },
+      "options": [
+        {
+          "key": "A",
+          "en": "A Bluetooth connection between a phone and a laptop",
+          "hi": "फोन और लैपटॉप के बीच ब्लूटूथ कनेक्शन"
+        },
+        {
+          "key": "B",
+          "en": "A university campus network",
+          "hi": "विश्वविद्यालय परिसर नेटवर्क"
+        },
+        {
+          "key": "C",
+          "en": "A home Wi-Fi network",
+          "hi": "घरेलू वाई-फाई नेटवर्क"
+        },
+        {
+          "key": "D",
+          "en": "The internet",
+          "hi": "इंटरनेट"
+        }
+      ],
+      "answers": [
+        "D"
+      ],
+      "explanation": {
+        "en": "A wide area network connects distant locations. The internet links networks across cities, countries and continents.",
+        "hi": "वाइड एरिया नेटवर्क दूर-दूर के स्थानों को जोड़ता है। इंटरनेट विभिन्न शहरों, देशों और महाद्वीपों के नेटवर्क को जोड़ता है।"
+      }
+    },
+    {
+      "id": "question-27",
+      "label": "Q27",
+      "title": {
+        "en": "If you want the primary recipient to see that others have received a copy of an email, you should enter their email addresses in the ______ field.",
+        "hi": "मुख्य प्राप्तकर्ता को दिखाना हो कि अन्य लोगों को भी ईमेल की प्रति मिली है, तो उनके ईमेल पते ______ फ़ील्ड में डालने चाहिए।"
+      },
+      "options": [
+        {
+          "key": "A",
+          "en": "Cc",
+          "hi": ""
+        },
+        {
+          "key": "B",
+          "en": "Bcc",
+          "hi": ""
+        },
+        {
+          "key": "C",
+          "en": "To",
+          "hi": ""
+        },
+        {
+          "key": "D",
+          "en": "Subject",
+          "hi": ""
+        }
+      ],
+      "answers": [
+        "A"
+      ],
+      "explanation": {
+        "en": "Cc sends a copy of the email and shows the copied recipients’ addresses to the main recipient.",
+        "hi": "Cc में जिन लोगों के पते लिखे जाते हैं, उन्हें ईमेल की प्रति मिलती है और मुख्य प्राप्तकर्ता उनके पते देख सकता है।"
+      }
+    },
+    {
+      "id": "question-28",
+      "label": "Q28",
+      "title": {
+        "en": "What happens when you click on the 'Forward' button in an email?",
+        "hi": "ईमेल में ‘Forward’ बटन क्लिक करने पर क्या होता है?"
+      },
+      "options": [
+        {
+          "key": "A",
+          "en": "The email is permanently deleted.",
+          "hi": "ईमेल स्थायी रूप से हटता है।"
+        },
+        {
+          "key": "B",
+          "en": "The email is automatically sent to all contacts.",
+          "hi": "ईमेल अपने आप सभी संपर्कों को जाता है।"
+        },
+        {
+          "key": "C",
+          "en": "The original message is copied into a new email draft.",
+          "hi": "मूल संदेश नए ईमेल मसौदे में कॉपी होता है।"
+        },
+        {
+          "key": "D",
+          "en": "A blank email opens.",
+          "hi": "खाली ईमेल खुलता है।"
+        }
+      ],
+      "answers": [
+        "C"
+      ],
+      "explanation": {
+        "en": "Forward creates a new draft containing the original message. You can add recipients and a note before sending it.",
+        "hi": "Forward मूल संदेश को लेकर नया ईमेल मसौदा बनाता है। भेजने से पहले आप प्राप्तकर्ताओं के पते और अपनी टिप्पणी जोड़ सकते हैं।"
+      }
+    },
+    {
+      "id": "question-29",
+      "label": "Q29",
+      "title": {
+        "en": "What is the purpose of the 'BCC' field in an email?",
+        "hi": "ईमेल में ‘BCC’ फ़ील्ड का उद्देश्य क्या है?"
+      },
+      "options": [
+        {
+          "key": "A",
+          "en": "It allows recipients to see each others' addresses.",
+          "hi": "प्राप्तकर्ता एक-दूसरे के पते देख सकते हैं।"
+        },
+        {
+          "key": "B",
+          "en": "It marks an email as urgent.",
+          "hi": "ईमेल अत्यावश्यक चिह्नित होता है।"
+        },
+        {
+          "key": "C",
+          "en": "It deletes an email after it is read.",
+          "hi": "पढ़ने के बाद ईमेल हटता है।"
+        },
+        {
+          "key": "D",
+          "en": "It hides recipients from each other.",
+          "hi": "प्राप्तकर्ता एक-दूसरे से छिपे रहते हैं।"
+        }
+      ],
+      "answers": [
+        "D"
+      ],
+      "explanation": {
+        "en": "Bcc hides the addresses entered in that field from other recipients. Addresses in To and Cc remain visible.",
+        "hi": "Bcc में लिखे पते अन्य प्राप्तकर्ताओं को दिखाई नहीं देते। To और Cc के पते दिखाई देते हैं।"
+      }
+    },
+    {
+      "id": "question-30",
+      "label": "Q30",
+      "title": {
+        "en": "Which of the following statements is true about the Outbox?",
+        "hi": "Outbox के बारे में सही कथन कौन-सा है?"
+      },
+      "options": [
+        {
+          "key": "A",
+          "en": "It contains emails that are currently being drafted.",
+          "hi": "इसमें लिखे जा रहे ईमेल रहते हैं।"
+        },
+        {
+          "key": "B",
+          "en": "It temporarily stores emails that are queued for sending.",
+          "hi": "भेजने की कतार के ईमेल अस्थायी रूप से रखता है।"
+        },
+        {
+          "key": "C",
+          "en": "It holds emails that have been successfully sent.",
+          "hi": "सफलतापूर्वक भेजे गए ईमेल रखता है।"
+        },
+        {
+          "key": "D",
+          "en": "It is used to receive incoming emails.",
+          "hi": "आने वाले ईमेल प्राप्त करता है।"
+        }
+      ],
+      "answers": [
+        "B"
+      ],
+      "explanation": {
+        "en": "The Outbox holds messages waiting to be sent. Drafts holds unfinished messages, and Sent Items holds messages already sent.",
+        "hi": "Outbox में वे ईमेल रहते हैं जो भेजे जाने की प्रतीक्षा में हैं। अधूरे ईमेल Drafts में और भेजे गए ईमेल Sent Items में रहते हैं।"
+      }
+    },
+    {
+      "id": "question-31",
+      "label": "Q31",
+      "title": {
+        "en": "What is the primary purpose of using a firewall on a Personal Computer?",
+        "hi": "पर्सनल कंप्यूटर पर फायरवॉल का मुख्य उद्देश्य क्या है?"
+      },
+      "options": [
+        {
+          "key": "A",
+          "en": "To block unauthorised access and protect the computer",
+          "hi": "अनधिकृत पहुँच रोकना और कंप्यूटर सुरक्षित रखना"
+        },
+        {
+          "key": "B",
+          "en": "To speed up internet connectivity",
+          "hi": "इंटरनेट की गति बढ़ाना"
+        },
+        {
+          "key": "C",
+          "en": "To increase storage space",
+          "hi": "भंडारण बढ़ाना"
+        },
+        {
+          "key": "D",
+          "en": "To clean up temporary files",
+          "hi": "अस्थायी फाइलें हटाना"
+        }
+      ],
+      "answers": [
+        "A"
+      ],
+      "explanation": {
+        "en": "A personal firewall checks network connections against rules and blocks unauthorised attempts to reach the computer.",
+        "hi": "व्यक्तिगत फायरवॉल नियमों के अनुसार नेटवर्क कनेक्शन जाँचता है और कंप्यूटर तक अनधिकृत पहुँच के प्रयास रोकता है।"
+      }
+    },
+    {
+      "id": "question-32",
+      "label": "Q32",
+      "title": {
+        "en": "What is the primary function of a computer firewall?",
+        "hi": "कंप्यूटर फायरवॉल का प्रमुख कार्य क्या है?"
+      },
+      "options": [
+        {
+          "key": "A",
+          "en": "To prevent unauthorised access to a private network",
+          "hi": "निजी नेटवर्क में अनधिकृत पहुँच रोकना"
+        },
+        {
+          "key": "B",
+          "en": "To store user passwords securely",
+          "hi": "उपयोगकर्ता पासवर्ड सुरक्षित रखना"
+        },
+        {
+          "key": "C",
+          "en": "To speed up internet connectivity",
+          "hi": "इंटरनेट की गति बढ़ाना"
+        },
+        {
+          "key": "D",
+          "en": "To detect and remove computer viruses",
+          "hi": "कंप्यूटर वायरस पहचानना और हटाना"
+        }
+      ],
+      "answers": [
+        "A"
+      ],
+      "explanation": {
+        "en": "A firewall protects a private network by allowing permitted traffic and blocking connections that violate its access rules.",
+        "hi": "फायरवॉल निजी नेटवर्क की सुरक्षा के लिए स्वीकृत ट्रैफिक को गुजरने देता है और पहुँच के नियमों का उल्लंघन करने वाले कनेक्शन रोकता है।"
+      }
+    },
+    {
+      "id": "question-33",
+      "label": "Q33",
+      "title": {
+        "en": "What is the primary function of a firewall tool in a computer network?",
+        "hi": "कंप्यूटर नेटवर्क में फायरवॉल टूल का मुख्य कार्य क्या है?"
+      },
+      "options": [
+        {
+          "key": "A",
+          "en": "To monitor and control incoming and outgoing network traffic",
+          "hi": "आने-जाने वाले नेटवर्क ट्रैफिक की निगरानी और नियंत्रण"
+        },
+        {
+          "key": "B",
+          "en": "To store data securely",
+          "hi": "डेटा सुरक्षित रखना"
+        },
+        {
+          "key": "C",
+          "en": "To speed up internet connections",
+          "hi": "इंटरनेट की गति बढ़ाना"
+        },
+        {
+          "key": "D",
+          "en": "To detect and remove viruses",
+          "hi": "वायरस पहचानना और हटाना"
+        }
+      ],
+      "answers": [
+        "A"
+      ],
+      "explanation": {
+        "en": "A firewall checks both incoming and outgoing network traffic. Its rules determine which traffic can pass.",
+        "hi": "फायरवॉल आने और जाने वाले दोनों प्रकार के नेटवर्क ट्रैफिक की जाँच करता है। उसके नियम तय करते हैं कि किस ट्रैफिक को गुजरने देना है।"
+      }
+    },
+    {
+      "id": "question-34",
+      "label": "Q34",
+      "title": {
+        "en": "Which type of computer virus attaches itself to executable files and gets activated when the file is run?",
+        "hi": "किस प्रकार का कंप्यूटर वायरस निष्पादन योग्य फाइलों से जुड़ता है और फाइल चलाने पर सक्रिय होता है?"
+      },
+      "options": [
+        {
+          "key": "A",
+          "en": "Macro Virus",
+          "hi": "मैक्रो वायरस"
+        },
+        {
+          "key": "B",
+          "en": "Worm",
+          "hi": "वर्म"
+        },
+        {
+          "key": "C",
+          "en": "Boot Sector Virus",
+          "hi": "बूट सेक्टर वायरस"
+        },
+        {
+          "key": "D",
+          "en": "File Infector Virus",
+          "hi": "फाइल इन्फेक्टर वायरस"
+        }
+      ],
+      "answers": [
+        "D"
+      ],
+      "explanation": {
+        "en": "A file infector virus attaches to an executable file. Running the infected program can activate the virus.",
+        "hi": "फाइल इन्फेक्टर वायरस निष्पादन योग्य फाइल से जुड़ता है। संक्रमित प्रोग्राम चलाने पर वायरस सक्रिय हो सकता है।"
+      }
+    },
+    {
+      "id": "question-35",
+      "label": "Q35",
+      "title": {
+        "en": "Which of the following is/are the primary reasons to fall in the trap of Email fraud or phishing? A) Paying attention to lucrative offers. B) Not checking on links or attachments from unknown senders C) Providing official information via email D) Paying attention to the company logo sent in the email",
+        "hi": "ईमेल धोखाधड़ी या फिशिंग में फँसने के मुख्य कारण कौन-से हैं? A) आकर्षक प्रस्तावों पर ध्यान देना। B) अज्ञात प्रेषकों के लिंक या संलग्नक न जाँचना। C) ईमेल से आधिकारिक जानकारी देना। D) ईमेल में भेजे कंपनी के लोगो पर ध्यान देना।"
+      },
+      "options": [
+        {
+          "key": "A",
+          "en": "A, B Only",
+          "hi": "केवल A, B"
+        },
+        {
+          "key": "B",
+          "en": "A only",
+          "hi": "केवल A"
+        },
+        {
+          "key": "C",
+          "en": "A, B, C Only",
+          "hi": "केवल A, B, C"
+        },
+        {
+          "key": "D",
+          "en": "A, B, D Only",
+          "hi": "केवल A, B, D"
+        }
+      ],
+      "answers": [
+        "C"
+      ],
+      "explanation": {
+        "en": "The source key marks C (statements A, B and C). Tempting offers, unchecked links or attachments, and sharing official information with an unverified sender can increase risk. Statement D is ambiguous because checking a logo and trusting it blindly are different actions.",
+        "hi": "स्रोत की उत्तर कुंजी में विकल्प C (कथन A, B और C) अंकित है। लुभावने प्रस्ताव, बिना जाँचे लिंक या संलग्नक और अपुष्ट प्रेषक को आधिकारिक जानकारी देना जोखिम बढ़ा सकते हैं। कथन D अस्पष्ट है क्योंकि लोगो की जाँच करना और उस पर आँख मूँदकर भरोसा करना अलग बातें हैं।"
+      }
+    }
+  ]
+}

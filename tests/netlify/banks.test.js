@@ -1,147 +1,225 @@
-import {test} from 'node:test'
-import assert from 'node:assert/strict'
-import banksHandler from '../../netlify/functions/banks.js'
-import {EXAM_PRESETS} from '../../shared/questionBankConstants.js'
-import {decodeContent, encodeContent} from '../../netlify/functions/lib/githubClient.js'
+import { test } from "node:test";
+import assert from "node:assert/strict";
+import banksHandler from "../../netlify/functions/banks.js";
+import { EXAM_PRESETS } from "../../shared/questionBankConstants.js";
+import { decodeContent, encodeContent } from "../../netlify/functions/lib/githubClient.js";
+
+const bank = {
+  exam: "rrb-je",
+  stage: "cbt-1",
+  subject: { id: "mathematics", en: "Mathematics", hi: "गणित" },
+  topic: { id: "number-system", en: "Number System", hi: "संख्या पद्धति" },
+  questions: [{
+    id: "je-cbt1-math-ns-001",
+    label: "Q1",
+    title: { en: "What is 2 + 2?", hi: "2 + 2 कितना है?" },
+    options: [
+      { key: "A", en: "2", hi: "२" },
+      { key: "B", en: "3", hi: "३" },
+      { key: "C", en: "4", hi: "४" },
+      { key: "D", en: "5", hi: "५" },
+    ],
+    answers: ["C"],
+    explanation: { en: "Add the two values.", hi: "दोनों संख्याओं को जोड़ें।" },
+  }],
+};
+const topicPath = "rrb-je/cbt-1/mathematics/number-system.json";
+const manifest = {
+  "rrb-je": {
+    "cbt-1": { mathematics: { "number-system": topicPath } },
+    "cbt-2": {},
+  },
+  "rrb-ntpc": {},
+  "rrb-alp": {},
+  "rrb-technician": {},
+  "rrb-section-controller": {},
+  "rrb-group-d": {},
+};
 
 function githubResponse(payload, status = 200) {
   return new Response(payload === null ? null : JSON.stringify(payload), {
     status,
-    headers: {'content-type': 'application/json'},
-  })
+    headers: { "content-type": "application/json" },
+  });
+}
+
+function content(value, sha = "index-sha") {
+  return { content: encodeContent(JSON.stringify(value)), sha };
 }
 
 function configureBankFunction(t, fetchMock) {
-  const originalFetch = globalThis.fetch
+  const originalFetch = globalThis.fetch;
   const originalEnv = Object.fromEntries(
-    ['GITHUB_TOKEN', 'GITHUB_OWNER', 'GITHUB_REPO', 'GITHUB_BRANCH']
+    ["GITHUB_TOKEN", "GITHUB_OWNER", "GITHUB_REPO", "GITHUB_BRANCH"]
       .map((key) => [key, process.env[key]]),
-  )
+  );
   Object.assign(process.env, {
-    GITHUB_TOKEN: 'test-token',
-    GITHUB_OWNER: 'test-owner',
-    GITHUB_REPO: 'test-repo',
-    GITHUB_BRANCH: 'main',
-  })
-  globalThis.fetch = fetchMock
+    GITHUB_TOKEN: "test-token",
+    GITHUB_OWNER: "test-owner",
+    GITHUB_REPO: "test-repo",
+    GITHUB_BRANCH: "main",
+  });
+  globalThis.fetch = fetchMock;
   t.after(() => {
-    globalThis.fetch = originalFetch
+    globalThis.fetch = originalFetch;
     for (const [key, value] of Object.entries(originalEnv)) {
-      if (value === undefined) delete process.env[key]
-      else process.env[key] = value
+      if (value === undefined) delete process.env[key];
+      else process.env[key] = value;
     }
-  })
+  });
 }
 
-function requestBankFunction(query, method = 'GET') {
-  return banksHandler(new Request(`https://mcqpad.test/.netlify/functions/banks${query}`, {method}))
+function requestBankFunction(query, method = "GET", body) {
+  return banksHandler(new Request(`https://mcqpad.test/.netlify/functions/banks${query}`, {
+    method,
+    ...(body ? {
+      headers: { "content-type": "application/json" },
+      body: JSON.stringify(body),
+    } : {}),
+  }));
 }
 
-test('GitHub content encoding preserves Hindi UTF-8 text',()=>{
-  const content=JSON.stringify({question:{en:'Solve x + 2 = 5.',hi:'x + 2 = 5 हल करें।'}})
-  assert.equal(decodeContent(encodeContent(content)),content)
-})
+test("GitHub content encoding preserves Hindi UTF-8 text", () => {
+  const text = JSON.stringify({ question: { en: "Solve x + 2 = 5.", hi: "x + 2 = 5 हल करें।" } });
+  assert.equal(decodeContent(encodeContent(text)), text);
+});
 
-test('lists the six default exams and excludes the reserved catalog file from banks',async(t)=>{
-  configureBankFunction(t,async(url)=>{
-    const path=new URL(url).pathname
-    if(path.endsWith('/contents/data')) return githubResponse([
-      {name:'exams.json',type:'file'},
-      {name:'legacy.json',type:'file'}
-    ])
-    if(path.endsWith('/contents/data/exams.json')) return githubResponse(null,404)
-    if(path.endsWith('/contents/data/legacy.json')) return githubResponse({
-      content:Buffer.from(JSON.stringify({subjects:[]})).toString('base64')
-    })
-    assert.fail(`Unexpected GitHub request: ${url}`)
-  })
-  const response=await requestBankFunction('?action=list')
-  const data=await response.json()
-  assert.equal(response.status,200)
-  assert.deepEqual(EXAM_PRESETS,[
-    'RRB-JE','RRB-NTPC','RRB-ALP','RRB-Technician','RRB-Section-Controller','RRB Group D'
-  ])
-  assert.deepEqual(data.exams,EXAM_PRESETS)
-  assert.deepEqual(data.banks.map((bank)=>bank.name),['legacy'])
-})
+test("lists standalone topic files using the nested manifest", async (t) => {
+  configureBankFunction(t, async (url) => {
+    const path = new URL(url).pathname;
+    if (path.endsWith("/contents/data/index.json"))
+      return githubResponse(content(manifest));
+    if (path.endsWith(`/contents/data/${topicPath}`))
+      return githubResponse(content(bank, "topic-sha"));
+    assert.fail(`Unexpected GitHub request: ${url}`);
+  });
+  const response = await requestBankFunction("?action=list");
+  const data = await response.json();
+  assert.equal(response.status, 200);
+  assert.deepEqual(data.exams, EXAM_PRESETS);
+  assert.deepEqual(data.banks.map((item) => item.path), [topicPath]);
+  assert.equal(data.banks[0].name, "Number System");
+  assert.equal(data.banks[0].category.exam, "RRB-JE");
+  assert.equal(data.banks[0].category.stage, "CBT-1");
+});
 
-test('refuses to remove an exam while a saved bank uses it',async(t)=>{
-  const storedExams=Buffer.from(JSON.stringify(EXAM_PRESETS)).toString('base64')
-  configureBankFunction(t,async(url)=>{
-    const path=new URL(url).pathname
-    if(path.endsWith('/contents/data/exams.json'))
-      return githubResponse({content:storedExams,sha:'exam-sha'})
-    if(path.endsWith('/contents/data'))
-      return githubResponse([{name:'used.json',type:'file'}])
-    if(path.endsWith('/contents/data/used.json'))
-      return githubResponse({content:Buffer.from(JSON.stringify({
-        category:{exam:'RRB-JE'},subjects:[]
-      })).toString('base64')})
-    assert.fail(`Unexpected GitHub request: ${url}`)
-  })
-  const response=await requestBankFunction('?action=exam&name=RRB-JE','DELETE')
-  assert.equal(response.status,409)
-  assert.match((await response.json()).error,/saved question banks/)
-})
+test("loads only a topic registered in the manifest", async (t) => {
+  configureBankFunction(t, async (url) => {
+    const path = new URL(url).pathname;
+    if (path.endsWith("/contents/data/index.json"))
+      return githubResponse(content(manifest));
+    if (path.endsWith(`/contents/data/${topicPath}`))
+      return githubResponse(content(bank));
+    assert.fail(`Unexpected GitHub request: ${url}`);
+  });
+  const response = await requestBankFunction(`?action=load&path=${encodeURIComponent(topicPath)}`);
+  assert.equal(response.status, 200);
+  assert.deepEqual((await response.json()).bank, bank);
+});
 
-test('removes an unused exam from the shared GitHub catalog using its current SHA',async(t)=>{
-  const storedExams=Buffer.from(JSON.stringify(EXAM_PRESETS)).toString('base64')
-  let update
-  configureBankFunction(t,async(url,options={})=>{
-    const path=new URL(url).pathname
-    if(path.endsWith('/contents/data/exams.json') && options.method==='PUT') {
-      update=JSON.parse(options.body)
-      return githubResponse({content:update.content,sha:'new-sha'})
+test("saves a standalone topic file and adds its path to index.json", async (t) => {
+  let fileUpdate;
+  let indexUpdate;
+  configureBankFunction(t, async (url, options = {}) => {
+    const path = new URL(url).pathname;
+    if (path.endsWith("/contents/data/index.json") && options.method === "PUT") {
+      indexUpdate = JSON.parse(options.body);
+      return githubResponse({ sha: "updated-index" });
     }
-    if(path.endsWith('/contents/data/exams.json'))
-      return githubResponse({content:storedExams,sha:'exam-sha'})
-    if(path.endsWith('/contents/data')) return githubResponse([])
-    assert.fail(`Unexpected GitHub request: ${url}`)
-  })
-  const response=await requestBankFunction('?action=exam&name=RRB-JE','DELETE')
-  const data=await response.json()
-  const updatedExams=JSON.parse(Buffer.from(update.content,'base64').toString('utf8'))
-  assert.equal(response.status,200)
-  assert.equal(update.sha,'exam-sha')
-  assert.deepEqual(updatedExams,EXAM_PRESETS.filter((exam)=>exam!=='RRB-JE'))
-  assert.deepEqual(data.exams,updatedExams)
-})
-
-test('restores the default shared exam list when the catalog file does not exist',async(t)=>{
-  let update
-  configureBankFunction(t,async(url,options={})=>{
-    const path=new URL(url).pathname
-    if(path.endsWith('/contents/data/exams.json') && options.method==='PUT') {
-      update=JSON.parse(options.body)
-      return githubResponse({content:update.content,sha:'new-sha'})
+    if (path.endsWith("/contents/data/index.json"))
+      return githubResponse(content({ ...manifest, "rrb-je": {} }));
+    if (path.endsWith(`/contents/data/${topicPath}`) && options.method === "PUT") {
+      fileUpdate = JSON.parse(options.body);
+      return githubResponse({ sha: "topic-sha" });
     }
-    if(path.endsWith('/contents/data/exams.json')) return githubResponse(null,404)
-    assert.fail(`Unexpected GitHub request: ${url}`)
-  })
-  const response=await requestBankFunction('?action=restore-exams','POST')
-  const data=await response.json()
-  assert.equal(response.status,200)
-  assert.equal(update.sha,undefined)
-  assert.deepEqual(JSON.parse(Buffer.from(update.content,'base64').toString('utf8')),EXAM_PRESETS)
-  assert.deepEqual(data.exams,EXAM_PRESETS)
-})
+    if (path.endsWith(`/contents/data/${topicPath}`)) return githubResponse(null, 404);
+    assert.fail(`Unexpected GitHub request: ${url}`);
+  });
+  const response = await requestBankFunction("", "POST", { bank });
+  const data = await response.json();
+  assert.equal(response.status, 201);
+  assert.equal(data.path, topicPath);
+  assert.deepEqual(JSON.parse(decodeContent(fileUpdate.content)), bank);
+  assert.equal(indexUpdate.sha, "index-sha");
+  assert.deepEqual(
+    JSON.parse(decodeContent(indexUpdate.content)),
+    { ...manifest, "rrb-je": { "cbt-1": { mathematics: { "number-system": topicPath } } } },
+  );
+});
 
-test('rejects uploads that use an exam removed from the shared list',async(t)=>{
-  const storedExams=Buffer.from(JSON.stringify(EXAM_PRESETS.filter((exam)=>exam!=='RRB-JE'))).toString('base64')
-  configureBankFunction(t,async(url)=>{
-    const path=new URL(url).pathname
-    if(path.endsWith('/contents/data/exams.json'))
-      return githubResponse({content:storedExams,sha:'exam-sha'})
-    assert.fail(`Unexpected GitHub request: ${url}`)
-  })
-  const response=await banksHandler(new Request('https://mcqpad.test/.netlify/functions/banks',{
-    method:'POST',
-    headers:{'content-type':'application/json'},
-    body:JSON.stringify({
-      name:'retired exam bank',
-      content:{category:{exam:'RRB-JE'},subjects:[]}
-    })
-  }))
-  assert.equal(response.status,409)
-  assert.match((await response.json()).error,/no longer available/)
-})
+test("refuses to remove an exam that still contains topic banks", async (t) => {
+  configureBankFunction(t, async (url) => {
+    const path = new URL(url).pathname;
+    if (path.endsWith("/contents/data/index.json"))
+      return githubResponse(content(manifest));
+    assert.fail(`Unexpected GitHub request: ${url}`);
+  });
+  const response = await requestBankFunction("?action=exam&name=RRB-JE", "DELETE");
+  assert.equal(response.status, 409);
+  assert.match((await response.json()).error, /saved topic question banks/);
+});
+
+test("removes an unused exam from index.json using its current SHA", async (t) => {
+  let indexUpdate;
+  const emptyStageManifest = { ...manifest, "rrb-je": { "cbt-1": {} } };
+  configureBankFunction(t, async (url, options = {}) => {
+    const path = new URL(url).pathname;
+    if (path.endsWith("/contents/data/index.json") && options.method === "PUT") {
+      indexUpdate = JSON.parse(options.body);
+      return githubResponse({ sha: "updated-index" });
+    }
+    if (path.endsWith("/contents/data/index.json"))
+      return githubResponse(content(emptyStageManifest));
+    assert.fail(`Unexpected GitHub request: ${url}`);
+  });
+  const response = await requestBankFunction("?action=exam&name=RRB-JE", "DELETE");
+  const data = await response.json();
+  assert.equal(response.status, 200);
+  assert.equal(indexUpdate.sha, "index-sha");
+  assert.deepEqual(JSON.parse(decodeContent(indexUpdate.content)), {
+    "rrb-ntpc": {},
+    "rrb-alp": {},
+    "rrb-technician": {},
+    "rrb-section-controller": {},
+    "rrb-group-d": {},
+  });
+  assert.deepEqual(data.exams, EXAM_PRESETS.filter((exam) => exam !== "RRB-JE"));
+});
+
+test("restores default exams by adding empty manifest entries", async (t) => {
+  let indexUpdate;
+  configureBankFunction(t, async (url, options = {}) => {
+    const path = new URL(url).pathname;
+    if (path.endsWith("/contents/data/index.json") && options.method === "PUT") {
+      indexUpdate = JSON.parse(options.body);
+      return githubResponse({ sha: "updated-index" });
+    }
+    if (path.endsWith("/contents/data/index.json"))
+      return githubResponse(content({ "rrb-je": {} }));
+    assert.fail(`Unexpected GitHub request: ${url}`);
+  });
+  const response = await requestBankFunction("?action=restore-exams", "POST");
+  assert.equal(response.status, 200);
+  assert.deepEqual((await response.json()).exams, EXAM_PRESETS);
+  assert.deepEqual(
+    JSON.parse(decodeContent(indexUpdate.content)),
+    Object.fromEntries(EXAM_PRESETS.map((exam) => [
+      exam.toLowerCase().replace(/[^a-z0-9]+/g, "-"),
+      exam === "RRB-JE" ? {} : {},
+    ])),
+  );
+});
+
+test("rejects a topic whose exam is absent from the manifest", async (t) => {
+  configureBankFunction(t, async (url) => {
+    const path = new URL(url).pathname;
+    if (path.endsWith("/contents/data/index.json"))
+      return githubResponse(content({ "rrb-je": {} }));
+    assert.fail(`Unexpected GitHub request: ${url}`);
+  });
+  const response = await requestBankFunction("", "POST", {
+    bank: { ...bank, exam: "rrb-ntpc" },
+  });
+  assert.equal(response.status, 409);
+  assert.match((await response.json()).error, /no longer available/);
+});

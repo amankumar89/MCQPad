@@ -1,0 +1,19 @@
+{
+  "rrb-je": {
+    "cbt-2": {
+      "computer-awareness": {
+        "computer-fundamentals": "rrb-je/cbt-2/computer-awareness/computer-fundamentals.json",
+        "computer-hardware": "rrb-je/cbt-2/computer-awareness/computer-hardware.json",
+        "computer-software": "rrb-je/cbt-2/computer-awareness/computer-software.json",
+        "networking-internet": "rrb-je/cbt-2/computer-awareness/networking-internet.json",
+        "shortcuts-computer-terms": "rrb-je/cbt-2/computer-awareness/shortcuts-computer-terms.json",
+        "it-emerging-technology": "rrb-je/cbt-2/computer-awareness/it-emerging-technology.json"
+      }
+    }
+  },
+  "rrb-ntpc": {},
+  "rrb-alp": {},
+  "rrb-technician": {},
+  "rrb-section-controller": {},
+  "rrb-group-d": {}
+}

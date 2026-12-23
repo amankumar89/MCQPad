@@ -9,6 +9,60 @@ import {
 
 export { EXAM_PRESETS, MIXED_TOPIC, STAGE_PRESETS, SUBJECT_PRESETS };
 
+export function topicBankId(value) {
+  return String(value || "")
+    .normalize("NFKD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-|-$/g, "");
+}
+
+export function topicBankPath(bank) {
+  const parts = [
+    bank?.exam,
+    bank?.stage,
+    bank?.subject?.id,
+    bank?.topic?.id,
+  ];
+  if (parts.some((part) => typeof part !== "string" || !part.trim()))
+    throw new Error("A topic bank needs exam, stage, subject, and topic IDs.");
+  const ids = parts.map(topicBankId);
+  if (ids.some((id) => !id))
+    throw new Error("Use IDs containing letters or numbers for each topic bank section.");
+  return `${ids.join("/")}.json`;
+}
+
+export function serializeTopicBank(exam, stage, subject, topic) {
+  const toLocalized = (value) => ({
+    en: value?.en || "",
+    hi: value?.hi || "",
+  });
+  return {
+    exam: topicBankId(exam),
+    stage: topicBankId(stage),
+    subject: {
+      id: topicBankId(subject.name.en),
+      ...toLocalized(subject.name),
+    },
+    topic: {
+      id: topicBankId(topic.name.en),
+      ...toLocalized(topic.name),
+    },
+    questions: topic.questions.map((question) => ({
+      id: question.id,
+      label: question.label,
+      title: toLocalized(question.text),
+      options: question.options.map((option) => ({
+        key: option.key,
+        ...toLocalized(option.text),
+      })),
+      answers: [question.answer],
+      explanation: toLocalized(question.explanation),
+    })),
+  };
+}
+
 function validationError(path, message) {
   const parts = [];
   const subject = path.match(/subjects\[(\d+)\]/);
@@ -66,7 +120,7 @@ function assertUnique(items, path) {
 
 function normalizeOptions(value, path) {
   const entries = Array.isArray(value)
-    ? value.map((option, index) => [OPTIONS[index], option])
+    ? value.map((option, index) => [option?.key ?? OPTIONS[index], option])
     : value && typeof value === "object"
       ? Object.entries(value)
       : [];
@@ -96,6 +150,47 @@ function normalizeOptions(value, path) {
 }
 
 export function normalizeBank(input, selectedCategory) {
+  if (
+    input && typeof input === "object" && !Array.isArray(input) &&
+    typeof input.exam === "string" && typeof input.stage === "string" &&
+    input.subject && typeof input.subject === "object" &&
+    input.topic && typeof input.topic === "object" &&
+    Array.isArray(input.questions)
+  ) {
+    const questions = input.questions.map((question, index) => {
+      if (!Array.isArray(question?.answers) || question.answers.length !== 1)
+        throw validationError(`questions[${index}].answers`, "provide exactly one correct option letter.");
+      return {
+        ...question,
+        question: question.title,
+        options: Array.isArray(question.options)
+          ? question.options.map((option) => ({
+            key: option?.key,
+            text: { en: option?.en, hi: option?.hi },
+          }))
+          : question.options,
+        answer: question.answers[0],
+      };
+    });
+    return normalizeBank({
+      category: {
+        exam: EXAM_PRESETS.find((value) => topicBankId(value) === input.exam) || input.exam,
+        stage: STAGE_PRESETS.find((value) => topicBankId(value) === input.stage) || input.stage,
+        subject: input.subject.en,
+        topic: input.topic.en,
+      },
+      subjects: [{
+        id: input.subject.id,
+        name: input.subject,
+        topics: [{
+          id: input.topic.id,
+          name: input.topic,
+          questions,
+        }],
+      }],
+    });
+  }
+
   const categoryInput = selectedCategory ?? input?.category;
   const category = categoryInput && typeof categoryInput === "object"
     ? Object.fromEntries(

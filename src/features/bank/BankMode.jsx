@@ -3,6 +3,7 @@ import {
   EXAM_PRESETS,
   normalizeBank,
   orderQuestions,
+  localizedText,
 } from "./model.js";
 import { Library } from "./components/Library.jsx";
 import { Quiz, QuizResults, QuizSetup } from "./components/QuizFlow.jsx";
@@ -44,7 +45,11 @@ export function BankMode({ onBack }) {
       const bank = alreadyNormalized
         ? alreadyNormalized
         : normalizeBank((await requestBank(name)).bank);
-      setActive({ name, bank, selection });
+      const topicName = bank.subjects[0]?.topics[0]?.name;
+      const displayName = localizedText(topicName, "English") ||
+        banks.find((item) => item.path === name)?.name ||
+        name;
+      setActive({ name: displayName, bank, selection });
       setStage("setup");
     } catch (reason) {
       setError(userMessage(reason, "We couldn't open that question bank. Refresh the list and try again."));

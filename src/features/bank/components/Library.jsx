@@ -7,6 +7,8 @@ import {
   SUBJECT_PRESETS,
   localizedText,
   normalizeBank,
+  serializeTopicBank,
+  topicBankPath,
 } from "../model.js";
 import {
   removeExam,
@@ -73,7 +75,6 @@ function CategoryField({ id, label, value, onChange, options, newLabel, customVa
 
 export function Library({ banks, exams, setExams, loading, refresh, loadBank, error }) {
   const [selected, setSelected] = useState("");
-  const [fileName, setFileName] = useState("");
   const [upload, setUpload] = useState(null);
   const [uploadError, setUploadError] = useState("");
   const [saving, setSaving] = useState(false);
@@ -252,7 +253,12 @@ export function Library({ banks, exams, setExams, loading, refresh, loadBank, er
     if (!file) return;
     try {
       const parsed = JSON.parse(await file.text());
-      const layout = Array.isArray(parsed?.questions) ? "questions" : "subjects";
+      const layout = parsed && typeof parsed.exam === "string" &&
+        typeof parsed.stage === "string" && parsed.subject && parsed.topic &&
+        Array.isArray(parsed.questions)
+        ? "topic"
+        : Array.isArray(parsed?.questions) ? "questions" : "subjects";
+      if (layout === "topic") normalizeBank(parsed);
       if (layout === "questions" && parsed.questions.length === 0)
         throw new Error("Add at least one question to this file.");
       if (layout === "subjects") {
@@ -260,7 +266,6 @@ export function Library({ banks, exams, setExams, loading, refresh, loadBank, er
         setSubjectChoice("");
         setTopicChoice("");
       }
-      setFileName(file.name.replace(/\.json$/i, ""));
       setUpload({ content: parsed, layout });
     } catch (reason) {
       setUploadError(reason instanceof SyntaxError
@@ -271,25 +276,41 @@ export function Library({ banks, exams, setExams, loading, refresh, loadBank, er
 
   async function saveUpload(event) {
     event.preventDefault();
-    if (!upload || !fileName.trim()) return;
+    if (!upload) return;
     setSaving(true);
     setUploadError("");
     try {
-      const exam = selectedExam;
-      const stage = selectedStage;
-      if (!exam || !stage) throw new Error("Choose an exam and test before saving this bank.");
-      const category = { exam, stage };
-      if (upload.layout === "questions") {
-        if (!selectedSubject || !selectedTopic)
-          throw new Error("Choose a subject and topic, or select Mixed Questions.");
-        category.subject = selectedSubject;
-        if (selectedTopic !== MIXED_TOPIC) category.topic = selectedTopic;
+      let topicBanks;
+      if (upload.layout === "topic") {
+        topicBanks = [{ content: upload.content }];
+      } else {
+        const exam = selectedExam;
+        const stage = selectedStage;
+        if (!exam || !stage) throw new Error("Choose an exam and test before saving this bank.");
+        const category = { exam, stage };
+        if (upload.layout === "questions") {
+          if (!selectedSubject || !selectedTopic)
+            throw new Error("Choose a subject and topic, or select Mixed Questions.");
+          category.subject = selectedSubject;
+          if (selectedTopic !== MIXED_TOPIC) category.topic = selectedTopic;
+        }
+        const normalized = normalizeBank(upload.content, category);
+        topicBanks = normalized.subjects.flatMap((subject) =>
+          subject.topics.map((topic) => ({
+            content: serializeTopicBank(exam, stage, subject, topic),
+          })),
+        );
       }
-      const bank = normalizeBank(upload.content, category);
-      const content = { category: bank.category, subjects: bank.subjects };
-      await saveBank(fileName.trim(), content);
+      let last;
+      for (const bank of topicBanks) {
+        const { path } = await saveBank(bank.content);
+        if (path !== topicBankPath(bank.content))
+          throw new Error("The topic bank was saved to an unexpected location. Refresh the list before continuing.");
+        last = { path, normalized: normalizeBank(bank.content) };
+      }
+      if (!last) throw new Error("Add at least one topic before saving this bank.");
       await refresh();
-      loadBank(fileName.trim(), bank);
+      loadBank(last.path, last.normalized);
     } catch (reason) {
       setUploadError(userMessage(reason, "We couldn't save this question bank."));
     } finally {
@@ -355,13 +376,13 @@ export function Library({ banks, exams, setExams, loading, refresh, loadBank, er
             >
               <option value="">Select a saved bank</option>
               {visibleBanks.map((bank) => (
-                <option key={bank.name} value={bank.name}>{bank.name} — {bankPath(bank)}</option>
+                <option key={bank.path || bank.name} value={bank.path || bank.name}>{bank.name} — {bankPath(bank)}</option>
               ))}
             </select>
             <button
               className="secondary"
               type="button"
-              disabled={!selected || loading || !visibleBanks.some((bank) => bank.name === selected)}
+              disabled={!selected || loading || !visibleBanks.some((bank) => (bank.path || bank.name) === selected)}
               onClick={() => loadBank(selected, undefined, { subject: browseSubject, topic: browseTopic })}
             >
               Load bank
@@ -377,6 +398,9 @@ export function Library({ banks, exams, setExams, loading, refresh, loadBank, er
         </section>
         <form className="bank-upload" onSubmit={saveUpload}>
           <h3>Upload a JSON bank</h3>
+          {upload?.layout === "topic" ? (
+            <p className="bank-hint">This topic file's exam, stage, subject and topic IDs determine its saved folder.</p>
+          ) : <>
           <CategoryField
             id="upload-exam"
             label="Exam"
@@ -476,6 +500,7 @@ export function Library({ banks, exams, setExams, loading, refresh, loadBank, er
           {containsTree && (
             <p className="bank-hint">This file already has its own subjects and topics. They will be kept as they are.</p>
           )}
+          </>}
           <label htmlFor="bank-file">JSON file</label>
           <input
             id="bank-file"
@@ -483,22 +508,16 @@ export function Library({ banks, exams, setExams, loading, refresh, loadBank, er
             accept=".json,application/json"
             onChange={(event) => readFile(event.target.files?.[0])}
           />
-          <label htmlFor="bank-name">Bank name</label>
-          <input
-            id="bank-name"
-            type="text"
-            maxLength={80}
-            value={fileName}
-            onChange={(event) => setFileName(event.target.value)}
-            placeholder="e.g. Biology revision"
-          />
           {upload && (
             <p className="bank-hint">
-              {upload.layout === "subjects" ? "Ready to save this structured bank." : "Ready to save these questions."}
+              {upload.layout === "topic" ? "Ready to save this topic bank." :
+                upload.layout === "subjects" ? "Each subject/topic in this file will be saved as its own topic bank." :
+                  "Ready to save these questions as one topic bank."}
             </p>
           )}
           {uploadError && <p className="error" role="alert">{uploadError}</p>}
-          <button className="primary bank-full" type="submit" disabled={!upload || !fileName.trim() || saving}>
+          <p className="bank-hint">Topic files are stored under data/&lt;exam&gt;/&lt;stage&gt;/&lt;subject&gt;/.</p>
+          <button className="primary bank-full" type="submit" disabled={!upload || saving}>
             <CloudUpload size={18} />{saving ? "Saving…" : "Save to GitHub"}
           </button>
         </form>

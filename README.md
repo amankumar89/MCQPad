@@ -15,53 +15,53 @@ For a Git-based deployment, put the extracted MCQPad project files at the reposi
 | `GITHUB_REPO` | The repository name |
 | `GITHUB_BRANCH` | The branch where banks should be saved |
 
-Keep the token only in Netlify's environment settings; it is never included in client code. Banks are saved as `data/<name>.json`. A name already in use is rejected rather than overwritten. The shared exam list is stored in `data/exams.json`; it starts with the six RRB exams below. An exam can be removed only when no saved bank uses it, and the default list can be restored from the Question Bank screen. Attempts are saved as individual files in `data/attempt-history/` only after the user confirms; there is no application-level attempt-count limit.
+Keep the token only in Netlify's environment settings; it is never included in client code. Each topic bank is saved as `data/<exam>/<stage>/<subject>/<topic>.json`; `data/index.json` is the single catalog mapping those IDs to topic file paths. A topic ID/path already in use is rejected rather than overwritten. The index starts with the six RRB exams below; exams without banks have empty entries. An exam can be removed only when it has no saved banks, and the default entries can be restored from the Question Bank screen. Attempts are saved separately under `data/attempt-history/` only after the user confirms; there is no application-level attempt-count limit.
 
 ## Question Bank JSON
 
-Organize banks as **Exam → Test/stage → Subject → Topic**. The six available exams are RRB-JE, RRB-NTPC, RRB-ALP, RRB-Technician, RRB-Section-Controller and RRB Group D. CBT-1, CBT-2 and a combined CBT-1/CBT-2 bank are available; add a custom test or stage when needed. Subject choices include Mathematics, Reasoning, Science, Physics, Chemistry, Biology, Static GK, Current Affairs, Computer and Environment. You can add custom subjects and topics while uploading. Choose **Mixed Questions** when a bank should not be assigned to a specific topic. Saved banks can be browsed by these sections.
+Organize banks as **Exam → Test/stage → Subject → Topic**. The six available exams are RRB-JE, RRB-NTPC, RRB-ALP, RRB-Technician, RRB-Section-Controller and RRB Group D. CBT-1, CBT-2 and a combined CBT-1/CBT-2 stage are available; add a custom stage, subject or topic while uploading. Saved banks can be browsed by these sections.
 
-For a single subject/topic bank, upload a UTF-8 JSON file with a `questions` array; the selected sections are saved with it:
+Every topic file is standalone and follows this schema. `exam`, `stage`, `subject.id` and `topic.id` are lowercase IDs used in the folder path; localized names and question text are used for display. Each question has one correct answer in its `answers` array:
 
 ```json
 {
+  "exam": "rrb-je",
+  "stage": "cbt-1",
+  "subject": { "id": "mathematics", "en": "Mathematics", "hi": "गणित" },
+  "topic": { "id": "number-system", "en": "Number System", "hi": "संख्या पद्धति" },
   "questions": [
     {
-      "question": { "en": "Solve x + 2 = 5.", "hi": "x + 2 = 5 हल करें।" },
-      "options": ["1", "2", "3", "4"],
-      "answer": "C",
-      "explanation": { "en": "Subtract 2 from both sides.", "hi": "दोनों तरफ़ से 2 घटाएँ।" }
+      "id": "je-cbt1-math-ns-001",
+      "label": "Q1",
+      "title": { "en": "What is 2 + 2?", "hi": "2 + 2 कितना है?" },
+      "options": [
+        { "key": "A", "en": "2", "hi": "२" },
+        { "key": "B", "en": "3", "hi": "३" },
+        { "key": "C", "en": "4", "hi": "४" },
+        { "key": "D", "en": "5", "hi": "५" }
+      ],
+      "answers": ["C"],
+      "explanation": { "en": "Add both values.", "hi": "दोनों संख्याओं को जोड़ें।" }
     }
   ]
 }
 ```
 
-You can also upload a full `subjects` array, where each subject contains topics and each topic contains questions; those sections are read from the file. Text fields accept a string or `{ "en": "...", "hi": "..." }`. Option arrays receive A–D keys automatically, or options can be provided as an object keyed by A–D. Missing IDs and question labels are generated. Every question needs at least two options and a correct answer matching an option key.
+`data/index.json` maps the IDs to paths relative to `data/`:
 
 ```json
 {
-  "subjects": [
-    {
-      "name": { "en": "Mathematics", "hi": "गणित" },
-      "topics": [
-        {
-          "name": "Algebra",
-          "questions": [
-            {
-              "question": { "en": "Solve x + 2 = 5.", "hi": "x + 2 = 5 हल करें।" },
-              "options": ["1", "2", "3", "4"],
-              "answer": "C",
-              "explanation": { "en": "Subtract 2 from both sides.", "hi": "दोनों तरफ़ से 2 घटाएँ।" }
-            }
-          ]
-        }
-      ]
+  "rrb-je": {
+    "cbt-1": {
+      "mathematics": {
+        "number-system": "rrb-je/cbt-1/mathematics/number-system.json"
+      }
     }
-  ]
+  }
 }
 ```
 
-Choose a saved bank by exam, test/stage, subject and topic. Then choose one or more topics, set English, Hindi or both languages, and select sequential or random question order. Bank quizzes award one mark for a correct answer and zero for an incorrect or unattempted question. Results can be filtered by all, correct, incorrect, marked for review or unattempted questions, with explanations shown where provided. Text is rendered with line breaks preserved.
+The Question Bank uploader also accepts the earlier compact `questions` format and nested `subjects`/`topics` format, validates and converts them into one standalone file per topic, then updates the manifest. No `syllabus.json` files are used. Choose a saved bank by exam, test/stage, subject and topic; set English, Hindi or both languages and select sequential or random question order. Bank quizzes award one mark for a correct answer and zero for an incorrect or unattempted question. Results can be filtered by all, correct, incorrect, marked for review or unattempted questions, with explanations shown where provided. Text is rendered with line breaks preserved.
 
 ## Practice
 

@@ -1,0 +1,682 @@
+{
+  "exam": "rrb-je",
+  "stage": "cbt-2",
+  "subject": {
+    "id": "computer-awareness",
+    "en": "Computer Awareness",
+    "hi": "कंप्यूटर जागरूकता"
+  },
+  "topic": {
+    "id": "computer-software",
+    "en": "Computer Software",
+    "hi": "कंप्यूटर सॉफ्टवेयर"
+  },
+  "questions": [
+    {
+      "id": "question-6",
+      "label": "Q6",
+      "title": {
+        "en": "What is the function of the Linux Shell?",
+        "hi": "Linux Shell का कार्य क्या है?"
+      },
+      "options": [
+        {
+          "key": "A",
+          "en": "To directly manage hardware resources",
+          "hi": "हार्डवेयर संसाधनों का सीधे प्रबंधन"
+        },
+        {
+          "key": "B",
+          "en": "To store user data",
+          "hi": "उपयोगकर्ता डेटा सहेजना"
+        },
+        {
+          "key": "C",
+          "en": "To create and delete partitions",
+          "hi": "पार्टिशन बनाना और हटाना"
+        },
+        {
+          "key": "D",
+          "en": "To execute user commands and act as an interface between the user and the kernel",
+          "hi": "उपयोगकर्ता के आदेश चलाना और उपयोगकर्ता व कर्नेल के बीच इंटरफेस बनना"
+        }
+      ],
+      "answers": [
+        "D"
+      ],
+      "explanation": {
+        "en": "The shell interprets commands and runs programs. It lets users interact with the operating system and use services provided by the kernel.",
+        "hi": "शेल उपयोगकर्ता के आदेश समझकर प्रोग्राम चलाता है। इसके माध्यम से उपयोगकर्ता ऑपरेटिंग सिस्टम से संवाद करता है और कर्नेल की सेवाओं का उपयोग करता है।"
+      }
+    },
+    {
+      "id": "question-7",
+      "label": "Q7",
+      "title": {
+        "en": "Which operating system is known for its open-source nature and community-driven development for desktops and laptops?",
+        "hi": "डेस्कटॉप और लैपटॉप के लिए कौन-सा ऑपरेटिंग सिस्टम अपने खुले स्रोत और समुदाय आधारित विकास के लिए जाना जाता है?"
+      },
+      "options": [
+        {
+          "key": "A",
+          "en": "Windows",
+          "hi": ""
+        },
+        {
+          "key": "B",
+          "en": "Linux",
+          "hi": ""
+        },
+        {
+          "key": "C",
+          "en": "iOS",
+          "hi": ""
+        },
+        {
+          "key": "D",
+          "en": "macOS",
+          "hi": ""
+        }
+      ],
+      "answers": [
+        "B"
+      ],
+      "explanation": {
+        "en": "Linux is open source. Developers and users worldwide contribute to the kernel and desktop distributions.",
+        "hi": "Linux का स्रोत कोड खुला है। दुनिया भर के डेवलपर और उपयोगकर्ता इसके कर्नेल और डेस्कटॉप वितरणों के विकास में योगदान देते हैं।"
+      }
+    },
+    {
+      "id": "question-8",
+      "label": "Q8",
+      "title": {
+        "en": "Which of the following is NOT an example of system software?",
+        "hi": "कौन सिस्टम सॉफ्टवेयर का उदाहरण नहीं है?"
+      },
+      "options": [
+        {
+          "key": "A",
+          "en": "macOS",
+          "hi": ""
+        },
+        {
+          "key": "B",
+          "en": "Microsoft Word",
+          "hi": ""
+        },
+        {
+          "key": "C",
+          "en": "Windows 10",
+          "hi": ""
+        },
+        {
+          "key": "D",
+          "en": "Linux",
+          "hi": ""
+        }
+      ],
+      "answers": [
+        "B"
+      ],
+      "explanation": {
+        "en": "Microsoft Word is an application for creating and editing documents. The other three choices are operating systems.",
+        "hi": "Microsoft Word दस्तावेज बनाने और संपादित करने का एप्लिकेशन है। बाकी तीन विकल्प ऑपरेटिंग सिस्टम हैं।"
+      }
+    },
+    {
+      "id": "question-9",
+      "label": "Q9",
+      "title": {
+        "en": "How can we locate a file with a known extension but an unknown name in a large directory?",
+        "hi": "बड़ी डायरेक्टरी में ज्ञात एक्सटेंशन लेकिन अज्ञात नाम वाली फाइल कैसे खोजेंगे?"
+      },
+      "options": [
+        {
+          "key": "A",
+          "en": "Using the dir command",
+          "hi": "dir कमांड से"
+        },
+        {
+          "key": "B",
+          "en": "Using the Search box in File Explorer with *.ext",
+          "hi": "File Explorer के Search बॉक्स में *.ext डालकर"
+        },
+        {
+          "key": "C",
+          "en": "Checking the Recycle Bin",
+          "hi": "Recycle Bin जाँचकर"
+        },
+        {
+          "key": "D",
+          "en": "Through File Explorer",
+          "hi": "File Explorer से"
+        }
+      ],
+      "answers": [
+        "B"
+      ],
+      "explanation": {
+        "en": "In File Explorer, * matches any file name. For example, searching for *.pdf finds files with the .pdf extension in the search location.",
+        "hi": "File Explorer में * किसी भी फाइल नाम से मेल खाता है। उदाहरण के लिए, *.pdf खोजने पर चुने हुए स्थान की .pdf एक्सटेंशन वाली फाइलें मिलती हैं।"
+      }
+    },
+    {
+      "id": "question-10",
+      "label": "Q10",
+      "title": {
+        "en": "Which of the following options must be DISABLED before manually setting the date and time in Windows?",
+        "hi": "Windows में तारीख और समय हाथ से सेट करने से पहले कौन-सा विकल्प बंद करना चाहिए?"
+      },
+      "options": [
+        {
+          "key": "A",
+          "en": "Set time zone globally",
+          "hi": "वैश्विक समय क्षेत्र सेट करें"
+        },
+        {
+          "key": "B",
+          "en": "Night Light",
+          "hi": "रात्रि प्रकाश"
+        },
+        {
+          "key": "C",
+          "en": "Enable multiple clocks",
+          "hi": "कई घड़ियाँ सक्षम करें"
+        },
+        {
+          "key": "D",
+          "en": "Set time automatically",
+          "hi": "समय अपने आप सेट करें"
+        }
+      ],
+      "answers": [
+        "D"
+      ],
+      "explanation": {
+        "en": "Turning off “Set time automatically” lets you set the date and time manually in Windows.",
+        "hi": "Windows में “Set time automatically” बंद करने पर आप तारीख और समय स्वयं सेट कर सकते हैं।"
+      }
+    },
+    {
+      "id": "question-11",
+      "label": "Q11",
+      "title": {
+        "en": "Which of the following is an example of database management software?",
+        "hi": "डेटाबेस प्रबंधन सॉफ्टवेयर का उदाहरण कौन-सा है?"
+      },
+      "options": [
+        {
+          "key": "A",
+          "en": "Notepad",
+          "hi": ""
+        },
+        {
+          "key": "B",
+          "en": "PowerPoint",
+          "hi": ""
+        },
+        {
+          "key": "C",
+          "en": "Microsoft Access",
+          "hi": ""
+        },
+        {
+          "key": "D",
+          "en": "MS Paint",
+          "hi": ""
+        }
+      ],
+      "answers": [
+        "C"
+      ],
+      "explanation": {
+        "en": "Microsoft Access stores records in tables and lets users retrieve data with queries.",
+        "hi": "Microsoft Access रिकॉर्ड को तालिकाओं में रखता है। उपयोगकर्ता क्वेरी के माध्यम से उनमें से डेटा निकाल सकते हैं।"
+      }
+    },
+    {
+      "id": "question-12",
+      "label": "Q12",
+      "title": {
+        "en": "Which formula should be entered in cell C2 to multiply the values of cells A2 and B2 in Excel?",
+        "hi": "Excel में A2 और B2 के मानों का गुणन करने के लिए C2 में कौन-सा सूत्र डालना चाहिए?"
+      },
+      "options": [
+        {
+          "key": "A",
+          "en": "=A2+B2",
+          "hi": ""
+        },
+        {
+          "key": "B",
+          "en": "=MULTIPLY(A2,B2)",
+          "hi": ""
+        },
+        {
+          "key": "C",
+          "en": "=A2*B2",
+          "hi": ""
+        },
+        {
+          "key": "D",
+          "en": "=A2-B2",
+          "hi": ""
+        }
+      ],
+      "answers": [
+        "C"
+      ],
+      "explanation": {
+        "en": "Excel uses * for multiplication. Entering =A2*B2 in C2 displays the product of the two cell values.",
+        "hi": "Excel में गुणा के लिए * का उपयोग होता है। C2 में =A2*B2 लिखने पर दोनों सेल के मानों का गुणनफल मिलता है।"
+      }
+    },
+    {
+      "id": "question-13",
+      "label": "Q13",
+      "title": {
+        "en": "Which of the following MS Excel functions is used to convert a numeric value into a text with a specific format?",
+        "hi": "MS Excel में संख्यात्मक मान को विशिष्ट प्रारूप के टेक्स्ट में बदलने के लिए किस फंक्शन का उपयोग होता है?"
+      },
+      "options": [
+        {
+          "key": "A",
+          "en": "TEXT()",
+          "hi": ""
+        },
+        {
+          "key": "B",
+          "en": "NUMBERTOTEXT()",
+          "hi": ""
+        },
+        {
+          "key": "C",
+          "en": "VALUE()",
+          "hi": ""
+        },
+        {
+          "key": "D",
+          "en": "FORMAT()",
+          "hi": ""
+        }
+      ],
+      "answers": [
+        "A"
+      ],
+      "explanation": {
+        "en": "TEXT converts a number to text using a format code. For example, =TEXT(7,\"000\") returns the text \"007\".",
+        "hi": "TEXT दिए गए प्रारूप के अनुसार संख्या को टेक्स्ट में बदलता है। उदाहरण के लिए, =TEXT(7,\"000\") का परिणाम \"007\" टेक्स्ट है।"
+      }
+    },
+    {
+      "id": "question-14",
+      "label": "Q14",
+      "title": {
+        "en": "What happens when you use the 'Sort A to Z' option on a column containing text?",
+        "hi": "टेक्स्ट वाले कॉलम में ‘Sort A to Z’ विकल्प का उपयोग करने पर क्या होता है?"
+      },
+      "options": [
+        {
+          "key": "A",
+          "en": "The text is sorted from Z to A.",
+          "hi": "टेक्स्ट Z से A क्रम में लगता है।"
+        },
+        {
+          "key": "B",
+          "en": "The text is converted into numbers.",
+          "hi": "टेक्स्ट संख्याओं में बदलता है।"
+        },
+        {
+          "key": "C",
+          "en": "The text remains unchanged.",
+          "hi": "टेक्स्ट अपरिवर्तित रहता है।"
+        },
+        {
+          "key": "D",
+          "en": "The text is sorted alphabetically from A to Z.",
+          "hi": "टेक्स्ट A से Z तक वर्णक्रम में लगता है।"
+        }
+      ],
+      "answers": [
+        "D"
+      ],
+      "explanation": {
+        "en": "Sort A to Z arranges text in ascending alphabetical order. For example, Apple comes before Banana.",
+        "hi": "Sort A to Z टेक्स्ट को वर्णमाला के बढ़ते क्रम में लगाता है। उदाहरण के लिए, Apple पहले और Banana बाद में आता है।"
+      }
+    },
+    {
+      "id": "question-15",
+      "label": "Q15",
+      "title": {
+        "en": "Which of the following is the correct way to insert a new column in a spreadsheet?",
+        "hi": "स्प्रेडशीट में नया कॉलम डालने का सही तरीका क्या है?"
+      },
+      "options": [
+        {
+          "key": "A",
+          "en": "Go to Home > Insert > Insert Sheet Columns.",
+          "hi": "Home > Insert > Insert Sheet Columns पर जाएँ।"
+        },
+        {
+          "key": "B",
+          "en": "Use Ctrl + Z to insert a column.",
+          "hi": "कॉलम डालने के लिए Ctrl + Z का उपयोग करें।"
+        },
+        {
+          "key": "C",
+          "en": "Press Ctrl + X and then Insert.",
+          "hi": "Ctrl + X और फिर Insert दबाएँ।"
+        },
+        {
+          "key": "D",
+          "en": "Go to File > New > Column.",
+          "hi": "File > New > Column पर जाएँ।"
+        }
+      ],
+      "answers": [
+        "A"
+      ],
+      "explanation": {
+        "en": "In Excel, Home > Insert > Insert Sheet Columns adds a new column to the left of the selected column.",
+        "hi": "Excel में Home > Insert > Insert Sheet Columns चुनने पर चयनित कॉलम के बाईं ओर नया कॉलम जुड़ता है।"
+      }
+    },
+    {
+      "id": "question-16",
+      "label": "Q16",
+      "title": {
+        "en": "If cell A1 = 10 and B1 = 20, what will `=A1+B1` return?",
+        "hi": "यदि सेल A1 = 10 और B1 = 20 है तो =A1+B1 क्या लौटाएगा?"
+      },
+      "options": [
+        {
+          "key": "A",
+          "en": "1020",
+          "hi": ""
+        },
+        {
+          "key": "B",
+          "en": "200",
+          "hi": ""
+        },
+        {
+          "key": "C",
+          "en": "30",
+          "hi": ""
+        },
+        {
+          "key": "D",
+          "en": "Error",
+          "hi": "त्रुटि"
+        }
+      ],
+      "answers": [
+        "C"
+      ],
+      "explanation": {
+        "en": "The + operator adds the numeric values in A1 and B1. Here, 10 + 20 = 30.",
+        "hi": "+ चिह्न A1 और B1 के संख्यात्मक मान जोड़ता है। यहाँ 10 + 20 = 30 है।"
+      }
+    },
+    {
+      "id": "question-17",
+      "label": "Q17",
+      "title": {
+        "en": "Which function returns the smallest value?",
+        "hi": "कौन-सा फंक्शन सबसे छोटा मान लौटाता है?"
+      },
+      "options": [
+        {
+          "key": "A",
+          "en": "AVERAGE",
+          "hi": ""
+        },
+        {
+          "key": "B",
+          "en": "MIN()",
+          "hi": ""
+        },
+        {
+          "key": "C",
+          "en": "MAX()",
+          "hi": ""
+        },
+        {
+          "key": "D",
+          "en": "COUNT()",
+          "hi": ""
+        }
+      ],
+      "answers": [
+        "B"
+      ],
+      "explanation": {
+        "en": "MIN returns the smallest number in a range. For example, =MIN(8,3,5) returns 3.",
+        "hi": "MIN दी गई संख्याओं में सबसे छोटा मान लौटाता है। उदाहरण के लिए, =MIN(8,3,5) का परिणाम 3 है।"
+      }
+    },
+    {
+      "id": "question-18",
+      "label": "Q18",
+      "title": {
+        "en": "Where can one find the option to change a PowerPoint template?",
+        "hi": "PowerPoint टेम्पलेट बदलने का विकल्प कहाँ मिलता है?"
+      },
+      "options": [
+        {
+          "key": "A",
+          "en": "Design → Themes",
+          "hi": ""
+        },
+        {
+          "key": "B",
+          "en": "View → Slide Master",
+          "hi": ""
+        },
+        {
+          "key": "C",
+          "en": "Home → Layout",
+          "hi": ""
+        },
+        {
+          "key": "D",
+          "en": "Insert → Themes",
+          "hi": ""
+        }
+      ],
+      "answers": [
+        "A"
+      ],
+      "explanation": {
+        "en": "The Design tab contains the Themes gallery. Selecting a theme changes the presentation’s colours, fonts and effects.",
+        "hi": "Design टैब में Themes गैलरी होती है। थीम चुनने से प्रस्तुति के रंग, फ़ॉन्ट और प्रभाव बदलते हैं।"
+      }
+    },
+    {
+      "id": "question-19",
+      "label": "Q19",
+      "title": {
+        "en": "What file extension is used to save an MS PowerPoint 2021 presentation?",
+        "hi": "MS PowerPoint 2021 प्रस्तुति सहेजने के लिए कौन-सा फाइल एक्सटेंशन उपयोग होता है?"
+      },
+      "options": [
+        {
+          "key": "A",
+          "en": ".pdf",
+          "hi": ""
+        },
+        {
+          "key": "B",
+          "en": ".xlsx",
+          "hi": ""
+        },
+        {
+          "key": "C",
+          "en": ".pptx",
+          "hi": ""
+        },
+        {
+          "key": "D",
+          "en": ".docx",
+          "hi": ""
+        }
+      ],
+      "answers": [
+        "C"
+      ],
+      "explanation": {
+        "en": "PowerPoint 2021 saves a standard presentation as a .pptx file by default. The .xlsx and .docx extensions belong to Excel and Word.",
+        "hi": "PowerPoint 2021 सामान्य प्रस्तुति को डिफ़ॉल्ट रूप से .pptx फाइल में सहेजता है। .xlsx और .docx क्रमशः Excel और Word के एक्सटेंशन हैं।"
+      }
+    },
+    {
+      "id": "question-20",
+      "label": "Q20",
+      "title": {
+        "en": "You want to automatically advance slides with narration and animations during a presentation. Which MS PowerPoint feature should you use to achieve this?",
+        "hi": "प्रस्तुति में वर्णन और एनिमेशन के साथ स्लाइड अपने आप आगे बढ़ाने के लिए MS PowerPoint की किस सुविधा का उपयोग करेंगे?"
+      },
+      "options": [
+        {
+          "key": "A",
+          "en": "Action Buttons",
+          "hi": "एक्शन बटन"
+        },
+        {
+          "key": "B",
+          "en": "Presenter View",
+          "hi": "प्रस्तुतकर्ता दृश्य"
+        },
+        {
+          "key": "C",
+          "en": "Slide Sorter",
+          "hi": "स्लाइड सॉर्टर"
+        },
+        {
+          "key": "D",
+          "en": "Rehearse Timings",
+          "hi": "समय का पूर्वाभ्यास"
+        }
+      ],
+      "answers": [
+        "D"
+      ],
+      "explanation": {
+        "en": "Rehearse Timings saves the time spent on each slide so slides can advance automatically. Recording narration is a separate step.",
+        "hi": "Rehearse Timings हर स्लाइड पर बिताया गया समय सहेजता है ताकि स्लाइड अपने आप आगे बढ़ें। आवाज़ रिकॉर्ड करने के लिए अलग से रिकॉर्डिंग करनी होती है।"
+      }
+    },
+    {
+      "id": "question-21",
+      "label": "Q21",
+      "title": {
+        "en": "Which Quick Style type is applied only to selected words or individual characters within a paragraph in MS Word 2010?",
+        "hi": "MS Word 2010 के अनुच्छेद में केवल चुने हुए शब्दों या अलग-अलग अक्षरों पर किस प्रकार की Quick Style लगती है?"
+      },
+      "options": [
+        {
+          "key": "A",
+          "en": "Character styles",
+          "hi": "कैरेक्टर शैलियाँ"
+        },
+        {
+          "key": "B",
+          "en": "Paragraph styles",
+          "hi": "अनुच्छेद शैलियाँ"
+        },
+        {
+          "key": "C",
+          "en": "Linked styles",
+          "hi": "लिंक्ड शैलियाँ"
+        },
+        {
+          "key": "D",
+          "en": "Page styles",
+          "hi": "पृष्ठ शैलियाँ"
+        }
+      ],
+      "answers": [
+        "A"
+      ],
+      "explanation": {
+        "en": "A character style changes the formatting of selected letters or words within a paragraph. The rest of the paragraph keeps its formatting.",
+        "hi": "कैरेक्टर शैली से अनुच्छेद में चुने हुए अक्षरों या शब्दों का प्रारूप बदलता है। शेष अनुच्छेद का प्रारूप वैसा ही रहता है।"
+      }
+    },
+    {
+      "id": "question-22",
+      "label": "Q22",
+      "title": {
+        "en": "Which mouse pointer appears when adjusting column width / cell width in a table?",
+        "hi": "तालिका में कॉलम या सेल की चौड़ाई बदलते समय कौन-सा माउस पॉइंटर दिखता है?"
+      },
+      "options": [
+        {
+          "key": "A",
+          "en": "↔ (Horizontal double-headed arrow)",
+          "hi": "↔ (क्षैतिज दोमुखी तीर)"
+        },
+        {
+          "key": "B",
+          "en": "Hand cursor",
+          "hi": "हाथ का कर्सर"
+        },
+        {
+          "key": "C",
+          "en": "I-beam (Text cursor)",
+          "hi": "I-बीम (टेक्स्ट कर्सर)"
+        },
+        {
+          "key": "D",
+          "en": "↕ (Vertical double-headed arrow)",
+          "hi": "↕ (ऊर्ध्वाधर दोमुखी तीर)"
+        }
+      ],
+      "answers": [
+        "A"
+      ],
+      "explanation": {
+        "en": "Dragging a column boundary left or right changes its width. The horizontal double-headed arrow (↔) shows these two directions.",
+        "hi": "कॉलम की सीमा को बाएँ या दाएँ खींचने से चौड़ाई बदलती है। क्षैतिज दोमुखी तीर (↔) इन्हीं दोनों दिशाओं को दिखाता है।"
+      }
+    },
+    {
+      "id": "question-23",
+      "label": "Q23",
+      "title": {
+        "en": "What is the purpose of the Collation option in the Print settings?",
+        "hi": "प्रिंट सेटिंग्स में Collation विकल्प का उद्देश्य क्या है?"
+      },
+      "options": [
+        {
+          "key": "A",
+          "en": "To select a custom print range",
+          "hi": "मनचाही प्रिंट सीमा चुनना"
+        },
+        {
+          "key": "B",
+          "en": "To change the printer selection",
+          "hi": "प्रिंटर का चयन बदलना"
+        },
+        {
+          "key": "C",
+          "en": "To print all the pages of a document as a set",
+          "hi": "दस्तावेज के सभी पृष्ठ एक सेट के रूप में छापना"
+        },
+        {
+          "key": "D",
+          "en": "To adjust the page orientation",
+          "hi": "पृष्ठ का अभिविन्यास बदलना"
+        }
+      ],
+      "answers": [
+        "C"
+      ],
+      "explanation": {
+        "en": "Collation prints each copy as a complete set. Two copies of a three-page document print in the order 1, 2, 3 and then 1, 2, 3.",
+        "hi": "Collation में हर प्रति पूरे सेट के रूप में छपती है। तीन पृष्ठों की दो प्रतियाँ छापने पर क्रम 1, 2, 3 और फिर 1, 2, 3 होता है।"
+      }
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 import {test} from 'node:test'
 import assert from 'node:assert/strict'
-import {normalizeBank, orderQuestions, summarizeAttempt, localizedText, SUBJECT_PRESETS, MIXED_TOPIC} from '../../../src/features/bank/model.js'
+import {normalizeBank, orderQuestions, summarizeAttempt, localizedText, SUBJECT_PRESETS, MIXED_TOPIC, serializeTopicBank, topicBankPath} from '../../../src/features/bank/model.js'
 import {EXAM_PRESETS} from '../../../shared/questionBankConstants.js'
 
 test('normalizes bilingual bank text, generated IDs, labels, and option keys',()=>{
@@ -38,6 +38,37 @@ test('assigns question-list uploads to an exam, stage, subject, and topic or mix
   assert.ok(EXAM_PRESETS.includes('RRB-Section-Controller'))
   assert.ok(SUBJECT_PRESETS.includes('Current Affairs'))
   assert.throws(()=>normalizeBank({questions}),/Choose an exam, test, and subject/)
+})
+
+test('normalizes and serializes a standalone bilingual topic bank at its folder path',()=>{
+  const source={
+    exam:'rrb-je',
+    stage:'cbt-1',
+    subject:{id:'mathematics',en:'Mathematics',hi:'गणित'},
+    topic:{id:'number-system',en:'Number System',hi:'संख्या पद्धति'},
+    questions:[{
+      id:'je-cbt1-math-ns-001',
+      label:'Q1',
+      title:{en:'What is 2 + 2?',hi:'2 + 2 कितना है?'},
+      options:[
+        {key:'A',en:'2',hi:'२'},
+        {key:'B',en:'3',hi:'३'},
+        {key:'C',en:'4',hi:'४'},
+        {key:'D',en:'5',hi:'५'}
+      ],
+      answers:['C'],
+      explanation:{en:'Add both values.',hi:'दोनों संख्याओं को जोड़ें।'}
+    }]
+  }
+  const normalized=normalizeBank(source)
+  const serialized=serializeTopicBank(
+    'RRB-JE','CBT-1',normalized.subjects[0],normalized.subjects[0].topics[0]
+  )
+  assert.equal(normalized.subjects[0].topics[0].questions[0].answer,'C')
+  assert.equal(normalized.subjects[0].topics[0].questions[0].options[2].text.hi,'४')
+  assert.equal(topicBankPath(serialized),'rrb-je/cbt-1/mathematics/number-system.json')
+  assert.deepEqual(serialized,source)
+  assert.throws(()=>normalizeBank({...source,questions:[{...source.questions[0],answers:['A','B']}]}),/exactly one correct option/)
 })
 
 test('rejects question banks with missing answers, invalid answers, or too few options',()=>{

@@ -24,15 +24,15 @@ export async function listBanks() {
   return readResponse(await fetch(`${API}?action=list`));
 }
 
-export async function loadBank(name) {
-  return readResponse(await fetch(`${API}?action=load&name=${encodeURIComponent(name)}`));
+export async function loadBank(path) {
+  return readResponse(await fetch(`${API}?action=load&path=${encodeURIComponent(path)}`));
 }
 
-export async function saveBank(name, content) {
+export async function saveBank(bank) {
   return readResponse(await fetch(API, {
     method: "POST",
     headers: { "content-type": "application/json" },
-    body: JSON.stringify({ name, content }),
+    body: JSON.stringify({ bank }),
   }));
 }
 
