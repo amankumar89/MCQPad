@@ -33,7 +33,21 @@ test("exam, stage, subject and bank data use the existing catalogs and folders",
 
   assert.ok(Object.keys(examStages).length > 0);
   assert.ok(subjects.length > 0);
-  assert.ok(bankFiles.length > 0);
+  const indexedPaths = [...new Set(
+    Object.values(index).flatMap((stages) =>
+      Object.values(stages).flatMap((subjectsById) =>
+        Object.values(subjectsById).flatMap((topics) =>
+          Object.values(topics).map((entry) =>
+            typeof entry === "string" ? entry : entry.path,
+          ),
+        ),
+      ),
+    ),
+  )].sort();
+  const bankPaths = bankFiles.map((file) =>
+    path.relative(DATA.pathname, file).split(path.sep).join("/"),
+  ).sort();
+  assert.deepEqual(indexedPaths, bankPaths);
 
   for (const file of bankFiles) {
     const bank = JSON.parse(fs.readFileSync(file, "utf8"));

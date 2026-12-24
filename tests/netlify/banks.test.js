@@ -189,7 +189,7 @@ test("builds an index for existing banks when the index is missing", async (t) =
   );
 });
 
-test("lists indexed banks without fetching their question files", async (t) => {
+test("checks indexed bank files without fetching their question content", async (t) => {
   const index = {
     "rrb-je": {
       "cbt-1": {
@@ -205,7 +205,7 @@ test("lists indexed banks without fetching their question files", async (t) => {
     },
   };
   const files = createFiles(EXAM_STAGE_PRESETS, [
-    [topicPath, bank],
+    [topicPath, { ...bank, year: 2024 }],
     ["index.json", index],
   ]);
   const requests = githubMock(files, t);
@@ -216,8 +216,38 @@ test("lists indexed banks without fetching their question files", async (t) => {
   assert.equal(data.banks[0].year, 2024);
   assert.deepEqual(
     requests.map(({ path }) => path).sort(),
-    ["data/exam-stages.json", "data/index.json"],
+    ["data/exam-stages.json", "data/index.json", "data/rrb-je/cbt-1/mathematics"],
   );
+});
+
+test("removes deleted bank files and empty exams from the index", async (t) => {
+  const deletedPath = "rrb-je/cbt-1/mathematics/deleted.json";
+  const index = {
+    "rrb-je": {
+      "cbt-1": {
+        mathematics: {
+          "number-system": {
+            path: topicPath,
+            topicName: { en: bank.topic.en, hi: bank.topic.hi },
+            subjectName: bank.subject,
+          },
+          deleted: {
+            path: deletedPath,
+            topicName: { en: "Deleted", hi: "" },
+            subjectName: bank.subject,
+          },
+        },
+      },
+    },
+  };
+  const files = createFiles(EXAM_STAGE_PRESETS, [["index.json", index]]);
+  githubMock(files, t);
+
+  const response = await requestBankFunction("?action=list");
+  const data = await response.json();
+  assert.equal(response.status, 200);
+  assert.deepEqual(data.banks, []);
+  assert.deepEqual(JSON.parse(files.get("data/index.json")), {});
 });
 
 test("upgrades path-only indexes with current bank display metadata", async (t) => {

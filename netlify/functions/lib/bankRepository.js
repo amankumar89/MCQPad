@@ -472,28 +472,64 @@ export async function listBankSummaries(owner, repo, branch, token) {
     index = await scanBankIndex(owner, repo, branch, token);
     await writeIndex(owner, repo, branch, token, index, sha);
   } else {
-    const entriesByPath = new Map();
+    const entriesByDirectory = new Map();
     for (const [exam, stages] of Object.entries(index)) {
       for (const [stage, subjects] of Object.entries(stages)) {
         for (const [subject, topics] of Object.entries(subjects)) {
           for (const [topic, entry] of Object.entries(topics)) {
-            if (typeof entry !== "string") continue;
-            const entries = entriesByPath.get(entry) || [];
-            entries.push({ exam, stage, subject, topic });
-            entriesByPath.set(entry, entries);
+            const path = typeof entry === "string" ? entry : entry.path;
+            const directory = path.slice(0, path.lastIndexOf("/"));
+            const entries = entriesByDirectory.get(directory) || [];
+            entries.push({ exam, stage, subject, topic, path });
+            entriesByDirectory.set(directory, entries);
           }
         }
       }
     }
-    if (entriesByPath.size) {
-      for (const [path, entries] of entriesByPath) {
-        const bank = await readTopic(owner, repo, branch, token, path);
-        for (const entry of entries)
-          index[entry.exam][entry.stage][entry.subject][entry.topic] =
-            topicIndexEntry(bank, path, entry.topic);
+    let changed = false;
+    const banksByPath = new Map();
+    for (const [directory, entries] of entriesByDirectory) {
+      const files = await listDirectory(owner, repo, branch, token, directory);
+      const fileNames = new Set(
+        files.filter((file) => file.type === "file").map((file) => file.name),
+      );
+      for (const entry of entries) {
+        const indexedTopics = index[entry.exam][entry.stage][entry.subject];
+        if (!fileNames.has(entry.path.slice(directory.length + 1))) {
+          delete indexedTopics[entry.topic];
+          changed = true;
+          continue;
+        }
+        if (typeof indexedTopics[entry.topic] === "string") {
+          let bank = banksByPath.get(entry.path);
+          if (!bank) {
+            bank = await readTopic(owner, repo, branch, token, entry.path);
+            banksByPath.set(entry.path, bank);
+          }
+          indexedTopics[entry.topic] = topicIndexEntry(bank, entry.path, entry.topic);
+          changed = true;
+        }
       }
-      await writeIndex(owner, repo, branch, token, index, sha);
     }
+    for (const [exam, stages] of Object.entries(index)) {
+      for (const [stage, subjects] of Object.entries(stages)) {
+        for (const [subject, topics] of Object.entries(subjects)) {
+          if (!Object.keys(topics).length) {
+            delete subjects[subject];
+            changed = true;
+          }
+        }
+        if (!Object.keys(subjects).length) {
+          delete stages[stage];
+          changed = true;
+        }
+      }
+      if (!Object.keys(stages).length) {
+        delete index[exam];
+        changed = true;
+      }
+    }
+    if (changed) await writeIndex(owner, repo, branch, token, index, sha);
   }
   return bankSummariesFromIndex(index);
 }
