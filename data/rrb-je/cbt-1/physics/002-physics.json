@@ -1,0 +1,3378 @@
+{
+  "exam": "rrb-je",
+  "stage": "cbt-1",
+  "subject": {
+    "id": "physics",
+    "en": "Physics",
+    "hi": ""
+  },
+  "topics": [
+    {
+      "id": "light-reflection-and-refraction",
+      "name": {
+        "en": "Light – Reflection and Refraction",
+        "hi": "प्रकाश – परावर्तन तथा अपवर्तन"
+      },
+      "questions": [
+        {
+          "id": "question-1",
+          "label": "Q1",
+          "title": {
+            "en": "For a concave mirror, where is the centre of curvature located relative to the mirror?",
+            "hi": "अवतल दर्पण के लिए, वक्रता केंद्र दर्पण के सापेक्ष कहाँ स्थित होता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Behind the mirror",
+              "hi": "दर्पण के पीछे"
+            },
+            {
+              "key": "B",
+              "en": "At the mirror's surface",
+              "hi": "दर्पण की सतह पर"
+            },
+            {
+              "key": "C",
+              "en": "At the mirror's focal point",
+              "hi": "दर्पण के फोकस बिंदु पर"
+            },
+            {
+              "key": "D",
+              "en": "In front of the mirror",
+              "hi": "दर्पण के सामने"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "A concave mirror curves inward, so its centre of curvature lies in front of the reflecting surface.",
+            "hi": "अवतल दर्पण अंदर की ओर वक्रित होता है, इसलिए इसका वक्रता केंद्र परावर्तक सतह के सामने स्थित होता है।"
+          }
+        },
+        {
+          "id": "question-2",
+          "label": "Q2",
+          "title": {
+            "en": "Where does the image form when an object is positioned at the centre of curvature of a concave mirror?",
+            "hi": "जब किसी वस्तु को अवतल दर्पण के वक्रता केंद्र पर रखा जाता है, तो प्रतिबिंब कहाँ बनता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "At the pole",
+              "hi": "ध्रुव पर"
+            },
+            {
+              "key": "B",
+              "en": "At the focal point",
+              "hi": "फोकस बिंदु पर"
+            },
+            {
+              "key": "C",
+              "en": "At infinity",
+              "hi": "अनंत पर"
+            },
+            {
+              "key": "D",
+              "en": "At the centre of curvature",
+              "hi": "वक्रता केंद्र पर"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "When an object is placed at the centre of curvature (C) of a concave mirror, a real, inverted, same-sized image forms at C.",
+            "hi": "जब वस्तु अवतल दर्पण के वक्रता केंद्र (C) पर होती है, तो वास्तविक, उल्टा और समान आकार का प्रतिबिंब C पर ही बनता है।"
+          }
+        },
+        {
+          "id": "question-3",
+          "label": "Q3",
+          "title": {
+            "en": "How can you experimentally determine the focal length of a concave mirror?",
+            "hi": "आप प्रयोगात्मक रूप से अवतल दर्पण की फोकस दूरी कैसे निर्धारित कर सकते हैं?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Measure the diameter of the mirror.",
+              "hi": "दर्पण का व्यास मापें।"
+            },
+            {
+              "key": "B",
+              "en": "Measure the distance between the pole and the centre of curvature.",
+              "hi": "ध्रुव और वक्रता केंद्र के बीच की दूरी मापें।"
+            },
+            {
+              "key": "C",
+              "en": "Measure the angle of reflection.",
+              "hi": "परावर्तन कोण मापें।"
+            },
+            {
+              "key": "D",
+              "en": "Measure the distance between the mirror and the image of a distant object formed by it.",
+              "hi": "दर्पण और उसके द्वारा दूर स्थित वस्तु के बने प्रतिबिंब के बीच की दूरी मापें।"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Parallel rays from a distant object converge at the principal focus of a concave mirror, so the distance from the mirror to the sharp image equals its focal length.",
+            "hi": "दूर स्थित वस्तु से आने वाली समांतर किरणें अवतल दर्पण के मुख्य फोकस पर अभिसरित होती हैं, अतः दर्पण और स्पष्ट प्रतिबिंब के बीच की दूरी उसकी फोकस दूरी होती है।"
+          }
+        },
+        {
+          "id": "question-4",
+          "label": "Q4",
+          "title": {
+            "en": "In which of the following scenarios does the focal length of a concave mirror vary?",
+            "hi": "निम्नलिखित में से किस स्थिति में अवतल दर्पण की फोकस दूरी बदलती है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "When placed in water",
+              "hi": "पानी में रखने पर"
+            },
+            {
+              "key": "B",
+              "en": "When placed in air",
+              "hi": "हवा में रखने पर"
+            },
+            {
+              "key": "C",
+              "en": "Focal length does not vary in any media",
+              "hi": "फोकस दूरी किसी भी माध्यम में नहीं बदलती है"
+            },
+            {
+              "key": "D",
+              "en": "When placed in a vacuum",
+              "hi": "निर्वात में रखने पर"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "The focal length of a mirror (f = R/2) depends only on its radius of curvature, not on the surrounding medium.",
+            "hi": "दर्पण की फोकस दूरी (f = R/2) केवल उसकी वक्रता त्रिज्या पर निर्भर करती है, आसपास के माध्यम पर नहीं।"
+          }
+        },
+        {
+          "id": "question-5",
+          "label": "Q5",
+          "title": {
+            "en": "If the object is placed beyond the center of curvature (C) in front of a concave mirror, the image formed will be ___________.",
+            "hi": "यदि वस्तु को अवतल दर्पण के सामने वक्रता केंद्र (C) से परे रखा जाता है, तो बनने वाला प्रतिबिंब ___________ होगा।"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "real, inverted and enlarged",
+              "hi": "वास्तविक, उल्टा और आवर्धित"
+            },
+            {
+              "key": "B",
+              "en": "virtual, upright and enlarged",
+              "hi": "आभासी, सीधा और आवर्धित"
+            },
+            {
+              "key": "C",
+              "en": "virtual, upright and diminished",
+              "hi": "आभासी, सीधा और छोटा"
+            },
+            {
+              "key": "D",
+              "en": "real, inverted and diminished",
+              "hi": "वास्तविक, उल्टा और छोटा"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "An object placed beyond C of a concave mirror forms a real, inverted, and diminished image between F and C.",
+            "hi": "अवतल दर्पण के वक्रता केंद्र (C) से परे रखी वस्तु का प्रतिबिंब F और C के बीच वास्तविक, उल्टा और छोटा बनता है।"
+          }
+        },
+        {
+          "id": "question-6",
+          "label": "Q6",
+          "title": {
+            "en": "An object is placed 12 cm in front of a convex mirror with a focal length of 8 cm. What is the image distance (v)?",
+            "hi": "एक वस्तु को 8 सेमी फोकस दूरी वाले उत्तल दर्पण के सामने 12 सेमी की दूरी पर रखा गया है। प्रतिबिंब की दूरी (v) क्या है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "-20 cm",
+              "hi": "-20 सेमी"
+            },
+            {
+              "key": "B",
+              "en": "-4.8 cm",
+              "hi": "-4.8 सेमी"
+            },
+            {
+              "key": "C",
+              "en": "+20 cm",
+              "hi": "+20 सेमी"
+            },
+            {
+              "key": "D",
+              "en": "+4.8 cm",
+              "hi": "+4.8 सेमी"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Using 1/f = 1/v + 1/u with f = +8 cm and u = -12 cm: 1/v = 1/8 + 1/12 = 5/24, so v = +4.8 cm.",
+            "hi": "दर्पण सूत्र 1/f = 1/v + 1/u में f = +8 सेमी और u = -12 सेमी रखने पर: 1/v = 1/8 + 1/12 = 5/24, अतः v = +4.8 सेमी।"
+          }
+        },
+        {
+          "id": "question-7",
+          "label": "Q7",
+          "title": {
+            "en": "In a convex mirror, the principal focus is located _____.",
+            "hi": "उत्तल दर्पण में, मुख्य फोकस _____ स्थित होता है।"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "at the centre of curvature",
+              "hi": "वक्रता केंद्र पर"
+            },
+            {
+              "key": "B",
+              "en": "behind the mirror",
+              "hi": "दर्पण के पीछे"
+            },
+            {
+              "key": "C",
+              "en": "in front of the mirror",
+              "hi": "दर्पण के सामने"
+            },
+            {
+              "key": "D",
+              "en": "at the pole of the mirror",
+              "hi": "दर्पण के ध्रुव पर"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "A convex mirror diverges parallel rays such that they appear to come from a virtual principal focus located behind the mirror.",
+            "hi": "उत्तल दर्पण समांतर किरणों को अपसारित करता है जिससे वे दर्पण के पीछे स्थित आभासी मुख्य फोकस से आती हुई प्रतीत होती हैं।"
+          }
+        },
+        {
+          "id": "question-8",
+          "label": "Q8",
+          "title": {
+            "en": "Which of the following describes the relationship between the aperture of a lens and its radius of curvature in the context of thin lenses?",
+            "hi": "पतले लेंस के संदर्भ में निम्नलिखित में से कौन लेंस के द्वारक और उसकी वक्रता त्रिज्या के बीच के संबंध का वर्णन करता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "The aperture equals the radius of curvature.",
+              "hi": "द्वारक वक्रता त्रिज्या के बराबर होता है।"
+            },
+            {
+              "key": "B",
+              "en": "The aperture is much larger than the radius of curvature.",
+              "hi": "द्वारक वक्रता त्रिज्या से बहुत बड़ा होता है।"
+            },
+            {
+              "key": "C",
+              "en": "The aperture is independent of the radius of curvature.",
+              "hi": "द्वारक वक्रता त्रिज्या से स्वतंत्र होता है।"
+            },
+            {
+              "key": "D",
+              "en": "The aperture is much smaller than the radius of curvature.",
+              "hi": "द्वारक वक्रता त्रिज्या से बहुत छोटा होता है।"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "For thin spherical lenses with small apertures, the aperture is much smaller than the radius of curvature.",
+            "hi": "छोटे द्वारक वाले पतले गोलीय लेंसों के लिए, द्वारक वक्रता त्रिज्या की तुलना में बहुत छोटा होता है।"
+          }
+        },
+        {
+          "id": "question-9",
+          "label": "Q9",
+          "title": {
+            "en": "A lens has ________ principal foci.",
+            "hi": "एक लेंस में ________ मुख्य फोकस होते हैं।"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "3",
+              "hi": "3"
+            },
+            {
+              "key": "B",
+              "en": "1",
+              "hi": "1"
+            },
+            {
+              "key": "C",
+              "en": "2",
+              "hi": "2"
+            },
+            {
+              "key": "D",
+              "en": "4",
+              "hi": "4"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Because light can pass through a lens from either side, a lens has two principal foci (F₁ and F₂).",
+            "hi": "चूंकि प्रकाश लेंस से दोनों तरफ से गुजर सकता है, इसलिए एक लेंस के दो मुख्य फोकस (F₁ और F₂) होते हैं।"
+          }
+        },
+        {
+          "id": "question-10",
+          "label": "Q10",
+          "title": {
+            "en": "In the case of a thin lens, how are the centres of curvature typically positioned relative to the optical centre?",
+            "hi": "पतले लेंस के मामले में, वक्रता केंद्र सामान्यतः प्रकाशिक केंद्र के सापेक्ष कैसे स्थित होते हैं?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "They are equidistant from the optical centre.",
+              "hi": "वे प्रकाशिक केंद्र से समान दूरी पर होते हैं।"
+            },
+            {
+              "key": "B",
+              "en": "They are closer to the edge than to the optical centre.",
+              "hi": "वे प्रकाशिक केंद्र की तुलना में किनारे के करीब होते हैं।"
+            },
+            {
+              "key": "C",
+              "en": "They coincide with the optical centre.",
+              "hi": "वे प्रकाशिक केंद्र के साथ संपाती होते हैं।"
+            },
+            {
+              "key": "D",
+              "en": "They are located on the lens surface itself.",
+              "hi": "वे लेंस की सतह पर ही स्थित होते हैं।"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "For a symmetric thin spherical lens (as in standard CBSE/NCERT models), the two centres of curvature are equidistant from the optical centre.",
+            "hi": "सममित पतले गोलीय लेंस में दोनों वक्रता केंद्र प्रकाशिक केंद्र से समान दूरी पर स्थित होते हैं।"
+          }
+        },
+        {
+          "id": "question-11",
+          "label": "Q11",
+          "title": {
+            "en": "What type of image does a concave lens form when an object is placed at infinity?",
+            "hi": "जब किसी वस्तु को अनंत पर रखा जाता है, तो अवतल लेंस किस प्रकार का प्रतिबिंब बनाता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Virtual, erect and point sized",
+              "hi": "आभासी, सीधा और बिंदु के आकार का"
+            },
+            {
+              "key": "B",
+              "en": "Virtual, erect and larger",
+              "hi": "आभासी, सीधा और बड़ा"
+            },
+            {
+              "key": "C",
+              "en": "Real, inverted and same size",
+              "hi": "वास्तविक, उल्टा और समान आकार का"
+            },
+            {
+              "key": "D",
+              "en": "Real, erect and point sized",
+              "hi": "वास्तविक, सीधा और बिंदु के आकार का"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "A concave lens diverges parallel rays from infinity so they appear to meet at the focus, forming a virtual, erect, and point-sized image.",
+            "hi": "अवतल लेंस अनंत से आने वाली समांतर किरणों को अपसारित करता है जिससे वे फोकस पर मिलती प्रतीत होती हैं और आभासी, सीधा तथा बिंदु आकार का प्रतिबिंब बनता है।"
+          }
+        },
+        {
+          "id": "question-12",
+          "label": "Q12",
+          "title": {
+            "en": "In which case will a lens produce a magnification of exactly 1?",
+            "hi": "किस स्थिति में कोई लेंस ठीक 1 का आवर्धन उत्पन्न करेगा?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "When the object is placed between centre of curvature and focal point",
+              "hi": "जब वस्तु को वक्रता केंद्र और फोकस बिंदु के बीच रखा जाता है"
+            },
+            {
+              "key": "B",
+              "en": "When the object is at infinity",
+              "hi": "जब वस्तु अनंत पर होती है"
+            },
+            {
+              "key": "C",
+              "en": "When the object is placed at the focal point",
+              "hi": "जब वस्तु को फोकस बिंदु पर रखा जाता है"
+            },
+            {
+              "key": "D",
+              "en": "When the object is placed at twice the focal length",
+              "hi": "जब वस्तु को फोकस दूरी के दोगुने (2F) पर रखा जाता है"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "When an object is placed at 2F of a convex lens, the image forms at 2F on the other side with the same size (magnification magnitude = 1).",
+            "hi": "जब वस्तु को उत्तल लेंस के 2F पर रखा जाता है, तो प्रतिबिंब दूसरी ओर 2F पर समान आकार का (आवर्धन का परिमाण = 1) बनता है।"
+          }
+        },
+        {
+          "id": "question-13",
+          "label": "Q13",
+          "title": {
+            "en": "An object is placed at 30 cm from a convex mirror with a focal length of 15 cm. Calculate the image distance (v) using the mirror formula.",
+            "hi": "एक वस्तु को 15 सेमी फोकस दूरी वाले उत्तल दर्पण से 30 सेमी की दूरी पर रखा गया है। दर्पण सूत्र का उपयोग करके प्रतिबिंब की दूरी (v) की गणना करें।"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "-10 cm",
+              "hi": "-10 सेमी"
+            },
+            {
+              "key": "B",
+              "en": "10 cm",
+              "hi": "10 सेमी"
+            },
+            {
+              "key": "C",
+              "en": "-15 cm",
+              "hi": "-15 सेमी"
+            },
+            {
+              "key": "D",
+              "en": "15 cm",
+              "hi": "15 सेमी"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Using 1/f = 1/v + 1/u with f = +15 cm and u = -30 cm: 1/v = 1/15 + 1/30 = 3/30 = 1/10, so v = +10 cm.",
+            "hi": "दर्पण सूत्र 1/f = 1/v + 1/u में f = +15 सेमी और u = -30 सेमी रखने पर: 1/v = 1/15 + 1/30 = 1/10, अतः v = +10 सेमी।"
+          }
+        },
+        {
+          "id": "question-14",
+          "label": "Q14",
+          "title": {
+            "en": "A concave mirror can form a real, inverted and magnified image when the object is placed ____________.",
+            "hi": "अवतल दर्पण वास्तविक, उल्टा और आवर्धित प्रतिबिंब तब बना सकता है जब वस्तु को ____________ रखा जाए।"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "between the focus and the centre of curvature",
+              "hi": "फोकस और वक्रता केंद्र के बीच"
+            },
+            {
+              "key": "B",
+              "en": "at the pole",
+              "hi": "ध्रुव पर"
+            },
+            {
+              "key": "C",
+              "en": "between the pole and the focus",
+              "hi": "ध्रुव और फोकस के बीच"
+            },
+            {
+              "key": "D",
+              "en": "beyond the centre of curvature",
+              "hi": "वक्रता केंद्र से परे"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Placing an object between the focus (F) and the centre of curvature (C) of a concave mirror produces a real, inverted, and magnified image beyond C.",
+            "hi": "अवतल दर्पण के फोकस (F) और वक्रता केंद्र (C) के बीच वस्तु रखने पर वास्तविक, उल्टा और आवर्धित प्रतिबिंब C से परे बनता है।"
+          }
+        },
+        {
+          "id": "question-15",
+          "label": "Q15",
+          "title": {
+            "en": "If an image is formed by a spherical mirror with a magnification of +1, which of the following statements is true?",
+            "hi": "यदि किसी गोलीय दर्पण द्वारा +1 आवर्धन वाला प्रतिबिंब बनता है, तो निम्नलिखित में से कौन-सा कथन सत्य है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "The image is real and equal in size to the object.",
+              "hi": "प्रतिबिंब वास्तविक और वस्तु के आकार के बराबर है।"
+            },
+            {
+              "key": "B",
+              "en": "The image is real and twice the size of the object.",
+              "hi": "प्रतिबिंब वास्तविक और वस्तु के आकार का दोगुना है।"
+            },
+            {
+              "key": "C",
+              "en": "The image is virtual and equal in size to the object.",
+              "hi": "प्रतिबिंब आभासी और वस्तु के आकार के बराबर है।"
+            },
+            {
+              "key": "D",
+              "en": "The image is virtual and half the size of the object.",
+              "hi": "प्रतिबिंब आभासी और वस्तु के आकार का आधा है।"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "A positive magnification (+ sign) indicates a virtual and erect image, and a magnitude of 1 means the image size equals the object size.",
+            "hi": "धनात्मक आवर्धन (+) आभासी और सीधे प्रतिबिंब को दर्शाता है, तथा परिमाण 1 का अर्थ है कि प्रतिबिंब का आकार वस्तु के बराबर है।"
+          }
+        },
+        {
+          "id": "question-16",
+          "label": "Q16",
+          "title": {
+            "en": "Consider a pencil dipped in water in a glass beaker. If the water is replaced by kerosene or turpentine, will the pencil appear displaced to the same extent?",
+            "hi": "काँच के बीकर में पानी में डूबी एक पेंसिल पर विचार करें। यदि पानी की जगह मिट्टी का तेल (केरोसिन) या तारपीन का तेल ले लिया जाए, तो क्या पेंसिल उसी सीमा तक विस्थापित दिखाई देगी?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "No, the displacement will vary.",
+              "hi": "नहीं, विस्थापन भिन्न होगा।"
+            },
+            {
+              "key": "B",
+              "en": "No, the pencil will appear straight.",
+              "hi": "नहीं, पेंसिल सीधी दिखाई देगी।"
+            },
+            {
+              "key": "C",
+              "en": "Yes, the displacement will be the same.",
+              "hi": "हाँ, विस्थापन समान होगा।"
+            },
+            {
+              "key": "D",
+              "en": "Yes, it will be more displaced than in water.",
+              "hi": "हाँ, यह पानी की तुलना में अधिक विस्थापित होगी।"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Official Testbook verified answer: Option A. Because kerosene (n ≈ 1.44) and turpentine (n ≈ 1.47) have different refractive indices than water (n = 1.33), the extent of refraction and apparent displacement varies.",
+            "hi": "टेस्टबुक सत्यापित उत्तर: विकल्प A। चूंकि केरोसिन (n ≈ 1.44) और तारपीन (n ≈ 1.47) का अपवर्तनांक पानी (n = 1.33) से भिन्न होता है, इसलिए अपवर्तन और आभासी विस्थापन की सीमा भिन्न होती है।"
+          }
+        },
+        {
+          "id": "question-17",
+          "label": "Q17",
+          "title": {
+            "en": "Which law of refraction states that light bends due to a change in speed when passing from one medium to another?",
+            "hi": "अपवर्तन का कौन-सा नियम बताता है कि एक माध्यम से दूसरे माध्यम में जाने पर गति में परिवर्तन के कारण प्रकाश मुड़ता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Huygens' principle",
+              "hi": "हाइगेंस का सिद्धांत"
+            },
+            {
+              "key": "B",
+              "en": "Law of reflection",
+              "hi": "परावर्तन का नियम"
+            },
+            {
+              "key": "C",
+              "en": "Fermat's principle",
+              "hi": "फर्मेट का सिद्धांत"
+            },
+            {
+              "key": "D",
+              "en": "Snell's law",
+              "hi": "स्नेल का नियम"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Snell's law (n₁ sin i = n₂ sin r) quantitatively relates the bending of light at an interface to the refractive indices and speeds of light in the two media.",
+            "hi": "स्नेल का नियम (n₁ sin i = n₂ sin r) दो माध्यमों की सीमा पर प्रकाश के मुड़ने को उनके अपवर्तनांक और प्रकाश की गति से जोड़ता है।"
+          }
+        },
+        {
+          "id": "question-18",
+          "label": "Q18",
+          "title": {
+            "en": "If the refractive index of water is 1.33, then the speed of light in water is approximately ___________.",
+            "hi": "यदि पानी का अपवर्तनांक 1.33 है, तो पानी में प्रकाश की गति लगभग ___________ होती है।"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "1.5 × 10⁸ m/s",
+              "hi": "1.5 × 10⁸ मी/से"
+            },
+            {
+              "key": "B",
+              "en": "2.26 × 10⁸ m/s",
+              "hi": "2.26 × 10⁸ मी/से"
+            },
+            {
+              "key": "C",
+              "en": "4 × 10⁸ m/s",
+              "hi": "4 × 10⁸ मी/से"
+            },
+            {
+              "key": "D",
+              "en": "3 × 10⁸ m/s",
+              "hi": "3 × 10⁸ मी/से"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Speed of light in water v = c/n = (3 × 10⁸ m/s) / 1.33 ≈ 2.26 × 10⁸ m/s.",
+            "hi": "पानी में प्रकाश की गति v = c/n = (3 × 10⁸ मी/से) / 1.33 ≈ 2.26 × 10⁸ मी/से।"
+          }
+        },
+        {
+          "id": "question-19",
+          "label": "Q19",
+          "title": {
+            "en": "Which of the following statements is true regarding the refractive index?",
+            "hi": "अपवर्तनांक के संबंध में निम्नलिखित में से कौन-सा कथन सत्य है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Refractive index of glass is less than 1.",
+              "hi": "काँच का अपवर्तनांक 1 से कम होता है।"
+            },
+            {
+              "key": "B",
+              "en": "Refractive index of a given medium is independent of the wavelength of the light.",
+              "hi": "किसी माध्यम का अपवर्तनांक प्रकाश की तरंगदैर्ध्य से स्वतंत्र होता है।"
+            },
+            {
+              "key": "C",
+              "en": "Refractive index depends only on the speed of light in vacuum.",
+              "hi": "अपवर्तनांक केवल निर्वात में प्रकाश की गति पर निर्भर करता है।"
+            },
+            {
+              "key": "D",
+              "en": "Refractive index of water is always greater than 1.",
+              "hi": "पानी का अपवर्तनांक सदैव 1 से अधिक होता है।"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Because light travels slower in water than in vacuum (c > v), the absolute refractive index of water (n = c/v ≈ 1.33) is always greater than 1.",
+            "hi": "चूंकि प्रकाश पानी में निर्वात की तुलना में धीमा चलता है (c > v), इसलिए पानी का निरपेक्ष अपवर्तनांक (n = c/v ≈ 1.33) सदैव 1 से अधिक होता है।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "the-human-eye-and-the-colourful-world",
+      "name": {
+        "en": "The Human Eye and the Colourful World",
+        "hi": "मानव नेत्र तथा रंगबिरंगा संसार"
+      },
+      "questions": [
+        {
+          "id": "question-20",
+          "label": "Q20",
+          "title": {
+            "en": "What is the term for the band of colours produced when light is dispersed?",
+            "hi": "प्रकाश के विक्षेपण (प्रकीर्णन/वर्ण विक्षेपण) होने पर बनने वाली रंगों की पट्टी को क्या कहा जाता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Spectrum",
+              "hi": "स्पेक्ट्रम (वर्णक्रम)"
+            },
+            {
+              "key": "B",
+              "en": "Refraction",
+              "hi": "अपवर्तन"
+            },
+            {
+              "key": "C",
+              "en": "Reflection",
+              "hi": "परावर्तन"
+            },
+            {
+              "key": "D",
+              "en": "Absorption",
+              "hi": "अवशोषण"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "The band of coloured components (VIBGYOR) produced by the dispersion of white light is called a spectrum.",
+            "hi": "श्वेत प्रकाश के वर्ण विक्षेपण से प्राप्त रंगों (VIBGYOR) की पट्टी को स्पेक्ट्रम (वर्णक्रम) कहा जाता है।"
+          }
+        },
+        {
+          "id": "question-21",
+          "label": "Q21",
+          "title": {
+            "en": "Why are danger signals typically red in colour?",
+            "hi": "खतरे के संकेत (सिग्नल) सामान्यतः लाल रंग के क्यों होते हैं?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Red light is more reflective than other colours.",
+              "hi": "लाल प्रकाश अन्य रंगों की तुलना में अधिक परावर्तक होता है।"
+            },
+            {
+              "key": "B",
+              "en": "Red light has a longer wavelength and is scattered the least, making it visible from a distance.",
+              "hi": "लाल प्रकाश की तरंगदैर्ध्य अधिक होती है और इसका प्रकीर्णन सबसे कम होता है, जिससे यह दूर से दिखाई देता है।"
+            },
+            {
+              "key": "C",
+              "en": "Red light is easier to produce artificially.",
+              "hi": "लाल प्रकाश को कृत्रिम रूप से उत्पन्न करना आसान होता है।"
+            },
+            {
+              "key": "D",
+              "en": "The colour red is aesthetically pleasing.",
+              "hi": "लाल रंग देखने में आकर्षक होता है।"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Red light has the longest wavelength in the visible spectrum, so it is scattered the least by fog or smoke and remains clearly visible from far away.",
+            "hi": "दृश्य स्पेक्ट्रम में लाल प्रकाश की तरंगदैर्ध्य सबसे अधिक होती है, इसलिए कोहरे या धुएँ में इसका प्रकीर्णन सबसे कम होता है और यह दूर से स्पष्ट दिखता है।"
+          }
+        },
+        {
+          "id": "question-22",
+          "label": "Q22",
+          "title": {
+            "en": "What is the angle formed between two lateral faces of a triangular glass prism called?",
+            "hi": "त्रिभुजाकार काँच के प्रिज्म के दो पार्श्व फलकों के बीच बने कोण को क्या कहते हैं?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Angle of the prism",
+              "hi": "प्रिज्म कोण"
+            },
+            {
+              "key": "B",
+              "en": "Angle of incidence",
+              "hi": "आपतन कोण"
+            },
+            {
+              "key": "C",
+              "en": "Angle of deviation",
+              "hi": "विचलन कोण"
+            },
+            {
+              "key": "D",
+              "en": "Angle of refraction",
+              "hi": "अपवर्तन कोण"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "The angle between the two inclined lateral refracting faces of a triangular glass prism is called the angle of the prism.",
+            "hi": "त्रिभुजाकार काँच के प्रिज्म के दो झुके हुए पार्श्व अपवर्तक फलकों के बीच के कोण को प्रिज्म कोण कहा जाता है।"
+          }
+        },
+        {
+          "id": "question-23",
+          "label": "Q23",
+          "title": {
+            "en": "When light exits a prism, what is the result of its interaction with the prism surfaces?",
+            "hi": "जब प्रकाश किसी प्रिज्म से बाहर निकलता है, तो प्रिज्म की सतहों के साथ उसकी अंतःक्रिया का परिणाम क्या होता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Light is only absorbed.",
+              "hi": "प्रकाश केवल अवशोषित होता है।"
+            },
+            {
+              "key": "B",
+              "en": "Light is only reflected.",
+              "hi": "प्रकाश केवल परावर्तित होता है।"
+            },
+            {
+              "key": "C",
+              "en": "Light passes through without any change.",
+              "hi": "प्रकाश बिना किसी परिवर्तन के गुजर जाता है।"
+            },
+            {
+              "key": "D",
+              "en": "Light is refracted.",
+              "hi": "प्रकाश अपवर्तित होता है।"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Light bends (refracts) both when entering and when exiting a glass prism due to the change in medium between air and glass.",
+            "hi": "वायु और काँच के बीच माध्यम बदलने के कारण प्रिज्म में प्रवेश करते और बाहर निकलते समय प्रकाश अपवर्तित (मुड़ता) होता है।"
+          }
+        },
+        {
+          "id": "question-24",
+          "label": "Q24",
+          "title": {
+            "en": "Why do stars appear to twinkle when viewed from the Earth?",
+            "hi": "पृथ्वी से देखने पर तारे टिमटिमाते हुए क्यों प्रतीत होते हैं?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Diffraction by clouds",
+              "hi": "बादलों द्वारा विवर्तन"
+            },
+            {
+              "key": "B",
+              "en": "Scattering by particles",
+              "hi": "कणों द्वारा प्रकीर्णन"
+            },
+            {
+              "key": "C",
+              "en": "Reflection in the atmosphere",
+              "hi": "वायुमंडल में परावर्तन"
+            },
+            {
+              "key": "D",
+              "en": "Refraction in the Earth's atmosphere",
+              "hi": "पृथ्वी के वायुमंडल में अपवर्तन"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Twinkling of stars is caused by atmospheric refraction of starlight through layers of air with continuously changing refractive indices.",
+            "hi": "तारों का टिमटिमाना पृथ्वी के वायुमंडल की लगातार बदलते अपवर्तनांक वाली परतों से तारे के प्रकाश के वायुमंडलीय अपवर्तन के कारण होता है।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "electricity",
+      "name": {
+        "en": "Electricity",
+        "hi": "विद्युत"
+      },
+      "questions": [
+        {
+          "id": "question-25",
+          "label": "Q25",
+          "title": {
+            "en": "The current through a resistor is:",
+            "hi": "किसी प्रतिरोधक से प्रवाहित होने वाली धारा होती है:"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "inversely proportional to the resistance",
+              "hi": "प्रतिरोध के व्युत्क्रमानुपाती"
+            },
+            {
+              "key": "B",
+              "en": "directly proportional to the resistance",
+              "hi": "प्रतिरोध के अनुक्रमानुपाती"
+            },
+            {
+              "key": "C",
+              "en": "proportional to the square of the resistance",
+              "hi": "प्रतिरोध के वर्ग के अनुक्रमानुपाती"
+            },
+            {
+              "key": "D",
+              "en": "proportional to the square root of the resistance",
+              "hi": "प्रतिरोध के वर्गमूल के अनुक्रमानुपाती"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "By Ohm's law (I = V/R), for a constant voltage, current is inversely proportional to resistance.",
+            "hi": "ओम के नियम (I = V/R) के अनुसार, स्थिर वोल्टेज पर विद्युत धारा प्रतिरोध के व्युत्क्रमानुपाती होती है।"
+          }
+        },
+        {
+          "id": "question-26",
+          "label": "Q26",
+          "title": {
+            "en": "In a series circuit, if one of the resistors is removed or broken, the current in the circuit will ________.",
+            "hi": "श्रेणी परिपथ में, यदि कोई एक प्रतिरोधक हटा दिया जाए या टूट जाए, तो परिपथ में धारा ________।"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "stay the same",
+              "hi": "समान रहेगी"
+            },
+            {
+              "key": "B",
+              "en": "become zero",
+              "hi": "शून्य हो जाएगी"
+            },
+            {
+              "key": "C",
+              "en": "decrease",
+              "hi": "घट जाएगी"
+            },
+            {
+              "key": "D",
+              "en": "increase",
+              "hi": "बढ़ जाएगी"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "In a series circuit there is only one path for current; breaking or removing any component opens the circuit and stops current flow (I = 0).",
+            "hi": "श्रेणी परिपथ में धारा के लिए केवल एक ही मार्ग होता है; किसी भी घटक के टूटने या हटने से परिपथ खुल जाता है और धारा शून्य हो जाती है।"
+          }
+        },
+        {
+          "id": "question-27",
+          "label": "Q27",
+          "title": {
+            "en": "What is the unit of electric power commonly used to measure household energy consumption?",
+            "hi": "घरेलू ऊर्जा खपत को मापने के लिए सामान्यतः विद्युत ऊर्जा की किस इकाई का उपयोग किया जाता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Watts",
+              "hi": "वाट"
+            },
+            {
+              "key": "B",
+              "en": "Kilowatt-hours",
+              "hi": "किलोवाट-घंटा"
+            },
+            {
+              "key": "C",
+              "en": "Joules",
+              "hi": "जूल"
+            },
+            {
+              "key": "D",
+              "en": "Amperes",
+              "hi": "एम्पीयर"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Household electrical energy consumption is commercially measured in kilowatt-hours (kWh), commonly called 'units'.",
+            "hi": "घरेलू विद्युत ऊर्जा खपत को व्यावसायिक रूप से किलोवाट-घंटा (kWh) में मापा जाता है, जिसे सामान्यतः 'यूनिट' कहते हैं।"
+          }
+        },
+        {
+          "id": "question-28",
+          "label": "Q28",
+          "title": {
+            "en": "What is the primary purpose of an electric fuse in a household circuit?",
+            "hi": "घरेलू परिपथ में विद्युत फ्यूज का प्राथमिक उद्देश्य क्या है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "To regulate voltage supply",
+              "hi": "वोल्टेज आपूर्ति को नियंत्रित करना"
+            },
+            {
+              "key": "B",
+              "en": "To increase current flow",
+              "hi": "धारा प्रवाह को बढ़ाना"
+            },
+            {
+              "key": "C",
+              "en": "To prevent overloading and short circuits",
+              "hi": "ओवरलोडिंग और शॉर्ट सर्किट को रोकना"
+            },
+            {
+              "key": "D",
+              "en": "To reduce resistance in the circuit",
+              "hi": "परिपथ में प्रतिरोध को कम करना"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "A fuse melts and breaks the circuit when excessive current flows, protecting appliances from overloading and short circuits.",
+            "hi": "अत्यधिक धारा प्रवाहित होने पर फ्यूज पिघलकर परिपथ को तोड़ देता है, जिससे उपकरण ओवरलोडिंग और शॉर्ट सर्किट से सुरक्षित रहते हैं।"
+          }
+        },
+        {
+          "id": "question-29",
+          "label": "Q29",
+          "title": {
+            "en": "An electric fan is connected to a 220 V generator. The current is 0.50 A. What is the power used by the fan?",
+            "hi": "एक बिजली का पंखा 220 V के जनरेटर से जुड़ा है। धारा 0.50 A है। पंखे द्वारा उपयोग की जाने वाली शक्ति कितनी है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "440 Watt",
+              "hi": "440 वाट"
+            },
+            {
+              "key": "B",
+              "en": "11 Watt",
+              "hi": "11 वाट"
+            },
+            {
+              "key": "C",
+              "en": "220 Watt",
+              "hi": "220 वाट"
+            },
+            {
+              "key": "D",
+              "en": "110 Watt",
+              "hi": "110 वाट"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Power P = V × I = 220 V × 0.50 A = 110 W.",
+            "hi": "शक्ति P = V × I = 220 V × 0.50 A = 110 वाट।"
+          }
+        },
+        {
+          "id": "question-30",
+          "label": "Q30",
+          "title": {
+            "en": "Equipment such as geysers and air conditioners, compared to light bulbs and fans, require:",
+            "hi": "बल्ब और पंखों की तुलना में गीजर और एयर कंडीशनर जैसे उपकरणों को आवश्यकता होती है:"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "less power",
+              "hi": "कम शक्ति की"
+            },
+            {
+              "key": "B",
+              "en": "less voltage",
+              "hi": "कम वोल्टेज की"
+            },
+            {
+              "key": "C",
+              "en": "higher voltage",
+              "hi": "अधिक वोल्टेज की"
+            },
+            {
+              "key": "D",
+              "en": "higher power",
+              "hi": "अधिक शक्ति की"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Heating and cooling appliances like geysers and air conditioners draw much more current at the same mains voltage, requiring higher power.",
+            "hi": "गीजर और एयर कंडीशनर जैसे उपकरण समान मेन्स वोल्टेज पर अधिक धारा खींचते हैं, इसलिए उन्हें अधिक शक्ति (higher power) की आवश्यकता होती है।"
+          }
+        },
+        {
+          "id": "question-31",
+          "label": "Q31",
+          "title": {
+            "en": "Which of the following will cause the greatest increase in power dissipation for a given resistor?",
+            "hi": "किसी दिए गए प्रतिरोधक के लिए निम्नलिखित में से किससे शक्ति क्षय (power dissipation) में सबसे अधिक वृद्धि होगी?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Halving the resistance",
+              "hi": "प्रतिरोध को आधा करने से"
+            },
+            {
+              "key": "B",
+              "en": "Doubling the resistance",
+              "hi": "प्रतिरोध को दोगुना करने से"
+            },
+            {
+              "key": "C",
+              "en": "Halving the current through the resistor",
+              "hi": "प्रतिरोधक से धारा को आधा करने से"
+            },
+            {
+              "key": "D",
+              "en": "Doubling the voltage across the resistor",
+              "hi": "प्रतिरोधक के सिरों पर वोल्टेज को दोगुना करने से"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Since P = V²/R, doubling the voltage across a given resistor increases power dissipation by a factor of 4 (greatest increase).",
+            "hi": "चूंकि P = V²/R होता है, किसी दिए गए प्रतिरोधक पर वोल्टेज दोगुना करने से शक्ति क्षय 4 गुना बढ़ जाता है (सर्वाधिक वृद्धि)।"
+          }
+        },
+        {
+          "id": "question-32",
+          "label": "Q32",
+          "title": {
+            "en": "Which factor does NOT affect the electric power consumed by an electric device?",
+            "hi": "कौन-सा कारक किसी विद्युत उपकरण द्वारा खपत की जाने वाली विद्युत शक्ति को प्रभावित नहीं करता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Frequency of the device",
+              "hi": "उपकरण की आवृत्ति"
+            },
+            {
+              "key": "B",
+              "en": "Resistance of the device",
+              "hi": "उपकरण का प्रतिरोध"
+            },
+            {
+              "key": "C",
+              "en": "Voltage applied to the device",
+              "hi": "उपकरण पर लगाया गया वोल्टेज"
+            },
+            {
+              "key": "D",
+              "en": "Current passing through the device",
+              "hi": "उपकरण से गुजरने वाली धारा"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "For a resistive electric device, power depends on voltage, current, and resistance (P = VI = I²R = V²/R), not frequency.",
+            "hi": "प्रतिरोधी विद्युत उपकरण के लिए शक्ति वोल्टेज, धारा और प्रतिरोध (P = VI = I²R = V²/R) पर निर्भर करती है, आवृत्ति पर नहीं।"
+          }
+        },
+        {
+          "id": "question-33",
+          "label": "Q33",
+          "title": {
+            "en": "The power in a circuit having voltage V and current I during time interval t is:",
+            "hi": "समय अंतराल t के दौरान वोल्टेज V और धारा I वाले परिपथ में शक्ति होती है:"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "(I × t)/V",
+              "hi": "(I × t)/V"
+            },
+            {
+              "key": "B",
+              "en": "I/V",
+              "hi": "I/V"
+            },
+            {
+              "key": "C",
+              "en": "I × V",
+              "hi": "I × V"
+            },
+            {
+              "key": "D",
+              "en": "V/I",
+              "hi": "V/I"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Electric power is the rate of electrical energy transfer: P = E/t = (V × I × t)/t = I × V.",
+            "hi": "विद्युत शक्ति ऊर्जा व्यय की दर है: P = E/t = (V × I × t)/t = I × V।"
+          }
+        },
+        {
+          "id": "question-34",
+          "label": "Q34",
+          "title": {
+            "en": "What is the power rating of a device that draws 1.75 A of current when connected to a 180-V source?",
+            "hi": "180-V स्रोत से जुड़े होने पर 1.75 A धारा खींचने वाले उपकरण की शक्ति रेटिंग क्या है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "225 W",
+              "hi": "225 W"
+            },
+            {
+              "key": "B",
+              "en": "105 W",
+              "hi": "105 W"
+            },
+            {
+              "key": "C",
+              "en": "315 W",
+              "hi": "315 W"
+            },
+            {
+              "key": "D",
+              "en": "440 W",
+              "hi": "440 W"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Power P = V × I = 180 V × 1.75 A = 315 W.",
+            "hi": "शक्ति P = V × I = 180 V × 1.75 A = 315 W।"
+          }
+        },
+        {
+          "id": "question-35",
+          "label": "Q35",
+          "title": {
+            "en": "Which of the following is a safety device used to prevent excessive current from flowing in electrical circuits?",
+            "hi": "विद्युत परिपथों में अत्यधिक धारा के प्रवाह को रोकने के लिए निम्नलिखित में से किस सुरक्षा उपकरण का उपयोग किया जाता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Capacitor",
+              "hi": "संधारित्र (कैपेसिटर)"
+            },
+            {
+              "key": "B",
+              "en": "Resistor",
+              "hi": "प्रतिरोधक (रेसिस्टर)"
+            },
+            {
+              "key": "C",
+              "en": "Transformer",
+              "hi": "ट्रांसफार्मर"
+            },
+            {
+              "key": "D",
+              "en": "Fuse",
+              "hi": "फ्यूज"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "A fuse is a safety device with a low-melting-point wire that melts to break the circuit if current exceeds a safe limit.",
+            "hi": "फ्यूज कम गलनांक वाले तार वाला एक सुरक्षा उपकरण है जो सुरक्षित सीमा से अधिक धारा होने पर पिघलकर परिपथ को तोड़ देता है।"
+          }
+        },
+        {
+          "id": "question-36",
+          "label": "Q36",
+          "title": {
+            "en": "An electric refrigerator rated 400 W operates 8 hours/day. What is the cost of the energy to operate it for 30 days at ₹3.00 per kW h?",
+            "hi": "400 W रेटेड एक इलेक्ट्रिक रेफ्रिजरेटर 8 घंटे/दिन चलता है। ₹3.00 प्रति kW h की दर से इसे 30 दिनों तक चलाने के लिए ऊर्जा की लागत क्या होगी?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "₹36",
+              "hi": "₹36"
+            },
+            {
+              "key": "B",
+              "en": "₹400",
+              "hi": "₹400"
+            },
+            {
+              "key": "C",
+              "en": "₹288",
+              "hi": "₹288"
+            },
+            {
+              "key": "D",
+              "en": "₹9.6",
+              "hi": "₹9.6"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Total energy = (400 W × 8 h × 30) / 1000 = 96 kWh. Cost = 96 × ₹3.00 = ₹288.",
+            "hi": "कुल ऊर्जा = (400 W × 8 घंटे × 30) / 1000 = 96 kWh। लागत = 96 × ₹3.00 = ₹288।"
+          }
+        },
+        {
+          "id": "question-37",
+          "label": "Q37",
+          "title": {
+            "en": "If a resistor of 15 Ω carries a current of 2.5 A for 12 seconds, the heat produced is _____ joules.",
+            "hi": "यदि 15 Ω का एक प्रतिरोधक 12 सेकंड के लिए 2.5 A की धारा प्रवाहित करता है, तो उत्पन्न ऊष्मा _____ जूल होती है।"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "900",
+              "hi": "900"
+            },
+            {
+              "key": "B",
+              "en": "1125",
+              "hi": "1125"
+            },
+            {
+              "key": "C",
+              "en": "1800",
+              "hi": "1800"
+            },
+            {
+              "key": "D",
+              "en": "450",
+              "hi": "450"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "By Joule's law of heating, H = I²Rt = (2.5)² × 15 × 12 = 6.25 × 180 = 1125 J.",
+            "hi": "जूल के तापन नियम के अनुसार, H = I²Rt = (2.5)² × 15 × 12 = 6.25 × 180 = 1125 जूल।"
+          }
+        },
+        {
+          "id": "question-38",
+          "label": "Q38",
+          "title": {
+            "en": "If the resistance of a conductor is doubled while the current remains the same, how will the heat produced per unit time change?",
+            "hi": "यदि धारा समान रहते हुए किसी चालक का प्रतिरोध दोगुना कर दिया जाए, तो प्रति इकाई समय में उत्पन्न ऊष्मा में क्या परिवर्तन होगा?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "It will double.",
+              "hi": "यह दोगुनी हो जाएगी।"
+            },
+            {
+              "key": "B",
+              "en": "It will quadruple.",
+              "hi": "यह चार गुनी हो जाएगी।"
+            },
+            {
+              "key": "C",
+              "en": "It will be halved.",
+              "hi": "यह आधी हो जाएगी।"
+            },
+            {
+              "key": "D",
+              "en": "It will remain the same.",
+              "hi": "यह समान रहेगी।"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Heat produced per unit time (power) is P = I²R. With constant current I, doubling R doubles the heat produced per unit time.",
+            "hi": "प्रति इकाई समय उत्पन्न ऊष्मा P = I²R होती है। स्थिर धारा I पर प्रतिरोध R दोगुना करने से ऊष्मा दोगुनी हो जाएगी।"
+          }
+        },
+        {
+          "id": "question-39",
+          "label": "Q39",
+          "title": {
+            "en": "Which of the following devices operates based on the heating effect of electric current?",
+            "hi": "निम्नलिखित में से कौन-सा उपकरण विद्युत धारा के तापीय प्रभाव पर आधारित होकर कार्य करता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Electric motor",
+              "hi": "विद्युत मोटर"
+            },
+            {
+              "key": "B",
+              "en": "Electric iron",
+              "hi": "विद्युत इस्त्री (इलेक्ट्रिक आयरन)"
+            },
+            {
+              "key": "C",
+              "en": "Generator",
+              "hi": "जनरेटर"
+            },
+            {
+              "key": "D",
+              "en": "Transformer",
+              "hi": "ट्रांसफार्मर"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "An electric iron converts electrical energy into heat using a high-resistance heating element (nichrome) based on Joule's heating effect.",
+            "hi": "विद्युत इस्त्री जूल के तापीय प्रभाव के आधार पर उच्च प्रतिरोध वाले नाइक्रोम तंतु से विद्युत ऊर्जा को ऊष्मा में बदलती है।"
+          }
+        },
+        {
+          "id": "question-40",
+          "label": "Q40",
+          "title": {
+            "en": "An electric fan becomes warm if used continuously for longer time. This happens due to:",
+            "hi": "यदि बिजली के पंखे का लगातार लंबे समय तक उपयोग किया जाए तो वह गर्म हो जाता है। यह किसके कारण होता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "the high temperature during the summer",
+              "hi": "गर्मियों के दौरान उच्च तापमान के कारण"
+            },
+            {
+              "key": "B",
+              "en": "the slow rotation of the fan",
+              "hi": "पंखे के धीमे घूमने के कारण"
+            },
+            {
+              "key": "C",
+              "en": "the fast rotation of the fan",
+              "hi": "पंखे के तेज घूमने के कारण"
+            },
+            {
+              "key": "D",
+              "en": "heating effect of the current flowing through the fan",
+              "hi": "पंखे से प्रवाहित होने वाली धारा के तापीय प्रभाव के कारण"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Part of the electrical energy supplied to the fan's coil is dissipated as heat (H = I²Rt) due to the heating effect of electric current.",
+            "hi": "पंखे की कुंडली में प्रवाहित धारा के तापीय प्रभाव (H = I²Rt) के कारण विद्युत ऊर्जा का कुछ भाग ऊष्मा के रूप में क्षय होता है।"
+          }
+        },
+        {
+          "id": "question-41",
+          "label": "Q41",
+          "title": {
+            "en": "Which electrical appliance helps preserve food by maintaining low temperatures?",
+            "hi": "कौन-सा विद्युत उपकरण कम तापमान बनाए रखकर भोजन को सुरक्षित रखने में मदद करता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Electric kettle",
+              "hi": "इलेक्ट्रिक केतली"
+            },
+            {
+              "key": "B",
+              "en": "Toaster",
+              "hi": "टोस्टर"
+            },
+            {
+              "key": "C",
+              "en": "Microwave",
+              "hi": "माइक्रोवेव"
+            },
+            {
+              "key": "D",
+              "en": "Refrigerator",
+              "hi": "रेफ्रिजरेटर"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "A refrigerator maintains low internal temperatures to slow microbial growth and preserve food.",
+            "hi": "रेफ्रिजरेटर अंदर कम तापमान बनाए रखकर सूक्ष्मजीवों की वृद्धि को धीमा करता है और भोजन को सुरक्षित रखता है।"
+          }
+        },
+        {
+          "id": "question-42",
+          "label": "Q42",
+          "title": {
+            "en": "If a conductor follows the Ohm's law, then the graph between current and voltage will be a/an _______.",
+            "hi": "यदि कोई चालक ओम के नियम का पालन करता है, तो धारा और वोल्टेज के बीच का ग्राफ एक _______ होगा।"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "ellipse",
+              "hi": "दीर्घवृत्त"
+            },
+            {
+              "key": "B",
+              "en": "hyperbola",
+              "hi": "अतिपरवलय"
+            },
+            {
+              "key": "C",
+              "en": "parabola",
+              "hi": "परवलय"
+            },
+            {
+              "key": "D",
+              "en": "straight line",
+              "hi": "सीधी रेखा"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "According to Ohm's law (V ∝ I), voltage and current are directly proportional, producing a straight-line graph passing through the origin.",
+            "hi": "ओम के नियम (V ∝ I) के अनुसार वोल्टेज और धारा अनुक्रमानुपाती होते हैं, जिससे मूल बिंदु से गुजरने वाली सीधी रेखा का ग्राफ प्राप्त होता है।"
+          }
+        },
+        {
+          "id": "question-43",
+          "label": "Q43",
+          "title": {
+            "en": "A conductor has a current of 150 mA flowing through it with a resistance of 0.8 Ω. Find the potential difference across the conductor.",
+            "hi": "एक चालक में 0.8 Ω के प्रतिरोध के साथ 150 mA की धारा प्रवाहित हो रही है। चालक के सिरों पर विभवांतर ज्ञात कीजिए।"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "120 V",
+              "hi": "120 V"
+            },
+            {
+              "key": "B",
+              "en": "0.12 V",
+              "hi": "0.12 V"
+            },
+            {
+              "key": "C",
+              "en": "18.75 V",
+              "hi": "18.75 V"
+            },
+            {
+              "key": "D",
+              "en": "5.3 V",
+              "hi": "5.3 V"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Convert current: I = 150 mA = 0.15 A. By Ohm's law, V = I × R = 0.15 A × 0.8 Ω = 0.12 V.",
+            "hi": "धारा I = 150 mA = 0.15 A। ओम के नियम से, V = I × R = 0.15 A × 0.8 Ω = 0.12 V।"
+          }
+        },
+        {
+          "id": "question-44",
+          "label": "Q44",
+          "title": {
+            "en": "The potential difference, V, across the ends of a given metallic wire in an electric circuit is directly proportional to the current flowing through it, provided its temperature remains the same. This is known as:",
+            "hi": "किसी विद्युत परिपथ में दिए गए धातु के तार के सिरों के बीच विभवांतर V, उसमें प्रवाहित होने वाली धारा के अनुक्रमानुपाती होता है, बशर्ते उसका तापमान समान रहे। इसे कहा जाता है:"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Ohm's law",
+              "hi": "ओम का नियम"
+            },
+            {
+              "key": "B",
+              "en": "Ampere's law",
+              "hi": "एम्पीयर का नियम"
+            },
+            {
+              "key": "C",
+              "en": "Newton's law",
+              "hi": "न्यूटन का नियम"
+            },
+            {
+              "key": "D",
+              "en": "Resistance law",
+              "hi": "प्रतिरोध का नियम"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "This is the standard statement of Ohm's law (V ∝ I at constant temperature).",
+            "hi": "यह ओम के नियम (स्थिर तापमान पर V ∝ I) का मानक कथन है।"
+          }
+        },
+        {
+          "id": "question-45",
+          "label": "Q45",
+          "title": {
+            "en": "If the resistance in a circuit is increased while the voltage remains constant, the current will __________.",
+            "hi": "यदि वोल्टेज स्थिर रखते हुए परिपथ में प्रतिरोध बढ़ाया जाए, तो धारा __________।"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "decrease",
+              "hi": "घट जाएगी"
+            },
+            {
+              "key": "B",
+              "en": "remain constant",
+              "hi": "स्थिर रहेगी"
+            },
+            {
+              "key": "C",
+              "en": "double",
+              "hi": "दोगुनी हो जाएगी"
+            },
+            {
+              "key": "D",
+              "en": "increase",
+              "hi": "बढ़ जाएगी"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "From Ohm's law (I = V/R), increasing R at constant V causes the current I to decrease.",
+            "hi": "ओम के नियम (I = V/R) के अनुसार, स्थिर V पर R बढ़ाने से धारा I घट जाती है।"
+          }
+        },
+        {
+          "id": "question-46",
+          "label": "Q46",
+          "title": {
+            "en": "The potential difference versus current plot for a conducting wire is a straight line. The slope of this line gives us the:",
+            "hi": "किसी चालक तार के लिए विभवांतर बनाम धारा का ग्राफ एक सीधी रेखा है। इस रेखा की ढाल (slope) हमें क्या देती है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "number of electrons in the wire",
+              "hi": "तार में इलेक्ट्रॉनों की संख्या"
+            },
+            {
+              "key": "B",
+              "en": "resistance of the wire",
+              "hi": "तार का प्रतिरोध"
+            },
+            {
+              "key": "C",
+              "en": "voltage across the wire",
+              "hi": "तार के सिरों पर वोल्टेज"
+            },
+            {
+              "key": "D",
+              "en": "current flowing through the wire",
+              "hi": "तार से प्रवाहित होने वाली धारा"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "In a V versus I graph, the slope equals ΔV/ΔI = R, which is the resistance of the wire.",
+            "hi": "V बनाम I ग्राफ में रेखा की ढाल ΔV/ΔI = R होती है, जो तार का प्रतिरोध दर्शाती है।"
+          }
+        },
+        {
+          "id": "question-47",
+          "label": "Q47",
+          "title": {
+            "en": "In a parallel circuit, how does the voltage across each resistor compare to the total voltage supplied by the battery?",
+            "hi": "समांतर परिपथ में, प्रत्येक प्रतिरोधक के सिरों पर वोल्टेज की तुलना बैटरी द्वारा आपूर्ति किए गए कुल वोल्टेज से कैसे की जाती है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "It is inversely proportional to the resistance.",
+              "hi": "यह प्रतिरोध के व्युत्क्रमानुपाती होता है।"
+            },
+            {
+              "key": "B",
+              "en": "It is zero.",
+              "hi": "यह शून्य होता है।"
+            },
+            {
+              "key": "C",
+              "en": "It is divided according to the resistance values.",
+              "hi": "यह प्रतिरोध मानों के अनुसार विभाजित होता है।"
+            },
+            {
+              "key": "D",
+              "en": "It is the same for each resistor.",
+              "hi": "यह प्रत्येक प्रतिरोधक के लिए समान होता है।"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "In a parallel circuit, all branches are connected directly across the same two nodes, so the voltage across each resistor equals the total battery voltage.",
+            "hi": "समांतर परिपथ में सभी शाखाएँ समान दो बिंदुओं से जुड़ी होती हैं, इसलिए प्रत्येक प्रतिरोधक पर वोल्टेज बैटरी के कुल वोल्टेज के बराबर होता है।"
+          }
+        },
+        {
+          "id": "question-48",
+          "label": "Q48",
+          "title": {
+            "en": "The number of 176-Ω resistors (in parallel) required to carry 5 A on a 220-V line is:",
+            "hi": "220-V लाइन पर 5 A धारा प्रवाहित करने के लिए समांतर क्रम में जुड़े 176-Ω के कितने प्रतिरोधकों की आवश्यकता होगी?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "8",
+              "hi": "8"
+            },
+            {
+              "key": "B",
+              "en": "4",
+              "hi": "4"
+            },
+            {
+              "key": "C",
+              "en": "16",
+              "hi": "16"
+            },
+            {
+              "key": "D",
+              "en": "2",
+              "hi": "2"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Required equivalent resistance R_eq = V/I = 220/5 = 44 Ω. For n identical resistors in parallel, R_eq = 176/n = 44 ⇒ n = 4.",
+            "hi": "आवश्यक तुल्य प्रतिरोध R_eq = V/I = 220/5 = 44 Ω। समांतर में n समान प्रतिरोधकों के लिए 176/n = 44 ⇒ n = 4।"
+          }
+        },
+        {
+          "id": "question-49",
+          "label": "Q49",
+          "title": {
+            "en": "What is the relationship between current (I), power (P), and voltage (V)?",
+            "hi": "धारा (I), शक्ति (P) और वोल्टेज (V) के बीच क्या संबंध है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "I = V ÷ P",
+              "hi": "I = V ÷ P"
+            },
+            {
+              "key": "B",
+              "en": "I = P ÷ V",
+              "hi": "I = P ÷ V"
+            },
+            {
+              "key": "C",
+              "en": "I = PV",
+              "hi": "I = PV"
+            },
+            {
+              "key": "D",
+              "en": "I = P²V",
+              "hi": "I = P²V"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Since electric power P = V × I, rearranging gives I = P ÷ V.",
+            "hi": "चूंकि विद्युत शक्ति P = V × I होती है, इसलिए I = P ÷ V।"
+          }
+        },
+        {
+          "id": "question-50",
+          "label": "Q50",
+          "title": {
+            "en": "Resistance is the property of a material that _______.",
+            "hi": "प्रतिरोध किसी पदार्थ का वह गुण है जो _______।"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "converts electrical energy to mechanical energy",
+              "hi": "विद्युत ऊर्जा को यांत्रिक ऊर्जा में बदलता है"
+            },
+            {
+              "key": "B",
+              "en": "generates electricity",
+              "hi": "विद्युत उत्पन्न करता है"
+            },
+            {
+              "key": "C",
+              "en": "opposes the flow of current",
+              "hi": "धारा के प्रवाह का विरोध करता है"
+            },
+            {
+              "key": "D",
+              "en": "allows the flow of current",
+              "hi": "धारा के प्रवाह की अनुमति देता है"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Electrical resistance is the property of a conductor that opposes the flow of electric charge (current) through it.",
+            "hi": "विद्युत प्रतिरोध किसी चालक का वह गुण है जो उसमें प्रवाहित होने वाले आवेश (धारा) के प्रवाह का विरोध करता है।"
+          }
+        },
+        {
+          "id": "question-51",
+          "label": "Q51",
+          "title": {
+            "en": "The measure of how much a material resists the flow of charges is known as:",
+            "hi": "कोई पदार्थ आवेशों के प्रवाह का कितना विरोध करता है, इसकी माप को कहा जाता है:"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "resistivity",
+              "hi": "प्रतिरोधकता"
+            },
+            {
+              "key": "B",
+              "en": "power generated",
+              "hi": "उत्पन्न शक्ति"
+            },
+            {
+              "key": "C",
+              "en": "current",
+              "hi": "धारा"
+            },
+            {
+              "key": "D",
+              "en": "potential difference",
+              "hi": "विभवांतर"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Resistivity (ρ) is the intrinsic material property that measures how strongly a material resists the flow of electric charges.",
+            "hi": "प्रतिरोधकता (ρ) पदार्थ का वह आंतरिक गुण है जो मापता है कि कोई पदार्थ आवेशों के प्रवाह का कितना विरोध करता है।"
+          }
+        },
+        {
+          "id": "question-52",
+          "label": "Q52",
+          "title": {
+            "en": "Which of the following factors directly affects the resistance of a conductor?",
+            "hi": "निम्नलिखित में से कौन-सा कारक किसी चालक के प्रतिरोध को सीधे प्रभावित करता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Power of the conductor",
+              "hi": "चालक की शक्ति"
+            },
+            {
+              "key": "B",
+              "en": "Current through the conductor",
+              "hi": "चालक से प्रवाहित धारा"
+            },
+            {
+              "key": "C",
+              "en": "Length of the conductor",
+              "hi": "चालक की लंबाई"
+            },
+            {
+              "key": "D",
+              "en": "Voltage across the conductor",
+              "hi": "चालक के सिरों पर वोल्टेज"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Resistance R = ρL/A depends directly on the length (L), inversely on cross-sectional area (A), and on material and temperature.",
+            "hi": "प्रतिरोध R = ρL/A सीधे चालक की लंबाई (L), अनुप्रस्थ काट के क्षेत्रफल (A), पदार्थ की प्रकृति और तापमान पर निर्भर करता है।"
+          }
+        },
+        {
+          "id": "question-53",
+          "label": "Q53",
+          "title": {
+            "en": "Which combination of factors would result in the lowest resistance for a conductor?",
+            "hi": "कारकों के किस संयोजन से किसी चालक का प्रतिरोध सबसे कम होगा?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Short length and large cross-sectional area",
+              "hi": "छोटी लंबाई और बड़ा अनुप्रस्थ काट क्षेत्रफल"
+            },
+            {
+              "key": "B",
+              "en": "Short length and small cross-sectional area",
+              "hi": "छोटी लंबाई और छोटा अनुप्रस्थ काट क्षेत्रफल"
+            },
+            {
+              "key": "C",
+              "en": "Long length and small cross-sectional area",
+              "hi": "अधिक लंबाई और छोटा अनुप्रस्थ काट क्षेत्रफल"
+            },
+            {
+              "key": "D",
+              "en": "Long length and large cross-sectional area",
+              "hi": "अधिक लंबाई और बड़ा अनुप्रस्थ काट क्षेत्रफल"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Since R = ρL/A, minimizing length L and maximizing cross-sectional area A yields the lowest resistance.",
+            "hi": "चूंकि R = ρL/A होता है, इसलिए छोटी लंबाई (L) और बड़ा अनुप्रस्थ काट क्षेत्रफल (A) सबसे कम प्रतिरोध देता है।"
+          }
+        },
+        {
+          "id": "question-54",
+          "label": "Q54",
+          "title": {
+            "en": "What happens to the resistance of most conductors as their temperature increases?",
+            "hi": "अधिकांश चालकों का तापमान बढ़ने पर उनके प्रतिरोध का क्या होता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "It remains the same.",
+              "hi": "यह समान रहता है।"
+            },
+            {
+              "key": "B",
+              "en": "It increases.",
+              "hi": "यह बढ़ जाता है।"
+            },
+            {
+              "key": "C",
+              "en": "It becomes zero.",
+              "hi": "यह शून्य हो जाता है।"
+            },
+            {
+              "key": "D",
+              "en": "It decreases.",
+              "hi": "यह घट जाता है।"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "In metallic conductors, increasing temperature causes greater lattice vibrations, increasing electron collisions and raising resistance.",
+            "hi": "धात्विक चालकों में तापमान बढ़ने पर परमाणुओं के कंपन बढ़ जाते हैं, जिससे इलेक्ट्रॉनों की टक्करें बढ़ती हैं और प्रतिरोध बढ़ जाता है।"
+          }
+        },
+        {
+          "id": "question-55",
+          "label": "Q55",
+          "title": {
+            "en": "A copper wire has a resistance of 10 Ω. If it is replaced with a wire of the same material and length but twice the cross-sectional area, its resistance will be ______.",
+            "hi": "एक ताँबे के तार का प्रतिरोध 10 Ω है। यदि इसे समान पदार्थ और लंबाई लेकिन दोगुने अनुप्रस्थ काट क्षेत्रफल वाले तार से बदल दिया जाए, तो इसका प्रतिरोध ______ होगा।"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "20 Ω",
+              "hi": "20 Ω"
+            },
+            {
+              "key": "B",
+              "en": "2.5 Ω",
+              "hi": "2.5 Ω"
+            },
+            {
+              "key": "C",
+              "en": "5 Ω",
+              "hi": "5 Ω"
+            },
+            {
+              "key": "D",
+              "en": "10 Ω",
+              "hi": "10 Ω"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Since R ∝ 1/A, doubling the cross-sectional area halves the resistance: R' = 10 Ω / 2 = 5 Ω.",
+            "hi": "चूंकि R ∝ 1/A होता है, अनुप्रस्थ काट का क्षेत्रफल दोगुना करने पर प्रतिरोध आधा हो जाएगा: R' = 10 Ω / 2 = 5 Ω।"
+          }
+        },
+        {
+          "id": "question-56",
+          "label": "Q56",
+          "title": {
+            "en": "If the length of a wire-shaped resistor is doubled, the resistivity:",
+            "hi": "यदि तार के आकार के प्रतिरोधक की लंबाई दोगुनी कर दी जाए, तो प्रतिरोधकता:"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "remains the same",
+              "hi": "समान रहती है"
+            },
+            {
+              "key": "B",
+              "en": "is doubled",
+              "hi": "दोगुनी हो जाती है"
+            },
+            {
+              "key": "C",
+              "en": "is quadrupled",
+              "hi": "चार गुनी हो जाती है"
+            },
+            {
+              "key": "D",
+              "en": "is halved",
+              "hi": "आधी हो जाती है"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Resistivity depends only on the nature of the material and temperature, not on its dimensions like length or area.",
+            "hi": "प्रतिरोधकता केवल पदार्थ की प्रकृति और तापमान पर निर्भर करती है, तार की लंबाई या क्षेत्रफल जैसे आयामों पर नहीं।"
+          }
+        },
+        {
+          "id": "question-57",
+          "label": "Q57",
+          "title": {
+            "en": "Which of the following materials will have the least resistance at room temperature?",
+            "hi": "निम्नलिखित में से किस पदार्थ का कमरे के तापमान पर प्रतिरोध सबसे कम होगा?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Aluminum",
+              "hi": "एल्युमीनियम"
+            },
+            {
+              "key": "B",
+              "en": "Copper",
+              "hi": "ताँबा (कॉपर)"
+            },
+            {
+              "key": "C",
+              "en": "Nichrome",
+              "hi": "नाइक्रोम"
+            },
+            {
+              "key": "D",
+              "en": "Iron",
+              "hi": "लोहा"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Among the given materials, copper has the lowest electrical resistivity (≈ 1.62 × 10⁻⁸ Ω·m) at room temperature.",
+            "hi": "दिए गए पदार्थों में कमरे के तापमान पर ताँबे (कॉपर) की प्रतिरोधकता (≈ 1.62 × 10⁻⁸ Ω·m) सबसे कम होती है।"
+          }
+        },
+        {
+          "id": "question-58",
+          "label": "Q58",
+          "title": {
+            "en": "If a wire is stretched to quadruple its length without changing its area, what will happen to its resistivity?",
+            "hi": "यदि किसी तार को उसका क्षेत्रफल बदले बिना उसकी लंबाई का चार गुना खींचा जाए, तो उसकी प्रतिरोधकता का क्या होगा?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "It remains the same.",
+              "hi": "यह समान रहती है।"
+            },
+            {
+              "key": "B",
+              "en": "It doubles.",
+              "hi": "यह दोगुनी हो जाती है।"
+            },
+            {
+              "key": "C",
+              "en": "It halves.",
+              "hi": "यह आधी हो जाती है।"
+            },
+            {
+              "key": "D",
+              "en": "It quadruples.",
+              "hi": "यह चार गुनी हो जाती है।"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Resistivity is an intrinsic property of the material and does not change when the wire's length or geometry changes.",
+            "hi": "प्रतिरोधकता पदार्थ का आंतरिक गुण है और तार की लंबाई या आकार बदलने से इसमें कोई परिवर्तन नहीं होता है।"
+          }
+        },
+        {
+          "id": "question-59",
+          "label": "Q59",
+          "title": {
+            "en": "If three resistors of 6 Ω, 3 Ω and 2 Ω are connected in parallel, the total equivalent resistance is ________.",
+            "hi": "यदि 6 Ω, 3 Ω और 2 Ω के तीन प्रतिरोधक समांतर क्रम में जुड़े हैं, तो कुल तुल्य प्रतिरोध ________ होता है।"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "0.5 Ω",
+              "hi": "0.5 Ω"
+            },
+            {
+              "key": "B",
+              "en": "1 Ω",
+              "hi": "1 Ω"
+            },
+            {
+              "key": "C",
+              "en": "2 Ω",
+              "hi": "2 Ω"
+            },
+            {
+              "key": "D",
+              "en": "11 Ω",
+              "hi": "11 Ω"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "1/R_eq = 1/6 + 1/3 + 1/2 = (1 + 2 + 3)/6 = 6/6 = 1 ⇒ R_eq = 1 Ω.",
+            "hi": "1/R_eq = 1/6 + 1/3 + 1/2 = (1 + 2 + 3)/6 = 1 ⇒ R_eq = 1 Ω।"
+          }
+        },
+        {
+          "id": "question-60",
+          "label": "Q60",
+          "title": {
+            "en": "In a series combination of resistors, how is the voltage distributed across each resistor?",
+            "hi": "प्रतिरोधकों के श्रेणी संयोजन में, प्रत्येक प्रतिरोधक के सिरों पर वोल्टेज कैसे वितरित होता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "The same across all resistors",
+              "hi": "सभी प्रतिरोधकों पर समान"
+            },
+            {
+              "key": "B",
+              "en": "Directly proportional to resistance",
+              "hi": "प्रतिरोध के अनुक्रमानुपाती"
+            },
+            {
+              "key": "C",
+              "en": "Inversely proportional to resistance",
+              "hi": "प्रतिरोध के व्युत्क्रमानुपाती"
+            },
+            {
+              "key": "D",
+              "en": "Unaffected by resistance values",
+              "hi": "प्रतिरोध मानों से अप्रभावित"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "In a series circuit, the same current I flows through every resistor, so V = I × R is directly proportional to each resistance.",
+            "hi": "श्रेणी परिपथ में सभी प्रतिरोधकों में समान धारा I प्रवाहित होती है, इसलिए V = I × R प्रत्येक प्रतिरोध के अनुक्रमानुपाती होता है।"
+          }
+        },
+        {
+          "id": "question-61",
+          "label": "Q61",
+          "title": {
+            "en": "If two resistors in series are equal, say R each, what is the total resistance?",
+            "hi": "यदि श्रेणी क्रम में जुड़े दो प्रतिरोधक बराबर हैं, मान लीजिए प्रत्येक R है, तो कुल प्रतिरोध क्या होगा?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "R",
+              "hi": "R"
+            },
+            {
+              "key": "B",
+              "en": "R²",
+              "hi": "R²"
+            },
+            {
+              "key": "C",
+              "en": "R/2",
+              "hi": "R/2"
+            },
+            {
+              "key": "D",
+              "en": "2R",
+              "hi": "2R"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "In series, total resistance equals the sum of individual resistances: R_total = R + R = 2R.",
+            "hi": "श्रेणी क्रम में कुल प्रतिरोध व्यक्तिगत प्रतिरोधों के योग के बराबर होता है: R_total = R + R = 2R।"
+          }
+        },
+        {
+          "id": "question-62",
+          "label": "Q62",
+          "title": {
+            "en": "When several resistors are joined in series, the equivalent resistance of the combination is:",
+            "hi": "जब कई प्रतिरोधकों को श्रेणी क्रम में जोड़ा जाता है, तो संयोजन का तुल्य प्रतिरोध होता है:"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "greater than the sum of the individual resistances",
+              "hi": "व्यक्तिगत प्रतिरोधों के योग से अधिक"
+            },
+            {
+              "key": "B",
+              "en": "equal to the product of the individual resistances",
+              "hi": "व्यक्तिगत प्रतिरोधों के गुणनफल के बराबर"
+            },
+            {
+              "key": "C",
+              "en": "equal to the sum of the individual resistances",
+              "hi": "व्यक्तिगत प्रतिरोधों के योग के बराबर"
+            },
+            {
+              "key": "D",
+              "en": "less than the sum of the individual resistances",
+              "hi": "व्यक्तिगत प्रतिरोधों के योग से कम"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "For resistors in series, R_eq = R₁ + R₂ + R₃ + ..., which is equal to the sum of the individual resistances.",
+            "hi": "श्रेणी क्रम में जुड़े प्रतिरोधकों का तुल्य प्रतिरोध R_eq = R₁ + R₂ + R₃ + ..., अर्थात् व्यक्तिगत प्रतिरोधों के योग के बराबर होता है।"
+          }
+        },
+        {
+          "id": "question-63",
+          "label": "Q63",
+          "title": {
+            "en": "Which of the following is correct with regard to resistances in a series circuit?",
+            "hi": "श्रेणी परिपथ में प्रतिरोधों के संबंध में निम्नलिखित में से कौन-सा कथन सही है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Total resistance is equal to the product of all resistances.",
+              "hi": "कुल प्रतिरोध सभी प्रतिरोधों के गुणनफल के बराबर होता है।"
+            },
+            {
+              "key": "B",
+              "en": "Total resistance is less than any individual resistance.",
+              "hi": "कुल प्रतिरोध किसी भी व्यक्तिगत प्रतिरोध से कम होता है।"
+            },
+            {
+              "key": "C",
+              "en": "Total resistance is equal to the sum of all individual resistances.",
+              "hi": "कुल प्रतिरोध सभी व्यक्तिगत प्रतिरोधों के योग के बराबर होता है।"
+            },
+            {
+              "key": "D",
+              "en": "Total resistance is inversely proportional to each resistance.",
+              "hi": "कुल प्रतिरोध प्रत्येक प्रतिरोध के व्युत्क्रमानुपाती होता है।"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "In a series circuit, the total equivalent resistance is simply the sum of all individual resistances.",
+            "hi": "श्रेणी परिपथ में कुल तुल्य प्रतिरोध सभी व्यक्तिगत प्रतिरोधों के योग के बराबर होता है।"
+          }
+        },
+        {
+          "id": "question-64",
+          "label": "Q64",
+          "title": {
+            "en": "A wire of given material having length L and area of cross-section A has a resistance of 4 Ω. The resistance of another wire of the same material having length L/2 will be:",
+            "hi": "दिए गए पदार्थ के एक तार जिसकी लंबाई L और अनुप्रस्थ काट का क्षेत्रफल A है, का प्रतिरोध 4 Ω है। समान पदार्थ और लंबाई L/2 वाले दूसरे तार का प्रतिरोध होगा:"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "1 Ω",
+              "hi": "1 Ω"
+            },
+            {
+              "key": "B",
+              "en": "8 Ω",
+              "hi": "8 Ω"
+            },
+            {
+              "key": "C",
+              "en": "4 Ω",
+              "hi": "4 Ω"
+            },
+            {
+              "key": "D",
+              "en": "2 Ω",
+              "hi": "2 Ω"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "With the same material and area A, resistance is directly proportional to length (R ∝ L). Halving the length gives 4 Ω / 2 = 2 Ω.",
+            "hi": "समान पदार्थ और क्षेत्रफल A के लिए प्रतिरोध लंबाई के अनुक्रमानुपाती (R ∝ L) होता है। लंबाई आधी करने पर प्रतिरोध 4 Ω / 2 = 2 Ω होगा।"
+          }
+        },
+        {
+          "id": "question-65",
+          "label": "Q65",
+          "title": {
+            "en": "A wire has a resistance of R. If its length is increased by a factor of 8 and its cross-sectional area is decreased by a factor of 4, what is its new resistance (R')?",
+            "hi": "एक तार का प्रतिरोध R है। यदि इसकी लंबाई 8 गुना बढ़ा दी जाए और अनुप्रस्थ काट का क्षेत्रफल 4 गुना कम कर दिया जाए, तो इसका नया प्रतिरोध (R') क्या होगा?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "R' = 2 R",
+              "hi": "R' = 2 R"
+            },
+            {
+              "key": "B",
+              "en": "R' = 8 R",
+              "hi": "R' = 8 R"
+            },
+            {
+              "key": "C",
+              "en": "R' = 32 R",
+              "hi": "R' = 32 R"
+            },
+            {
+              "key": "D",
+              "en": "R' = 16 R",
+              "hi": "R' = 16 R"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Using R' = ρ(8L)/(A/4) = 32(ρL/A) = 32 R.",
+            "hi": "सूत्र R' = ρ(8L)/(A/4) = 32(ρL/A) = 32 R।"
+          }
+        },
+        {
+          "id": "question-66",
+          "label": "Q66",
+          "title": {
+            "en": "What is the resistivity of a material?",
+            "hi": "किसी पदार्थ की प्रतिरोधकता क्या होती है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "A measure of how strongly a material opposes the flow of electric current",
+              "hi": "यह माप कि कोई पदार्थ विद्युत धारा के प्रवाह का कितनी प्रबलता से विरोध करता है"
+            },
+            {
+              "key": "B",
+              "en": "The same as its resistance",
+              "hi": "इसके प्रतिरोध के समान"
+            },
+            {
+              "key": "C",
+              "en": "The amount of current a material can carry",
+              "hi": "कोई पदार्थ जितनी धारा प्रवाहित कर सकता है उसकी मात्रा"
+            },
+            {
+              "key": "D",
+              "en": "The product of voltage and current",
+              "hi": "वोल्टेज और धारा का गुणनफल"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Resistivity is an intrinsic measure of how strongly a material opposes the flow of electric current.",
+            "hi": "प्रतिरोधकता यह मापने वाला आंतरिक गुण है कि कोई पदार्थ विद्युत धारा के प्रवाह का कितनी प्रबलता से विरोध करता है।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "magnetic-effects-of-electric-current",
+      "name": {
+        "en": "Magnetic Effects of Electric Current",
+        "hi": "विद्युत धारा के चुंबकीय प्रभाव"
+      },
+      "questions": [
+        {
+          "id": "question-67",
+          "label": "Q67",
+          "title": {
+            "en": "Why does a compass needle get deflected when brought near a bar magnet?",
+            "hi": "छड़ चुंबक के पास लाने पर कम्पास की सुई विक्षेपित क्यों हो जाती है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "The compass needle is non-magnetic.",
+              "hi": "कम्पास की सुई अचुंबकीय होती है।"
+            },
+            {
+              "key": "B",
+              "en": "The compass needle is a small bar magnet.",
+              "hi": "कम्पास की सुई एक छोटा छड़ चुंबक होती है।"
+            },
+            {
+              "key": "C",
+              "en": "The compass needle is made of iron.",
+              "hi": "कम्पास की सुई लोहे की बनी होती है।"
+            },
+            {
+              "key": "D",
+              "en": "The compass needle has electric charge.",
+              "hi": "कम्पास की सुई पर विद्युत आवेश होता है।"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "A compass needle is itself a small bar magnet whose poles experience magnetic attraction/repulsion in the bar magnet's field.",
+            "hi": "कम्पास की सुई स्वयं एक छोटा छड़ चुंबक होती है, जिसके ध्रुव छड़ चुंबक के क्षेत्र में आकर्षण/प्रतिकर्षण बल का अनुभव करते हैं।"
+          }
+        },
+        {
+          "id": "question-68",
+          "label": "Q68",
+          "title": {
+            "en": "The commutator in an electric motor is used to:",
+            "hi": "विद्युत मोटर में कम्यूटेटर (दिक्परिवर्तक) का उपयोग किस लिए किया जाता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "reverse the direction of current flowing through the coil",
+              "hi": "कुंडली से प्रवाहित होने वाली धारा की दिशा को उलटने के लिए"
+            },
+            {
+              "key": "B",
+              "en": "maintain the potential difference in the circuit",
+              "hi": "परिपथ में विभवांतर बनाए रखने के लिए"
+            },
+            {
+              "key": "C",
+              "en": "maintain the magnetic field in the circuit",
+              "hi": "परिपथ में चुंबकीय क्षेत्र बनाए रखने के लिए"
+            },
+            {
+              "key": "D",
+              "en": "change the direction of the magnetic field",
+              "hi": "चुंबकीय क्षेत्र की दिशा बदलने के लिए"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "A split-ring commutator reverses the direction of current in the armature coil after every half rotation to keep the motor rotating continuously in one direction.",
+            "hi": "स्प्लिट-रिंग कम्यूटेटर प्रत्येक आधे घूर्णन के बाद कुंडली में धारा की दिशा उलट देता है ताकि मोटर एक ही दिशा में लगातार घूमती रहे।"
+          }
+        },
+        {
+          "id": "question-69",
+          "label": "Q69",
+          "title": {
+            "en": "An electric motor converts electrical energy into:",
+            "hi": "विद्युत मोटर विद्युत ऊर्जा को किसमें परिवर्तित करती है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "electron energy",
+              "hi": "इलेक्ट्रॉन ऊर्जा"
+            },
+            {
+              "key": "B",
+              "en": "magnetic energy",
+              "hi": "चुंबकीय ऊर्जा"
+            },
+            {
+              "key": "C",
+              "en": "mechanical energy",
+              "hi": "यांत्रिक ऊर्जा"
+            },
+            {
+              "key": "D",
+              "en": "nuclear energy",
+              "hi": "परमाणु ऊर्जा"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "An electric motor converts electrical energy into mechanical energy (rotational motion).",
+            "hi": "विद्युत मोटर विद्युत ऊर्जा को यांत्रिक ऊर्जा (घूर्णी गति) में परिवर्तित करती है।"
+          }
+        },
+        {
+          "id": "question-70",
+          "label": "Q70",
+          "title": {
+            "en": "An emf is induced whenever there is a change in the magnetic field linked with electric circuits. This is stated by the:",
+            "hi": "जब भी विद्युत परिपथ से जुड़े चुंबकीय क्षेत्र में परिवर्तन होता है, तो एक विद्युत वाहक बल (emf) प्रेरित होता है। यह किसके द्वारा बताया गया है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Gravitation law",
+              "hi": "गुरुत्वाकर्षण नियम"
+            },
+            {
+              "key": "B",
+              "en": "Faraday's law",
+              "hi": "फैराडे का नियम"
+            },
+            {
+              "key": "C",
+              "en": "Newton's law",
+              "hi": "न्यूटन का नियम"
+            },
+            {
+              "key": "D",
+              "en": "Ohm's law",
+              "hi": "ओम का नियम"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Faraday's law of electromagnetic induction states that a changing magnetic flux linked with a circuit induces an emf in it.",
+            "hi": "फैराडे का विद्युत चुंबकीय प्रेरण का नियम बताता है कि किसी परिपथ से जुड़े चुंबकीय फ्लक्स में परिवर्तन होने पर उसमें विद्युत वाहक बल (emf) प्रेरित होता है।"
+          }
+        },
+        {
+          "id": "question-71",
+          "label": "Q71",
+          "title": {
+            "en": "Which of the following rules is used to determine the direction of the force on a current-carrying conductor in an electric motor?",
+            "hi": "विद्युत मोटर में धारावाही चालक पर लगने वाले बल की दिशा निर्धारित करने के लिए निम्नलिखित में से किस नियम का उपयोग किया जाता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Ampere's Law",
+              "hi": "एम्पीयर का नियम"
+            },
+            {
+              "key": "B",
+              "en": "Right-Hand Thumb Rule",
+              "hi": "दाएँ हाथ के अंगूठे का नियम"
+            },
+            {
+              "key": "C",
+              "en": "Fleming's Right-Hand Rule",
+              "hi": "फ्लेमिंग के दाएँ हाथ का नियम"
+            },
+            {
+              "key": "D",
+              "en": "Fleming's Left-Hand Rule",
+              "hi": "फ्लेमिंग के बाएँ हाथ का नियम"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Fleming's Left-Hand Rule gives the direction of mechanical force (motion) on a current-carrying conductor in a magnetic field.",
+            "hi": "फ्लेमिंग के बाएँ हाथ का नियम चुंबकीय क्षेत्र में रखे धारावाही चालक पर लगने वाले बल (गति) की दिशा बताता है।"
+          }
+        },
+        {
+          "id": "question-72",
+          "label": "Q72",
+          "title": {
+            "en": "The Fleming's right hand rule is used to find the:",
+            "hi": "फ्लेमिंग के दाएँ हाथ के नियम का उपयोग किसे ज्ञात करने के लिए किया जाता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "direction of the magnetic field associated with a current carrying conductor",
+              "hi": "धारावाही चालक से जुड़े चुंबकीय क्षेत्र की दिशा"
+            },
+            {
+              "key": "B",
+              "en": "direction of the gravitational field",
+              "hi": "गुरुत्वाकर्षण क्षेत्र की दिशा"
+            },
+            {
+              "key": "C",
+              "en": "direction of the current of a current carrying conductor",
+              "hi": "धारावाही चालक में प्रेरित धारा की दिशा"
+            },
+            {
+              "key": "D",
+              "en": "direction of the motion of the current carrying conductor",
+              "hi": "धारावाही चालक की गति की दिशा"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Fleming's Right-Hand Rule is used to find the direction of induced current in a conductor moving in a magnetic field.",
+            "hi": "फ्लेमिंग के दाएँ हाथ के नियम का उपयोग चुंबकीय क्षेत्र में गतिमान चालक में प्रेरित धारा की दिशा ज्ञात करने के लिए किया जाता है।"
+          }
+        },
+        {
+          "id": "question-73",
+          "label": "Q73",
+          "title": {
+            "en": "In which direction does the force act on a conductor placed in a magnetic field in an electric motor?",
+            "hi": "विद्युत मोटर में चुंबकीय क्षेत्र में रखे चालक पर बल किस दिशा में कार्य करता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "In the direction of the current",
+              "hi": "धारा की दिशा में"
+            },
+            {
+              "key": "B",
+              "en": "Perpendicular to both the current and magnetic field",
+              "hi": "धारा और चुंबकीय क्षेत्र दोनों के लंबवत"
+            },
+            {
+              "key": "C",
+              "en": "Along the magnetic field",
+              "hi": "चुंबकीय क्षेत्र के अनुदिश"
+            },
+            {
+              "key": "D",
+              "en": "Opposite to the magnetic field",
+              "hi": "चुंबकीय क्षेत्र के विपरीत"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "By Fleming's Left-Hand Rule, the magnetic force acts perpendicular to both the direction of current and the magnetic field.",
+            "hi": "फ्लेमिंग के बाएँ हाथ के नियम के अनुसार, चुंबकीय बल धारा और चुंबकीय क्षेत्र दोनों की दिशा के लंबवत कार्य करता है।"
+          }
+        },
+        {
+          "id": "question-74",
+          "label": "Q74",
+          "title": {
+            "en": "Fleming's Right-Hand Rule is applicable in the case of _________.",
+            "hi": "फ्लेमिंग के दाएँ हाथ का नियम _________ के मामले में लागू होता है।"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "electric motors",
+              "hi": "विद्युत मोटर"
+            },
+            {
+              "key": "B",
+              "en": "electric generators",
+              "hi": "विद्युत जनरेटर"
+            },
+            {
+              "key": "C",
+              "en": "fuse wires",
+              "hi": "फ्यूज तार"
+            },
+            {
+              "key": "D",
+              "en": "electric kettles",
+              "hi": "इलेक्ट्रिक केतली"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Electric generators operate on electromagnetic induction, where Fleming's Right-Hand Rule determines the direction of induced current.",
+            "hi": "विद्युत जनरेटर विद्युत चुंबकीय प्रेरण पर कार्य करते हैं, जहाँ प्रेरित धारा की दिशा फ्लेमिंग के दाएँ हाथ के नियम से ज्ञात की जाती है।"
+          }
+        },
+        {
+          "id": "question-75",
+          "label": "Q75",
+          "title": {
+            "en": "What does the thumb represent in Fleming's Right-Hand Rule?",
+            "hi": "फ्लेमिंग के दाएँ हाथ के नियम में अंगूठा क्या दर्शाता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Direction of motion",
+              "hi": "गति की दिशा"
+            },
+            {
+              "key": "B",
+              "en": "Direction of induced current",
+              "hi": "प्रेरित धारा की दिशा"
+            },
+            {
+              "key": "C",
+              "en": "Direction of voltage",
+              "hi": "वोल्टेज की दिशा"
+            },
+            {
+              "key": "D",
+              "en": "Direction of magnetic field",
+              "hi": "चुंबकीय क्षेत्र की दिशा"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "In Fleming's Right-Hand Rule, the thumb represents the direction of motion of the conductor, forefinger the magnetic field, and middle finger the induced current.",
+            "hi": "फ्लेमिंग के दाएँ हाथ के नियम में अंगूठा चालक की गति की दिशा, तर्जनी चुंबकीय क्षेत्र और मध्यमा प्रेरित धारा की दिशा दर्शाती है।"
+          }
+        },
+        {
+          "id": "question-76",
+          "label": "Q76",
+          "title": {
+            "en": "Fleming's Left-Hand Rule is used to determine _________.",
+            "hi": "फ्लेमिंग के बाएँ हाथ के नियम का उपयोग _________ निर्धारित करने के लिए किया जाता है।"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "the magnitude of the force on a current-carrying conductor",
+              "hi": "धारावाही चालक पर बल का परिमाण"
+            },
+            {
+              "key": "B",
+              "en": "the strength of the magnetic field",
+              "hi": "चुंबकीय क्षेत्र की प्रबलता"
+            },
+            {
+              "key": "C",
+              "en": "the direction of force on a current-carrying conductor",
+              "hi": "धारावाही चालक पर बल की दिशा"
+            },
+            {
+              "key": "D",
+              "en": "the amount of current flowing through the conductor",
+              "hi": "चालक से प्रवाहित धारा की मात्रा"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Fleming's Left-Hand Rule determines the direction of force acting on a current-carrying conductor placed in a magnetic field.",
+            "hi": "फ्लेमिंग के बाएँ हाथ का नियम चुंबकीय क्षेत्र में रखे धारावाही चालक पर लगने वाले बल की दिशा निर्धारित करता है।"
+          }
+        },
+        {
+          "id": "question-77",
+          "label": "Q77",
+          "title": {
+            "en": "Which of the following statements is correct regarding magnets?",
+            "hi": "चुंबक के संबंध में निम्नलिखित में से कौन-सा कथन सही है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "A magnet can have either north or south pole.",
+              "hi": "चुंबक में या तो उत्तरी या दक्षिणी ध्रुव हो सकता है।"
+            },
+            {
+              "key": "B",
+              "en": "A magnet can attract an electron.",
+              "hi": "चुंबक एक इलेक्ट्रॉन को आकर्षित कर सकता है।"
+            },
+            {
+              "key": "C",
+              "en": "A magnet is a dipole with north and south poles.",
+              "hi": "चुंबक उत्तरी और दक्षिणी ध्रुवों वाला एक द्विध्रुव होता है।"
+            },
+            {
+              "key": "D",
+              "en": "A magnet produces magnetic as well as electric fields.",
+              "hi": "चुंबक चुंबकीय के साथ-साथ विद्युत क्षेत्र भी उत्पन्न करता है।"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Magnetic poles always exist in pairs, so every magnet is a magnetic dipole having both a north pole and a south pole.",
+            "hi": "चुंबकीय ध्रुव सदैव युग्म में पाए जाते हैं, इसलिए प्रत्येक चुंबक उत्तरी और दक्षिणी ध्रुवों वाला एक द्विध्रुव होता है।"
+          }
+        },
+        {
+          "id": "question-78",
+          "label": "Q78",
+          "title": {
+            "en": "The magnetic field inside a solenoid:",
+            "hi": "परिनालिका (सोलनॉइड) के भीतर चुंबकीय क्षेत्र:"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "varies with distance from the edge",
+              "hi": "किनारे से दूरी के साथ बदलता है"
+            },
+            {
+              "key": "B",
+              "en": "is the same at all points",
+              "hi": "सभी बिंदुओं पर समान होता है"
+            },
+            {
+              "key": "C",
+              "en": "is zero at the centre",
+              "hi": "केंद्र पर शून्य होता है"
+            },
+            {
+              "key": "D",
+              "en": "is maximum at the centre and minimum at the edge",
+              "hi": "केंद्र पर अधिकतम और किनारे पर न्यूनतम होता है"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Inside a long current-carrying solenoid, the magnetic field is uniform—meaning it has the same magnitude and direction at all interior points.",
+            "hi": "लंबी धारावाही परिनालिका के भीतर चुंबकीय क्षेत्र एकसमान होता है, अर्थात् सभी आंतरिक बिंदुओं पर समान होता है।"
+          }
+        },
+        {
+          "id": "question-79",
+          "label": "Q79",
+          "title": {
+            "en": "What is the shape of the magnetic field lines inside a solenoid?",
+            "hi": "परिनालिका (सोलनॉइड) के भीतर चुंबकीय क्षेत्र रेखाओं का आकार कैसा होता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Straight and parallel",
+              "hi": "सीधी और समांतर"
+            },
+            {
+              "key": "B",
+              "en": "Randomly oriented",
+              "hi": "यादृच्छिक रूप से उन्मुख"
+            },
+            {
+              "key": "C",
+              "en": "Circular",
+              "hi": "वृत्ताकार"
+            },
+            {
+              "key": "D",
+              "en": "Elliptical",
+              "hi": "दीर्घवृत्ताकार"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Magnetic field lines inside a solenoid are parallel straight lines, indicating a uniform magnetic field.",
+            "hi": "परिनालिका के भीतर चुंबकीय क्षेत्र रेखाएँ सीधी और समांतर होती हैं, जो एकसमान चुंबकीय क्षेत्र को दर्शाती हैं।"
+          }
+        },
+        {
+          "id": "question-80",
+          "label": "Q80",
+          "title": {
+            "en": "The front face of a circular loop of a wire is the North Pole; the direction of current in this face of the loop will be:",
+            "hi": "तार के एक वृत्ताकार लूप का सामने वाला फलक उत्तरी ध्रुव है; लूप के इस फलक में धारा की दिशा होगी:"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "towards north",
+              "hi": "उत्तर की ओर"
+            },
+            {
+              "key": "B",
+              "en": "clockwise",
+              "hi": "दक्षिणावर्त (क्लॉकवाइज)"
+            },
+            {
+              "key": "C",
+              "en": "anti-clockwise",
+              "hi": "वामावर्त (एंटी-क्लॉकवाइज)"
+            },
+            {
+              "key": "D",
+              "en": "towards south",
+              "hi": "दक्षिण की ओर"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "By the clock-face rule, if the current flows anti-clockwise when viewed from a face of a circular loop, that face behaves as a North Pole.",
+            "hi": "क्लॉक-फेस नियम के अनुसार, यदि वृत्ताकार लूप के किसी फलक पर धारा वामावर्त (anti-clockwise) बहती है, तो वह फलक उत्तरी ध्रुव की तरह व्यवहार करता है।"
+          }
+        },
+        {
+          "id": "question-81",
+          "label": "Q81",
+          "title": {
+            "en": "Why do iron filings arrange themselves in a pattern around a bar magnet?",
+            "hi": "छड़ चुंबक के चारों ओर लोहे का बुरादा एक विशेष पैटर्न में क्यों व्यवस्थित हो जाता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Because of the magnetic field",
+              "hi": "चुंबकीय क्षेत्र के कारण"
+            },
+            {
+              "key": "B",
+              "en": "Due to electric charge",
+              "hi": "विद्युत आवेश के कारण"
+            },
+            {
+              "key": "C",
+              "en": "Due to gravitational force",
+              "hi": "गुरुत्वाकर्षण बल के कारण"
+            },
+            {
+              "key": "D",
+              "en": "Because they are heavy",
+              "hi": "क्योंकि वे भारी होते हैं"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Each iron filing gets magnetised by induction and aligns along the magnetic field lines produced by the bar magnet.",
+            "hi": "लोहे के बुरादे के कण चुंबकीय क्षेत्र के कारण चुंबकित होकर छड़ चुंबक की चुंबकीय क्षेत्र रेखाओं के अनुदिश व्यवस्थित हो जाते हैं।"
+          }
+        },
+        {
+          "id": "question-82",
+          "label": "Q82",
+          "title": {
+            "en": "Consider a conductor in the plane of the paper with current going from bottom to the top. What will be the direction of the magnetic field lines to the left of the conductor?",
+            "hi": "कागज के तल में एक चालक पर विचार करें जिसमें धारा नीचे से ऊपर की ओर जा रही है। चालक के बाईं ओर चुंबकीय क्षेत्र रेखाओं की दिशा क्या होगी?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Perpendicular to the plane of the paper and going in.",
+              "hi": "कागज के तल के लंबवत और अंदर की ओर जाते हुए।"
+            },
+            {
+              "key": "B",
+              "en": "Opposite to the direction of the current.",
+              "hi": "धारा की दिशा के विपरीत।"
+            },
+            {
+              "key": "C",
+              "en": "In the direction of the current.",
+              "hi": "धारा की दिशा में।"
+            },
+            {
+              "key": "D",
+              "en": "Perpendicular to the plane of the paper and coming out.",
+              "hi": "कागज के तल के लंबवत और बाहर की ओर आते हुए।"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "By the Right-Hand Thumb Rule, with the thumb pointing upward (direction of current), the fingers curl out of the plane of the paper on the left side.",
+            "hi": "दाएँ हाथ के अंगूठे के नियम से, अंगूठा ऊपर (धारा की दिशा) रखने पर उंगलियाँ चालक के बाईं ओर कागज के तल के लंबवत बाहर की ओर आती हैं।"
+          }
+        },
+        {
+          "id": "question-83",
+          "label": "Q83",
+          "title": {
+            "en": "What do the magnetic field lines around a bar magnet represent?",
+            "hi": "छड़ चुंबक के चारों ओर चुंबकीय क्षेत्र रेखाएँ क्या दर्शाती हैं?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "The gravitational field",
+              "hi": "गुरुत्वाकर्षण क्षेत्र"
+            },
+            {
+              "key": "B",
+              "en": "The flow of air around the magnet",
+              "hi": "चुंबक के चारों ओर वायु का प्रवाह"
+            },
+            {
+              "key": "C",
+              "en": "The direction and strength of the magnetic field",
+              "hi": "चुंबकीय क्षेत्र की दिशा और प्रबलता"
+            },
+            {
+              "key": "D",
+              "en": "The movement of electrons around the magnet",
+              "hi": "चुंबक के चारों ओर इलेक्ट्रॉनों की गति"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "The tangent to a magnetic field line shows the field's direction, and the closeness (density) of the lines indicates the field's strength.",
+            "hi": "चुंबकीय क्षेत्र रेखा की स्पर्शरेखा क्षेत्र की दिशा बताती है और रेखाओं की सघनता चुंबकीय क्षेत्र की प्रबलता दर्शाती है।"
+          }
+        },
+        {
+          "id": "question-84",
+          "label": "Q84",
+          "title": {
+            "en": "Which of these is NOT a property of magnetic field lines?",
+            "hi": "इनमें से कौन-सा चुंबकीय क्षेत्र रेखाओं का गुण नहीं है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "They travel from south to north inside the magnet.",
+              "hi": "वे चुंबक के भीतर दक्षिण से उत्तर की ओर जाती हैं।"
+            },
+            {
+              "key": "B",
+              "en": "They never intersect.",
+              "hi": "वे कभी एक-दूसरे को नहीं काटती हैं।"
+            },
+            {
+              "key": "C",
+              "en": "They repel each other.",
+              "hi": "वे एक-दूसरे को प्रतिकर्षित करती हैं।"
+            },
+            {
+              "key": "D",
+              "en": "They are continuous closed loops.",
+              "hi": "वे सतत बंद वक्र (लूप) होती हैं।"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Magnetic field lines are closed loops, travel S to N inside a magnet, and never intersect; 'they repel each other' is not a standard property in this NCERT-based question.",
+            "hi": "चुंबकीय क्षेत्र रेखाएँ बंद वक्र होती हैं, चुंबक के भीतर दक्षिण से उत्तर जाती हैं और कभी नहीं काटतीं; 'वे एक-दूसरे को प्रतिकर्षित करती हैं' सही गुण नहीं है।"
+          }
+        },
+        {
+          "id": "question-85",
+          "label": "Q85",
+          "title": {
+            "en": "The magnetic field lines of a bar magnet may NOT be drawn using:",
+            "hi": "छड़ चुंबक की चुंबकीय क्षेत्र रेखाएँ किसका उपयोग करके नहीं खींची जा सकती हैं?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "a magnetic compass",
+              "hi": "एक चुंबकीय कम्पास"
+            },
+            {
+              "key": "B",
+              "en": "another bar magnet",
+              "hi": "एक अन्य छड़ चुंबक"
+            },
+            {
+              "key": "C",
+              "en": "wood particles",
+              "hi": "लकड़ी के कण"
+            },
+            {
+              "key": "D",
+              "en": "iron filings",
+              "hi": "लोहे का बुरादा"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Wood is a non-magnetic material and does not respond to a magnetic field, so wood particles cannot be used to trace magnetic field lines.",
+            "hi": "लकड़ी एक अचुंबकीय पदार्थ है और चुंबकीय क्षेत्र में प्रतिक्रिया नहीं करती, इसलिए लकड़ी के कणों से चुंबकीय क्षेत्र रेखाएँ नहीं खींची जा सकतीं।"
+          }
+        },
+        {
+          "id": "question-86",
+          "label": "Q86",
+          "title": {
+            "en": "Which of the following options is INCORRECT with relation to the given statement? The magnetic field lines of a bar magnet may be drawn using:",
+            "hi": "दिए गए कथन के संबंध में निम्नलिखित में से कौन-सा विकल्प असत्य (INCORRECT) है? छड़ चुंबक की चुंबकीय क्षेत्र रेखाएँ किसके उपयोग से खींची जा सकती हैं:"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "another bar magnet",
+              "hi": "एक अन्य छड़ चुंबक"
+            },
+            {
+              "key": "B",
+              "en": "a magnetic compass",
+              "hi": "एक चुंबकीय कम्पास"
+            },
+            {
+              "key": "C",
+              "en": "wood particles",
+              "hi": "लकड़ी के कण"
+            },
+            {
+              "key": "D",
+              "en": "iron filings",
+              "hi": "लोहे का बुरादा"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Wood particles are non-magnetic and cannot align along magnetic field lines.",
+            "hi": "लकड़ी के कण अचुंबकीय होते हैं और चुंबकीय क्षेत्र रेखाओं के अनुदिश व्यवस्थित नहीं हो सकते।"
+          }
+        },
+        {
+          "id": "question-87",
+          "label": "Q87",
+          "title": {
+            "en": "According to experimental results, when does the magnitude of the force on a current-carrying conductor in a magnetic field become the highest?",
+            "hi": "प्रयोगात्मक परिणामों के अनुसार, चुंबकीय क्षेत्र में धारावाही चालक पर लगने वाले बल का परिमाण कब अधिकतम होता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "When the current flows at any angle to the magnetic field",
+              "hi": "जब धारा चुंबकीय क्षेत्र से किसी भी कोण पर बहती है"
+            },
+            {
+              "key": "B",
+              "en": "When the current is perpendicular to the magnetic field",
+              "hi": "जब धारा चुंबकीय क्षेत्र के लंबवत होती है"
+            },
+            {
+              "key": "C",
+              "en": "When the current is parallel to the magnetic field",
+              "hi": "जब धारा चुंबकीय क्षेत्र के समांतर होती है"
+            },
+            {
+              "key": "D",
+              "en": "When the current is opposite to the magnetic field",
+              "hi": "जब धारा चुंबकीय क्षेत्र के विपरीत होती है"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Magnetic force F = BIL sin θ is maximum when sin θ = 1, i.e., when the current is perpendicular (90°) to the magnetic field.",
+            "hi": "चुंबकीय बल F = BIL sin θ तब अधिकतम होता है जब sin θ = 1 हो, अर्थात् धारा चुंबकीय क्षेत्र के लंबवत (90°) हो।"
+          }
+        },
+        {
+          "id": "question-88",
+          "label": "Q88",
+          "title": {
+            "en": "The pattern of the magnetic field lines of a solenoid is similar to that of a:",
+            "hi": "परिनालिका (सोलनॉइड) की चुंबकीय क्षेत्र रेखाओं का पैटर्न किसके समान होता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "ring magnet",
+              "hi": "रिंग चुंबक"
+            },
+            {
+              "key": "B",
+              "en": "bar magnet",
+              "hi": "छड़ चुंबक"
+            },
+            {
+              "key": "C",
+              "en": "horseshoe magnet",
+              "hi": "नाल चुंबक"
+            },
+            {
+              "key": "D",
+              "en": "button magnet",
+              "hi": "बटन चुंबक"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "A current-carrying solenoid acts like a bar magnet with distinct North and South poles, producing an identical external field pattern.",
+            "hi": "धारावाही परिनालिका एक छड़ चुंबक की तरह कार्य करती है, जिसके उत्तरी और दक्षिणी ध्रुव होते हैं और बाहरी क्षेत्र पैटर्न समान होता है।"
+          }
+        },
+        {
+          "id": "question-89",
+          "label": "Q89",
+          "title": {
+            "en": "The magnetic field inside a long, straight solenoid carrying current is ____________.",
+            "hi": "धारा प्रवाहित करने वाली लंबी, सीधी परिनालिका के भीतर चुंबकीय क्षेत्र ____________ होता है।"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "zero",
+              "hi": "शून्य"
+            },
+            {
+              "key": "B",
+              "en": "stronger near the edges",
+              "hi": "किनारों के पास अधिक प्रबल"
+            },
+            {
+              "key": "C",
+              "en": "uniform and parallel to the axis of the solenoid",
+              "hi": "एकसमान और परिनालिका के अक्ष के समांतर"
+            },
+            {
+              "key": "D",
+              "en": "inversely proportional to the current",
+              "hi": "धारा के व्युत्क्रमानुपाती"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Inside a long straight solenoid carrying current, the magnetic field is uniform and directed parallel to the axis of the solenoid.",
+            "hi": "धारावाही लंबी सीधी परिनालिका के भीतर चुंबकीय क्षेत्र एकसमान और परिनालिका के अक्ष के समांतर होता है।"
+          }
+        },
+        {
+          "id": "question-90",
+          "label": "Q90",
+          "title": {
+            "en": "Who was the scientist credited with the discovery of electromagnetic induction?",
+            "hi": "विद्युत चुंबकीय प्रेरण की खोज का श्रेय किस वैज्ञानिक को दिया जाता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Nikola Tesla",
+              "hi": "निकोला टेस्ला"
+            },
+            {
+              "key": "B",
+              "en": "Michael Faraday",
+              "hi": "माइकल फैराडे"
+            },
+            {
+              "key": "C",
+              "en": "Thomas Edison",
+              "hi": "थॉमस एडिसन"
+            },
+            {
+              "key": "D",
+              "en": "Isaac Newton",
+              "hi": "आइजैक न्यूटन"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Michael Faraday discovered electromagnetic induction in 1831.",
+            "hi": "माइकल फैराडे ने 1831 में विद्युत चुंबकीय प्रेरण की खोज की थी।"
+          }
+        }
+      ]
+    }
+  ],
+  "year": 2024
+}
