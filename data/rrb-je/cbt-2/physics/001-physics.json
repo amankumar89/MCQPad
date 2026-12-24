@@ -1,0 +1,761 @@
+{
+  "exam": "rrb-je",
+  "stage": "cbt-2",
+  "subject": {
+    "id": "physics",
+    "en": "Physics",
+    "hi": ""
+  },
+  "topics": [
+    {
+      "id": "physics",
+      "name": {
+        "en": "Physics",
+        "hi": "भौतिक विज्ञान"
+      },
+      "questions": [
+        {
+          "id": "question-1",
+          "label": "Q1",
+          "title": {
+            "en": "In an electric circuit, what is the correct way to connect an ammeter?",
+            "hi": "In an electric circuit, what is the correct way to connect an ammeter?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "In either series or parallel",
+              "hi": "In either series or parallel"
+            },
+            {
+              "key": "B",
+              "en": "In parallel with the source",
+              "hi": "In parallel with the source"
+            },
+            {
+              "key": "C",
+              "en": "In parallel with the component",
+              "hi": "In parallel with the component"
+            },
+            {
+              "key": "D",
+              "en": "In series with the component",
+              "hi": "In series with the component"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option D (In series with the component).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प D (In series with the component)।"
+          }
+        },
+        {
+          "id": "question-2",
+          "label": "Q2",
+          "title": {
+            "en": "An object is placed 15 cm in front of a convex lens of focal length 25 cm. The image distance will be ______.",
+            "hi": "An object is placed 15 cm in front of a convex lens of focal length 25 cm. The image distance will be ______."
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "17.5 cm",
+              "hi": "17.5 cm"
+            },
+            {
+              "key": "B",
+              "en": "-10.0 cm",
+              "hi": "-10.0 cm"
+            },
+            {
+              "key": "C",
+              "en": "-9.37 cm",
+              "hi": "-9.37 cm"
+            },
+            {
+              "key": "D",
+              "en": "-37.5 cm",
+              "hi": "-37.5 cm"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option D (-37.5 cm).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प D (-37.5 cm)।"
+          }
+        },
+        {
+          "id": "question-3",
+          "label": "Q3",
+          "title": {
+            "en": "An object is placed 25 cm in front of a convex lens with a focal length of 15 cm. What is the magnification produced by the lens?",
+            "hi": "An object is placed 25 cm in front of a convex lens with a focal length of 15 cm. What is the magnification produced by the lens?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "M = -1.5",
+              "hi": "M = -1.5"
+            },
+            {
+              "key": "B",
+              "en": "M = 2.5",
+              "hi": "M = 2.5"
+            },
+            {
+              "key": "C",
+              "en": "M = 1.5",
+              "hi": "M = 1.5"
+            },
+            {
+              "key": "D",
+              "en": "M = -2.5",
+              "hi": "M = -2.5"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option A (M = -1.5).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प A (M = -1.5)।"
+          }
+        },
+        {
+          "id": "question-4",
+          "label": "Q4",
+          "title": {
+            "en": "Which of the following will increase the heat produced by a heating element?",
+            "hi": "Which of the following will increase the heat produced by a heating element?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Increasing the current flowing through the wire",
+              "hi": "Increasing the current flowing through the wire"
+            },
+            {
+              "key": "B",
+              "en": "Using a wire of lower resistance",
+              "hi": "Using a wire of lower resistance"
+            },
+            {
+              "key": "C",
+              "en": "Using a material with high conductivity",
+              "hi": "Using a material with high conductivity"
+            },
+            {
+              "key": "D",
+              "en": "Decreasing the applied voltage",
+              "hi": "Decreasing the applied voltage"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option A (Increasing the current flowing through the wire).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प A (Increasing the current flowing through the wire)।"
+          }
+        },
+        {
+          "id": "question-5",
+          "label": "Q5",
+          "title": {
+            "en": "If an object is dropped from rest, what will be its velocity after 15 seconds? (g = 9.8 m/s²)",
+            "hi": "If an object is dropped from rest, what will be its velocity after 15 seconds? (g = 9.8 m/s²)"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "147 m/s",
+              "hi": "147 m/s"
+            },
+            {
+              "key": "B",
+              "en": "143 m/s",
+              "hi": "143 m/s"
+            },
+            {
+              "key": "C",
+              "en": "145 m/s",
+              "hi": "145 m/s"
+            },
+            {
+              "key": "D",
+              "en": "149 m/s",
+              "hi": "149 m/s"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option A (147 m/s).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प A (147 m/s)।"
+          }
+        },
+        {
+          "id": "question-6",
+          "label": "Q6",
+          "title": {
+            "en": "Two objects of masses 80 kg and 250 kg are placed 200 m apart. What is the gravitational force between them? (G = 6.7 × 10⁻¹¹ N·m²/kg²)",
+            "hi": "Two objects of masses 80 kg and 250 kg are placed 200 m apart. What is the gravitational force between them? (G = 6.7 × 10⁻¹¹ N·m²/kg²)"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "5.75 × 10⁻¹¹ N",
+              "hi": "5.75 × 10⁻¹¹ N"
+            },
+            {
+              "key": "B",
+              "en": "6.35 × 10⁻¹¹ N",
+              "hi": "6.35 × 10⁻¹¹ N"
+            },
+            {
+              "key": "C",
+              "en": "3.35 × 10⁻¹¹ N",
+              "hi": "3.35 × 10⁻¹¹ N"
+            },
+            {
+              "key": "D",
+              "en": "4.50 × 10⁻¹¹ N o",
+              "hi": "4.50 × 10⁻¹¹ N o"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option C (3.35 × 10⁻¹¹ N).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प C (3.35 × 10⁻¹¹ N)।"
+          }
+        },
+        {
+          "id": "question-7",
+          "label": "Q7",
+          "title": {
+            "en": "Inertia depends on which property of an object?",
+            "hi": "Inertia depends on which property of an object?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Velocity",
+              "hi": "Velocity"
+            },
+            {
+              "key": "B",
+              "en": "Mass",
+              "hi": "Mass"
+            },
+            {
+              "key": "C",
+              "en": "Shape",
+              "hi": "Shape"
+            },
+            {
+              "key": "D",
+              "en": "Acceleration",
+              "hi": "Acceleration"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option B (Mass).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प B (Mass)।"
+          }
+        },
+        {
+          "id": "question-8",
+          "label": "Q8",
+          "title": {
+            "en": "The kinetic energy of an object is derived using which of the following equations of motion?",
+            "hi": "The kinetic energy of an object is derived using which of the following equations of motion?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "v = u + at",
+              "hi": "v = u + at"
+            },
+            {
+              "key": "B",
+              "en": "a = (v – u- / t",
+              "hi": "a = (v – u- / t"
+            },
+            {
+              "key": "C",
+              "en": "v2 – u2 = 2as",
+              "hi": "v2 – u2 = 2as"
+            },
+            {
+              "key": "D",
+              "en": "s = ut + ½ at2",
+              "hi": "s = ut + ½ at2"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option C (v2 – u2 = 2as).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प C (v2 – u2 = 2as)।"
+          }
+        },
+        {
+          "id": "question-9",
+          "label": "Q9",
+          "title": {
+            "en": "A ball of mass 50 grams is moving with a velocity of 15 m/s. What is its kinetic energy?",
+            "hi": "A ball of mass 50 grams is moving with a velocity of 15 m/s. What is its kinetic energy?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "7.500 J a",
+              "hi": "7.500 J a"
+            },
+            {
+              "key": "B",
+              "en": "5.625 J",
+              "hi": "5.625 J"
+            },
+            {
+              "key": "C",
+              "en": "3.750 J",
+              "hi": "3.750 J"
+            },
+            {
+              "key": "D",
+              "en": "1.875 J l",
+              "hi": "1.875 J l"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option B (5.625 J).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प B (5.625 J)।"
+          }
+        },
+        {
+          "id": "question-10",
+          "label": "Q10",
+          "title": {
+            "en": "A concave lens has a focal length of -2 cm. What is its power?",
+            "hi": "A concave lens has a focal length of -2 cm. What is its power?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "0.5 D",
+              "hi": "0.5 D"
+            },
+            {
+              "key": "B",
+              "en": "25 D",
+              "hi": "25 D"
+            },
+            {
+              "key": "C",
+              "en": "-50 D",
+              "hi": "-50 D"
+            },
+            {
+              "key": "D",
+              "en": "-0.5 D",
+              "hi": "-0.5 D"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option C (-50 D).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प C (-50 D)।"
+          }
+        },
+        {
+          "id": "question-11",
+          "label": "Q11",
+          "title": {
+            "en": "Where is the magnetic field strength maximum around a magnet?",
+            "hi": "Where is the magnetic field strength maximum around a magnet?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "At the poles of the magnet",
+              "hi": "At the poles of the magnet"
+            },
+            {
+              "key": "B",
+              "en": "At the centre of the magnet",
+              "hi": "At the centre of the magnet"
+            },
+            {
+              "key": "C",
+              "en": "Equidistant from the poles",
+              "hi": "Equidistant from the poles"
+            },
+            {
+              "key": "D",
+              "en": "At infinity",
+              "hi": "At infinity"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option A (At the poles of the magnet).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प A (At the poles of the magnet)।"
+          }
+        },
+        {
+          "id": "question-12",
+          "label": "Q12",
+          "title": {
+            "en": "What is the net force acting on an object if balanced forces are applied?",
+            "hi": "What is the net force acting on an object if balanced forces are applied?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Infinite",
+              "hi": "Infinite"
+            },
+            {
+              "key": "B",
+              "en": "Equal to the mass of the object",
+              "hi": "Equal to the mass of the object"
+            },
+            {
+              "key": "C",
+              "en": "Equal to acceleration",
+              "hi": "Equal to acceleration"
+            },
+            {
+              "key": "D",
+              "en": "Zero",
+              "hi": "Zero"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option D (Zero).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प D (Zero)।"
+          }
+        },
+        {
+          "id": "question-13",
+          "label": "Q13",
+          "title": {
+            "en": "If the area of contact increases while keeping the thrust constant, the pressure will __________.",
+            "hi": "If the area of contact increases while keeping the thrust constant, the pressure will __________."
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "first increase, then decrease",
+              "hi": "first increase, then decrease"
+            },
+            {
+              "key": "B",
+              "en": "decrease",
+              "hi": "decrease"
+            },
+            {
+              "key": "C",
+              "en": "increase",
+              "hi": "increase"
+            },
+            {
+              "key": "D",
+              "en": "remain the same",
+              "hi": "remain the same"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option B (decrease).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प B (decrease)।"
+          }
+        },
+        {
+          "id": "question-14",
+          "label": "Q14",
+          "title": {
+            "en": "If the absolute refractive index of a medium is less than 1, it means ________.",
+            "hi": "If the absolute refractive index of a medium is less than 1, it means ________."
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "the medium is a perfect reflector",
+              "hi": "the medium is a perfect reflector"
+            },
+            {
+              "key": "B",
+              "en": "light travels slower in that medium than in vacuum",
+              "hi": "light travels slower in that medium than in vacuum"
+            },
+            {
+              "key": "C",
+              "en": "the medium absorbs all light",
+              "hi": "the medium absorbs all light"
+            },
+            {
+              "key": "D",
+              "en": "light travels faster in that medium than in vacuum",
+              "hi": "light travels faster in that medium than in vacuum"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option D (light travels faster in that medium than in vacuum).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प D (light travels faster in that medium than in vacuum)।"
+          }
+        },
+        {
+          "id": "question-15",
+          "label": "Q15",
+          "title": {
+            "en": "If three resistors of 15 Ω, 35 Ω and 50 Ω are connected in series to a 25-V battery, what is the current flowing in the circuit?",
+            "hi": "If three resistors of 15 Ω, 35 Ω and 50 Ω are connected in series to a 25-V battery, what is the current flowing in the circuit?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "0.25 A",
+              "hi": "0.25 A"
+            },
+            {
+              "key": "B",
+              "en": "4 A",
+              "hi": "4 A"
+            },
+            {
+              "key": "C",
+              "en": "2.88 A",
+              "hi": "2.88 A"
+            },
+            {
+              "key": "D",
+              "en": "1.5 A",
+              "hi": "1.5 A"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option A (0.25 A).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प A (0.25 A)।"
+          }
+        },
+        {
+          "id": "question-16",
+          "label": "Q16",
+          "title": {
+            "en": "The phenomenon of multiple echoes due to repeated reflections is called ___k________.",
+            "hi": "The phenomenon of multiple echoes due to repeated reflections is called ___k________."
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "refraction",
+              "hi": "refraction"
+            },
+            {
+              "key": "B",
+              "en": "resonance",
+              "hi": "resonance"
+            },
+            {
+              "key": "C",
+              "en": "diffraction",
+              "hi": "diffraction"
+            },
+            {
+              "key": "D",
+              "en": "reverberation",
+              "hi": "reverberation"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option D (reverberation).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प D (reverberation)।"
+          }
+        },
+        {
+          "id": "question-17",
+          "label": "Q17",
+          "title": {
+            "en": "A sound wave with a low frequency will have _______.",
+            "hi": "A sound wave with a low frequency will have _______."
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "a low pitch",
+              "hi": "a low pitch"
+            },
+            {
+              "key": "B",
+              "en": "a high pitch",
+              "hi": "a high pitch"
+            },
+            {
+              "key": "C",
+              "en": "a short wavelength",
+              "hi": "a short wavelength"
+            },
+            {
+              "key": "D",
+              "en": "a low amplitude",
+              "hi": "a low amplitude"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option A (a low pitch).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प A (a low pitch)।"
+          }
+        },
+        {
+          "id": "question-18",
+          "label": "Q18",
+          "title": {
+            "en": "A car moving at a consbtant speed of 123 km/hr along a straight road is an example of ________.",
+            "hi": "A car moving at a consbtant speed of 123 km/hr along a straight road is an example of ________."
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "random motion",
+              "hi": "random motion"
+            },
+            {
+              "key": "B",
+              "en": "rotational motion",
+              "hi": "rotational motion"
+            },
+            {
+              "key": "C",
+              "en": "non-uniform motion",
+              "hi": "non-uniform motion"
+            },
+            {
+              "key": "D",
+              "en": "uniform motion",
+              "hi": "uniform motion"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option D (uniform motion).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प D (uniform motion)।"
+          }
+        },
+        {
+          "id": "question-19",
+          "label": "Q19",
+          "title": {
+            "en": "The speed of a wave is given by which of the following formulas?",
+            "hi": "The speed of a wave is given by which of the following formulas?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Speed = Frequency × Wavelength",
+              "hi": "Speed = Frequency × Wavelength"
+            },
+            {
+              "key": "B",
+              "en": "Speed = Time × Frequency",
+              "hi": "Speed = Time × Frequency"
+            },
+            {
+              "key": "C",
+              "en": "Speed = Frequency × Amplitude",
+              "hi": "Speed = Frequency × Amplitude"
+            },
+            {
+              "key": "D",
+              "en": "Speed = Amplitude × Wavelength",
+              "hi": "Speed = Amplitude × Wavelength"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option A (Speed = Frequency × Wavelength).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प A (Speed = Frequency × Wavelength)।"
+          }
+        },
+        {
+          "id": "question-20",
+          "label": "Q20",
+          "title": {
+            "en": "If the mass of an object is 74.5 kg, what is its approximate weight on Earth? (Take g = 9.8 m/s²)",
+            "hi": "If the mass of an object is 74.5 kg, what is its approximate weight on Earth? (Take g = 9.8 m/s²)"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "74.5 N",
+              "hi": "74.5 N"
+            },
+            {
+              "key": "B",
+              "en": "447 N l",
+              "hi": "447 N l"
+            },
+            {
+              "key": "C",
+              "en": "7.6 N",
+              "hi": "7.6 N"
+            },
+            {
+              "key": "D",
+              "en": "730 N",
+              "hi": "730 N"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option D (730 N).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प D (730 N)।"
+          }
+        }
+      ]
+    }
+  ],
+  "year": 2024
+}
