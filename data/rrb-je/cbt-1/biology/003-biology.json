@@ -1,0 +1,2277 @@
+{
+  "exam": "rrb-je",
+  "stage": "cbt-1",
+  "subject": {
+    "id": "biology",
+    "en": "Biology",
+    "hi": ""
+  },
+  "topics": [
+    {
+      "id": "the-fundamental-unit-of-life-cell-biology",
+      "name": {
+        "en": "The Fundamental Unit of Life (Cell Biology)",
+        "hi": "जीवन की मौलिक इकाई (कोशिका विज्ञान)"
+      },
+      "questions": [
+        {
+          "id": "question-1",
+          "label": "Q1",
+          "title": {
+            "en": "Which cell organelle is responsible for the manufacture of lipids in the cell?",
+            "hi": "कोशिका में लिपिड (वसा) के निर्माण के लिए कौन-सा कोशिकांग उत्तरदायी है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Rough Endoplasmic Reticulum",
+              "hi": "खुरदरी अंतर्द्रव्यी जालिका (RER)"
+            },
+            {
+              "key": "B",
+              "en": "Golgi Apparatus",
+              "hi": "गॉल्जी उपकरण"
+            },
+            {
+              "key": "C",
+              "en": "Smooth Endoplasmic Reticulum",
+              "hi": "चिकनी अंतर्द्रव्यी जालिका (SER)"
+            },
+            {
+              "key": "D",
+              "en": "Mitochondria",
+              "hi": "माइटोकॉन्ड्रिया"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "The Smooth Endoplasmic Reticulum (SER) synthesises lipids and fats essential for cell function and membrane biogenesis. Correct option: C.",
+            "hi": "चिकनी अंतर्द्रव्यी जालिका (SER) कोशिका में लिपिड और वसा के निर्माण के लिए उत्तरदायी है। सही विकल्प: C।"
+          }
+        },
+        {
+          "id": "question-2",
+          "label": "Q2",
+          "title": {
+            "en": "A large central vacuole is a characteristic feature of which of the following cells?",
+            "hi": "एक बड़ी केंद्रीय रसधानी (वैक्यूल) निम्नलिखित में से किस कोशिका की प्रमुख विशेषता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Protozoan cells",
+              "hi": "प्रोटोजोआ कोशिकाएँ"
+            },
+            {
+              "key": "B",
+              "en": "Animal cells",
+              "hi": "जंतु कोशिकाएँ"
+            },
+            {
+              "key": "C",
+              "en": "Bacterial cells",
+              "hi": "जीवाणु कोशिकाएँ"
+            },
+            {
+              "key": "D",
+              "en": "Plant cells",
+              "hi": "पादप कोशिकाएँ"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Plant cells typically possess a large central vacuole occupying 50–90% of the cell volume, providing turgidity and storage. Correct option: D (Plant cells).",
+            "hi": "बड़ी केंद्रीय रसधानी पादप कोशिकाओं की प्रमुख विशेषता है, जो कोशिका को स्फीति और दृढ़ता प्रदान करती है। सही विकल्प: D (पादप कोशिकाएँ)।"
+          }
+        },
+        {
+          "id": "question-3",
+          "label": "Q3",
+          "title": {
+            "en": "Which of the following is an example of membrane bound little structures present in a cell?",
+            "hi": "निम्नलिखित में से कौन कोशिका में मौजूद झिल्लीबद्ध छोटी संरचनाओं का एक उदाहरण है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Lysosome",
+              "hi": "लाइसोसोम"
+            },
+            {
+              "key": "B",
+              "en": "Ribosome",
+              "hi": "राइबोसोम"
+            },
+            {
+              "key": "C",
+              "en": "Nucleoplasm",
+              "hi": "केंद्रकद्रव्य (न्यूक्लियोप्लाज्म)"
+            },
+            {
+              "key": "D",
+              "en": "Cytoplasm",
+              "hi": "कोशिकाद्रव्य (साइटोप्लाज्म)"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Lysosomes are membrane-bound organelles containing digestive enzymes; ribosomes lack a membrane. Correct option: A (Lysosome).",
+            "hi": "लाइसोसोम झिल्लीबद्ध कोशिकांग हैं जिनमें पाचक एंजाइम होते हैं, जबकि राइबोसोम झिल्लीरहित होते हैं। सही विकल्प: A (लाइसोसोम)।"
+          }
+        },
+        {
+          "id": "question-4",
+          "label": "Q4",
+          "title": {
+            "en": "Where is perinuclear space present?",
+            "hi": "परिन्यूक्लियर (परिकेन्द्रकीय) स्थान कहाँ स्थित होता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Within the nucleolus",
+              "hi": "केंद्रिका के भीतर"
+            },
+            {
+              "key": "B",
+              "en": "Outside the nucleus",
+              "hi": "केंद्रक के बाहर"
+            },
+            {
+              "key": "C",
+              "en": "Inside of the nucleus",
+              "hi": "केंद्रक के अंदर"
+            },
+            {
+              "key": "D",
+              "en": "Between two layers of the nuclear envelope",
+              "hi": "केंद्रक आवरण की दो परतों के बीच"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "The perinuclear space is the narrow fluid-filled space lying between the inner and outer membranes of the nuclear envelope. Correct option: D.",
+            "hi": "परिन्यूक्लियर स्थान केंद्रक आवरण की आंतरिक और बाहरी दो झिल्लियों के बीच स्थित होता है। सही विकल्प: D।"
+          }
+        },
+        {
+          "id": "question-5",
+          "label": "Q5",
+          "title": {
+            "en": "The fluid content inside the plasma membrane is named:",
+            "hi": "प्लाज्मा झिल्ली के अंदर स्थित तरल पदार्थ को क्या कहा जाता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Genes",
+              "hi": "जीन"
+            },
+            {
+              "key": "B",
+              "en": "Chromosomes",
+              "hi": "गुणसूत्र"
+            },
+            {
+              "key": "C",
+              "en": "Chromatin",
+              "hi": "क्रोमैटिन"
+            },
+            {
+              "key": "D",
+              "en": "Cytoplasm",
+              "hi": "कोशिकाद्रव्य (साइटोप्लाज्म)"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Cytoplasm is the jelly-like fluid content enclosed within the plasma membrane that contains cell organelles. Correct option: D (Cytoplasm).",
+            "hi": "प्लाज्मा झिल्ली के अंदर मौजूद तरल पदार्थ को कोशिकाद्रव्य (साइटोप्लाज्म) कहा जाता है। सही विकल्प: D।"
+          }
+        },
+        {
+          "id": "question-6",
+          "label": "Q6",
+          "title": {
+            "en": "Chloroplast is present in which of the following parts of a cell?",
+            "hi": "क्लोरोप्लास्ट कोशिका के निम्नलिखित में से किस भाग में मौजूद होता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Endoplasmic reticulum",
+              "hi": "अंतर्द्रव्यी जालिका"
+            },
+            {
+              "key": "B",
+              "en": "Cytoplasm",
+              "hi": "कोशिकाद्रव्य"
+            },
+            {
+              "key": "C",
+              "en": "Nucleoplasm",
+              "hi": "केंद्रकद्रव्य"
+            },
+            {
+              "key": "D",
+              "en": "Peroxisome",
+              "hi": "पेरॉक्सिसोम"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Chloroplasts are plastids suspended in the cytoplasm of green plant cells where photosynthesis occurs. Correct option: B (Cytoplasm).",
+            "hi": "क्लोरोप्लास्ट पादप कोशिका के कोशिकाद्रव्य (साइटोप्लाज्म) में स्थित होते हैं। सही विकल्प: B (कोशिकाद्रव्य)।"
+          }
+        },
+        {
+          "id": "question-7",
+          "label": "Q7",
+          "title": {
+            "en": "The nucleus contains chromosomes, which appear as rod-shaped structures only when the cell is about to divide. These chromosomes are composed of _____.",
+            "hi": "केंद्रक में गुणसूत्र (क्रोमोसोम) होते हैं, जो केवल तभी छड़ के आकार की संरचनाओं के रूप में दिखाई देते हैं जब कोशिका विभाजित होने वाली होती है। ये गुणसूत्र _____ के बने होते हैं।"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "DNA and proteins",
+              "hi": "DNA और प्रोटीन"
+            },
+            {
+              "key": "B",
+              "en": "RNA and lipids",
+              "hi": "RNA और लिपिड"
+            },
+            {
+              "key": "C",
+              "en": "Glucose and enzymes",
+              "hi": "ग्लूकोज और एंजाइम"
+            },
+            {
+              "key": "D",
+              "en": "Amino acids and carbohydrates",
+              "hi": "अमीनो अम्ल और कार्बोहाइड्रेट"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Chromosomes are composed of DNA (deoxyribonucleic acid) and proteins (histones). Correct option: A (DNA and proteins).",
+            "hi": "गुणसूत्र DNA और प्रोटीन (हिस्टोन) से बने होते हैं। सही विकल्प: A (DNA और प्रोटीन)।"
+          }
+        },
+        {
+          "id": "question-8",
+          "label": "Q8",
+          "title": {
+            "en": "Ribosomes are attached to the surface of the rough endoplasmic reticulum. What is the primary function of the rough endoplasmic reticulum?",
+            "hi": "खुरदरी अंतर्द्रव्यी जालिका (RER) की सतह पर राइबोसोम जुड़े होते हैं। खुरदरी अंतर्द्रव्यी जालिका का प्राथमिक कार्य क्या है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Lipid synthesis",
+              "hi": "लिपिड संश्लेषण"
+            },
+            {
+              "key": "B",
+              "en": "Energy production and cellular respiration",
+              "hi": "ऊर्जा उत्पादन और कोशिकीय श्वसन"
+            },
+            {
+              "key": "C",
+              "en": "Protein synthesis and transport",
+              "hi": "प्रोटीन संश्लेषण और परिवहन"
+            },
+            {
+              "key": "D",
+              "en": "DNA replication and transcription",
+              "hi": "DNA प्रतिकृति और अनुलेखन"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Ribosomes attached to the rough endoplasmic reticulum (RER) are sites of protein manufacture, and the RER transports these proteins to various parts of the cell. Correct option: C.",
+            "hi": "खुरदरी अंतर्द्रव्यी जालिका (RER) पर स्थित राइबोसोम प्रोटीन का संश्लेषण करते हैं और RER उनका परिवहन करता है। सही विकल्प: C।"
+          }
+        },
+        {
+          "id": "question-9",
+          "label": "Q9",
+          "title": {
+            "en": "Which of the following is NOT correctly matched, with regard to plant and animal cells?",
+            "hi": "पादप और जंतु कोशिकाओं के संबंध में निम्नलिखित में से कौन सही सुमेलित नहीं है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Plastids - Present in plant cells",
+              "hi": "लवक (प्लास्टिड) - पादप कोशिकाओं में मौजूद"
+            },
+            {
+              "key": "B",
+              "en": "Cell wall - Present in animal cells",
+              "hi": "कोशिका भित्ति - जंतु कोशिकाओं में मौजूद"
+            },
+            {
+              "key": "C",
+              "en": "Vacuoles - Very large and present in plant cells",
+              "hi": "रसधानियाँ - बहुत बड़ी और पादप कोशिकाओं में मौजूद"
+            },
+            {
+              "key": "D",
+              "en": "Plastids - Absent in animal cells",
+              "hi": "लवक (प्लास्टिड) - जंतु कोशिकाओं में अनुपस्थित"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Cell wall is present in plant cells (and fungi/bacteria) and is ABSENT in animal cells. Hence 'Cell wall - Present in animal cells' is incorrectly matched. Correct option: B.",
+            "hi": "कोशिका भित्ति केवल पादप कोशिकाओं में पाई जाती है, जंतु कोशिकाओं में नहीं। अतः विकल्प B सही सुमेलित नहीं है। सही विकल्प: B।"
+          }
+        },
+        {
+          "id": "question-10",
+          "label": "Q10",
+          "title": {
+            "en": "Which of the following is present only in plant cell?",
+            "hi": "निम्नलिखित में से कौन केवल पादप कोशिका में मौजूद होता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Cell wall",
+              "hi": "कोशिका भित्ति"
+            },
+            {
+              "key": "B",
+              "en": "Nucleus",
+              "hi": "केंद्रक"
+            },
+            {
+              "key": "C",
+              "en": "Endoplasmic reticulum",
+              "hi": "अंतर्द्रव्यी जालिका"
+            },
+            {
+              "key": "D",
+              "en": "Vacuoles",
+              "hi": "रसधानियाँ"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Among the given options, cell wall is present only in plant cells (nucleus, ER, and small vacuoles can occur in animal cells too). Correct option: A (Cell wall).",
+            "hi": "दिए गए विकल्पों में से कोशिका भित्ति केवल पादप कोशिका में पाई जाती है। सही विकल्प: A (कोशिका भित्ति)।"
+          }
+        },
+        {
+          "id": "question-11",
+          "label": "Q11",
+          "title": {
+            "en": "In which of the following organisms are chromoplasts present?",
+            "hi": "निम्नलिखित में से किस जीव में क्रोमोप्लास्ट (वर्णी लवक) मौजूद होते हैं?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Hydra",
+              "hi": "हाइड्रा"
+            },
+            {
+              "key": "B",
+              "en": "Star fish",
+              "hi": "स्टार फिश"
+            },
+            {
+              "key": "C",
+              "en": "Rose",
+              "hi": "गुलाब"
+            },
+            {
+              "key": "D",
+              "en": "Amoeba",
+              "hi": "अमीबा"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Chromoplasts are coloured plastids found only in plant cells (such as rose petals), giving flowers and fruits their bright colours. Correct option: C (Rose).",
+            "hi": "क्रोमोप्लास्ट (वर्णी लवक) केवल पौधों (जैसे गुलाब) में पाए जाते हैं जो फूलों और फलों को रंग प्रदान करते हैं। सही विकल्प: C (गुलाब)।"
+          }
+        },
+        {
+          "id": "question-12",
+          "label": "Q12",
+          "title": {
+            "en": "Which statement is INCORRECT regarding prokaryotic organism?",
+            "hi": "प्रोकैरियोटिक जीव के संबंध में कौन-सा कथन गलत है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Membrane-bound organelles are absent",
+              "hi": "झिल्लीबद्ध कोशिकांग अनुपस्थित होते हैं"
+            },
+            {
+              "key": "B",
+              "en": "Single chromosome is present",
+              "hi": "एकल गुणसूत्र मौजूद होता है"
+            },
+            {
+              "key": "C",
+              "en": "Nuclear region is defined",
+              "hi": "केंद्रक क्षेत्र परिभाषित होता है"
+            },
+            {
+              "key": "D",
+              "en": "Primitive form of organism",
+              "hi": "जीव का आदिम रूप"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Prokaryotic cells have an undefined nuclear region (nucleoid) lacking a nuclear membrane; thus 'Nuclear region is defined' is incorrect. Correct option: C.",
+            "hi": "प्रोकैरियोटिक कोशिकाओं में केंद्रक झिल्ली के अभाव के कारण केंद्रक क्षेत्र सुस्पष्ट (परिभाषित) नहीं होता। अतः कथन C गलत है। सही विकल्प: C।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "tissues",
+      "name": {
+        "en": "Tissues",
+        "hi": "ऊतक"
+      },
+      "questions": [
+        {
+          "id": "question-13",
+          "label": "Q13",
+          "title": {
+            "en": "Which of the following types of connective tissue is present in the larynx of a human body?",
+            "hi": "मानव शरीर के स्वरयंत्र (लैरिंक्स) में निम्नलिखित में से किस प्रकार का संयोजी ऊतक मौजूद होता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Cartilage",
+              "hi": "उपास्थि (कार्टिलेज)"
+            },
+            {
+              "key": "B",
+              "en": "Areolar",
+              "hi": "एरिओलर"
+            },
+            {
+              "key": "C",
+              "en": "Ligament",
+              "hi": "स्नायु (लिगामेंट)"
+            },
+            {
+              "key": "D",
+              "en": "Adipose",
+              "hi": "वसामय (एडिपोज)"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Cartilage is a flexible connective tissue present in the larynx (voice box), trachea, nose tip, and external ear. Correct option: A (Cartilage).",
+            "hi": "मानव स्वरयंत्र (लैरिंक्स), श्वासनली, नाक और कान में उपास्थि (कार्टिलेज) संयोजी ऊतक पाया जाता है। सही विकल्प: A (उपास्थि)।"
+          }
+        },
+        {
+          "id": "question-14",
+          "label": "Q14",
+          "title": {
+            "en": "Which of the following tissues ensures that food made in the leaves is delivered to all plant parts?",
+            "hi": "निम्नलिखित में से कौन-सा ऊतक सुनिश्चित करता है कि पत्तियों में बना भोजन पौधे के सभी भागों तक पहुँचाया जाए?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Epidermis",
+              "hi": "एपिडर्मिस"
+            },
+            {
+              "key": "B",
+              "en": "Mesophyll",
+              "hi": "मेसोफिल"
+            },
+            {
+              "key": "C",
+              "en": "Xylem",
+              "hi": "जाइलम"
+            },
+            {
+              "key": "D",
+              "en": "Phloem",
+              "hi": "फ्लोएम"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Phloem is the vascular tissue responsible for translocation of food (sucrose) from leaves to all other parts of the plant. Correct option: D (Phloem).",
+            "hi": "फ्लोएम संवहन ऊतक पत्तियों में बने भोजन को पौधे के सभी भागों तक पहुँचाता है। सही विकल्प: D (फ्लोएम)।"
+          }
+        },
+        {
+          "id": "question-15",
+          "label": "Q15",
+          "title": {
+            "en": "Animal tissues differ from plant tissues because animal tissues:",
+            "hi": "जंतु ऊतक पादप ऊतकों से भिन्न होते हैं क्योंकि जंतु ऊतक:"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Show unlimited growth",
+              "hi": "असीमित वृद्धि दर्शाते हैं"
+            },
+            {
+              "key": "B",
+              "en": "Lack specialized functions",
+              "hi": "विशेष कार्यों का अभाव रखते हैं"
+            },
+            {
+              "key": "C",
+              "en": "Possess rigid cell walls",
+              "hi": "कठोर कोशिका भित्ति रखते हैं"
+            },
+            {
+              "key": "D",
+              "en": "Are mostly living and flexible",
+              "hi": "अधिकांशतः जीवित और लचीले होते हैं"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Unlike plants (which have many dead supportive tissues and rigid cell walls), most animal tissues are living and flexible to support active movement. Correct option: D.",
+            "hi": "जंतु ऊतक अधिकांशतः जीवित और लचीले होते हैं, जबकि पादपों में कई मृत यांत्रिक ऊतक और कठोर कोशिका भित्ति होती है। सही विकल्प: D।"
+          }
+        },
+        {
+          "id": "question-16",
+          "label": "Q16",
+          "title": {
+            "en": "Which structural feature primarily enables upward movement of water against gravity in plants?",
+            "hi": "कौन-सी संरचनात्मक विशेषता मुख्य रूप से पौधों में गुरुत्वाकर्षण के विरुद्ध जल की ऊपर की ओर गति को संभव बनाती है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Large intercellular spaces in spongy mesophyll",
+              "hi": "स्पंजी मेसोफिल में बड़े अंतराकोशिकीय स्थान"
+            },
+            {
+              "key": "B",
+              "en": "Thin-walled sieve tubes with companion cells",
+              "hi": "सहचर कोशिकाओं के साथ पतली भित्ति वाली चालनी नलिकाएँ"
+            },
+            {
+              "key": "C",
+              "en": "Actively dividing meristematic tissues",
+              "hi": "सक्रिय रूप से विभाजित होने वाले विभज्योतक ऊतक"
+            },
+            {
+              "key": "D",
+              "en": "Lignified xylem vessels forming continuous columns",
+              "hi": "निरंतर स्तंभ बनाने वाली लिग्निनयुक्त जाइलम वाहिकाएँ"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Lignified xylem vessels and tracheids form continuous, strong water-conducting columns from roots to leaves, enabling upward water transport via transpiration pull. Correct option: D.",
+            "hi": "लिग्निनयुक्त जाइलम वाहिकाएँ जड़ों से पत्तियों तक निरंतर जल स्तंभ बनाती हैं, जिससे वाष्पोत्सर्जन खिंचाव द्वारा जल ऊपर चढ़ता है। सही विकल्प: D।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "life-processes",
+      "name": {
+        "en": "Life Processes",
+        "hi": "जैव प्रक्रम"
+      },
+      "questions": [
+        {
+          "id": "question-17",
+          "label": "Q17",
+          "title": {
+            "en": "Why do muscle cells sometimes respire anaerobically during heavy exercise?",
+            "hi": "भारी व्यायाम के दौरान पेशी कोशिकाएँ कभी-कभी अवायवीय श्वसन क्यों करती हैं?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Because the supply of oxygen is limited",
+              "hi": "क्योंकि ऑक्सीजन की आपूर्ति सीमित होती है"
+            },
+            {
+              "key": "B",
+              "en": "Because the body wants to store energy",
+              "hi": "क्योंकि शरीर ऊर्जा संचित करना चाहता है"
+            },
+            {
+              "key": "C",
+              "en": "Because lactic acid is required",
+              "hi": "क्योंकि लैक्टिक अम्ल की आवश्यकता होती है"
+            },
+            {
+              "key": "D",
+              "en": "Because glucose is unavailable",
+              "hi": "क्योंकि ग्लूकोज अनुपलब्ध होता है"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "During vigorous exercise, oxygen demand exceeds supply in muscle cells, causing them to respire anaerobically and produce lactic acid along with quick energy. Correct option: A.",
+            "hi": "भारी व्यायाम के समय पेशियों को पर्याप्त ऑक्सीजन नहीं मिल पाती, इसलिए वे अवायवीय श्वसन करती हैं। सही विकल्प: A।"
+          }
+        },
+        {
+          "id": "question-18",
+          "label": "Q18",
+          "title": {
+            "en": "A low platelet count may lead to __________.",
+            "hi": "प्लेटलेट्स की कम संख्या से __________ हो सकता है।"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Fever",
+              "hi": "बुखार"
+            },
+            {
+              "key": "B",
+              "en": "Anemia",
+              "hi": "एनीमिया"
+            },
+            {
+              "key": "C",
+              "en": "Excessive bleeding",
+              "hi": "अत्यधिक रक्तस्राव"
+            },
+            {
+              "key": "D",
+              "en": "Infection",
+              "hi": "संक्रमण"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Platelets (thrombocytes) are essential for blood clotting; a low platelet count impairs clotting and can cause excessive bleeding. Correct option: C (Excessive bleeding).",
+            "hi": "प्लेटलेट्स रक्त का थक्का जमाने में मदद करते हैं; इनकी कमी से अत्यधिक रक्तस्राव हो सकता है। सही विकल्प: C (अत्यधिक रक्तस्राव)।"
+          }
+        },
+        {
+          "id": "question-19",
+          "label": "Q19",
+          "title": {
+            "en": "Why is intracellular digestion suitable for unicellular organisms?",
+            "hi": "एककोशिकीय जीवों के लिए अंतःकोशिकीय पाचन क्यों उपयुक्त है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "They have large body cavities.",
+              "hi": "उनमें बड़ी देहगुहा होती है।"
+            },
+            {
+              "key": "B",
+              "en": "They lack specialized digestive organs.",
+              "hi": "उनमें विशेष पाचन अंगों का अभाव होता है।"
+            },
+            {
+              "key": "C",
+              "en": "They lack digestive enzymes.",
+              "hi": "उनमें पाचक एंजाइमों का अभाव होता है।"
+            },
+            {
+              "key": "D",
+              "en": "They depend on external digestion.",
+              "hi": "वे बाह्य पाचन पर निर्भर होते हैं।"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Unicellular organisms (like Amoeba) consist of a single cell and lack specialised digestive organs, so digestion takes place inside food vacuoles within the cell. Correct option: B.",
+            "hi": "एककोशिकीय जीवों (जैसे अमीबा) में विशेष पाचन अंग नहीं होते, इसलिए पाचन कोशिका के भीतर ही (अंतःकोशिकीय) होता है। सही विकल्प: B।"
+          }
+        },
+        {
+          "id": "question-20",
+          "label": "Q20",
+          "title": {
+            "en": "Which enzyme initiates carbohydrate digestion in the human mouth?",
+            "hi": "मानव मुख में कार्बोहाइड्रेट का पाचन कौन-सा एंजाइम प्रारंभ करता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Trypsin released by pancreas",
+              "hi": "अग्न्याशय द्वारा स्रावित ट्रिप्सिन"
+            },
+            {
+              "key": "B",
+              "en": "Lipase secreted by liver",
+              "hi": "यकृत द्वारा स्रावित लाइपेज"
+            },
+            {
+              "key": "C",
+              "en": "Pepsin secreted by gastric glands",
+              "hi": "जठर ग्रंथियों द्वारा स्रावित पेप्सिन"
+            },
+            {
+              "key": "D",
+              "en": "Salivary amylase present in saliva",
+              "hi": "लार में मौजूद लार एमाइलेज (सैलाइवरी एमाइलेज)"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Salivary amylase (ptyalin) present in saliva begins the chemical digestion of starch (carbohydrate) into simple sugars in the mouth. Correct option: D.",
+            "hi": "लार में मौजूद लार एमाइलेज (टायलिन) मुख में ही स्टार्च (कार्बोहाइड्रेट) का पाचन प्रारंभ कर देता है। सही विकल्प: D।"
+          }
+        },
+        {
+          "id": "question-21",
+          "label": "Q21",
+          "title": {
+            "en": "Which observation best supports the statement that humans have double circulation of blood?",
+            "hi": "कौन-सा प्रेक्षण इस कथन का सबसे अच्छा समर्थन करता है कि मनुष्यों में रक्त का दोहरा परिसंचरण होता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Blood flows only once through the heart in one complete cycle",
+              "hi": "एक पूर्ण चक्र में रक्त हृदय से केवल एक बार बहता है"
+            },
+            {
+              "key": "B",
+              "en": "Oxygenated and deoxygenated blood mix in the heart",
+              "hi": "ऑक्सीजनयुक्त और ऑक्सीजनरहित रक्त हृदय में मिल जाते हैं"
+            },
+            {
+              "key": "C",
+              "en": "Blood passes through the heart twice in one complete circulation",
+              "hi": "एक पूर्ण परिसंचरण में रक्त हृदय से दो बार गुजरता है"
+            },
+            {
+              "key": "D",
+              "en": "Right side of the heart pumps oxygenated blood",
+              "hi": "हृदय का दायाँ भाग ऑक्सीजनयुक्त रक्त पंप करता है"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "In human double circulation, blood passes through the heart twice during each complete circuit (pulmonary circulation and systemic circulation). Correct option: C.",
+            "hi": "मनुष्यों में एक पूर्ण परिसंचरण चक्र के दौरान रक्त हृदय से दो बार गुजरता है (फुफ्फुसीय और दैहिक परिसंचरण), जिसे दोहरा परिसंचरण कहते हैं। सही विकल्प: C।"
+          }
+        },
+        {
+          "id": "question-22",
+          "label": "Q22",
+          "title": {
+            "en": "Which process is responsible for the removal of waste byproducts from the body in living organisms?",
+            "hi": "जीवित जीवों में शरीर से अपशिष्ट उपोत्पादों को बाहर निकालने के लिए कौन-सी प्रक्रिया उत्तरदायी है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Nutrition",
+              "hi": "पोषण"
+            },
+            {
+              "key": "B",
+              "en": "Transportation",
+              "hi": "परिवहन"
+            },
+            {
+              "key": "C",
+              "en": "Excretion",
+              "hi": "उत्सर्जन"
+            },
+            {
+              "key": "D",
+              "en": "Respiration",
+              "hi": "श्वसन"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Excretion is the biological process by which harmful metabolic waste byproducts are removed from the body. Correct option: C (Excretion).",
+            "hi": "उत्सर्जन वह जैविक प्रक्रिया है जिसके द्वारा शरीर से हानिकारक उपापचयी अपशिष्ट पदार्थ बाहर निकाले जाते हैं। सही विकल्प: C (उत्सर्जन)।"
+          }
+        },
+        {
+          "id": "question-23",
+          "label": "Q23",
+          "title": {
+            "en": "Which statement best explains why blood cells are NOT found in the urine of a healthy person?",
+            "hi": "कौन-सा कथन सबसे अच्छी तरह बताता है कि स्वस्थ व्यक्ति के मूत्र में रक्त कोशिकाएँ क्यों नहीं पाई जाती हैं?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "They are broken down in the kidneys",
+              "hi": "वे गुर्दे (किडनी) में टूट जाती हैं"
+            },
+            {
+              "key": "B",
+              "en": "They are filtered and returned to the blood",
+              "hi": "वे छनकर रक्त में वापस लौट जाती हैं"
+            },
+            {
+              "key": "C",
+              "en": "They are too large to pass through glomerular pores",
+              "hi": "वे ग्लोमेरुलर छिद्रों से गुजरने के लिए बहुत बड़ी होती हैं"
+            },
+            {
+              "key": "D",
+              "en": "They are reabsorbed in tubules",
+              "hi": "वे नलिकाओं में पुनः अवशोषित हो जाती हैं"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "During ultrafiltration in the nephron, blood cells and large plasma proteins are too large to pass through the tiny pores of the glomerular capillary wall. Correct option: C.",
+            "hi": "रक्त कोशिकाएँ आकार में बहुत बड़ी होती हैं और ग्लोमेरुलस के सूक्ष्म छिद्रों से छनकर बाहर नहीं निकल पातीं। सही विकल्प: C।"
+          }
+        },
+        {
+          "id": "question-24",
+          "label": "Q24",
+          "title": {
+            "en": "Which waste based difference between the renal artery and renal vein is directly related to excretory function?",
+            "hi": "वृक्क धमनी (रीनल आर्टरी) और वृक्क शिरा (रीनल वेन) के बीच अपशिष्ट-आधारित कौन-सा अंतर सीधे उत्सर्जन कार्य से संबंधित है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "The renal vein has higher pressure",
+              "hi": "वृक्क शिरा में अधिक दाब होता है"
+            },
+            {
+              "key": "B",
+              "en": "The renal artery contains more urea",
+              "hi": "वृक्क धमनी में अधिक यूरिया होता है"
+            },
+            {
+              "key": "C",
+              "en": "The renal vein contains more oxygen",
+              "hi": "वृक्क शिरा में अधिक ऑक्सीजन होती है"
+            },
+            {
+              "key": "D",
+              "en": "The renal artery has more valves",
+              "hi": "वृक्क धमनी में अधिक वाल्व होते हैं"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "The renal artery brings unfiltered blood rich in urea to the kidneys, while the renal vein carries away filtered blood with much less urea. Correct option: B.",
+            "hi": "वृक्क धमनी यूरिया-युक्त अशुद्ध रक्त को गुर्दे में लाती है, जबकि वृक्क शिरा छने हुए (कम यूरिया वाले) रक्त को बाहर ले जाती है। सही विकल्प: B।"
+          }
+        },
+        {
+          "id": "question-25",
+          "label": "Q25",
+          "title": {
+            "en": "Systolic pressure is measured when the heart __________.",
+            "hi": "सिस्टोलिक (प्रकुंचन) दाब तब मापा जाता है जब हृदय __________।"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Fills with blood",
+              "hi": "रक्त से भरता है"
+            },
+            {
+              "key": "B",
+              "en": "Contracts",
+              "hi": "संकुचित होता है"
+            },
+            {
+              "key": "C",
+              "en": "Stops beating",
+              "hi": "धड़कना बंद कर देता है"
+            },
+            {
+              "key": "D",
+              "en": "Relaxes",
+              "hi": "शिथिल होता है"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Systolic blood pressure (normally ~120 mm Hg) is the pressure exerted by blood against artery walls during ventricular contraction (systole). Correct option: B (Contracts).",
+            "hi": "सिस्टोलिक दाब तब मापा जाता है जब हृदय (निलय) संकुचित होकर रक्त को धमनियों में पंप करता है। सही विकल्प: B (संकुचित होता है)।"
+          }
+        },
+        {
+          "id": "question-26",
+          "label": "Q26",
+          "title": {
+            "en": "If the bicuspid (mitral) valve fails to close properly, which immediate effect is most likely during ventricular contraction?",
+            "hi": "यदि द्विवलन (माइट्रल) वाल्व ठीक से बंद नहीं होता है, तो निलय संकुचन के दौरान कौन-सा तात्कालिक प्रभाव सबसे अधिक संभावित है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Mixing of oxygenated and deoxygenated blood in the ventricles",
+              "hi": "निलयों में ऑक्सीजनयुक्त और ऑक्सीजनरहित रक्त का मिश्रण"
+            },
+            {
+              "key": "B",
+              "en": "Backflow of blood from the right ventricle to the right atrium",
+              "hi": "दाएँ निलय से दाएँ आलिंद में रक्त का विपरीत प्रवाह"
+            },
+            {
+              "key": "C",
+              "en": "Backflow of blood from the left ventricle to the left atrium",
+              "hi": "बाएँ निलय से बाएँ आलिंद में रक्त का विपरीत प्रवाह"
+            },
+            {
+              "key": "D",
+              "en": "Reduced flow of blood to the lungs",
+              "hi": "फेफड़ों में रक्त का प्रवाह कम होना"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "The bicuspid (mitral) valve guards the opening between the left atrium and left ventricle; if it fails to close during ventricular contraction, blood regurgitates from the left ventricle back into the left atrium. Correct option: C.",
+            "hi": "द्विवलन (माइट्रल) वाल्व बाएँ आलिंद और बाएँ निलय के बीच होता है; इसके ठीक से बंद न होने पर रक्त बाएँ निलय से बाएँ आलिंद में वापस बहने लगता है। सही विकल्प: C।"
+          }
+        },
+        {
+          "id": "question-27",
+          "label": "Q27",
+          "title": {
+            "en": "Refer to the two statements given below and choose the CORRECT option. Statement A: Selective reabsorption in nephrons helps maintain water and salt balance in the body. Statement B: Selective reabsorption prevents nitrogenous wastes from entering the filtrate.",
+            "hi": "नीचे दिए गए दो कथनों को पढ़ें और सही विकल्प चुनें। कथन A: नेफ्रॉन में चयनात्मक पुनः अवशोषण शरीर में जल और लवण के संतुलन को बनाए रखने में मदद करता है। कथन B: चयनात्मक पुनः अवशोषण नाइट्रोजनी अपशिष्टों को निस्यंद (फिल्ट्रेट) में प्रवेश करने से रोकता है।"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Statement A is correct but B is incorrect.",
+              "hi": "कथन A सही है लेकिन B गलत है।"
+            },
+            {
+              "key": "B",
+              "en": "Both statements A and B are correct.",
+              "hi": "कथन A और B दोनों सही हैं।"
+            },
+            {
+              "key": "C",
+              "en": "Statement A is incorrect but B is correct.",
+              "hi": "कथन A गलत है लेकिन B सही है।"
+            },
+            {
+              "key": "D",
+              "en": "Both statements A and B are incorrect.",
+              "hi": "कथन A और B दोनों गलत हैं।"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Selective reabsorption in renal tubules recovers useful water, glucose, and salts to maintain water-salt balance (Statement A is true); nitrogenous wastes already enter the filtrate during glomerular filtration (Statement B is false). Correct option: A.",
+            "hi": "नेफ्रॉन में चयनात्मक पुनः अवशोषण जल और लवण का संतुलन बनाए रखता है (कथन A सही है), जबकि नाइट्रोजनी अपशिष्ट पहले ही निस्यंदन से निस्यंद में प्रवेश कर जाते हैं (कथन B गलत है)। सही विकल्प: A।"
+          }
+        },
+        {
+          "id": "question-28",
+          "label": "Q28",
+          "title": {
+            "en": "Which combination best represents essential life processes for maintaining an individual organism?",
+            "hi": "कौन-सा संयोजन एक व्यक्तिगत जीव को जीवित बनाए रखने के लिए आवश्यक जैव प्रक्रमों को सबसे अच्छी तरह दर्शाता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Growth, movement, reproduction and response",
+              "hi": "वृद्धि, गति, जनन और अनुक्रिया"
+            },
+            {
+              "key": "B",
+              "en": "Reproduction, variation, heredity and adaptation",
+              "hi": "जनन, विविधता, आनुवंशिकता और अनुकूलन"
+            },
+            {
+              "key": "C",
+              "en": "Locomotion, feeding, communication and defence",
+              "hi": "गमन, भोजन, संचार और रक्षा"
+            },
+            {
+              "key": "D",
+              "en": "Nutrition, respiration, transportation and excretion",
+              "hi": "पोषण, श्वसन, परिवहन और उत्सर्जन"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Nutrition, respiration, transportation, and excretion are the four core maintenance life processes essential for keeping an individual organism alive. Correct option: D.",
+            "hi": "पोषण, श्वसन, परिवहन और उत्सर्जन किसी व्यक्ति के जीवन को बनाए रखने के लिए चार आवश्यक जैव प्रक्रम हैं। सही विकल्प: D।"
+          }
+        },
+        {
+          "id": "question-29",
+          "label": "Q29",
+          "title": {
+            "en": "Why is potassium hydroxide used in the bell-jar experiment involving photosynthesis?",
+            "hi": "प्रकाश संश्लेषण से जुड़े बेल-जार प्रयोग में पोटैशियम हाइड्रॉक्साइड (KOH) का उपयोग क्यों किया जाता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "To absorb carbon dioxide",
+              "hi": "कार्बन डाइऑक्साइड को अवशोषित करने के लिए"
+            },
+            {
+              "key": "B",
+              "en": "To supply oxygen",
+              "hi": "ऑक्सीजन की आपूर्ति करने के लिए"
+            },
+            {
+              "key": "C",
+              "en": "To remove water",
+              "hi": "जल को हटाने के लिए"
+            },
+            {
+              "key": "D",
+              "en": "To provide sunlight",
+              "hi": "सूर्य का प्रकाश प्रदान करने के लिए"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Potassium hydroxide (KOH) absorbs carbon dioxide inside the bell jar, demonstrating that CO₂ is essential for photosynthesis. Correct option: A.",
+            "hi": "बेल-जार प्रयोग में पोटैशियम हाइड्रॉक्साइड (KOH) कार्बन डाइऑक्साइड को अवशोषित करता है, जिससे सिद्ध होता है कि प्रकाश संश्लेषण के लिए CO₂ आवश्यक है। सही विकल्प: A।"
+          }
+        },
+        {
+          "id": "question-30",
+          "label": "Q30",
+          "title": {
+            "en": "A plant sheds its leaves and bark to remove stored waste products. How does this strategy differ from the way animals excrete wastes?",
+            "hi": "एक पौधा संग्रहित अपशिष्ट उत्पादों को हटाने के लिए अपनी पत्तियाँ और छाल गिरा देता है। यह रणनीति जंतुओं द्वारा अपशिष्ट उत्सर्जन के तरीके से कैसे भिन्न है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Plants have a single organ system for waste removal, unlike animals.",
+              "hi": "जंतुओं के विपरीत, पौधों में अपशिष्ट हटाने के लिए एक ही अंग प्रणाली होती है।"
+            },
+            {
+              "key": "B",
+              "en": "Plants use parts that will be shed, while animals have specialized organs for excretion.",
+              "hi": "पौधे उन भागों का उपयोग करते हैं जो झड़ जाएँगे, जबकि जंतुओं में उत्सर्जन के लिए विशेष अंग होते हैं।"
+            },
+            {
+              "key": "C",
+              "en": "Plants use blood circulation for excretion, unlike animals.",
+              "hi": "जंतुओं के विपरीत, पौधे उत्सर्जन के लिए रक्त परिसंचरण का उपयोग करते हैं।"
+            },
+            {
+              "key": "D",
+              "en": "Plants use digestive systems to remove waste, unlike animals.",
+              "hi": "जंतुओं के विपरीत, पौधे अपशिष्ट हटाने के लिए पाचन तंत्र का उपयोग करते हैं।"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Plants lack specialised excretory organs and instead store wastes in leaves/bark that are later shed, whereas animals have specialised excretory organs (e.g., kidneys). Correct option: B.",
+            "hi": "पौधे अपशिष्ट को झड़ने वाले भागों (पत्तियों, छाल) में संचित कर देते हैं, जबकि जंतुओं में उत्सर्जन के लिए विशेष अंग (जैसे वृक्क) होते हैं। सही विकल्प: B।"
+          }
+        },
+        {
+          "id": "question-31",
+          "label": "Q31",
+          "title": {
+            "en": "A gardener notices fallen leaves under a tree. Which strategy of plant excretion does this illustrate, and what type of waste handling is involved?",
+            "hi": "एक माली पेड़ के नीचे गिरी हुई पत्तियाँ देखता है। यह पादप उत्सर्जन की किस रणनीति को दर्शाता है, और इसमें किस प्रकार का अपशिष्ट प्रबंधन शामिल है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Releasing waste as oxygen only.",
+              "hi": "केवल ऑक्सीजन के रूप में अपशिष्ट छोड़ना।"
+            },
+            {
+              "key": "B",
+              "en": "Converting waste into fruits.",
+              "hi": "अपशिष्ट को फलों में परिवर्तित करना।"
+            },
+            {
+              "key": "C",
+              "en": "Excreting waste through roots only.",
+              "hi": "केवल जड़ों के माध्यम से अपशिष्ट का उत्सर्जन करना।"
+            },
+            {
+              "key": "D",
+              "en": "Storing waste in leaves that fall off.",
+              "hi": "गिरने वाली पत्तियों में अपशिष्ट संग्रहित करना।"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Plants store metabolic waste products in old leaves that eventually fall off, effectively removing waste from the plant. Correct option: D.",
+            "hi": "पौधे अपशिष्ट पदार्थों को पुरानी पत्तियों में संग्रहित कर देते हैं जो समय के साथ झड़कर गिर जाती हैं। सही विकल्प: D।"
+          }
+        },
+        {
+          "id": "question-32",
+          "label": "Q32",
+          "title": {
+            "en": "During aerobic respiration, each pyruvate molecule is broken down to give ______ molecules of carbon dioxide.",
+            "hi": "वायवीय श्वसन के दौरान, प्रत्येक पायरुवेट अणु टूटकर कार्बन डाइऑक्साइड के ______ अणु देता है।"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Four",
+              "hi": "चार"
+            },
+            {
+              "key": "B",
+              "en": "One",
+              "hi": "एक"
+            },
+            {
+              "key": "C",
+              "en": "Three",
+              "hi": "तीन"
+            },
+            {
+              "key": "D",
+              "en": "Two",
+              "hi": "दो"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Each pyruvate molecule is a 3-carbon compound (CH₃COCOO⁻); during complete aerobic respiration in mitochondria, it breaks down to yield 3 molecules of CO₂ and water. Correct option: C (Three).",
+            "hi": "पायरुवेट एक 3-कार्बन अणु है; वायवीय श्वसन में प्रत्येक पायरुवेट अणु टूटकर कार्बन डाइऑक्साइड के तीन (3) अणु देता है। सही विकल्प: C (तीन)।"
+          }
+        },
+        {
+          "id": "question-33",
+          "label": "Q33",
+          "title": {
+            "en": "A scientist is designing an artificial multi-cellular organism. What must they include to ensure all cells receive nutrients and remove wastes effectively?",
+            "hi": "एक वैज्ञानिक एक कृत्रिम बहुकोशिकीय जीव डिजाइन कर रहा है। यह सुनिश्चित करने के लिए कि सभी कोशिकाओं को पोषक तत्व मिलें और अपशिष्ट प्रभावी ढंग से बाहर निकलें, उन्हें क्या शामिल करना होगा?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Simple diffusion through the entire surface",
+              "hi": "पूरी सतह के माध्यम से सरल विसरण"
+            },
+            {
+              "key": "B",
+              "en": "A transportation system for food, oxygen, and waste",
+              "hi": "भोजन, ऑक्सीजन और अपशिष्ट के लिए एक परिवहन प्रणाली"
+            },
+            {
+              "key": "C",
+              "en": "Only specialised tissues for nutrition",
+              "hi": "केवल पोषण के लिए विशेष ऊतक"
+            },
+            {
+              "key": "D",
+              "en": "Direct contact of every cell with the environment",
+              "hi": "पर्यावरण के साथ प्रत्येक कोशिका का सीधा संपर्क"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "In multicellular organisms, not all cells are in direct contact with the environment, so simple diffusion is insufficient; a dedicated transportation system is required for food, oxygen, and waste. Correct option: B.",
+            "hi": "बहुकोशिकीय जीवों में सभी कोशिकाएँ पर्यावरण के सीधे संपर्क में नहीं होतीं, इसलिए भोजन, ऑक्सीजन और अपशिष्ट के लिए परिवहन तंत्र आवश्यक है। सही विकल्प: B।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "human-anatomy-health-and-diseases",
+      "name": {
+        "en": "Human Anatomy, Health and Diseases",
+        "hi": "मानव शरीर रचना, स्वास्थ्य एवं रोग"
+      },
+      "questions": [
+        {
+          "id": "question-34",
+          "label": "Q34",
+          "title": {
+            "en": "What is the function of the iris in the human eye?",
+            "hi": "मानव नेत्र में परितारिका (आइरिस) का क्या कार्य है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Forms the image on the retina",
+              "hi": "रेटिना पर प्रतिबिंब बनाना"
+            },
+            {
+              "key": "B",
+              "en": "Refracts incoming light rays",
+              "hi": "आने वाली प्रकाश किरणों का अपवर्तन करना"
+            },
+            {
+              "key": "C",
+              "en": "Controls the size of the pupil",
+              "hi": "पुतली के आकार को नियंत्रित करना"
+            },
+            {
+              "key": "D",
+              "en": "Transmits signals to the brain",
+              "hi": "मस्तिष्क को संकेत भेजना"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "The iris is a dark muscular diaphragm that controls the size of the pupil, thereby regulating the amount of light entering the eye. Correct option: C.",
+            "hi": "परितारिका (आइरिस) पुतली के आकार को नियंत्रित करती है, जिससे आँख में प्रवेश करने वाले प्रकाश की मात्रा नियंत्रित होती है। सही विकल्प: C।"
+          }
+        },
+        {
+          "id": "question-35",
+          "label": "Q35",
+          "title": {
+            "en": "Match the tobacco practice with the long-term consequences of consuming it. Column A: (a) Cigarette smoking, (b) Chewing tobacco, (c) Passive smoking, (d) Long-term nicotine exposure. Column B: (i) Oral cancer, (ii) Emphysema, (iii) Respiratory infections, (iv) Cardiovascular disorders.",
+            "hi": "तंबाकू के सेवन के तरीके को उसके दीर्घकालिक परिणामों से सुमेलित कीजिए। कॉलम A: (a) सिगरेट पीना, (b) तंबाकू चबाना, (c) निष्क्रिय धूम्रपान (पैसिव स्मोकिंग), (d) दीर्घकालिक निकोटीन संपर्क। कॉलम B: (i) मुख का कैंसर, (ii) वातस्फीति (एम्फीसेमा), (iii) श्वसन संक्रमण, (iv) हृदय संबंधी विकार।"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "a–ii, b–i, c–iii, d–iv",
+              "hi": "a–ii, b–i, c–iii, d–iv"
+            },
+            {
+              "key": "B",
+              "en": "a–ii, b–i, c–iv, d–iii",
+              "hi": "a–ii, b–i, c–iv, d–iii"
+            },
+            {
+              "key": "C",
+              "en": "a–iv, b–ii, c–i, d–iii",
+              "hi": "a–iv, b–ii, c–i, d–iii"
+            },
+            {
+              "key": "D",
+              "en": "a–i, b–iii, c–ii, d–iv",
+              "hi": "a–i, b–iii, c–ii, d–iv"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Verified via Testbook & official RRB JE CBT-1 2025 key: Cigarette smoking → Emphysema (a–ii), Chewing tobacco → Oral cancer (b–i), Passive smoking → Cardiovascular disorders (c–iv), Long-term nicotine exposure → Respiratory infections (d–iii). Correct option: B.",
+            "hi": "Testbook और आधिकारिक RRB JE CBT-1 2025 उत्तर कुंजी के अनुसार: सिगरेट पीना → वातस्फीति (a–ii), तंबाकू चबाना → मुख का कैंसर (b–i), निष्क्रिय धूम्रपान → हृदय संबंधी विकार (c–iv), दीर्घकालिक निकोटीन संपर्क → श्वसन संक्रमण (d–iii)। सही विकल्प: B।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "improvement-in-food-resources",
+      "name": {
+        "en": "Improvement in Food Resources",
+        "hi": "खाद्य संसाधनों में सुधार"
+      },
+      "questions": [
+        {
+          "id": "question-36",
+          "label": "Q36",
+          "title": {
+            "en": "Refer to the two statements given below and choose the CORRECT option. Statement A: Mixed cropping helps reduce the risk of total crop failure under adverse environmental conditions. Statement B: In mixed cropping, different crops are grown in a definite row arrangement to minimise competition.",
+            "hi": "नीचे दिए गए दो कथनों को पढ़ें और सही विकल्प चुनें। कथन A: मिश्रित फसल प्रतिकूल पर्यावरणीय परिस्थितियों में फसल के पूर्ण रूप से नष्ट होने के जोखिम को कम करने में मदद करती है। कथन B: मिश्रित फसल में, प्रतिस्पर्धा को कम करने के लिए विभिन्न फसलों को एक निश्चित पंक्ति व्यवस्था में उगाया जाता है।"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Both statements A and B are incorrect.",
+              "hi": "कथन A और B दोनों गलत हैं।"
+            },
+            {
+              "key": "B",
+              "en": "Both statements A and B are correct.",
+              "hi": "कथन A और B दोनों सही हैं।"
+            },
+            {
+              "key": "C",
+              "en": "Statement A is incorrect but B is correct.",
+              "hi": "कथन A गलत है लेकिन B सही है।"
+            },
+            {
+              "key": "D",
+              "en": "Statement A is correct but B is incorrect.",
+              "hi": "कथन A सही है लेकिन B गलत है।"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Mixed cropping reduces the risk of total crop failure (Statement A is true), whereas growing crops in a definite row pattern is inter-cropping, not mixed cropping (Statement B is false). Correct option: D.",
+            "hi": "मिश्रित फसल से फसल विफलता का जोखिम कम होता है (कथन A सही है), जबकि निश्चित पंक्ति पैटर्न अंतराफसलीकरण (इंटर-क्रॉपिंग) की विशेषता है (कथन B गलत है)। सही विकल्प: D।"
+          }
+        },
+        {
+          "id": "question-37",
+          "label": "Q37",
+          "title": {
+            "en": "A farming community wants to maximize crop yield despite limited increase in cultivable land. Which set of practices should they prioritize to achieve this goal?",
+            "hi": "एक किसान समुदाय कृषि योग्य भूमि में सीमित वृद्धि के बावजूद फसल की उपज को अधिकतम करना चाहता है। इस लक्ष्य को प्राप्त करने के लिए उन्हें किन प्रथाओं को प्राथमिकता देनी चाहिए?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Farming without introducing modern technology or high-yielding varieties.",
+              "hi": "आधुनिक तकनीक या अधिक उपज देने वाली किस्मों को अपनाए बिना खेती करना।"
+            },
+            {
+              "key": "B",
+              "en": "Solely expanding the use of traditional farming methods.",
+              "hi": "केवल पारंपरिक कृषि विधियों के उपयोग का विस्तार करना।"
+            },
+            {
+              "key": "C",
+              "en": "Crop variety improvement and crop production improvement only.",
+              "hi": "केवल फसल किस्म सुधार और फसल उत्पादन सुधार।"
+            },
+            {
+              "key": "D",
+              "en": "Crop variety improvement, crop production improvement, and crop protection management.",
+              "hi": "फसल किस्म सुधार, फसल उत्पादन सुधार और फसल सुरक्षा प्रबंधन।"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Maximising crop yield relies on three major approaches: crop variety improvement, crop production improvement, and crop protection management. Correct option: D.",
+            "hi": "फसल की उपज बढ़ाने के तीन प्रमुख चरण हैं: फसल किस्म सुधार, फसल उत्पादन सुधार और फसल सुरक्षा प्रबंधन। सही विकल्प: D।"
+          }
+        },
+        {
+          "id": "question-38",
+          "label": "Q38",
+          "title": {
+            "en": "Why are cross-breeding programmes between indigenous and exotic poultry breeds undertaken?",
+            "hi": "देशी और विदेशी मुर्गी पालन नस्लों के बीच संकरण (क्रॉस-ब्रीडिंग) कार्यक्रम क्यों चलाए जाते हैं?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "To create hybrids showing similarity with their ancestors",
+              "hi": "अपने पूर्वजों के समान संकर बनाने के लिए"
+            },
+            {
+              "key": "B",
+              "en": "To create hybrids with less attractive features",
+              "hi": "कम आकर्षक विशेषताओं वाले संकर बनाने के लिए"
+            },
+            {
+              "key": "C",
+              "en": "To increase only the egg size",
+              "hi": "केवल अंडे का आकार बढ़ाने के लिए"
+            },
+            {
+              "key": "D",
+              "en": "To develop new varieties with desirable traits",
+              "hi": "वांछनीय लक्षणों वाली नई किस्में विकसित करने के लिए"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Cross-breeding between indigenous (e.g., Aseel) and exotic (e.g., Leghorn) poultry breeds develops new varieties with desirable traits like high egg/meat yield, disease resistance, and heat tolerance. Correct option: D.",
+            "hi": "देशी और विदेशी नस्लों के संकरण से अधिक उत्पादन, रोग प्रतिरोधक क्षमता और गर्मी सहने जैसे वांछनीय लक्षणों वाली नई किस्में विकसित की जाती हैं। सही विकल्प: D।"
+          }
+        },
+        {
+          "id": "question-39",
+          "label": "Q39",
+          "title": {
+            "en": "What is the main purpose of giving vaccinations to farm animals?",
+            "hi": "फार्म के पशुओं को टीकाकरण (वैक्सीनेशन) देने का मुख्य उद्देश्य क्या है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "To improve the quality of animal feed",
+              "hi": "पशु चारे की गुणवत्ता में सुधार करना"
+            },
+            {
+              "key": "B",
+              "en": "To protect them from major viral and bacterial diseases",
+              "hi": "उन्हें प्रमुख विषाणुजनित और जीवाणुजनित रोगों से बचाना"
+            },
+            {
+              "key": "C",
+              "en": "To prevent attacks from external parasites",
+              "hi": "बाहरी परजीवियों के हमलों को रोकना"
+            },
+            {
+              "key": "D",
+              "en": "To increase milk production",
+              "hi": "दूध उत्पादन बढ़ाना"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Vaccinations build immunity in farm animals to protect them against major infectious viral and bacterial diseases. Correct option: B.",
+            "hi": "टीकाकरण का मुख्य उद्देश्य फार्म पशुओं को प्रमुख विषाणुजनित और जीवाणुजनित संक्रामक रोगों से सुरक्षित रखना है। सही विकल्प: B।"
+          }
+        },
+        {
+          "id": "question-40",
+          "label": "Q40",
+          "title": {
+            "en": "Refer to the two statements given below and choose the CORRECT option. Statement A: Milch animals are reared primarily for the production of milk. Statement B: Milch animals are mainly used for ploughing agricultural fields.",
+            "hi": "नीचे दिए गए दो कथनों को पढ़ें और सही विकल्प चुनें। कथन A: दुधारू पशु (मिल्क एनिमल्स) मुख्य रूप से दूध उत्पादन के लिए पाले जाते हैं। कथन B: दुधारू पशु मुख्य रूप से कृषि खेतों की जुताई के लिए उपयोग किए जाते हैं।"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Both statements A and B are correct.",
+              "hi": "कथन A और B दोनों सही हैं।"
+            },
+            {
+              "key": "B",
+              "en": "Both statements A and B are incorrect.",
+              "hi": "कथन A और B दोनों गलत हैं।"
+            },
+            {
+              "key": "C",
+              "en": "Statement A is incorrect but B is correct.",
+              "hi": "कथन A गलत है लेकिन B सही है।"
+            },
+            {
+              "key": "D",
+              "en": "Statement A is correct but B is incorrect.",
+              "hi": "कथन A सही है लेकिन B गलत है।"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Milch animals are reared for milk production (Statement A is true), while animals used for farm labour like ploughing are draught animals (Statement B is false). Correct option: D.",
+            "hi": "दुधारू पशु दूध उत्पादन के लिए पाले जाते हैं (कथन A सही है), जबकि खेत जोतने वाले पशु भारवाही (ड्राफ्ट) पशु कहलाते हैं (कथन B गलत है)। सही विकल्प: D।"
+          }
+        },
+        {
+          "id": "question-41",
+          "label": "Q41",
+          "title": {
+            "en": "A farmer wants to improve both the quantity and taste of honey produced on his bee farm. Which of the following strategies should he adopt?",
+            "hi": "एक किसान अपने मधुमक्खी फार्म में उत्पादित शहद की मात्रा और स्वाद दोनों में सुधार करना चाहता है। उसे निम्नलिखित में से कौन-सी रणनीति अपनानी चाहिए?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Move the apiary to an area with fewer flowers.",
+              "hi": "मधुमक्खी पालन केंद्र को कम फूलों वाले क्षेत्र में ले जाना।"
+            },
+            {
+              "key": "B",
+              "en": "Use only local bee varieties for honey production.",
+              "hi": "शहद उत्पादन के लिए केवल स्थानीय मधुमक्खी किस्मों का उपयोग करना।"
+            },
+            {
+              "key": "C",
+              "en": "Reduce the number of beehives and increase the number of bees.",
+              "hi": "मधुमक्खी के छत्तों की संख्या कम करना और मधुमक्खियों की संख्या बढ़ाना।"
+            },
+            {
+              "key": "D",
+              "en": "Increase the variety and quantity of flowering plants near the beehives.",
+              "hi": "मधुमक्खी के छत्तों के पास फूलों वाले पौधों की विविधता और मात्रा बढ़ाना।"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "The quality, taste, and quantity of honey depend on the pasturage—the variety and abundance of flowering plants available near the beehives for nectar and pollen. Correct option: D.",
+            "hi": "शहद की मात्रा और स्वाद चरागाह (छत्तों के आसपास उपलब्ध फूलों वाले पौधों की विविधता और मात्रा) पर निर्भर करता है। सही विकल्प: D।"
+          }
+        },
+        {
+          "id": "question-42",
+          "label": "Q42",
+          "title": {
+            "en": "Bee-keeping is suitable as an additional income because it:",
+            "hi": "मधुमक्खी पालन अतिरिक्त आय के रूप में उपयुक्त है क्योंकि इसमें:"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Requires low investment",
+              "hi": "कम निवेश की आवश्यकता होती है"
+            },
+            {
+              "key": "B",
+              "en": "Needs large land area",
+              "hi": "बड़े भूमि क्षेत्र की आवश्यकता होती है"
+            },
+            {
+              "key": "C",
+              "en": "Depends on irrigation",
+              "hi": "सिंचाई पर निर्भरता होती है"
+            },
+            {
+              "key": "D",
+              "en": "Uses chemical fertilisers",
+              "hi": "रासायनिक उर्वरकों का उपयोग होता है"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Bee-keeping (apiculture) requires very low financial investment and minimal land, making it an ideal supplementary income activity for farmers. Correct option: A.",
+            "hi": "मधुमक्खी पालन में बहुत कम निवेश की आवश्यकता होती है, इसलिए यह किसानों के लिए अतिरिक्त आय का अच्छा स्रोत है। सही विकल्प: A।"
+          }
+        },
+        {
+          "id": "question-43",
+          "label": "Q43",
+          "title": {
+            "en": "Which bee variety is commonly known as the Indian bee and is used for commercial honey production?",
+            "hi": "किस मधुमक्खी की किस्म को सामान्यतः भारतीय मधुमक्खी कहा जाता है और व्यावसायिक शहद उत्पादन के लिए उपयोग किया जाता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Apis mellifera",
+              "hi": "एपिस मेलिफेरा"
+            },
+            {
+              "key": "B",
+              "en": "Apis dorsata",
+              "hi": "एपिस डोरसाटा"
+            },
+            {
+              "key": "C",
+              "en": "Apis cerana indica",
+              "hi": "एपिस सेराना इंडिका"
+            },
+            {
+              "key": "D",
+              "en": "Apis florae",
+              "hi": "एपिस फ्लोरी"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Apis cerana indica is commonly known as the Indian bee (Apis mellifera is the Italian bee, Apis dorsata is the rock bee, and Apis florae is the little bee). Correct option: C.",
+            "hi": "एपिस सेराना इंडिका (Apis cerana indica) को सामान्यतः भारतीय मधुमक्खी कहा जाता है। सही विकल्प: C।"
+          }
+        },
+        {
+          "id": "question-44",
+          "label": "Q44",
+          "title": {
+            "en": "How do check-dams help in improving agricultural water availability and soil quality?",
+            "hi": "चेक-डैम कृषि जल उपलब्धता और मृदा गुणवत्ता में सुधार करने में कैसे मदद करते हैं?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "They divert water away from farms and increase soil erosion.",
+              "hi": "वे पानी को खेतों से दूर मोड़ते हैं और मृदा अपरदन बढ़ाते हैं।"
+            },
+            {
+              "key": "B",
+              "en": "They store water only for city use, and reduce soil erosion.",
+              "hi": "वे केवल शहर के उपयोग के लिए पानी संग्रहित करते हैं, और मृदा अपरदन कम करते हैं।"
+            },
+            {
+              "key": "C",
+              "en": "They increase groundwater levels and reduce soil erosion.",
+              "hi": "वे भूजल स्तर को बढ़ाते हैं और मृदा अपरदन को कम करते हैं।"
+            },
+            {
+              "key": "D",
+              "en": "They directly irrigate fields with river water and increase soil erosion.",
+              "hi": "वे नदी के पानी से सीधे खेतों की सिंचाई करते हैं और मृदा अपरदन बढ़ाते हैं।"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Check-dams slow down rainwater runoff, allowing water to percolate into the soil, thereby recharging groundwater levels and preventing soil erosion. Correct option: C.",
+            "hi": "चेक-डैम वर्षा के पानी के बहाव को रोककर भूजल स्तर बढ़ाते हैं और मृदा अपरदन को कम करते हैं। सही विकल्प: C।"
+          }
+        },
+        {
+          "id": "question-45",
+          "label": "Q45",
+          "title": {
+            "en": "Why is using compost or vermi-compost preferable to excessive use of fertilizers for increasing soil fertility?",
+            "hi": "मृदा की उर्वरता बढ़ाने के लिए रासायनिक उर्वरकों के अत्यधिक उपयोग की तुलना में कम्पोस्ट या वर्मी-कम्पोस्ट का उपयोग करना क्यों बेहतर है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "It replaces the need for irrigation and weeding.",
+              "hi": "यह सिंचाई और निराई की आवश्यकता को समाप्त करता है।"
+            },
+            {
+              "key": "B",
+              "en": "It supplies only micro-nutrients and avoids macronutrients.",
+              "hi": "यह केवल सूक्ष्म पोषक तत्व प्रदान करता है और वृहद पोषक तत्वों से बचाता है।"
+            },
+            {
+              "key": "C",
+              "en": "It recycles biological waste and avoids environmental harm.",
+              "hi": "यह जैविक कचरे का पुनर्चक्रण करता है और पर्यावरणीय नुकसान से बचाता है।"
+            },
+            {
+              "key": "D",
+              "en": "It eliminates bacterial and viral plant diseases.",
+              "hi": "यह जीवाणु और विषाणुजनित पादप रोगों को समाप्त करता है।"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Compost and vermicompost recycle organic/biological waste into nutrient-rich humus without causing water pollution or soil degradation. Correct option: C.",
+            "hi": "कम्पोस्ट और वर्मी-कम्पोस्ट जैविक कचरे का पुनर्चक्रण करते हैं और पर्यावरण को नुकसान पहुँचाए बिना मृदा की उर्वरता बढ़ाते हैं। सही विकल्प: C।"
+          }
+        },
+        {
+          "id": "question-46",
+          "label": "Q46",
+          "title": {
+            "en": "A farmer wants to grow wheat with better baking quality and resistance to drought. Which two characteristics should be targeted in variety improvement?",
+            "hi": "एक किसान बेहतर बेकिंग गुणवत्ता और सूखे के प्रति प्रतिरोधक क्षमता वाला गेहूँ उगाना चाहता है। किस्म सुधार में किन दो विशेषताओं को लक्षित किया जाना चाहिए?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Higher yield and wider adaptability",
+              "hi": "अधिक उपज और व्यापक अनुकूलनशीलता"
+            },
+            {
+              "key": "B",
+              "en": "Improved quality and biotic resistance",
+              "hi": "बेहतर गुणवत्ता और जैविक प्रतिरोध"
+            },
+            {
+              "key": "C",
+              "en": "Wider adaptability and biotic resistance",
+              "hi": "व्यापक अनुकूलनशीलता और जैविक प्रतिरोध"
+            },
+            {
+              "key": "D",
+              "en": "Improved quality and abiotic resistance",
+              "hi": "बेहतर गुणवत्ता और अजैविक प्रतिरोध"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Better baking quality in wheat relates to improved quality, and resistance to drought (a non-living environmental stress) is abiotic resistance. Correct option: D.",
+            "hi": "बेहतर बेकिंग गुणवत्ता का संबंध 'बेहतर गुणवत्ता' से है और सूखा एक अजैविक तनाव है, अतः इसके लिए 'अजैविक प्रतिरोध' आवश्यक है। सही विकल्प: D।"
+          }
+        },
+        {
+          "id": "question-47",
+          "label": "Q47",
+          "title": {
+            "en": "Which crop should a farmer consider for cultivation if he wants to increase protein content in his harvest?",
+            "hi": "यदि एक किसान अपनी फसल में प्रोटीन की मात्रा बढ़ाना चाहता है तो उसे किस फसल की खेती पर विचार करना चाहिए?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Vegetables and spices",
+              "hi": "सब्जियाँ और मसाले"
+            },
+            {
+              "key": "B",
+              "en": "Pulses",
+              "hi": "दालें (दलहन)"
+            },
+            {
+              "key": "C",
+              "en": "Oilseeds",
+              "hi": "तिलहन"
+            },
+            {
+              "key": "D",
+              "en": "Cereals",
+              "hi": "अनाज"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Pulses (like gram, pea, black gram, lentil) are rich sources of plant proteins, whereas cereals provide carbohydrates and oilseeds provide fats. Correct option: B (Pulses).",
+            "hi": "दालें (चना, मटर, उड़द, मूँग आदि) प्रोटीन का प्रमुख स्रोत हैं। सही विकल्प: B (दालें)।"
+          }
+        },
+        {
+          "id": "question-48",
+          "label": "Q48",
+          "title": {
+            "en": "Why is it important to dry agricultural produce first in sunlight and then in shade before storage?",
+            "hi": "भंडारण से पहले कृषि उपज को पहले धूप में और फिर छाया में सुखाना क्यों महत्वपूर्ण है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "To reduce moisture content and prevent growth of pests and fungi.",
+              "hi": "नमी की मात्रा कम करने और कीटों तथा कवकों की वृद्धि को रोकने के लिए।"
+            },
+            {
+              "key": "B",
+              "en": "To improve the color and taste of the produce.",
+              "hi": "उपज का रंग और स्वाद बेहतर करने के लिए।"
+            },
+            {
+              "key": "C",
+              "en": "To make the grains easier to pack and prevent growth of weeds.",
+              "hi": "अनाज को पैक करना आसान बनाने और खरपतवार की वृद्धि को रोकने के लिए।"
+            },
+            {
+              "key": "D",
+              "en": "To increase the size and brightness of the grains.",
+              "hi": "अनाज का आकार और चमक बढ़ाने के लिए।"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Proper drying in sunlight and then shade reduces moisture content in grains, preventing attack by insects, pests, and fungi during storage. Correct option: A.",
+            "hi": "धूप और फिर छाया में सुखाने से अनाज की नमी कम हो जाती है, जिससे भंडारण में कीटों और कवकों की वृद्धि रुकती है। सही विकल्प: A।"
+          }
+        },
+        {
+          "id": "question-49",
+          "label": "Q49",
+          "title": {
+            "en": "Refer to the two statements given below and choose the CORRECT option. Statement A: Poor storage conditions result in weight loss and discolouration of grains. Statement B: Poor storage conditions enhance seed viability and grain texture.",
+            "hi": "नीचे दिए गए दो कथनों को पढ़ें और सही विकल्प चुनें। कथन A: खराब भंडारण स्थितियों के परिणामस्वरूप अनाज का वजन कम होता है और रंग खराब हो जाता है। कथन B: खराब भंडारण स्थितियाँ बीज की जीवनक्षमता और अनाज की बनावट को बढ़ाती हैं।"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Statement A is incorrect but B is correct.",
+              "hi": "कथन A गलत है लेकिन B सही है।"
+            },
+            {
+              "key": "B",
+              "en": "Both statements A and B are incorrect.",
+              "hi": "कथन A और B दोनों गलत हैं।"
+            },
+            {
+              "key": "C",
+              "en": "Statement A is correct but B is incorrect.",
+              "hi": "कथन A सही है लेकिन B गलत है।"
+            },
+            {
+              "key": "D",
+              "en": "Both statements A and B are correct.",
+              "hi": "कथन A और B दोनों सही हैं।"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Poor storage causes weight loss, discolouration, and poor germinability/viability of grains (Statement A is true, Statement B is false). Correct option: C.",
+            "hi": "खराब भंडारण से अनाज के वजन में कमी, रंग खराब होना और अंकुरण क्षमता में गिरावट आती है। अतः कथन A सही है और B गलत है। सही विकल्प: C।"
+          }
+        },
+        {
+          "id": "question-50",
+          "label": "Q50",
+          "title": {
+            "en": "Why is it important to provide dairy cattle with a sloping floor in their sheds and balanced rations in their diet?",
+            "hi": "डेयरी मवेशियों को उनके शेड में ढलान वाला फर्श और उनके आहार में संतुलित राशन प्रदान करना क्यों महत्वपूर्ण है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "To keep the shed dry and facilitate cleaning, and reduce roughage intake.",
+              "hi": "शेड को सूखा रखने और सफाई सुगम बनाने, तथा चारे का सेवन कम करने के लिए।"
+            },
+            {
+              "key": "B",
+              "en": "To protect from parasites, and increase fibre content.",
+              "hi": "परजीवियों से बचाने और फाइबर की मात्रा बढ़ाने के लिए।"
+            },
+            {
+              "key": "C",
+              "en": "To keep the shed dry and facilitate cleaning, and to support health and milk production.",
+              "hi": "शेड को सूखा रखने और सफाई सुगम बनाने, तथा स्वास्थ्य और दूध उत्पादन को बढ़ावा देने के लिए।"
+            },
+            {
+              "key": "D",
+              "en": "To prevent diseases and to support health and milk production.",
+              "hi": "रोगों को रोकने और स्वास्थ्य तथा दूध उत्पादन को बढ़ावा देने के लिए।"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "A sloping floor keeps cattle sheds dry and easy to clean, while balanced rations (roughage + concentrates) support animal health and high milk production. Correct option: C.",
+            "hi": "ढलान वाला फर्श शेड को सूखा व साफ रखने में मदद करता है और संतुलित आहार पशु के स्वास्थ्य व दूध उत्पादन को बढ़ाता है। सही विकल्प: C।"
+          }
+        },
+        {
+          "id": "question-51",
+          "label": "Q51",
+          "title": {
+            "en": "What is a key difference between chemical fertilisers and manures in terms of nutrient release to plants?",
+            "hi": "पौधों को पोषक तत्व प्रदान करने के संदर्भ में रासायनिक उर्वरकों और खाद (मैन्योर) के बीच एक प्रमुख अंतर क्या है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Chemical fertilisers enhance biological activity.",
+              "hi": "रासायनिक उर्वरक जैविक गतिविधि को बढ़ाते हैं।"
+            },
+            {
+              "key": "B",
+              "en": "Manures have higher and less variable nutrient concentrations.",
+              "hi": "खाद में अधिक और कम परिवर्तनशील पोषक तत्व सांद्रता होती है।"
+            },
+            {
+              "key": "C",
+              "en": "Conventional chemical fertilisers release nutrients gradually.",
+              "hi": "पारंपरिक रासायनिक उर्वरक धीरे-धीरे पोषक तत्व छोड़ते हैं।"
+            },
+            {
+              "key": "D",
+              "en": "Manures release nutrients gradually.",
+              "hi": "खाद धीरे-धीरे पोषक तत्व छोड़ती है।"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Organic manures decompose slowly and release nutrients gradually to plants while improving soil texture, whereas chemical fertilisers release specific nutrients rapidly. Correct option: D.",
+            "hi": "जैविक खाद धीरे-धीरे अपघटित होकर पौधों को क्रमिक रूप से पोषक तत्व प्रदान करती है, जबकि रासायनिक उर्वरक तुरंत पोषक तत्व देते हैं। सही विकल्प: D।"
+          }
+        },
+        {
+          "id": "question-52",
+          "label": "Q52",
+          "title": {
+            "en": "Which of the following statements is correct regarding the storage of grains?",
+            "hi": "अनाज के भंडारण के संबंध में निम्नलिखित में से कौन-सा कथन सही है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Abiotic factors responsible for losses in stored grains are temperature, rodents and fungi.",
+              "hi": "भंडारित अनाज में नुकसान के लिए उत्तरदायी अजैविक कारक तापमान, कृंतक और कवक हैं।"
+            },
+            {
+              "key": "B",
+              "en": "Storage losses in agriculture produce can be very low.",
+              "hi": "कृषि उपज में भंडारण हानि बहुत कम हो सकती है।"
+            },
+            {
+              "key": "C",
+              "en": "Biotic factors responsible for losses in stored grains are insects, rodents and moisture.",
+              "hi": "भंडारित अनाज में नुकसान के लिए उत्तरदायी जैविक कारक कीट, कृंतक और नमी हैं।"
+            },
+            {
+              "key": "D",
+              "en": "Biotic factors responsible for losses in stored grains are insects, rodents and fungi.",
+              "hi": "भंडारित अनाज में नुकसान के लिए उत्तरदायी जैविक कारक कीट, कृंतक और कवक हैं।"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Biotic (living) factors causing storage losses are insects, rodents, fungi, mites, and bacteria; abiotic (non-living) factors are inappropriate moisture and temperature. Correct option: D.",
+            "hi": "भंडारित अनाज को नुकसान पहुँचाने वाले जैविक कारक कीट, कृंतक (चूहे) और कवक हैं, जबकि नमी व तापमान अजैविक कारक हैं। सही विकल्प: D।"
+          }
+        },
+        {
+          "id": "question-53",
+          "label": "Q53",
+          "title": {
+            "en": "Which of the following is a biotic factor causing storage losses in grains?",
+            "hi": "निम्नलिखित में से कौन अनाज में भंडारण हानि का कारण बनने वाला जैविक कारक है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Moisture",
+              "hi": "नमी"
+            },
+            {
+              "key": "B",
+              "en": "Temperature",
+              "hi": "तापमान"
+            },
+            {
+              "key": "C",
+              "en": "Sunlight",
+              "hi": "सूर्य का प्रकाश"
+            },
+            {
+              "key": "D",
+              "en": "Insects",
+              "hi": "कीट"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Insects are living organisms (biotic factor), whereas moisture, temperature, and sunlight are abiotic factors. Correct option: D (Insects).",
+            "hi": "कीट सजीव (जैविक कारक) हैं, जबकि नमी, तापमान और सूर्य का प्रकाश अजैविक कारक हैं। सही विकल्प: D (कीट)।"
+          }
+        },
+        {
+          "id": "question-54",
+          "label": "Q54",
+          "title": {
+            "en": "Sonora-64 and Lerma Rojo are high-yielding varieties (HYVs) of which crop introduced during the Green Revolution in India?",
+            "hi": "सोनोरा-64 और लर्मा रोजो भारत में हरित क्रांति के दौरान लाई गई किस फसल की अधिक उपज देने वाली किस्में (HYVs) हैं?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Rice",
+              "hi": "चावल"
+            },
+            {
+              "key": "B",
+              "en": "Wheat",
+              "hi": "गेहूँ"
+            },
+            {
+              "key": "C",
+              "en": "Maize",
+              "hi": "मक्का"
+            },
+            {
+              "key": "D",
+              "en": "Barley",
+              "hi": "जौ"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Sonora-64 and Lerma Rojo were Mexican semi-dwarf high-yielding varieties (HYVs) of wheat introduced in India during the Green Revolution. Correct option: B (Wheat).",
+            "hi": "सोनोरा-64 और लर्मा रोजो हरित क्रांति के दौरान भारत में लाई गई गेहूँ की अधिक उपज देने वाली किस्में हैं। सही विकल्प: B (गेहूँ)।"
+          }
+        },
+        {
+          "id": "question-55",
+          "label": "Q55",
+          "title": {
+            "en": "Which two elements are primarily added to soil by green manure?",
+            "hi": "हरी खाद द्वारा मृदा में मुख्य रूप से कौन-से दो तत्व मिलाए जाते हैं?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Nitrogen and phosphorus",
+              "hi": "नाइट्रोजन और फॉस्फोरस"
+            },
+            {
+              "key": "B",
+              "en": "Nitrogen and potassium",
+              "hi": "नाइट्रोजन और पोटैशियम"
+            },
+            {
+              "key": "C",
+              "en": "Potassium and magnesium",
+              "hi": "पोटैशियम और मैग्नीशियम"
+            },
+            {
+              "key": "D",
+              "en": "Phosphorus and calcium",
+              "hi": "फॉस्फोरस और कैल्शियम"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Green manure (ploughing plants like sun hemp or guar into soil) primarily enriches the soil in nitrogen and phosphorus. Correct option: A.",
+            "hi": "हरी खाद (जैसे पटसन या ग्वार को मिट्टी में मिलाना) मृदा को मुख्य रूप से नाइट्रोजन और फॉस्फोरस से समृद्ध करती है। सही विकल्प: A।"
+          }
+        },
+        {
+          "id": "question-56",
+          "label": "Q56",
+          "title": {
+            "en": "Why are crops with different nutrient requirements chosen for inter-cropping?",
+            "hi": "अंतराफसलीकरण (इंटर-क्रॉपिंग) के लिए अलग-अलग पोषक तत्व आवश्यकताओं वाली फसलों को क्यों चुना जाता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "To increase the duration of crop growth",
+              "hi": "फसल वृद्धि की अवधि बढ़ाने के लिए"
+            },
+            {
+              "key": "B",
+              "en": "To prevent all pests and diseases completely",
+              "hi": "सभी कीटों और रोगों को पूरी तरह रोकने के लिए"
+            },
+            {
+              "key": "C",
+              "en": "To ensure maximum utilisation of nutrients supplied to the field",
+              "hi": "खेत में दिए गए पोषक तत्वों का अधिकतम उपयोग सुनिश्चित करने के लिए"
+            },
+            {
+              "key": "D",
+              "en": "To allow for crop rotation in succession",
+              "hi": "क्रमिक रूप से फसल चक्र की अनुमति देने के लिए"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Selecting crops with different nutrient requirements in inter-cropping ensures maximum utilisation of all nutrients supplied to the field without direct competition. Correct option: C.",
+            "hi": "अलग-अलग पोषक आवश्यकताओं वाली फसलें चुनने से खेत में उपलब्ध पोषक तत्वों का अधिकतम उपयोग सुनिश्चित होता है। सही विकल्प: C।"
+          }
+        },
+        {
+          "id": "question-57",
+          "label": "Q57",
+          "title": {
+            "en": "Which of the following irrigation methods leads to the least wastage of water?",
+            "hi": "निम्नलिखित में से किस सिंचाई विधि में पानी की सबसे कम बर्बादी होती है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Drip irrigation",
+              "hi": "ड्रिप (टपक) सिंचाई"
+            },
+            {
+              "key": "B",
+              "en": "Sprinkler irrigation",
+              "hi": "स्प्रिंकलर (फव्वारा) सिंचाई"
+            },
+            {
+              "key": "C",
+              "en": "Flood irrigation",
+              "hi": "बाढ़ (फ्लड) सिंचाई"
+            },
+            {
+              "key": "D",
+              "en": "Furrow irrigation",
+              "hi": "कूंड (फरो) सिंचाई"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Drip irrigation delivers water drop by drop directly near the roots of plants, minimising evaporation and runoff losses. Correct option: A (Drip irrigation).",
+            "hi": "ड्रिप (टपक) सिंचाई में पानी बूँद-बूँद करके सीधे पौधों की जड़ों तक पहुँचता है, जिससे पानी की बर्बादी न्यूनतम होती है। सही विकल्प: A।"
+          }
+        },
+        {
+          "id": "question-58",
+          "label": "Q58",
+          "title": {
+            "en": "Plant diseases are caused by pathogens transmitted through:",
+            "hi": "पादप रोग किनके माध्यम से संचरित रोगजनकों द्वारा होते हैं?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Sunlight exposure",
+              "hi": "सूर्य के प्रकाश के संपर्क से"
+            },
+            {
+              "key": "B",
+              "en": "Soil, water and air",
+              "hi": "मृदा, जल और वायु से"
+            },
+            {
+              "key": "C",
+              "en": "Fertilisers and manure only",
+              "hi": "केवल उर्वरकों और खाद से"
+            },
+            {
+              "key": "D",
+              "en": "Crop residues alone",
+              "hi": "केवल फसल अवशेषों से"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Plant diseases caused by bacteria, fungi, and viruses are transmitted through soil, water, and air. Correct option: B (Soil, water and air).",
+            "hi": "पादप रोगों के रोगजनक (जीवाणु, कवक, विषाणु) मुख्य रूप से मृदा, जल और वायु के माध्यम से फैलते हैं। सही विकल्प: B।"
+          }
+        },
+        {
+          "id": "question-59",
+          "label": "Q59",
+          "title": {
+            "en": "Why is it important to keep the level of vitamins A and K high in poultry feeds for broilers?",
+            "hi": "ब्रॉयलर मुर्गियों के चारे में विटामिन A और K का स्तर उच्च रखना क्यों महत्वपूर्ण है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "To reduce the size of eggs",
+              "hi": "अंडों का आकार कम करने के लिए"
+            },
+            {
+              "key": "B",
+              "en": "To make broilers resistant to external parasites",
+              "hi": "ब्रॉयलर को बाहरी परजीवियों के प्रति प्रतिरोधी बनाने के लिए"
+            },
+            {
+              "key": "C",
+              "en": "To ensure proper nutrition for healthy growth and development",
+              "hi": "स्वस्थ वृद्धि और विकास के लिए उचित पोषण सुनिश्चित करने के लिए"
+            },
+            {
+              "key": "D",
+              "en": "To increase their tolerance to cold weather",
+              "hi": "ठंडे मौसम के प्रति उनकी सहनशीलता बढ़ाने के लिए"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Broilers are raised for meat and require protein- and fat-rich rations with high levels of vitamins A and K to ensure healthy growth and low mortality. Correct option: C.",
+            "hi": "ब्रॉयलर मुर्गियों की स्वस्थ वृद्धि और विकास सुनिश्चित करने के लिए उनके चारे में विटामिन A और K की मात्रा अधिक रखी जाती है। सही विकल्प: C।"
+          }
+        },
+        {
+          "id": "question-60",
+          "label": "Q60",
+          "title": {
+            "en": "What is the primary material used to develop vermicompost?",
+            "hi": "वर्मीकम्पोस्ट बनाने के लिए मुख्य रूप से किसका उपयोग किया जाता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Bacteria and viruses",
+              "hi": "जीवाणु और विषाणु"
+            },
+            {
+              "key": "B",
+              "en": "Earthworms",
+              "hi": "केंचुए"
+            },
+            {
+              "key": "C",
+              "en": "Yeast",
+              "hi": "खमीर (यीस्ट)"
+            },
+            {
+              "key": "D",
+              "en": "Chemical fertilisers",
+              "hi": "रासायनिक उर्वरक"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Vermicompost is prepared by using earthworms to hasten the decomposition of plant and animal organic waste. Correct option: B (Earthworms).",
+            "hi": "वर्मीकम्पोस्ट (केंचुआ खाद) तैयार करने के लिए मुख्य रूप से केंचुओं का उपयोग किया जाता है। सही विकल्प: B (केंचुए)।"
+          }
+        }
+      ]
+    }
+  ],
+  "year": 2025
+}
