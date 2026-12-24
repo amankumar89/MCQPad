@@ -4,14 +4,14 @@
   "subject": {
     "id": "biology",
     "en": "Biology",
-    "hi": ""
+    "hi": "जीव विज्ञान"
   },
   "topics": [
     {
-      "id": "biology",
+      "id": "human-eye-and-vision",
       "name": {
-        "en": "Biology",
-        "hi": "जीव विज्ञान"
+        "en": "Human Eye and Vision Defects",
+        "hi": "मानव नेत्र और दृष्टि दोष"
       },
       "questions": [
         {
@@ -19,73 +19,78 @@
           "label": "Q1",
           "title": {
             "en": "Which defect of vision occurs due to the weakening of ciliary muscles with age?",
-            "hi": "Which defect of vision occurs due to the weakening of ciliary muscles with age?"
+            "hi": "उम्र बढ़ने के साथ पक्ष्माभी (सिलियरी) मांसपेशियों के कमजोर होने के कारण कौन-सा दृष्टि दोष होता है?"
           },
           "options": [
             {
               "key": "A",
               "en": "Presbyopia",
-              "hi": "Presbyopia"
+              "hi": "जरा-दूरदृष्टिता (प्रेसबायोपिया)"
             },
             {
               "key": "B",
               "en": "Hypermetropia",
-              "hi": "Hypermetropia"
+              "hi": "दीर्घ-दृष्टि दोष (हाइपरमेट्रोपिया)"
             },
             {
               "key": "C",
               "en": "Astigmatism",
-              "hi": "Astigmatism"
+              "hi": "अबिंदुकता (एस्टिग्मैटिज्म)"
             },
             {
               "key": "D",
               "en": "Myopia",
-              "hi": "Myopia"
+              "hi": "निकट-दृष्टि दोष (मायोपिया)"
             }
           ],
-          "answers": [
-            "A"
-          ],
+          "answers": ["A"],
           "explanation": {
             "en": "Official answer key: Option A (Presbyopia).",
-            "hi": "आधिकारिक उत्तर कुंजी: विकल्प A (Presbyopia)।"
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प A (जरा-दूरदृष्टिता / Presbyopia)।"
           }
-        },
+        }
+      ]
+    },
+    {
+      "id": "life-processes-respiration",
+      "name": {
+        "en": "Life Processes (Respiration)",
+        "hi": "जैव प्रक्रम (श्वसन)"
+      },
+      "questions": [
         {
           "id": "question-2",
           "label": "Q2",
           "title": {
             "en": "The main reason for which we are dependent on air is our _____.",
-            "hi": "The main reason for which we are dependent on air is our _____."
+            "hi": "हम वायु पर निर्भर हैं, इसका मुख्य कारण हमारा/हमारी _____ है।"
           },
           "options": [
             {
               "key": "A",
               "en": "respiration",
-              "hi": "respiration"
+              "hi": "श्वसन"
             },
             {
               "key": "B",
               "en": "excretion",
-              "hi": "excretion"
+              "hi": "उत्सर्जन"
             },
             {
               "key": "C",
               "en": "osmoregulation",
-              "hi": "osmoregulation"
+              "hi": "परासरण नियमन (ऑस्मोरेगुलेशन)"
             },
             {
               "key": "D",
               "en": "digestion",
-              "hi": "digestion"
+              "hi": "पाचन"
             }
           ],
-          "answers": [
-            "A"
-          ],
+          "answers": ["A"],
           "explanation": {
             "en": "Official answer key: Option A (respiration).",
-            "hi": "आधिकारिक उत्तर कुंजी: विकल्प A (respiration)।"
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प A (श्वसन / respiration)।"
           }
         }
       ]

@@ -8,345 +8,12 @@
   },
   "topics": [
     {
-      "id": "chemistry",
+      "id": "matter-and-its-states",
       "name": {
-        "en": "Chemistry",
-        "hi": "रसायन विज्ञान"
+        "en": "Matter and Its States",
+        "hi": "पदार्थ और उसकी अवस्थाएँ"
       },
       "questions": [
-        {
-          "id": "question-1",
-          "label": "Q1",
-          "title": {
-            "en": "What happens when an acid reacts with a metal oxide?",
-            "hi": "What happens when an acid reacts with a metal oxide?"
-          },
-          "options": [
-            {
-              "key": "A",
-              "en": "A salt and hydrogen gas are formed.",
-              "hi": "A salt and hydrogen gas are formed."
-            },
-            {
-              "key": "B",
-              "en": "Only water is formed.",
-              "hi": "Only water is formed."
-            },
-            {
-              "key": "C",
-              "en": "A salt and water are formed.",
-              "hi": "A salt and water are formed."
-            },
-            {
-              "key": "D",
-              "en": "Only salt is formed.",
-              "hi": "Only salt is formed."
-            }
-          ],
-          "answers": [
-            "C"
-          ],
-          "explanation": {
-            "en": "Official answer key: Option C (A salt and water are formed.).",
-            "hi": "आधिकारिक उत्तर कुंजी: विकल्प C (A salt and water are formed.)।"
-          }
-        },
-        {
-          "id": "question-2",
-          "label": "Q2",
-          "title": {
-            "en": "Which of the following elements has an atomic number of 8?",
-            "hi": "Which of the following elements has an atomic number of 8?"
-          },
-          "options": [
-            {
-              "key": "A",
-              "en": "Nitrogen",
-              "hi": "Nitrogen"
-            },
-            {
-              "key": "B",
-              "en": "Carbon",
-              "hi": "Carbon"
-            },
-            {
-              "key": "C",
-              "en": "Oxygen",
-              "hi": "Oxygen"
-            },
-            {
-              "key": "D",
-              "en": "Hydrogen",
-              "hi": "Hydrogen"
-            }
-          ],
-          "answers": [
-            "C"
-          ],
-          "explanation": {
-            "en": "Official answer key: Option C (Oxygen).",
-            "hi": "आधिकारिक उत्तर कुंजी: विकल्प C (Oxygen)।"
-          }
-        },
-        {
-          "id": "question-3",
-          "label": "Q3",
-          "title": {
-            "en": "Why does a bee sting cause pain and irritation?",
-            "hi": "Why does a bee sting cause pain and irritation?"
-          },
-          "options": [
-            {
-              "key": "A",
-              "en": "The sting releases carbon dioxide gas.",
-              "hi": "The sting releases carbon dioxide gas."
-            },
-            {
-              "key": "B",
-              "en": "The sting injects methanoic acid.",
-              "hi": "The sting injects methanoic acid."
-            },
-            {
-              "key": "C",
-              "en": "The sting injects a mild sugar solution.",
-              "hi": "The sting injects a mild sugar solution."
-            },
-            {
-              "key": "D",
-              "en": "The sting contains a strong base.",
-              "hi": "The sting contains a strong base."
-            }
-          ],
-          "answers": [
-            "B"
-          ],
-          "explanation": {
-            "en": "Official answer key: Option B (The sting injects methanoic acid.).",
-            "hi": "आधिकारिक उत्तर कुंजी: विकल्प B (The sting injects methanoic acid.)।"
-          }
-        },
-        {
-          "id": "question-4",
-          "label": "Q4",
-          "title": {
-            "en": "Which of the following is an example of a chemical change?",
-            "hi": "Which of the following is an example of a chemical change?"
-          },
-          "options": [
-            {
-              "key": "A",
-              "en": "Freezing of water",
-              "hi": "Freezing of water"
-            },
-            {
-              "key": "B",
-              "en": "Tearing of paper",
-              "hi": "Tearing of paper"
-            },
-            {
-              "key": "C",
-              "en": "Curdling of milk",
-              "hi": "Curdling of milk"
-            },
-            {
-              "key": "D",
-              "en": "Dissolution of sugar in water",
-              "hi": "Dissolution of sugar in water"
-            }
-          ],
-          "answers": [
-            "C"
-          ],
-          "explanation": {
-            "en": "Official answer key: Option C (Curdling of milk).",
-            "hi": "आधिकारिक उत्तर कुंजी: विकल्प C (Curdling of milk)।"
-          }
-        },
-        {
-          "id": "question-5",
-          "label": "Q5",
-          "title": {
-            "en": "Which of the following correctly represents the chemical formula of a compound formed by aluminium and sulphate ions?",
-            "hi": "Which of the following correctly represents the chemical formula of a compound formed by aluminium and sulphate ions?"
-          },
-          "options": [
-            {
-              "key": "A",
-              "en": "Al₂(SO₄)₃",
-              "hi": "Al₂(SO₄)₃"
-            },
-            {
-              "key": "B",
-              "en": "Al(SO₄)₃",
-              "hi": "Al(SO₄)₃"
-            },
-            {
-              "key": "C",
-              "en": "Al₂SO₄",
-              "hi": "Al₂SO₄"
-            },
-            {
-              "key": "D",
-              "en": "Al₃(SO₄)₂ k",
-              "hi": "Al₃(SO₄)₂ k"
-            }
-          ],
-          "answers": [
-            "A"
-          ],
-          "explanation": {
-            "en": "Official answer key: Option A (Al₂(SO₄)₃).",
-            "hi": "आधिकारिक उत्तर कुंजी: विकल्प A (Al₂(SO₄)₃)।"
-          }
-        },
-        {
-          "id": "question-6",
-          "label": "Q6",
-          "title": {
-            "en": "Identify the correct formula for the compound formed between Mg²⁺ and PO₄³⁻ ions.",
-            "hi": "Identify the correct formula for the compound formed between Mg²⁺ and PO₄³⁻ ions."
-          },
-          "options": [
-            {
-              "key": "A",
-              "en": "Mg(PO₄)₃ o",
-              "hi": "Mg(PO₄)₃ o"
-            },
-            {
-              "key": "B",
-              "en": "Mg₂(PO₄)₃",
-              "hi": "Mg₂(PO₄)₃"
-            },
-            {
-              "key": "C",
-              "en": "MgPO₄",
-              "hi": "MgPO₄"
-            },
-            {
-              "key": "D",
-              "en": "Mg₃(PO₄)₂",
-              "hi": "Mg₃(PO₄)₂"
-            }
-          ],
-          "answers": [
-            "D"
-          ],
-          "explanation": {
-            "en": "Official answer key: Option D (Mg₃(PO₄)₂).",
-            "hi": "आधिकारिक उत्तर कुंजी: विकल्प D (Mg₃(PO₄)₂)।"
-          }
-        },
-        {
-          "id": "question-7",
-          "label": "Q7",
-          "title": {
-            "en": "Which of the following is a characteristic difference between colloids and true solutions?",
-            "hi": "Which of the following is a characteristic difference between colloids and true solutions?"
-          },
-          "options": [
-            {
-              "key": "A",
-              "en": "True solutions have a single-phase system, whereas colloids have a two-phase system.",
-              "hi": "True solutions have a single-phase system, whereas colloids have a two-phase system."
-            },
-            {
-              "key": "B",
-              "en": "True solutions have visible solute particles, whereas colloids have invisible dispersed particles.",
-              "hi": "True solutions have visible solute particles, whereas colloids have invisible dispersed particles."
-            },
-            {
-              "key": "C",
-              "en": "True solutions show the Tyndall effect, but colloids do not.",
-              "hi": "True solutions show the Tyndall effect, but colloids do not."
-            },
-            {
-              "key": "D",
-              "en": "True solutions exhibit Brownian motion, but colloids do not.",
-              "hi": "True solutions exhibit Brownian motion, but colloids do not."
-            }
-          ],
-          "answers": [
-            "A"
-          ],
-          "explanation": {
-            "en": "Official answer key: Option A (True solutions have a single-phase system, whereas colloids have a two-phase system.).",
-            "hi": "आधिकारिक उत्तर कुंजी: विकल्प A (True solutions have a single-phase system, whereas colloids have a two-phase system.)।"
-          }
-        },
-        {
-          "id": "question-8",
-          "label": "Q8",
-          "title": {
-            "en": "Conservation of mass In an experiment, 25 g of reactant A reacts with 35 g of reactant B to form 50 g of product C and some amount of product D. What is the mass of product D?",
-            "hi": "Conservation of mass In an experiment, 25 g of reactant A reacts with 35 g of reactant B to form 50 g of product C and some amount of product D. What is the mass of product D?"
-          },
-          "options": [
-            {
-              "key": "A",
-              "en": "10 g",
-              "hi": "10 g"
-            },
-            {
-              "key": "B",
-              "en": "25 g",
-              "hi": "25 g"
-            },
-            {
-              "key": "C",
-              "en": "35 g",
-              "hi": "35 g"
-            },
-            {
-              "key": "D",
-              "en": "60 g",
-              "hi": "60 g"
-            }
-          ],
-          "answers": [
-            "A"
-          ],
-          "explanation": {
-            "en": "Official answer key: Option A (10 g).",
-            "hi": "आधिकारिक उत्तर कुंजी: विकल्प A (10 g)।"
-          }
-        },
-        {
-          "id": "question-9",
-          "label": "Q9",
-          "title": {
-            "en": "Why do covalent compounds generally have low melting and boiling points?",
-            "hi": "Why do covalent compounds generally have low melting and boiling points?"
-          },
-          "options": [
-            {
-              "key": "A",
-              "en": "They contain metallic bonds.",
-              "hi": "They contain metallic bonds."
-            },
-            {
-              "key": "B",
-              "en": "They have weak intermolecular forces.",
-              "hi": "They have weak intermolecular forces."
-            },
-            {
-              "key": "C",
-              "en": "They have strong ellectrostatic forces.",
-              "hi": "They have strong ellectrostatic forces."
-            },
-            {
-              "key": "D",
-              "en": "They have a rigid lattice structure.",
-              "hi": "They have a rigid lattice structure."
-            }
-          ],
-          "answers": [
-            "B"
-          ],
-          "explanation": {
-            "en": "Official answer key: Option B (They have weak intermolecular forces.).",
-            "hi": "आधिकारिक उत्तर कुंजी: विकल्प B (They have weak intermolecular forces.)।"
-          }
-        },
         {
           "id": "question-10",
           "label": "Q10",
@@ -376,345 +43,10 @@
               "hi": "Wind reduces the surface area of the clothes."
             }
           ],
-          "answers": [
-            "B"
-          ],
+          "answers": ["B"],
           "explanation": {
             "en": "Official answer key: Option B (Wind removes the water vapour from the clothes' surroundings.).",
             "hi": "आधिकारिक उत्तर कुंजी: विकल्प B (Wind removes the water vapour from the clothes' surroundings.)।"
-          }
-        },
-        {
-          "id": "question-11",
-          "label": "Q11",
-          "title": {
-            "en": "A student calculates the formula unit mass of calcium fluoride (CaF₂). If the atomic masses of Ca and F are 40 u and 19 u, respectively, what is the correct formula unit mass?",
-            "hi": "A student calculates the formula unit mass of calcium fluoride (CaF₂). If the atomic masses of Ca and F are 40 u and 19 u, respectively, what is the correct formula unit mass?"
-          },
-          "options": [
-            {
-              "key": "A",
-              "en": "97 u",
-              "hi": "97 u"
-            },
-            {
-              "key": "B",
-              "en": "78 u",
-              "hi": "78 u"
-            },
-            {
-              "key": "C",
-              "en": "59 u",
-              "hi": "59 u"
-            },
-            {
-              "key": "D",
-              "en": "100 u",
-              "hi": "100 u"
-            }
-          ],
-          "answers": [
-            "B"
-          ],
-          "explanation": {
-            "en": "Official answer key: Option B (78 u).",
-            "hi": "आधिकारिक उत्तर कुंजी: विकल्प B (78 u)।"
-          }
-        },
-        {
-          "id": "question-12",
-          "label": "Q12",
-          "title": {
-            "en": "A solution is prepared by dissolving 40 g of NaCl in 200 g of water. What is the mass per cent of NaCl in the solution?",
-            "hi": "A solution is prepared by dissolving 40 g of NaCl in 200 g of water. What is the mass per cent of NaCl in the solution?"
-          },
-          "options": [
-            {
-              "key": "A",
-              "en": "20%",
-              "hi": "20%"
-            },
-            {
-              "key": "B",
-              "en": "45%",
-              "hi": "45%"
-            },
-            {
-              "key": "C",
-              "en": "16.67%",
-              "hi": "16.67%"
-            },
-            {
-              "key": "D",
-              "en": "25%",
-              "hi": "25%"
-            }
-          ],
-          "answers": [
-            "C"
-          ],
-          "explanation": {
-            "en": "Official answer key: Option C (16.67%).",
-            "hi": "आधिकारिक उत्तर कुंजी: विकल्प C (16.67%)।"
-          }
-        },
-        {
-          "id": "question-13",
-          "label": "Q13",
-          "title": {
-            "en": "A metal wire is stretched, but it does not break easily. This property is known as:",
-            "hi": "A metal wire is stretched, but it does not break easily. This property is known as:"
-          },
-          "options": [
-            {
-              "key": "A",
-              "en": "brittleness",
-              "hi": "brittleness"
-            },
-            {
-              "key": "B",
-              "en": "hardness",
-              "hi": "hardness"
-            },
-            {
-              "key": "C",
-              "en": "malleability",
-              "hi": "malleability"
-            },
-            {
-              "key": "D",
-              "en": "ductility",
-              "hi": "ductility"
-            }
-          ],
-          "answers": [
-            "D"
-          ],
-          "explanation": {
-            "en": "Official answer key: Option D (ductility).",
-            "hi": "आधिकारिक उत्तर कुंजी: विकल्प D (ductility)।"
-          }
-        },
-        {
-          "id": "question-14",
-          "label": "Q14",
-          "title": {
-            "en": "An alloy is considered a homogeneous mixture because:",
-            "hi": "An alloy is considered a homogeneous mixture because:"
-          },
-          "options": [
-            {
-              "key": "A",
-              "en": "it exhibits uniform composition throughout",
-              "hi": "it exhibits uniform composition throughout"
-            },
-            {
-              "key": "B",
-              "en": "its components are chemically combined in fixed proportions",
-              "hi": "its components are chemically combined in fixed proportions"
-            },
-            {
-              "key": "C",
-              "en": "its components can be separated by filtration",
-              "hi": "its components can be separated by filtration"
-            },
-            {
-              "key": "D",
-              "en": "it contains two or more phases",
-              "hi": "it contains two or more phases"
-            }
-          ],
-          "answers": [
-            "A"
-          ],
-          "explanation": {
-            "en": "Official answer key: Option A (it exhibits uniform composition throughout).",
-            "hi": "आधिकारिक उत्तर कुंजी: विकल्प A (it exhibits uniform composition throughout)।"
-          }
-        },
-        {
-          "id": "question-15",
-          "label": "Q15",
-          "title": {
-            "en": "Which of the following best describes a heterogeneous mixture?",
-            "hi": "Which of the following best describes a heterogeneous mixture?"
-          },
-          "options": [
-            {
-              "key": "A",
-              "en": "It has a uniform composition.",
-              "hi": "It has a uniform composition."
-            },
-            {
-              "key": "B",
-              "en": "The components cannot be separated.",
-              "hi": "The components cannot be separated."
-            },
-            {
-              "key": "C",
-              "en": "The composition varies throughout the mixture.",
-              "hi": "The composition varies throughout the mixture."
-            },
-            {
-              "key": "D",
-              "en": "It contains only onoe phase.",
-              "hi": "It contains only onoe phase."
-            }
-          ],
-          "answers": [
-            "C"
-          ],
-          "explanation": {
-            "en": "Official answer key: Option C (The composition varies throughout the mixture.).",
-            "hi": "आधिकारिक उत्तर कुंजी: विकल्प C (The composition varies throughout the mixture.)।"
-          }
-        },
-        {
-          "id": "question-16",
-          "label": "Q16",
-          "title": {
-            "en": "Which of the following correctly differentiates mixtures and compounds? Feature",
-            "hi": "Which of the following correctly differentiates mixtures and compounds? Feature"
-          },
-          "options": [
-            {
-              "key": "A",
-              "en": "Option C (Properties) is correct",
-              "hi": "Option C (Properties) is correct"
-            },
-            {
-              "key": "B",
-              "en": "Option A (Separation) is correct",
-              "hi": "Option A (Separation) is correct"
-            },
-            {
-              "key": "C",
-              "en": "Option B (Composition) is correct",
-              "hi": "Option B (Composition) is correct"
-            },
-            {
-              "key": "D",
-              "en": "Option D (Formation) is correct",
-              "hi": "Option D (Formation) is correct"
-            }
-          ],
-          "answers": [
-            "B"
-          ],
-          "explanation": {
-            "en": "Official answer key: Option B (Option A (Separation) is correct).",
-            "hi": "आधिकारिक उत्तर कुंजी: विकल्प B (Option A (Separation) is correct)।"
-          }
-        },
-        {
-          "id": "question-17",
-          "label": "Q17",
-          "title": {
-            "en": "The atomic mass of sulphur is 32 u, and sulphur exists as S₈ molecules. What is the molecular mass of sulphur?",
-            "hi": "The atomic mass of sulphur is 32 u, and sulphur exists as S₈ molecules. What is the molecular mass of sulphur?"
-          },
-          "options": [
-            {
-              "key": "A",
-              "en": "64 u",
-              "hi": "64 u"
-            },
-            {
-              "key": "B",
-              "en": "256 u",
-              "hi": "256 u"
-            },
-            {
-              "key": "C",
-              "en": "32 u",
-              "hi": "32 u"
-            },
-            {
-              "key": "D",
-              "en": "128 u",
-              "hi": "128 u"
-            }
-          ],
-          "answers": [
-            "B"
-          ],
-          "explanation": {
-            "en": "Official answer key: Option B (256 u).",
-            "hi": "आधिकारिक उत्तर कुंजी: विकल्प B (256 u)।"
-          }
-        },
-        {
-          "id": "question-18",
-          "label": "Q18",
-          "title": {
-            "en": "Which of the following cis an effective way to prevent rancidity in packaged food?",
-            "hi": "Which of the following cis an effective way to prevent rancidity in packaged food?"
-          },
-          "options": [
-            {
-              "key": "A",
-              "en": "Adding antioxidants",
-              "hi": "Adding antioxidants"
-            },
-            {
-              "key": "B",
-              "en": "Storing in a warm place",
-              "hi": "Storing in a warm place"
-            },
-            {
-              "key": "C",
-              "en": "Increasing moisturae content",
-              "hi": "Increasing moisturae content"
-            },
-            {
-              "key": "D",
-              "en": "Keeping it in direct sunlight",
-              "hi": "Keeping it in direct sunlight"
-            }
-          ],
-          "answers": [
-            "A"
-          ],
-          "explanation": {
-            "en": "Official answer key: Option A (Adding antioxidants).",
-            "hi": "आधिकारिक उत्तर कुंजी: विकल्प A (Adding antioxidants)।"
-          }
-        },
-        {
-          "id": "question-19",
-          "label": "Q19",
-          "title": {
-            "en": "Which of the following metals is placed between aluminium and zinc in the reactivity series?",
-            "hi": "Which of the following metals is placed between aluminium and zinc in the reactivity series?"
-          },
-          "options": [
-            {
-              "key": "A",
-              "en": "Carbon",
-              "hi": "Carbon"
-            },
-            {
-              "key": "B",
-              "en": "Magnesium",
-              "hi": "Magnesium"
-            },
-            {
-              "key": "C",
-              "en": "Iron",
-              "hi": "Iron"
-            },
-            {
-              "key": "D",
-              "en": "Copper",
-              "hi": "Copper"
-            }
-          ],
-          "answers": [
-            "B"
-          ],
-          "explanation": {
-            "en": "Official answer key: Option B (Magnesium).",
-            "hi": "आधिकारिक उत्तर कुंजी: विकल्प B (Magnesium)।"
           }
         },
         {
@@ -746,9 +78,7 @@
               "hi": "Solids"
             }
           ],
-          "answers": [
-            "C"
-          ],
+          "answers": ["C"],
           "explanation": {
             "en": "Official answer key: Option C (Gases).",
             "hi": "आधिकारिक उत्तर कुंजी: विकल्प C (Gases)।"
@@ -783,9 +113,7 @@
               "hi": "Liquids have loosely packed molecules that slide past each other."
             }
           ],
-          "answers": [
-            "D"
-          ],
+          "answers": ["D"],
           "explanation": {
             "en": "Official answer key: Option D (Liquids have loosely packed molecules that slide past each other.).",
             "hi": "आधिकारिक उत्तर कुंजी: विकल्प D (Liquids have loosely packed molecules that slide past each other.)।"
@@ -820,12 +148,571 @@
               "hi": "Strong intermolecular forces and close packing of particles"
             }
           ],
-          "answers": [
-            "D"
-          ],
+          "answers": ["D"],
           "explanation": {
             "en": "Official answer key: Option D (Strong intermolecular forces and close packing of particles).",
             "hi": "आधिकारिक उत्तर कुंजी: विकल्प D (Strong intermolecular forces and close packing of particles)।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "mixtures-solutions-and-colloids",
+      "name": {
+        "en": "Mixtures, Solutions and Colloids",
+        "hi": "मिश्रण, विलयन और कोलाइड"
+      },
+      "questions": [
+        {
+          "id": "question-7",
+          "label": "Q7",
+          "title": {
+            "en": "Which of the following is a characteristic difference between colloids and true solutions?",
+            "hi": "Which of the following is a characteristic difference between colloids and true solutions?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "True solutions have a single-phase system, whereas colloids have a two-phase system.",
+              "hi": "True solutions have a single-phase system, whereas colloids have a two-phase system."
+            },
+            {
+              "key": "B",
+              "en": "True solutions have visible solute particles, whereas colloids have invisible dispersed particles.",
+              "hi": "True solutions have visible solute particles, whereas colloids have invisible dispersed particles."
+            },
+            {
+              "key": "C",
+              "en": "True solutions show the Tyndall effect, but colloids do not.",
+              "hi": "True solutions show the Tyndall effect, but colloids do not."
+            },
+            {
+              "key": "D",
+              "en": "True solutions exhibit Brownian motion, but colloids do not.",
+              "hi": "True solutions exhibit Brownian motion, but colloids do not."
+            }
+          ],
+          "answers": ["A"],
+          "explanation": {
+            "en": "Official answer key: Option A (True solutions have a single-phase system, whereas colloids have a two-phase system.).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प A (True solutions have a single-phase system, whereas colloids have a two-phase system.)।"
+          }
+        },
+        {
+          "id": "question-12",
+          "label": "Q12",
+          "title": {
+            "en": "A solution is prepared by dissolving 40 g of NaCl in 200 g of water. What is the mass per cent of NaCl in the solution?",
+            "hi": "A solution is prepared by dissolving 40 g of NaCl in 200 g of water. What is the mass per cent of NaCl in the solution?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "20%",
+              "hi": "20%"
+            },
+            {
+              "key": "B",
+              "en": "45%",
+              "hi": "45%"
+            },
+            {
+              "key": "C",
+              "en": "16.67%",
+              "hi": "16.67%"
+            },
+            {
+              "key": "D",
+              "en": "25%",
+              "hi": "25%"
+            }
+          ],
+          "answers": ["C"],
+          "explanation": {
+            "en": "Official answer key: Option C (16.67%).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प C (16.67%)।"
+          }
+        },
+        {
+          "id": "question-14",
+          "label": "Q14",
+          "title": {
+            "en": "An alloy is considered a homogeneous mixture because:",
+            "hi": "An alloy is considered a homogeneous mixture because:"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "it exhibits uniform composition throughout",
+              "hi": "it exhibits uniform composition throughout"
+            },
+            {
+              "key": "B",
+              "en": "its components are chemically combined in fixed proportions",
+              "hi": "its components are chemically combined in fixed proportions"
+            },
+            {
+              "key": "C",
+              "en": "its components can be separated by filtration",
+              "hi": "its components can be separated by filtration"
+            },
+            {
+              "key": "D",
+              "en": "it contains two or more phases",
+              "hi": "it contains two or more phases"
+            }
+          ],
+          "answers": ["A"],
+          "explanation": {
+            "en": "Official answer key: Option A (it exhibits uniform composition throughout).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प A (it exhibits uniform composition throughout)।"
+          }
+        },
+        {
+          "id": "question-15",
+          "label": "Q15",
+          "title": {
+            "en": "Which of the following best describes a heterogeneous mixture?",
+            "hi": "Which of the following best describes a heterogeneous mixture?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "It has a uniform composition.",
+              "hi": "It has a uniform composition."
+            },
+            {
+              "key": "B",
+              "en": "The components cannot be separated.",
+              "hi": "The components cannot be separated."
+            },
+            {
+              "key": "C",
+              "en": "The composition varies throughout the mixture.",
+              "hi": "The composition varies throughout the mixture."
+            },
+            {
+              "key": "D",
+              "en": "It contains only onoe phase.",
+              "hi": "It contains only onoe phase."
+            }
+          ],
+          "answers": ["C"],
+          "explanation": {
+            "en": "Official answer key: Option C (The composition varies throughout the mixture.).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प C (The composition varies throughout the mixture.)।"
+          }
+        },
+        {
+          "id": "question-16",
+          "label": "Q16",
+          "title": {
+            "en": "Which of the following correctly differentiates mixtures and compounds? Feature",
+            "hi": "Which of the following correctly differentiates mixtures and compounds? Feature"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Option C (Properties) is correct",
+              "hi": "Option C (Properties) is correct"
+            },
+            {
+              "key": "B",
+              "en": "Option A (Separation) is correct",
+              "hi": "Option A (Separation) is correct"
+            },
+            {
+              "key": "C",
+              "en": "Option B (Composition) is correct",
+              "hi": "Option B (Composition) is correct"
+            },
+            {
+              "key": "D",
+              "en": "Option D (Formation) is correct",
+              "hi": "Option D (Formation) is correct"
+            }
+          ],
+          "answers": ["B"],
+          "explanation": {
+            "en": "Official answer key: Option B (Option A (Separation) is correct).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प B (Option A (Separation) is correct)।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "atoms-molecules-and-chemical-formulas",
+      "name": {
+        "en": "Atoms, Molecules and Chemical Formulas",
+        "hi": "परमाणु, अणु और रासायनिक सूत्र"
+      },
+      "questions": [
+        {
+          "id": "question-2",
+          "label": "Q2",
+          "title": {
+            "en": "Which of the following elements has an atomic number of 8?",
+            "hi": "Which of the following elements has an atomic number of 8?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Nitrogen",
+              "hi": "Nitrogen"
+            },
+            {
+              "key": "B",
+              "en": "Carbon",
+              "hi": "Carbon"
+            },
+            {
+              "key": "C",
+              "en": "Oxygen",
+              "hi": "Oxygen"
+            },
+            {
+              "key": "D",
+              "en": "Hydrogen",
+              "hi": "Hydrogen"
+            }
+          ],
+          "answers": ["C"],
+          "explanation": {
+            "en": "Official answer key: Option C (Oxygen).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प C (Oxygen)।"
+          }
+        },
+        {
+          "id": "question-5",
+          "label": "Q5",
+          "title": {
+            "en": "Which of the following correctly represents the chemical formula of a compound formed by aluminium and sulphate ions?",
+            "hi": "Which of the following correctly represents the chemical formula of a compound formed by aluminium and sulphate ions?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Al₂(SO₄)₃",
+              "hi": "Al₂(SO₄)₃"
+            },
+            {
+              "key": "B",
+              "en": "Al(SO₄)₃",
+              "hi": "Al(SO₄)₃"
+            },
+            {
+              "key": "C",
+              "en": "Al₂SO₄",
+              "hi": "Al₂SO₄"
+            },
+            {
+              "key": "D",
+              "en": "Al₃(SO₄)₂ k",
+              "hi": "Al₃(SO₄)₂ k"
+            }
+          ],
+          "answers": ["A"],
+          "explanation": {
+            "en": "Official answer key: Option A (Al₂(SO₄)₃).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प A (Al₂(SO₄)₃)।"
+          }
+        },
+        {
+          "id": "question-6",
+          "label": "Q6",
+          "title": {
+            "en": "Identify the correct formula for the compound formed between Mg²⁺ and PO₄³⁻ ions.",
+            "hi": "Identify the correct formula for the compound formed between Mg²⁺ and PO₄³⁻ ions."
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Mg(PO₄)₃ o",
+              "hi": "Mg(PO₄)₃ o"
+            },
+            {
+              "key": "B",
+              "en": "Mg₂(PO₄)₃",
+              "hi": "Mg₂(PO₄)₃"
+            },
+            {
+              "key": "C",
+              "en": "MgPO₄",
+              "hi": "MgPO₄"
+            },
+            {
+              "key": "D",
+              "en": "Mg₃(PO₄)₂",
+              "hi": "Mg₃(PO₄)₂"
+            }
+          ],
+          "answers": ["D"],
+          "explanation": {
+            "en": "Official answer key: Option D (Mg₃(PO₄)₂).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प D (Mg₃(PO₄)₂)।"
+          }
+        },
+        {
+          "id": "question-8",
+          "label": "Q8",
+          "title": {
+            "en": "Conservation of mass In an experiment, 25 g of reactant A reacts with 35 g of reactant B to form 50 g of product C and some amount of product D. What is the mass of product D?",
+            "hi": "Conservation of mass In an experiment, 25 g of reactant A reacts with 35 g of reactant B to form 50 g of product C and some amount of product D. What is the mass of product D?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "10 g",
+              "hi": "10 g"
+            },
+            {
+              "key": "B",
+              "en": "25 g",
+              "hi": "25 g"
+            },
+            {
+              "key": "C",
+              "en": "35 g",
+              "hi": "35 g"
+            },
+            {
+              "key": "D",
+              "en": "60 g",
+              "hi": "60 g"
+            }
+          ],
+          "answers": ["A"],
+          "explanation": {
+            "en": "Official answer key: Option A (10 g).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प A (10 g)।"
+          }
+        },
+        {
+          "id": "question-11",
+          "label": "Q11",
+          "title": {
+            "en": "A student calculates the formula unit mass of calcium fluoride (CaF₂). If the atomic masses of Ca and F are 40 u and 19 u, respectively, what is the correct formula unit mass?",
+            "hi": "A student calculates the formula unit mass of calcium fluoride (CaF₂). If the atomic masses of Ca and F are 40 u and 19 u, respectively, what is the correct formula unit mass?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "97 u",
+              "hi": "97 u"
+            },
+            {
+              "key": "B",
+              "en": "78 u",
+              "hi": "78 u"
+            },
+            {
+              "key": "C",
+              "en": "59 u",
+              "hi": "59 u"
+            },
+            {
+              "key": "D",
+              "en": "100 u",
+              "hi": "100 u"
+            }
+          ],
+          "answers": ["B"],
+          "explanation": {
+            "en": "Official answer key: Option B (78 u).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प B (78 u)।"
+          }
+        },
+        {
+          "id": "question-17",
+          "label": "Q17",
+          "title": {
+            "en": "The atomic mass of sulphur is 32 u, and sulphur exists as S₈ molecules. What is the molecular mass of sulphur?",
+            "hi": "The atomic mass of sulphur is 32 u, and sulphur exists as S₈ molecules. What is the molecular mass of sulphur?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "64 u",
+              "hi": "64 u"
+            },
+            {
+              "key": "B",
+              "en": "256 u",
+              "hi": "256 u"
+            },
+            {
+              "key": "C",
+              "en": "32 u",
+              "hi": "32 u"
+            },
+            {
+              "key": "D",
+              "en": "128 u",
+              "hi": "128 u"
+            }
+          ],
+          "answers": ["B"],
+          "explanation": {
+            "en": "Official answer key: Option B (256 u).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प B (256 u)।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "chemical-reactions-and-equations",
+      "name": {
+        "en": "Chemical Reactions and Equations",
+        "hi": "रासायनिक अभिक्रियाएँ और समीकरण"
+      },
+      "questions": [
+        {
+          "id": "question-4",
+          "label": "Q4",
+          "title": {
+            "en": "Which of the following is an example of a chemical change?",
+            "hi": "Which of the following is an example of a chemical change?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Freezing of water",
+              "hi": "Freezing of water"
+            },
+            {
+              "key": "B",
+              "en": "Tearing of paper",
+              "hi": "Tearing of paper"
+            },
+            {
+              "key": "C",
+              "en": "Curdling of milk",
+              "hi": "Curdling of milk"
+            },
+            {
+              "key": "D",
+              "en": "Dissolution of sugar in water",
+              "hi": "Dissolution of sugar in water"
+            }
+          ],
+          "answers": ["C"],
+          "explanation": {
+            "en": "Official answer key: Option C (Curdling of milk).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प C (Curdling of milk)।"
+          }
+        },
+        {
+          "id": "question-18",
+          "label": "Q18",
+          "title": {
+            "en": "Which of the following cis an effective way to prevent rancidity in packaged food?",
+            "hi": "Which of the following cis an effective way to prevent rancidity in packaged food?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Adding antioxidants",
+              "hi": "Adding antioxidants"
+            },
+            {
+              "key": "B",
+              "en": "Storing in a warm place",
+              "hi": "Storing in a warm place"
+            },
+            {
+              "key": "C",
+              "en": "Increasing moisturae content",
+              "hi": "Increasing moisturae content"
+            },
+            {
+              "key": "D",
+              "en": "Keeping it in direct sunlight",
+              "hi": "Keeping it in direct sunlight"
+            }
+          ],
+          "answers": ["A"],
+          "explanation": {
+            "en": "Official answer key: Option A (Adding antioxidants).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प A (Adding antioxidants)।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "acids-bases-and-salts",
+      "name": {
+        "en": "Acids, Bases and Salts",
+        "hi": "अम्ल, क्षार और लवण"
+      },
+      "questions": [
+        {
+          "id": "question-1",
+          "label": "Q1",
+          "title": {
+            "en": "What happens when an acid reacts with a metal oxide?",
+            "hi": "What happens when an acid reacts with a metal oxide?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "A salt and hydrogen gas are formed.",
+              "hi": "A salt and hydrogen gas are formed."
+            },
+            {
+              "key": "B",
+              "en": "Only water is formed.",
+              "hi": "Only water is formed."
+            },
+            {
+              "key": "C",
+              "en": "A salt and water are formed.",
+              "hi": "A salt and water are formed."
+            },
+            {
+              "key": "D",
+              "en": "Only salt is formed.",
+              "hi": "Only salt is formed."
+            }
+          ],
+          "answers": ["C"],
+          "explanation": {
+            "en": "Official answer key: Option C (A salt and water are formed.).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प C (A salt and water are formed.)।"
+          }
+        },
+        {
+          "id": "question-3",
+          "label": "Q3",
+          "title": {
+            "en": "Why does a bee sting cause pain and irritation?",
+            "hi": "Why does a bee sting cause pain and irritation?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "The sting releases carbon dioxide gas.",
+              "hi": "The sting releases carbon dioxide gas."
+            },
+            {
+              "key": "B",
+              "en": "The sting injects methanoic acid.",
+              "hi": "The sting injects methanoic acid."
+            },
+            {
+              "key": "C",
+              "en": "The sting injects a mild sugar solution.",
+              "hi": "The sting injects a mild sugar solution."
+            },
+            {
+              "key": "D",
+              "en": "The sting contains a strong base.",
+              "hi": "The sting contains a strong base."
+            }
+          ],
+          "answers": ["B"],
+          "explanation": {
+            "en": "Official answer key: Option B (The sting injects methanoic acid.).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प B (The sting injects methanoic acid.)।"
           }
         },
         {
@@ -857,9 +744,7 @@
               "hi": "More than 7"
             }
           ],
-          "answers": [
-            "A"
-          ],
+          "answers": ["A"],
           "explanation": {
             "en": "Official answer key: Option A (Equal to 7).",
             "hi": "आधिकारिक उत्तर कुंजी: विकल्प A (Equal to 7)।"
@@ -894,12 +779,133 @@
               "hi": "The pH increases"
             }
           ],
-          "answers": [
-            "A"
-          ],
+          "answers": ["A"],
           "explanation": {
             "en": "Official answer key: Option A (The pH decreases).",
             "hi": "आधिकारिक उत्तर कुंजी: विकल्प A (The pH decreases)।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "metals-and-non-metals",
+      "name": {
+        "en": "Metals and Non-Metals",
+        "hi": "धातु और अधातु"
+      },
+      "questions": [
+        {
+          "id": "question-13",
+          "label": "Q13",
+          "title": {
+            "en": "A metal wire is stretched, but it does not break easily. This property is known as:",
+            "hi": "A metal wire is stretched, but it does not break easily. This property is known as:"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "brittleness",
+              "hi": "brittleness"
+            },
+            {
+              "key": "B",
+              "en": "hardness",
+              "hi": "hardness"
+            },
+            {
+              "key": "C",
+              "en": "malleability",
+              "hi": "malleability"
+            },
+            {
+              "key": "D",
+              "en": "ductility",
+              "hi": "ductility"
+            }
+          ],
+          "answers": ["D"],
+          "explanation": {
+            "en": "Official answer key: Option D (ductility).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प D (ductility)।"
+          }
+        },
+        {
+          "id": "question-19",
+          "label": "Q19",
+          "title": {
+            "en": "Which of the following metals is placed between aluminium and zinc in the reactivity series?",
+            "hi": "Which of the following metals is placed between aluminium and zinc in the reactivity series?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Carbon",
+              "hi": "Carbon"
+            },
+            {
+              "key": "B",
+              "en": "Magnesium",
+              "hi": "Magnesium"
+            },
+            {
+              "key": "C",
+              "en": "Iron",
+              "hi": "Iron"
+            },
+            {
+              "key": "D",
+              "en": "Copper",
+              "hi": "Copper"
+            }
+          ],
+          "answers": ["B"],
+          "explanation": {
+            "en": "Official answer key: Option B (Magnesium).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प B (Magnesium)।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "carbon-and-its-compounds",
+      "name": {
+        "en": "Carbon and Its Compounds (Chemical Bonding)",
+        "hi": "कार्बन और उसके यौगिक (रासायनिक बंधन)"
+      },
+      "questions": [
+        {
+          "id": "question-9",
+          "label": "Q9",
+          "title": {
+            "en": "Why do covalent compounds generally have low melting and boiling points?",
+            "hi": "Why do covalent compounds generally have low melting and boiling points?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "They contain metallic bonds.",
+              "hi": "They contain metallic bonds."
+            },
+            {
+              "key": "B",
+              "en": "They have weak intermolecular forces.",
+              "hi": "They have weak intermolecular forces."
+            },
+            {
+              "key": "C",
+              "en": "They have strong ellectrostatic forces.",
+              "hi": "They have strong ellectrostatic forces."
+            },
+            {
+              "key": "D",
+              "en": "They have a rigid lattice structure.",
+              "hi": "They have a rigid lattice structure."
+            }
+          ],
+          "answers": ["B"],
+          "explanation": {
+            "en": "Official answer key: Option B (They have weak intermolecular forces.).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प B (They have weak intermolecular forces.)।"
           }
         }
       ]
