@@ -187,6 +187,32 @@
             "hi": ""
           },
           "year": 2024
+        },
+        "software": {
+          "path": "rrb-je/cbt-2/computer/002-computer.json",
+          "topicName": {
+            "en": "Software",
+            "hi": "सॉफ्टवेयर"
+          },
+          "subjectName": {
+            "id": "computer",
+            "en": "Computer",
+            "hi": ""
+          },
+          "year": 2025
+        },
+        "networking-internet-upload-002": {
+          "path": "rrb-je/cbt-2/computer/002-computer.json",
+          "topicName": {
+            "en": "Networking & Internet",
+            "hi": "नेटवर्किंग और इंटरनेट"
+          },
+          "subjectName": {
+            "id": "computer",
+            "en": "Computer",
+            "hi": ""
+          },
+          "year": 2025
         }
       },
       "current-affairs": {
