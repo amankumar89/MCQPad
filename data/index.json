@@ -30,6 +30,86 @@
           },
           "year": 2024
         }
+      },
+      "computer": {
+        "computer-fundamentals": {
+          "path": "rrb-je/cbt-2/computer/001-computer.json",
+          "topicName": {
+            "en": "Computer Fundamentals",
+            "hi": "कंप्यूटर मूल बातें"
+          },
+          "subjectName": {
+            "id": "computer",
+            "en": "Computer",
+            "hi": ""
+          },
+          "year": 2024
+        },
+        "computer-hardware": {
+          "path": "rrb-je/cbt-2/computer/001-computer.json",
+          "topicName": {
+            "en": "Computer Hardware",
+            "hi": "कंप्यूटर हार्डवेयर"
+          },
+          "subjectName": {
+            "id": "computer",
+            "en": "Computer",
+            "hi": ""
+          },
+          "year": 2024
+        },
+        "computer-software": {
+          "path": "rrb-je/cbt-2/computer/001-computer.json",
+          "topicName": {
+            "en": "Computer Software",
+            "hi": "कंप्यूटर सॉफ्टवेयर"
+          },
+          "subjectName": {
+            "id": "computer",
+            "en": "Computer",
+            "hi": ""
+          },
+          "year": 2024
+        },
+        "networking-internet": {
+          "path": "rrb-je/cbt-2/computer/001-computer.json",
+          "topicName": {
+            "en": "Networking & Internet",
+            "hi": "नेटवर्किंग और इंटरनेट"
+          },
+          "subjectName": {
+            "id": "computer",
+            "en": "Computer",
+            "hi": ""
+          },
+          "year": 2024
+        },
+        "shortcuts-computer-terms": {
+          "path": "rrb-je/cbt-2/computer/001-computer.json",
+          "topicName": {
+            "en": "Shortcuts & Computer Terms",
+            "hi": "शॉर्टकट और कंप्यूटर शब्दावली"
+          },
+          "subjectName": {
+            "id": "computer",
+            "en": "Computer",
+            "hi": ""
+          },
+          "year": 2024
+        },
+        "it-emerging-technology": {
+          "path": "rrb-je/cbt-2/computer/001-computer.json",
+          "topicName": {
+            "en": "IT & Emerging Technology",
+            "hi": "आईटी और उभरती प्रौद्योगिकी"
+          },
+          "subjectName": {
+            "id": "computer",
+            "en": "Computer",
+            "hi": ""
+          },
+          "year": 2024
+        }
       }
     }
   }
