@@ -674,6 +674,45 @@
             "hi": ""
           },
           "year": 2024
+        },
+        "climate-change": {
+          "path": "rrb-je/cbt-2/environment/002-environment.json",
+          "topicName": {
+            "en": "Climate Change",
+            "hi": "जलवायु परिवर्तन"
+          },
+          "subjectName": {
+            "id": "environment",
+            "en": "Environment",
+            "hi": ""
+          },
+          "year": 2025
+        },
+        "pollution-upload-002": {
+          "path": "rrb-je/cbt-2/environment/002-environment.json",
+          "topicName": {
+            "en": "Pollution",
+            "hi": "प्रदूषण"
+          },
+          "subjectName": {
+            "id": "environment",
+            "en": "Environment",
+            "hi": ""
+          },
+          "year": 2025
+        },
+        "sustainable-development-upload-002": {
+          "path": "rrb-je/cbt-2/environment/002-environment.json",
+          "topicName": {
+            "en": "Sustainable Development",
+            "hi": "सतत विकास"
+          },
+          "subjectName": {
+            "id": "environment",
+            "en": "Environment",
+            "hi": ""
+          },
+          "year": 2025
         }
       },
       "physics": {
