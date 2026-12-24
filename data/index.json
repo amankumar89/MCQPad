@@ -1213,6 +1213,62 @@
           "year": 2025
         }
       }
+    },
+    "cbt-1": {
+      "biology": {
+        "human-body-and-physiology": {
+          "path": "rrb-je/cbt-1/biology/001-biology.json",
+          "topicName": {
+            "en": "Human Body and Physiology",
+            "hi": "मानव शरीर और कार्यिकी"
+          },
+          "subjectName": {
+            "id": "biology",
+            "en": "Biology",
+            "hi": ""
+          },
+          "year": 2018
+        },
+        "nutrition-and-vitamins": {
+          "path": "rrb-je/cbt-1/biology/001-biology.json",
+          "topicName": {
+            "en": "Nutrition and Vitamins",
+            "hi": "पोषण और विटामिन"
+          },
+          "subjectName": {
+            "id": "biology",
+            "en": "Biology",
+            "hi": ""
+          },
+          "year": 2018
+        },
+        "classification-and-organisms": {
+          "path": "rrb-je/cbt-1/biology/001-biology.json",
+          "topicName": {
+            "en": "Classification and Organisms",
+            "hi": "वर्गीकरण और जीव"
+          },
+          "subjectName": {
+            "id": "biology",
+            "en": "Biology",
+            "hi": ""
+          },
+          "year": 2018
+        },
+        "diseases-and-discoveries": {
+          "path": "rrb-je/cbt-1/biology/001-biology.json",
+          "topicName": {
+            "en": "Diseases and Discoveries",
+            "hi": "रोग और खोजें"
+          },
+          "subjectName": {
+            "id": "biology",
+            "en": "Biology",
+            "hi": ""
+          },
+          "year": 2018
+        }
+      }
     }
   }
 }
