@@ -1700,6 +1700,136 @@
             "hi": ""
           },
           "year": 2024
+        },
+        "motion": {
+          "path": "rrb-je/cbt-1/physics/003-physics.json",
+          "topicName": {
+            "en": "Motion",
+            "hi": "गति"
+          },
+          "subjectName": {
+            "id": "physics",
+            "en": "Physics",
+            "hi": ""
+          },
+          "year": 2025
+        },
+        "force-and-laws-of-motion": {
+          "path": "rrb-je/cbt-1/physics/003-physics.json",
+          "topicName": {
+            "en": "Force and Laws of Motion",
+            "hi": "बल तथा गति के नियम"
+          },
+          "subjectName": {
+            "id": "physics",
+            "en": "Physics",
+            "hi": ""
+          },
+          "year": 2025
+        },
+        "gravitation": {
+          "path": "rrb-je/cbt-1/physics/003-physics.json",
+          "topicName": {
+            "en": "Gravitation",
+            "hi": "गुरुत्वाकर्षण"
+          },
+          "subjectName": {
+            "id": "physics",
+            "en": "Physics",
+            "hi": ""
+          },
+          "year": 2025
+        },
+        "work-energy-and-power": {
+          "path": "rrb-je/cbt-1/physics/003-physics.json",
+          "topicName": {
+            "en": "Work, Energy and Power",
+            "hi": "कार्य, ऊर्जा तथा शक्ति"
+          },
+          "subjectName": {
+            "id": "physics",
+            "en": "Physics",
+            "hi": ""
+          },
+          "year": 2025
+        },
+        "sound": {
+          "path": "rrb-je/cbt-1/physics/003-physics.json",
+          "topicName": {
+            "en": "Sound",
+            "hi": "ध्वनि"
+          },
+          "subjectName": {
+            "id": "physics",
+            "en": "Physics",
+            "hi": ""
+          },
+          "year": 2025
+        },
+        "light-reflection-and-refraction-upload-003": {
+          "path": "rrb-je/cbt-1/physics/003-physics.json",
+          "topicName": {
+            "en": "Light – Reflection and Refraction",
+            "hi": "प्रकाश – परावर्तन तथा अपवर्तन"
+          },
+          "subjectName": {
+            "id": "physics",
+            "en": "Physics",
+            "hi": ""
+          },
+          "year": 2025
+        },
+        "the-human-eye-and-the-colourful-world-upload-003": {
+          "path": "rrb-je/cbt-1/physics/003-physics.json",
+          "topicName": {
+            "en": "The Human Eye and the Colourful World",
+            "hi": "मानव नेत्र तथा रंगबिरंगा संसार"
+          },
+          "subjectName": {
+            "id": "physics",
+            "en": "Physics",
+            "hi": ""
+          },
+          "year": 2025
+        },
+        "electricity-upload-003": {
+          "path": "rrb-je/cbt-1/physics/003-physics.json",
+          "topicName": {
+            "en": "Electricity",
+            "hi": "विद्युत"
+          },
+          "subjectName": {
+            "id": "physics",
+            "en": "Physics",
+            "hi": ""
+          },
+          "year": 2025
+        },
+        "magnetic-effects-of-electric-current-upload-003": {
+          "path": "rrb-je/cbt-1/physics/003-physics.json",
+          "topicName": {
+            "en": "Magnetic Effects of Electric Current",
+            "hi": "विद्युत धारा के चुंबकीय प्रभाव"
+          },
+          "subjectName": {
+            "id": "physics",
+            "en": "Physics",
+            "hi": ""
+          },
+          "year": 2025
+        },
+        "heat-thermal-properties-and-matter": {
+          "path": "rrb-je/cbt-1/physics/003-physics.json",
+          "topicName": {
+            "en": "Heat, Thermal Properties and Matter",
+            "hi": "ऊष्मा, तापीय गुण तथा द्रव्य"
+          },
+          "subjectName": {
+            "id": "physics",
+            "en": "Physics",
+            "hi": ""
+          },
+          "year": 2025
         }
       }
     }
