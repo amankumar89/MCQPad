@@ -29,6 +29,84 @@
             "hi": ""
           },
           "year": 2024
+        },
+        "acids-bases-and-salts": {
+          "path": "rrb-je/cbt-2/chemistry/002-chemistry.json",
+          "topicName": {
+            "en": "Acids, Bases and Salts",
+            "hi": "अम्ल, क्षार और लवण"
+          },
+          "subjectName": {
+            "id": "chemistry",
+            "en": "Chemistry",
+            "hi": ""
+          },
+          "year": 2025
+        },
+        "atomic-structure": {
+          "path": "rrb-je/cbt-2/chemistry/002-chemistry.json",
+          "topicName": {
+            "en": "Atomic Structure",
+            "hi": "परमाणु संरचना"
+          },
+          "subjectName": {
+            "id": "chemistry",
+            "en": "Chemistry",
+            "hi": ""
+          },
+          "year": 2025
+        },
+        "chemical-reactions-and-equations": {
+          "path": "rrb-je/cbt-2/chemistry/002-chemistry.json",
+          "topicName": {
+            "en": "Chemical Reactions and Equations",
+            "hi": "रासायनिक अभिक्रियाएँ और समीकरण"
+          },
+          "subjectName": {
+            "id": "chemistry",
+            "en": "Chemistry",
+            "hi": ""
+          },
+          "year": 2025
+        },
+        "carbon-and-its-compounds": {
+          "path": "rrb-je/cbt-2/chemistry/002-chemistry.json",
+          "topicName": {
+            "en": "Carbon and its Compounds",
+            "hi": "कार्बन और उसके यौगिक"
+          },
+          "subjectName": {
+            "id": "chemistry",
+            "en": "Chemistry",
+            "hi": ""
+          },
+          "year": 2025
+        },
+        "periodic-table-atmospheric-gases": {
+          "path": "rrb-je/cbt-2/chemistry/002-chemistry.json",
+          "topicName": {
+            "en": "Periodic Table & Atmospheric Gases",
+            "hi": "आवर्त सारणी और वायुमंडलीय गैसें"
+          },
+          "subjectName": {
+            "id": "chemistry",
+            "en": "Chemistry",
+            "hi": ""
+          },
+          "year": 2025
+        },
+        "matter-and-solutions": {
+          "path": "rrb-je/cbt-2/chemistry/002-chemistry.json",
+          "topicName": {
+            "en": "Matter and Solutions",
+            "hi": "पदार्थ और विलयन"
+          },
+          "subjectName": {
+            "id": "chemistry",
+            "en": "Chemistry",
+            "hi": ""
+          },
+          "year": 2025
         }
       },
       "computer": {
