@@ -1,0 +1,399 @@
+{
+  "exam": "rrb-je",
+  "stage": "cbt-2",
+  "subject": {
+    "id": "chemistry",
+    "en": "Chemistry",
+    "hi": ""
+  },
+  "topics": [
+    {
+      "id": "acids-bases-and-salts",
+      "name": {
+        "en": "Acids, Bases and Salts",
+        "hi": "अम्ल, क्षार और लवण"
+      },
+      "questions": [
+        {
+          "id": "question-1",
+          "label": "Q1",
+          "title": {
+            "en": "A student accidentally spills some hydrochloric acid on a table. Which substance should be used to neutralise the acid safely?",
+            "hi": "एक छात्र गलती से मेज पर कुछ हाइड्रोक्लोरिक एसिड गिरा देता है। एसिड को सुरक्षित रूप से उदासीन (न्यूट्रलाइज) करने के लिए किस पदार्थ का उपयोग किया जाना चाहिए?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Sugar solution",
+              "hi": "चीनी का घोल"
+            },
+            {
+              "key": "B",
+              "en": "Vinegar",
+              "hi": "सिरका"
+            },
+            {
+              "key": "C",
+              "en": "Lemon juice",
+              "hi": "नींबू का रस"
+            },
+            {
+              "key": "D",
+              "en": "Baking soda solution",
+              "hi": "बेकिंग सोडा का घोल"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Baking soda (sodium bicarbonate) is a mild base that safely neutralizes hydrochloric acid.",
+            "hi": "बेकिंग सोडा (सोडियम बाइकार्बोनेट) एक हल्का क्षार है जो हाइड्रोक्लोरिक एसिड को सुरक्षित रूप से उदासीन कर देता है।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "atomic-structure",
+      "name": {
+        "en": "Atomic Structure",
+        "hi": "परमाणु संरचना"
+      },
+      "questions": [
+        {
+          "id": "question-2",
+          "label": "Q2",
+          "title": {
+            "en": "Which experimental discovery contradicted Thomson's model of the atom and led to its rejection?",
+            "hi": "किस प्रयोगात्मक खोज ने थॉमसन के परमाणु मॉडल का खंडन किया और उसे अस्वीकार कर दिया गया?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Observation of line spectra of hydrogen by Bohr",
+              "hi": "बोहर द्वारा हाइड्रोजन के रेखा स्पेक्ट्रम का अवलोकन"
+            },
+            {
+              "key": "B",
+              "en": "Alpha particle scattering showing deflection at large angles",
+              "hi": "बड़े कोणों पर विक्षेपण दर्शाने वाला अल्फा कण प्रकीर्णन"
+            },
+            {
+              "key": "C",
+              "en": "Measurement of atomic radius using X-ray diffraction",
+              "hi": "एक्स-रे विवर्तन का उपयोग करके परमाणु त्रिज्या का मापन"
+            },
+            {
+              "key": "D",
+              "en": "Discovery of the neutron by James Chadwick",
+              "hi": "जेम्स चैडविक द्वारा न्यूट्रॉन की खोज"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Rutherford's gold foil experiment showed alpha particles deflecting at large angles, disproving Thomson's plum pudding model.",
+            "hi": "रदरफोर्ड के स्वर्ण पत्री प्रयोग ने बड़े कोणों पर विक्षेपित होने वाले अल्फा कणों को दिखाया, जिससे थॉमसन का प्लम पुडिंग मॉडल गलत साबित हो गया।"
+          }
+        },
+        {
+          "id": "question-3",
+          "label": "Q3",
+          "title": {
+            "en": "According to Thomson's model, how are electrons arranged in an atom?",
+            "hi": "थॉमसन के मॉडल के अनुसार, एक परमाणु में इलेक्ट्रॉन किस प्रकार व्यवस्थित होते हैं?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Orbiting around neutrons in elliptical paths",
+              "hi": "दीर्घवृत्ताकार पथों में न्यूट्रॉन के चारों ओर परिक्रमा करते हुए"
+            },
+            {
+              "key": "B",
+              "en": "Randomly placed inside the nucleus",
+              "hi": "नाभिक के अंदर यादृच्छिक रूप से रखे हुए"
+            },
+            {
+              "key": "C",
+              "en": "Embedded in a positively charged sphere like seeds in a watermelon",
+              "hi": "तरबूज के बीजों की तरह धनावेशित गोले में धँसे हुए"
+            },
+            {
+              "key": "D",
+              "en": "Moving in fixed orbits around the nucleus",
+              "hi": "नाभिक के चारों ओर निश्चित कक्षाओं में घूमते हुए"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Thomson proposed the plum pudding / watermelon model where negatively charged electrons are embedded in a positively charged sphere.",
+            "hi": "थॉमसन ने प्लम पुडिंग / तरबूज मॉडल प्रस्तावित किया, जहाँ ऋणावेशित इलेक्ट्रॉन एक धनावेशित गोले में धँसे होते हैं।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "chemical-reactions-and-equations",
+      "name": {
+        "en": "Chemical Reactions and Equations",
+        "hi": "रासायनिक अभिक्रियाएँ और समीकरण"
+      },
+      "questions": [
+        {
+          "id": "question-4",
+          "label": "Q4",
+          "title": {
+            "en": "Consider the following statements regarding chemical reactions and choose the correct option.\nStatement I: Every reaction in which two or more reactants combine to form a single product is classified as a combination reaction regardless of heat change.\nStatement II: The reaction CaO(s) + H2O(l) -> Ca(OH)2(aq) + heat is both a combination reaction and an exothermic reaction.",
+            "hi": "रासायनिक अभिक्रियाओं के संबंध में निम्नलिखित कथनों पर विचार करें और सही विकल्प चुनें।\nकथन I: प्रत्येक अभिक्रिया जिसमें दो या दो से अधिक अभिकारक मिलकर एकल उत्पाद बनाते हैं, ऊष्मा परिवर्तन की परवाह किए बिना संयोजन अभिक्रिया के रूप में वर्गीकृत की जाती है।\nकथन II: अभिक्रिया CaO(s) + H2O(l) -> Ca(OH)2(aq) + ऊष्मा एक संयोजन अभिक्रिया और एक ऊष्माक्षेपी अभिक्रिया दोनों है।"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Both statements are correct",
+              "hi": "दोनों कथन सही हैं"
+            },
+            {
+              "key": "B",
+              "en": "Only Statement II is correct",
+              "hi": "केवल कथन II सही है"
+            },
+            {
+              "key": "C",
+              "en": "Both statements are incorrect",
+              "hi": "दोनों कथन गलत हैं"
+            },
+            {
+              "key": "D",
+              "en": "Only Statement I is correct",
+              "hi": "केवल कथन I सही है"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Both statements are true: combination reactions depend on forming a single product, and slaking of lime releases heat (exothermic) while forming one product Ca(OH)2.",
+            "hi": "दोनों कथन सत्य हैं: संयोजन अभिक्रिया एकल उत्पाद बनने पर निर्भर करती है, और चूने का बुझना ऊष्मा छोड़ते हुए (ऊष्माक्षेपी) एकल उत्पाद Ca(OH)2 बनाता है।"
+          }
+        },
+        {
+          "id": "question-5",
+          "label": "Q5",
+          "title": {
+            "en": "Which condition is required for a displacement reaction between a metal and salt solution?",
+            "hi": "एक धातु और लवण के विलयन के बीच विस्थापन अभिक्रिया के लिए कौन सी शर्त आवश्यक है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Reaction must be endothermic",
+              "hi": "अभिक्रिया ऊष्माशोषी होनी चाहिए"
+            },
+            {
+              "key": "B",
+              "en": "Salt must be insoluble in water",
+              "hi": "लवण पानी में अघुलनशील होना चाहिए"
+            },
+            {
+              "key": "C",
+              "en": "Metal must be same as salt constituent",
+              "hi": "धातु लवण के घटक के समान होनी चाहिए"
+            },
+            {
+              "key": "D",
+              "en": "Metal must be higher in reactivity series",
+              "hi": "धातु अभिक्रियाशीलता श्रेणी में ऊपर होनी चाहिए"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "A more reactive metal can displace a less reactive metal from its salt solution.",
+            "hi": "एक अधिक अभिक्रियाशील धातु कम अभिक्रियाशील धातु को उसके लवण विलयन से विस्थापित कर सकती है।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "carbon-and-its-compounds",
+      "name": {
+        "en": "Carbon and its Compounds",
+        "hi": "कार्बन और उसके यौगिक"
+      },
+      "questions": [
+        {
+          "id": "question-6",
+          "label": "Q6",
+          "title": {
+            "en": "What is the general formula of alkenes?",
+            "hi": "एल्कीन (alkenes) का सामान्य सूत्र क्या है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "CnHn",
+              "hi": "CnHn"
+            },
+            {
+              "key": "B",
+              "en": "CnH2n+2",
+              "hi": "CnH2n+2"
+            },
+            {
+              "key": "C",
+              "en": "CnH2n",
+              "hi": "CnH2n"
+            },
+            {
+              "key": "D",
+              "en": "CnH2n-2",
+              "hi": "CnH2n-2"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Alkenes contain at least one carbon-carbon double bond and follow the general formula CnH2n.",
+            "hi": "एल्कीन में कम से कम एक कार्बन-कार्बन द्वि-आबंध होता है और इनका सामान्य सूत्र CnH2n होता है।"
+          }
+        },
+        {
+          "id": "question-7",
+          "label": "Q7",
+          "title": {
+            "en": "In a real-life scenario, a chemist discovers a compound with the formula CH3CH2CH(CH3)CH2CH2OH. What is the correct IUPAC name for this compound?",
+            "hi": "एक वास्तविक स्थिति में, एक रसायनज्ञ को CH3CH2CH(CH3)CH2CH2OH सूत्र वाला एक यौगिक मिलता है। इस यौगिक का सही IUPAC नाम क्या है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "4-methylpentanol",
+              "hi": "4-मेथिलपेंटेनॉल"
+            },
+            {
+              "key": "B",
+              "en": "2-methylhexanol",
+              "hi": "2-मेथिलहेक्सेनॉल"
+            },
+            {
+              "key": "C",
+              "en": "3-methylpentan-1-ol",
+              "hi": "3-मेथिलपेंटेन-1-ऑल"
+            },
+            {
+              "key": "D",
+              "en": "3-methylhexanol",
+              "hi": "3-मेथिलहेक्सेनॉल"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "The longest carbon chain containing the -OH group has 5 carbons (pentan-1-ol). Numbering from the -OH end places the methyl group on carbon 3: 3-methylpentan-1-ol.",
+            "hi": "-OH समूह वाली सबसे लंबी कार्बन श्रृंखला में 5 कार्बन हैं (पेंटेन-1-ऑल)। -OH सिरे से क्रमांकन करने पर मेथिल समूह कार्बन 3 पर आता है: 3-मेथिलपेंटेन-1-ऑल।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "periodic-table-atmospheric-gases",
+      "name": {
+        "en": "Periodic Table & Atmospheric Gases",
+        "hi": "आवर्त सारणी और वायुमंडलीय गैसें"
+      },
+      "questions": [
+        {
+          "id": "question-8",
+          "label": "Q8",
+          "title": {
+            "en": "The atmospheric component that remains largely unreactive is",
+            "hi": "वायुमंडल का वह घटक जो काफी हद तक अक्रिय (unreactive) रहता है, वह है:"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Argon",
+              "hi": "आर्गन"
+            },
+            {
+              "key": "B",
+              "en": "Oxygen",
+              "hi": "ऑक्सीजन"
+            },
+            {
+              "key": "C",
+              "en": "Methane",
+              "hi": "मीथेन"
+            },
+            {
+              "key": "D",
+              "en": "Carbon dioxide",
+              "hi": "कार्बन डाइऑक्साइड"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Argon is a noble gas and is chemically inert / largely unreactive under normal atmospheric conditions.",
+            "hi": "आर्गन एक उत्कृष्ट (नोबल) गैस है और सामान्य वायुमंडलीय परिस्थितियों में रासायनिक रूप से अक्रिय रहती है।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "matter-and-solutions",
+      "name": {
+        "en": "Matter and Solutions",
+        "hi": "पदार्थ और विलयन"
+      },
+      "questions": [
+        {
+          "id": "question-9",
+          "label": "Q9",
+          "title": {
+            "en": "If 10 grams of salt are dissolved in 100 mL of water, which component is the solute?",
+            "hi": "यदि 10 ग्राम नमक को 100 mL पानी में घोला जाए, तो कौन सा घटक विलेय (solute) है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Both salt and water",
+              "hi": "नमक और पानी दोनों"
+            },
+            {
+              "key": "B",
+              "en": "Neither",
+              "hi": "कोई भी नहीं"
+            },
+            {
+              "key": "C",
+              "en": "Salt only",
+              "hi": "केवल नमक"
+            },
+            {
+              "key": "D",
+              "en": "Water only",
+              "hi": "केवल पानी"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "The substance dissolved in a solvent is called the solute. Here, salt is dissolved in water, so salt is the solute.",
+            "hi": "विलायक में घोले जाने वाले पदार्थ को विलेय कहते हैं। यहाँ नमक पानी में घोला गया है, इसलिए नमक विलेय है।"
+          }
+        }
+      ]
+    }
+  ],
+  "year": 2025
+}
