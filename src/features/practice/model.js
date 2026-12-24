@@ -95,7 +95,11 @@ export function restoreSession(serialized) {
       !Object.values(s.flags).every((a) => a === true)
     )
       return null;
-    if (s.page === "results" && parseKey(s.key, Number(s.config.count)).error)
+    if (
+      s.page === "results" &&
+      s.key.trim() &&
+      parseKey(s.key, Number(s.config.count)).error
+    )
       s.page = "key";
     return s;
   } catch {

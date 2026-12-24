@@ -91,6 +91,8 @@ test('bad numeric settings and invalid saved data',()=>{
   assert.equal(restoreSession(JSON.stringify({...createSession(INITIAL),position:101})),null)
   const loaded=restoreSession(JSON.stringify({...createSession(INITIAL),page:'results',key:'B'}))
   assert.equal(loaded.page,'key')
+  const unscored=restoreSession(JSON.stringify({...createSession(INITIAL),page:'results',key:''}))
+  assert.equal(unscored.page,'results')
 })
 
 test('custom decimal penalties and exact fractions',()=>{

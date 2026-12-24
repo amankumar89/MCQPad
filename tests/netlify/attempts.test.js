@@ -128,6 +128,22 @@ test("updates a saved attempt using the current GitHub content SHA", async (t) =
   assert.deepEqual(JSON.parse(decodeContent(update.content)), completed);
 });
 
+test("accepts completed attempts without an answer key", async (t) => {
+  let written;
+  configureAttemptFunction(t, async (_url, options = {}) => {
+    written = JSON.parse(options.body);
+    return githubResponse({ content: written.content, sha: "new-sha" }, 201);
+  });
+
+  const response = await requestAttempt("", "POST", {
+    sheet: { ...sheet, page: "results" },
+  });
+  assert.equal(response.status, 201);
+  const saved = JSON.parse(decodeContent(written.content));
+  assert.equal(saved.page, "results");
+  assert.equal(saved.key, "");
+});
+
 test("rejects invalid attempt data and malformed IDs before GitHub access", async (t) => {
   configureAttemptFunction(t, async () => assert.fail("GitHub should not be called"));
   const invalidAttempt = await requestAttempt("", "POST", { sheet: { page: "invalid" } });

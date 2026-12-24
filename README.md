@@ -87,7 +87,7 @@ For a topics-only upload, use this shape after choosing the exam, test/stage and
 1. Choose 10, 20, 30, 50, 100, 150, 200, 250, 300 or a custom count from 1 to 100,000. The initial choice is 100 questions with one mark for a correct answer and no penalty.
 2. Set the marks for a correct answer and the deduction for an incorrect answer. A custom deduction takes a positive amount such as 0.25 or 1/3. Choose zero to turn off negative marking. A skipped question earns zero.
 3. Start practice. Each answer moves to the next question. At the last question the app waits so you can review your work. Click a question number to revisit it. For longer sets you can jump to any question or move between groups of 40. When you flag questions, you can jump to the next flag.
-4. Choose Finish practice and decide whether to save the attempt to the configured GitHub repository. Then paste **all** correct answers, including ones you skipped, and select Calculate result. Use Back to practice if you want to change answers first.
+4. Choose Finish practice and decide whether to save the attempt to the configured GitHub repository. Then paste **all** correct answers, including ones you skipped, and select Calculate result. The answer key is optional; continue without one to see an unscored attempt summary, and add the key later to calculate the result. Use Back to practice if you want to change answers first.
 5. Review the rows by status or flag. Edit answer key lets you correct the key and rescore. New practice asks before clearing the current session.
 
 ## Answer key examples

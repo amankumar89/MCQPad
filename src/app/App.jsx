@@ -63,7 +63,7 @@ const bindings = [
 
 function Modal({
   name, close, reset, leave, practicePage, saved, saveAttempt, continueWithoutSaving,
-  savingAttempt, finishError,
+  savingAttempt, finishError, returnToPractice,
 }) {
   const ref = useRef()
   useEffect(()=>{
@@ -74,6 +74,7 @@ function Modal({
   const fresh = name === 'reset'
   const leaving = name === 'leave'
   const finishing = name === 'finish'
+  const returningToPractice = name === 'back-to-practice'
   const leaveTitle = practicePage === 'setup' ? 'Leave OMR setup?' :
     practicePage === 'results' ? 'Leave results?' : 'Leave this practice?'
   const leavePrompt = practicePage === 'setup'
@@ -91,7 +92,7 @@ function Modal({
     <div className="modal-inner">
       <div className="flex items-center justify-between gap-2">
         <h2 id="dialog-title">{fresh ? 'Start a new practice?' : leaving ? leaveTitle :
-          finishing ? 'Save this attempt?' : 'Keyboard shortcuts'}</h2>
+          finishing ? 'Save this attempt?' : returningToPractice ? 'Return to practice?' : 'Keyboard shortcuts'}</h2>
         <button className="icon" disabled={savingAttempt} onClick={close} aria-label="Close"><X size={20}/></button>
       </div>
       {fresh ? <>
@@ -116,6 +117,12 @@ function Modal({
             {savingAttempt ? "Saving…" : "Save History"}
           </button>
         </div>
+      </> : returningToPractice ? <>
+        <p>Your answer key will be kept. You can return here later to calculate your result.</p>
+        <div className="flex justify-end gap-3">
+          <button className="secondary" onClick={close}>Stay here</button>
+          <button className="primary" onClick={returnToPractice}>Back to practice</button>
+        </div>
       </> : <>
         <p>Use these keys while your answer sheet is open. Selecting an answer moves you to the next question.</p>
         {bindings.map(([label,keys,alt])=><div className="keyrow flex items-center justify-between gap-2" key={label}>
@@ -137,6 +144,7 @@ function App() {
   const [bankTarget,setBankTarget] = useState(null)
   const [modal,setModal] = useState(null)
   const [pendingMode,setPendingMode] = useState(null)
+  const [historyReturnMode,setHistoryReturnMode] = useState('practice')
   const [bankResume,setBankResume] = useState(()=>bankResumeInfo(readBankAttempt()))
   const [resumeMode,setResumeMode] = useState(
     initialSession.sheet && initialSession.sheet.page !== 'results' ? 'practice' : null
@@ -267,11 +275,19 @@ function App() {
     setBankTarget(null)
     switchMode('home')
   }
+  const openHistory = () => {
+    setHistoryReturnMode(mode)
+    switchMode('history')
+  }
+  const returnToPractice = () => {
+    setSheet(current => current ? {...current,page:'practice'} : current)
+    setModal(null)
+  }
   const attempting = (mode === 'practice' && page === 'practice') ||
     (mode === 'bank' && bankResume !== null)
   return <>
     {!attempting && <Header theme={theme} switchTheme={changeTheme} show={setModal} mode={mode}
-      openHistory={()=>switchMode('history')}/>}
+      openHistory={openHistory}/>}
     {!saved && mode!=='bank' && <div role="alert" className="warning flex items-center justify-center gap-2">
       <TriangleAlert size={18}/>Browser settings or practice progress could not be saved.
     </div>}
@@ -292,7 +308,7 @@ function App() {
     </div>}
     {mode==='history' ?
       <AttemptHistory attempts={attempts} loading={historyLoading} error={historyError}
-        opening={openingAttempt} onBack={()=>setMode('practice')} onOpen={openSavedAttempt}
+        opening={openingAttempt} onBack={()=>setMode(historyReturnMode)} onOpen={openSavedAttempt}
         onRefresh={refreshAttempts}/> : <>
       {mode==='practice' && <>
       {page==='setup' && <PracticeSetup config={config} update={setConfig}
@@ -300,7 +316,8 @@ function App() {
         onHome={goHome}/>}
       {page==='practice' && <Practice {...controls} onHome={goHome}
         onFinish={()=>{setFinishError('');setModal('finish')}} paused={!!modal}/>}
-      {page==='key' && <AnswerKey {...controls} onHome={goHome} onComplete={completePractice}/>}
+      {page==='key' && <AnswerKey {...controls} onHome={goHome} onComplete={completePractice}
+        onBackToPractice={()=>setModal('back-to-practice')}/>}
       {page==='results' && <Results {...controls} onHome={goHome}/>}
       </>}
     </>}
@@ -316,7 +333,8 @@ function App() {
     {modal && <Modal name={modal} close={()=>setModal(null)} saved={saved} savingAttempt={savingAttempt}
       practicePage={page}
       finishError={finishError} saveAttempt={finishAndSave} continueWithoutSaving={continueWithoutSaving}
-      reset={()=>{setSheet(null);setModal(null)}} leave={()=>{setMode(pendingMode);setPendingMode(null);setModal(null)}}/>}
+      reset={()=>{setSheet(null);setModal(null)}} leave={()=>{setMode(pendingMode);setPendingMode(null);setModal(null)}}
+      returnToPractice={returnToPractice}/>}
   </>
 }
 

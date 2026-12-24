@@ -22,7 +22,7 @@ function MarkSummary({config}) {
   </div>
 }
 
-export function AnswerKey({sheet,setSheet,onComplete,onHome}) {
+export function AnswerKey({sheet,setSheet,onComplete,onHome,onBackToPractice}) {
   const count = +sheet.config.count
   const parsed = useMemo(()=>parseKey(sheet.key,count), [sheet.key,count])
   const [tried,setTried] = useState(false)
@@ -33,19 +33,26 @@ export function AnswerKey({sheet,setSheet,onComplete,onHome}) {
       <h1>Answer key</h1>
       <div className="flex items-center gap-2">
         <button className="link" onClick={onHome}>Home</button>
-        <button className="link" onClick={()=>setSheet({...sheet,page:'practice'})}><ChevronLeft size={17}/>Back to practice</button>
+        <button className="link" onClick={onBackToPractice || (() => setSheet({...sheet,page:'practice'}))}>
+          <ChevronLeft size={17}/>Back to practice
+        </button>
       </div>
     </div>
     <Stats sheet={sheet}/>
     <form className="glass grading" onSubmit={async e=>{
       e.preventDefault()
-      if(parsed.error) setTried(true)
+      if(parsed.error && sheet.key.trim()) setTried(true)
       else {
         setSaving(true)
         setSaveError('')
         try {
-          if(onComplete) await onComplete({...sheet,page:'results'})
-          else setSheet({...sheet,page:'results'})
+          const completedSheet = {
+            ...sheet,
+            key: sheet.key.trim() ? sheet.key : "",
+            page: 'results',
+          }
+          if(onComplete) await onComplete(completedSheet)
+          else setSheet(completedSheet)
         } catch(reason) {
           setSaveError(reason instanceof Error ? reason.message : "The saved attempt couldn't be updated.")
         } finally {
@@ -59,7 +66,8 @@ export function AnswerKey({sheet,setSheet,onComplete,onHome}) {
         placeholder="1. A&#10;2. B&#10;3. C&#10;4. A&#10;5. D" autoCapitalize="characters"
         onChange={e=>{setSaveError('');setSheet({...sheet,key:e.target.value})}}/>
       <div id="key-status" className="status flex items-start gap-2" aria-live="polite">
-        {(!sheet.key.trim() && !tried) ? <span>0 of {count} answers</span> : parsed.error ?
+        {(!sheet.key.trim() && !tried) ?
+          <span>Answer key is optional. Continue without it to view an unscored summary.</span> : parsed.error ?
           <span className="red flex items-start gap-2"><CircleAlert size={17}/>{parsed.error}</span> :
           <span className="green flex items-center gap-2"><CircleCheck size={17}/>{count} of {count} answers validated</span>}
       </div>
@@ -71,7 +79,8 @@ export function AnswerKey({sheet,setSheet,onComplete,onHome}) {
       <MarkSummary config={sheet.config}/>
       {saveError && <p className="error" role="alert">{saveError}</p>}
       <button className="primary w-full" type="submit" disabled={saving || (!!parsed.error && !!sheet.key.trim())}>
-        <Calculator size={19}/>{saving ? "Saving attempt…" : "Calculate result"}
+        <Calculator size={19}/>{saving ? "Saving attempt…" :
+          sheet.key.trim() ? "Calculate result" : "Continue without answer key"}
       </button>
       {saveError && <button className="link" type="button" onClick={()=>{
         const {githubAttemptId,...unsaved}=sheet
@@ -127,7 +136,34 @@ function AnswerReview({result}) {
 }
 
 export function Results({sheet,setSheet,reset,onHome}) {
-  const result = useMemo(()=>scoreSession(sheet,parseKey(sheet.key,+sheet.config.count).answers), [sheet])
+  const hasKey = !!sheet.key.trim()
+  const result = useMemo(()=>hasKey
+    ? scoreSession(sheet,parseKey(sheet.key,+sheet.config.count).answers)
+    : null, [hasKey,sheet])
+  if (!result) {
+    const count = +sheet.config.count
+    const attempted = Object.keys(sheet.answers).length
+    return <main className="result-page wrap">
+      <div className="screen-heading flex items-center justify-between gap-2">
+        <h1>Practice results</h1>
+        <div className="flex items-center gap-2">
+          <button className="link" onClick={onHome}>Home</button>
+          <button className="primary" onClick={reset}><RotateCcw size={16}/>New OMR Sheet</button>
+        </div>
+      </div>
+      <section className="glass result-card">
+        <h2>Attempt summary</h2>
+        <p>No answer key was provided, so this attempt has not been scored.</p>
+        <div className="score-row flex items-center justify-between flex-wrap gap-4">
+          <div><span>Answered</span><strong>{attempted} / {count}</strong></div>
+          <div><span>Skipped</span><strong>{count - attempted}</strong></div>
+        </div>
+        <button className="link" onClick={()=>setSheet({...sheet,page:'key'})}>
+          <PencilLine size={16}/>Add answer key
+        </button>
+      </section>
+    </main>
+  }
   const {count, total, attempted, correct, incorrect, skipped, score, percentage, accuracy} = result
   return <main className="result-page wrap">
     <div className="screen-heading flex items-center justify-between gap-2">

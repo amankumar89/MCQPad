@@ -487,6 +487,7 @@ td span{vertical-align:middle}
 .bank-browser-tags{display:flex;flex-wrap:wrap;gap:.55rem}
 .bank-tag{min-height:40px;border:1px solid var(--border);border-radius:999px;background:var(--white);padding:.5rem .9rem;color:var(--text);font-size:.9rem;font-weight:550}
 .bank-tag:hover:not(:disabled){border-color:currentColor;filter:brightness(.96);transform:translateY(-1px)}
+.bank-tag[aria-pressed="true"]{outline:2px solid currentColor;outline-offset:2px}
 .bank-tag-exam{background:var(--tag-blue-bg);border-color:var(--tag-blue-bg);color:var(--tag-blue-ink)}
 .bank-tag-stage{background:var(--tag-violet-bg);border-color:var(--tag-violet-bg);color:var(--tag-violet-ink)}
 .bank-tag-subject{background:var(--tag-teal-bg);border-color:var(--tag-teal-bg);color:var(--tag-teal-ink)}

@@ -687,22 +687,38 @@ export function Library({
                   )}
                   {browseStage && (
                     <div className="bank-setting">
-                      <label htmlFor="saved-bank-year">Filter by year</label>
-                      <select
-                        id="saved-bank-year"
-                        value={browseYear}
-                        onChange={(event) => {
-                          setBrowseYear(event.target.value);
-                          setBrowseSubject("");
-                        }}
+                      <h4 id="saved-bank-year-label">Filter by year</h4>
+                      <div
+                        className="bank-browser-tags"
+                        role="group"
+                        aria-labelledby="saved-bank-year-label"
                       >
-                        <option value="">All years</option>
+                        <button
+                          className={`bank-tag ${browseYear ? "bank-tag-year" : "bank-tag-all"}`}
+                          type="button"
+                          aria-pressed={!browseYear}
+                          onClick={() => {
+                            setBrowseYear("");
+                            setBrowseSubject("");
+                          }}
+                        >
+                          All years
+                        </button>
                         {browserYears.map((year) => (
-                          <option key={year} value={year}>
+                          <button
+                            className="bank-tag bank-tag-year"
+                            key={year}
+                            type="button"
+                            aria-pressed={browseYear === year}
+                            onClick={() => {
+                              setBrowseYear(year);
+                              setBrowseSubject("");
+                            }}
+                          >
                             {year === NO_YEAR ? "No year" : year}
-                          </option>
+                          </button>
                         ))}
-                      </select>
+                      </div>
                     </div>
                   )}
                   {browseStage && !browseSubject && (
