@@ -110,6 +110,60 @@
           },
           "year": 2024
         }
+      },
+      "current-affairs": {
+        "economic-current-affairs": {
+          "path": "rrb-je/cbt-2/current-affairs/001-current-affairs.json",
+          "topicName": {
+            "en": "Economic Current Affairs",
+            "hi": "आर्थिक समसामयिकी"
+          },
+          "subjectName": {
+            "id": "current-affairs",
+            "en": "Current Affairs",
+            "hi": ""
+          },
+          "year": 2024
+        },
+        "science-technology-current-affairs": {
+          "path": "rrb-je/cbt-2/current-affairs/001-current-affairs.json",
+          "topicName": {
+            "en": "Science & Technology Current Affairs",
+            "hi": "विज्ञान और प्रौद्योगिकी समसामयिकी"
+          },
+          "subjectName": {
+            "id": "current-affairs",
+            "en": "Current Affairs",
+            "hi": ""
+          },
+          "year": 2024
+        },
+        "sports-current-affairs": {
+          "path": "rrb-je/cbt-2/current-affairs/001-current-affairs.json",
+          "topicName": {
+            "en": "Sports Current Affairs",
+            "hi": "खेल समसामयिकी"
+          },
+          "subjectName": {
+            "id": "current-affairs",
+            "en": "Current Affairs",
+            "hi": ""
+          },
+          "year": 2024
+        },
+        "reports-indices": {
+          "path": "rrb-je/cbt-2/current-affairs/001-current-affairs.json",
+          "topicName": {
+            "en": "Reports & Indices",
+            "hi": "रिपोर्ट और सूचकांक"
+          },
+          "subjectName": {
+            "id": "current-affairs",
+            "en": "Current Affairs",
+            "hi": ""
+          },
+          "year": 2024
+        }
       }
     }
   }
