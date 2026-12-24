@@ -1,0 +1,399 @@
+{
+  "exam": "rrb-je",
+  "stage": "cbt-1",
+  "subject": {
+    "id": "physics",
+    "en": "Physics",
+    "hi": ""
+  },
+  "topics": [
+    {
+      "id": "heat-and-pressure",
+      "name": {
+        "en": "Heat and Pressure",
+        "hi": "ऊष्मा और दाब"
+      },
+      "questions": [
+        {
+          "id": "question-1",
+          "label": "Q1",
+          "title": {
+            "en": "Under which of the following conditions can we boil water at room temperature?",
+            "hi": "निम्नलिखित में से किस परिस्थिति में हम कमरे के तापमान पर पानी उबाल सकते हैं?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "At very high pressure",
+              "hi": "अत्यधिक उच्च दाब पर"
+            },
+            {
+              "key": "B",
+              "en": "At low pressure",
+              "hi": "कम दाब पर"
+            },
+            {
+              "key": "C",
+              "en": "At high pressure",
+              "hi": "उच्च दाब पर"
+            },
+            {
+              "key": "D",
+              "en": "At atmospheric pressure",
+              "hi": "वायुमंडलीय दाब पर"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Boiling point decreases with decrease in external pressure. At sufficiently low pressure, water boils at room temperature.",
+            "hi": "बाहरी दाब कम होने पर क्वथनांक घट जाता है। पर्याप्त कम दाब पर पानी कमरे के तापमान पर उबलने लगता है।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "electricity-and-magnetism",
+      "name": {
+        "en": "Electricity and Magnetism",
+        "hi": "विद्युत और चुंबकत्व"
+      },
+      "questions": [
+        {
+          "id": "question-2",
+          "label": "Q2",
+          "title": {
+            "en": "When two or more resistances are connected between the same two points, they are said to be connected in-",
+            "hi": "जब दो या दो से अधिक प्रतिरोधों को समान दो बिंदुओं के बीच जोड़ा जाता है, तो उन्हें किस क्रम में जुड़ा कहा जाता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Parallel",
+              "hi": "समानांतर"
+            },
+            {
+              "key": "B",
+              "en": "Across",
+              "hi": "आर-पार (Across)"
+            },
+            {
+              "key": "C",
+              "en": "Line",
+              "hi": "रेखा (Line)"
+            },
+            {
+              "key": "D",
+              "en": "Series",
+              "hi": "श्रेणी"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Resistors connected between the same two common terminals/points are in a parallel combination, having the same potential difference across each.",
+            "hi": "समान दो बिंदुओं के बीच जुड़े प्रतिरोध समानांतर क्रम में होते हैं, जिनमें प्रत्येक के सिरों के बीच समान विभवांतर होता है।"
+          }
+        },
+        {
+          "id": "question-3",
+          "label": "Q3",
+          "title": {
+            "en": "Which of the following has a higher electric resistance? A 100 Ω, 80 Ω bulb or 60 Ω bulb?",
+            "hi": "निम्नलिखित में से किसका विद्युत प्रतिरोध अधिक होता है? 100 Ω, 80 Ω बल्ब या 60 Ω बल्ब?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "100 Ω",
+              "hi": "100 Ω"
+            },
+            {
+              "key": "B",
+              "en": "All have the same resistance",
+              "hi": "सभी का प्रतिरोध समान है"
+            },
+            {
+              "key": "C",
+              "en": "80 Ω",
+              "hi": "80 Ω"
+            },
+            {
+              "key": "D",
+              "en": "60 Ω",
+              "hi": "60 Ω"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Directly comparing the given resistance values in ohms (Ω), 100 Ω is the highest resistance.",
+            "hi": "ओम (Ω) में दिए गए प्रतिरोध मानों की सीधी तुलना करने पर 100 Ω सबसे अधिक प्रतिरोध है।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "gravitation-and-mechanics",
+      "name": {
+        "en": "Gravitation and Mechanics",
+        "hi": "गुरुत्वाकर्षण और यांत्रिकी"
+      },
+      "questions": [
+        {
+          "id": "question-4",
+          "label": "Q4",
+          "title": {
+            "en": "The force of attraction between two objects of masses 'M' and 'm' which lie at a distance 'd' from each other is directly proportional to the-",
+            "hi": "'M' और 'm' द्रव्यमान वाली दो वस्तुओं के बीच, जो एक दूसरे से 'd' दूरी पर हैं, आकर्षण बल किसके समानुपाती होता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Product of the masses of objects M × m",
+              "hi": "वस्तुओं के द्रव्यमानों के गुणनफल M × m के"
+            },
+            {
+              "key": "B",
+              "en": "Difference between masses of objects M - m",
+              "hi": "वस्तुओं के द्रव्यमानों के अंतर M - m के"
+            },
+            {
+              "key": "C",
+              "en": "Sum of the masses of objects M + m",
+              "hi": "वस्तुओं के द्रव्यमानों के योग M + m के"
+            },
+            {
+              "key": "D",
+              "en": "Sum of the squares of masses of objects M² + m²",
+              "hi": "वस्तुओं के द्रव्यमानों के वर्गों के योग M² + m² के"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "According to Newton's universal law of gravitation, F = G(M×m)/d², so gravitational force is directly proportional to the product of the two masses.",
+            "hi": "न्यूटन के सार्वत्रिक गुरुत्वाकर्षण नियम के अनुसार, F = G(M×m)/d², इसलिए बल दोनों द्रव्यमानों के गुणनफल के समानुपाती होता है।"
+          }
+        },
+        {
+          "id": "question-5",
+          "label": "Q5",
+          "title": {
+            "en": "When brake is applied in a bicycle, the brake pad touches the wheel. Now what stops the movement of the wheel?",
+            "hi": "जब साइकिल में ब्रेक लगाया जाता है, तो ब्रेक पैड पहिये को छूता है। पहिये की गति को कौन रोकता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "The brake pad falls down due to gravity and stops movement",
+              "hi": "ब्रेक पैड गुरुत्वाकर्षण के कारण नीचे गिरता है और गति रोकता है"
+            },
+            {
+              "key": "B",
+              "en": "The electrostatic force between the pad and the rim",
+              "hi": "पैड और रिम के बीच स्थिरवैद्युत बल"
+            },
+            {
+              "key": "C",
+              "en": "The magnetic force between the pad and the rim",
+              "hi": "पैड और रिम के बीच चुंबकीय बल"
+            },
+            {
+              "key": "D",
+              "en": "The friction between the pad and the rim",
+              "hi": "पैड और रिम के बीच घर्षण"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Friction between the brake pad and the wheel rim opposes relative motion and brings the bicycle wheel to a stop.",
+            "hi": "ब्रेक पैड और पहिये के रिम के बीच लगने वाला घर्षण बल सापेक्ष गति का विरोध करता है और पहिये को रोक देता है।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sound-and-waves",
+      "name": {
+        "en": "Sound and Waves",
+        "hi": "ध्वनि और तरंगें"
+      },
+      "questions": [
+        {
+          "id": "question-6",
+          "label": "Q6",
+          "title": {
+            "en": "The rolling of thunder occurs due to-",
+            "hi": "बादलों की गड़गड़ाहट (rolling of thunder) किस कारण होती है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Successive reflections of sound from a number of reflecting surfaces such as clouds and land",
+              "hi": "बादलों और भूमि जैसी कई परावर्तक सतहों से ध्वनि का क्रमिक परावर्तन"
+            },
+            {
+              "key": "B",
+              "en": "Supersonic aircraft passing through cloud",
+              "hi": "बादल से गुजरने वाले सुपरसोनिक विमान"
+            },
+            {
+              "key": "C",
+              "en": "Heavy rains pass the sound very fast",
+              "hi": "भारी बारिश से ध्वनि बहुत तेजी से गुजरती है"
+            },
+            {
+              "key": "D",
+              "en": "Single reflection of sound from a very big cloud",
+              "hi": "एक बहुत बड़े बादल से ध्वनि का एकल परावर्तन"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "The rolling sound of thunder is caused by successive reflections of the sound wave from clouds and the ground.",
+            "hi": "बादलों की गड़गड़ाहट बादलों और जमीन जैसी कई सतहों से ध्वनि तरंगों के बार-बार (क्रमिक) परावर्तन के कारण होती है।"
+          }
+        },
+        {
+          "id": "question-7",
+          "label": "Q7",
+          "title": {
+            "en": "What is the full form of SONAR?",
+            "hi": "SONAR का पूरा नाम क्या है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Sound Navigation and Receiving",
+              "hi": "साउंड नेविगेशन एंड रिसीविंग"
+            },
+            {
+              "key": "B",
+              "en": "Sound Navigation and Ranging",
+              "hi": "साउंड नेविगेशन एंड रेंजिंग"
+            },
+            {
+              "key": "C",
+              "en": "Sound Not in Aircraft Range",
+              "hi": "साउंड नॉट इन एयरक्राफ्ट रेंज"
+            },
+            {
+              "key": "D",
+              "en": "Sound in Navy and In Receivers",
+              "hi": "साउंड इन नेवी एंड इन रिसीवर्स"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "SONAR stands for Sound Navigation and Ranging, a technique that uses ultrasonic sound waves to measure underwater distances.",
+            "hi": "SONAR का पूरा नाम साउंड नेविगेशन एंड रेंजिंग है, जो पानी के भीतर दूरी मापने के लिए पराश्रव्य ध्वनि तरंगों का उपयोग करता है।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "light-and-optics",
+      "name": {
+        "en": "Light and Optics",
+        "hi": "प्रकाश और प्रकाशिकी"
+      },
+      "questions": [
+        {
+          "id": "question-8",
+          "label": "Q8",
+          "title": {
+            "en": "If the object is placed between infinity and optical centre O of the concave lens, how will the image be formed after refraction?",
+            "hi": "यदि वस्तु को अवतल लेंस के अनंत और प्रकाशिक केंद्र O के बीच रखा जाए, तो अपवर्तन के बाद प्रतिबिंब कैसा बनेगा?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Enlarged",
+              "hi": "आवर्धित (बड़ा)"
+            },
+            {
+              "key": "B",
+              "en": "Of same size",
+              "hi": "समान आकार का"
+            },
+            {
+              "key": "C",
+              "en": "Point size",
+              "hi": "बिंदु आकार का"
+            },
+            {
+              "key": "D",
+              "en": "Diminished",
+              "hi": "छोटा (ह्रासित)"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "For a concave lens, any object placed between infinity and the optical centre O forms a virtual, erect, and diminished image.",
+            "hi": "अवतल लेंस में अनंत और प्रकाशिक केंद्र O के बीच रखी गई वस्तु का प्रतिबिंब सदैव आभासी, सीधा और वस्तु से छोटा बनता है।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sources-of-energy",
+      "name": {
+        "en": "Sources of Energy",
+        "hi": "ऊर्जा के स्रोत"
+      },
+      "questions": [
+        {
+          "id": "question-9",
+          "label": "Q9",
+          "title": {
+            "en": "The underground water due to the hot rocks present inside the Earth _____ which can turn the turbines of generator to produce electricity.",
+            "hi": "पृथ्वी के अंदर मौजूद गर्म चट्टानों के कारण भूमिगत जल _____ जिससे बिजली उत्पन्न करने के लिए जनरेटर के टरबाइन को घुमाया जा सकता है।"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Turns to steam at high pressure",
+              "hi": "उच्च दाब पर भाप में बदल जाता है"
+            },
+            {
+              "key": "B",
+              "en": "Cools down",
+              "hi": "ठंडा हो जाता है"
+            },
+            {
+              "key": "C",
+              "en": "Turns to ice",
+              "hi": "बर्फ में बदल जाता है"
+            },
+            {
+              "key": "D",
+              "en": "Flows out",
+              "hi": "बाहर बह जाता है"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "In geothermal energy plants, hot underground rocks convert groundwater into high-pressure steam, which drives turbines to generate electricity.",
+            "hi": "भू-तापीय ऊर्जा संयंत्रों में पृथ्वी के भीतर गर्म चट्टानें भूमिगत जल को उच्च दाब वाली भाप में बदल देती हैं, जो टरबाइन घुमाकर बिजली उत्पन्न करती है।"
+          }
+        }
+      ]
+    }
+  ],
+  "year": 2018
+}
