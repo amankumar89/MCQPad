@@ -1,0 +1,3267 @@
+{
+  "exam": "rrb-je",
+  "stage": "cbt-1",
+  "subject": {
+    "id": "chemistry",
+    "en": "Chemistry",
+    "hi": ""
+  },
+  "topics": [
+    {
+      "id": "chemical-reactions-and-equations",
+      "name": {
+        "en": "Chemical Reactions and Equations",
+        "hi": "रासायनिक अभिक्रियाएँ एवं समीकरण"
+      },
+      "questions": [
+        {
+          "id": "question-1",
+          "label": "Q1",
+          "title": {
+            "en": "What is formed when ammonium dichromate is heated?",
+            "hi": "अमोनियम डाइक्रोमेट को गर्म करने पर क्या बनता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Chromium oxide and water",
+              "hi": "क्रोमियम ऑक्साइड और जल"
+            },
+            {
+              "key": "B",
+              "en": "Chromium and oxygen",
+              "hi": "क्रोमियम और ऑक्सीजन"
+            },
+            {
+              "key": "C",
+              "en": "Chromium oxide and nitrogen",
+              "hi": "क्रोमियम ऑक्साइड और नाइट्रोजन"
+            },
+            {
+              "key": "D",
+              "en": "Nitrogen, oxygen and chromium oxide",
+              "hi": "नाइट्रोजन, ऑक्सीजन और क्रोमियम ऑक्साइड"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Official RRB JE key / PDF marks Option D (Nitrogen, oxygen and chromium oxide). Note: Chemically, thermal decomposition of (NH₄)₂Cr₂O₇ produces Cr₂O₃, N₂, and H₂O.",
+            "hi": "आधिकारिक RRB JE उत्तर कुंजी / PDF के अनुसार विकल्प D (नाइट्रोजन, ऑक्सीजन और क्रोमियम ऑक्साइड)। नोट: रासायनिक रूप से (NH₄)₂Cr₂O₇ के ऊष्मीय अपघटन से Cr₂O₃, N₂ और H₂O बनते हैं।"
+          }
+        },
+        {
+          "id": "question-2",
+          "label": "Q2",
+          "title": {
+            "en": "Which of the following chemical equations is balanced?",
+            "hi": "निम्नलिखित में से कौन-सा रासायनिक समीकरण संतुलित है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "2H₂ + O₂ → 2H₂O",
+              "hi": "2H₂ + O₂ → 2H₂O"
+            },
+            {
+              "key": "B",
+              "en": "H₂O + O₂ → H₂O₂",
+              "hi": "H₂O + O₂ → H₂O₂"
+            },
+            {
+              "key": "C",
+              "en": "H₂ + O₂ → H₂O",
+              "hi": "H₂ + O₂ → H₂O"
+            },
+            {
+              "key": "D",
+              "en": "H₂ + 2O₂ → 2H₂O",
+              "hi": "H₂ + 2O₂ → 2H₂O"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "In 2H₂ + O₂ → 2H₂O, both sides have 4 hydrogen atoms and 2 oxygen atoms, so the equation is balanced.",
+            "hi": "2H₂ + O₂ → 2H₂O में दोनों ओर 4 हाइड्रोजन परमाणु और 2 ऑक्सीजन परमाणु हैं, अतः यह समीकरण संतुलित है।"
+          }
+        },
+        {
+          "id": "question-3",
+          "label": "Q3",
+          "title": {
+            "en": "The balanced equation which shows the decomposition of hydrogen peroxide is:",
+            "hi": "हाइड्रोजन पेरोक्साइड के अपघटन को दर्शाने वाला संतुलित समीकरण है:"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "2H₂O₂ → 2H₂O + O₂",
+              "hi": "2H₂O₂ → 2H₂O + O₂"
+            },
+            {
+              "key": "B",
+              "en": "2HO₂ → 2HO + O₂",
+              "hi": "2HO₂ → 2HO + O₂"
+            },
+            {
+              "key": "C",
+              "en": "H₂O₂ → 2H₂O + O₂",
+              "hi": "H₂O₂ → 2H₂O + O₂"
+            },
+            {
+              "key": "D",
+              "en": "H₂O₂ → H₂O + O₂",
+              "hi": "H₂O₂ → H₂O + O₂"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Hydrogen peroxide (H₂O₂) decomposes into water and oxygen gas according to the balanced equation 2H₂O₂ → 2H₂O + O₂.",
+            "hi": "हाइड्रोजन पेरोक्साइड (H₂O₂) संतुलित समीकरण 2H₂O₂ → 2H₂O + O₂ के अनुसार जल और ऑक्सीजन गैस में अपघटित होता है।"
+          }
+        },
+        {
+          "id": "question-4",
+          "label": "Q4",
+          "title": {
+            "en": "Which of the following statements is true for a balanced chemical equation?",
+            "hi": "संतुलित रासायनिक समीकरण के लिए निम्नलिखित में से कौन-सा कथन सत्य है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "The total mass of molecules is unequal on both sides.",
+              "hi": "दोनों ओर अणुओं का कुल द्रव्यमान असमान होता है।"
+            },
+            {
+              "key": "B",
+              "en": "The total number of moles is the same on both sides.",
+              "hi": "दोनों ओर मोलों की कुल संख्या समान होती है।"
+            },
+            {
+              "key": "C",
+              "en": "The total number of atoms of each element is the same on both sides.",
+              "hi": "दोनों ओर प्रत्येक तत्व के परमाणुओं की कुल संख्या समान होती है।"
+            },
+            {
+              "key": "D",
+              "en": "The total number of molecules is the same on both sides.",
+              "hi": "दोनों ओर अणुओं की कुल संख्या समान होती है।"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "By the law of conservation of mass, a balanced chemical equation has an equal number of atoms of each element on both sides.",
+            "hi": "द्रव्यमान संरक्षण के नियम के अनुसार, संतुलित रासायनिक समीकरण में दोनों ओर प्रत्येक तत्व के परमाणुओं की कुल संख्या समान होती है।"
+          }
+        },
+        {
+          "id": "question-5",
+          "label": "Q5",
+          "title": {
+            "en": "Which of the following is true for a balanced chemical equation?",
+            "hi": "संतुलित रासायनिक समीकरण के लिए निम्नलिखित में से क्या सत्य है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "The number of molecules on each side is always equal.",
+              "hi": "दोनों ओर अणुओं की संख्या सदैव बराबर होती है।"
+            },
+            {
+              "key": "B",
+              "en": "The products have more atoms than the reactants.",
+              "hi": "उत्पादों में अभिकारकों की तुलना में अधिक परमाणु होते हैं।"
+            },
+            {
+              "key": "C",
+              "en": "The mass of reactants is always greater than the mass of products.",
+              "hi": "अभिकारकों का द्रव्यमान सदैव उत्पादों के द्रव्यमान से अधिक होता है।"
+            },
+            {
+              "key": "D",
+              "en": "The total number of atoms for each element is the same on both sides of the equation.",
+              "hi": "समीकरण के दोनों ओर प्रत्येक तत्व के परमाणुओं की कुल संख्या समान होती है।"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "In a balanced chemical equation, the number of atoms of every element is equal on the reactant and product sides.",
+            "hi": "संतुलित रासायनिक समीकरण में अभिकारक और उत्पाद दोनों ओर प्रत्येक तत्व के परमाणुओं की कुल संख्या समान होती है।"
+          }
+        },
+        {
+          "id": "question-6",
+          "label": "Q6",
+          "title": {
+            "en": "Which of the following steps is the first step in balancing a chemical equation?",
+            "hi": "रासायनिक समीकरण को संतुलित करने में निम्नलिखित में से कौन-सा पहला चरण है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Writing the skeleton equation",
+              "hi": "कंकाली (असंतुलित) समीकरण लिखना"
+            },
+            {
+              "key": "B",
+              "en": "Balancing hydrogen atoms",
+              "hi": "हाइड्रोजन परमाणुओं को संतुलित करना"
+            },
+            {
+              "key": "C",
+              "en": "Adding coefficients randomly",
+              "hi": "यादृच्छिक रूप से गुणांक जोड़ना"
+            },
+            {
+              "key": "D",
+              "en": "Balancing oxygen atoms",
+              "hi": "ऑक्सीजन परमाणुओं को संतुलित करना"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "The first step in balancing any chemical equation is writing the correct unbalanced (skeleton) chemical equation with proper formulas.",
+            "hi": "किसी भी रासायनिक समीकरण को संतुलित करने का पहला चरण सही सूत्रों के साथ कंकाली (असंतुलित) समीकरण लिखना है।"
+          }
+        },
+        {
+          "id": "question-7",
+          "label": "Q7",
+          "title": {
+            "en": "Combination reaction can be represented as:",
+            "hi": "संयोजन अभिक्रिया को इस प्रकार दर्शाया जा सकता है:"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "AB + C → ABC",
+              "hi": "AB + C → ABC"
+            },
+            {
+              "key": "B",
+              "en": "ABC → AB + C",
+              "hi": "ABC → AB + C"
+            },
+            {
+              "key": "C",
+              "en": "AB + CD → AD + CD",
+              "hi": "AB + CD → AD + CD"
+            },
+            {
+              "key": "D",
+              "en": "AB + C → CB + A",
+              "hi": "AB + C → CB + A"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "In a combination reaction, two or more reactants combine to form a single product: AB + C → ABC.",
+            "hi": "संयोजन अभिक्रिया में दो या अधिक अभिकारक मिलकर एकल उत्पाद बनाते हैं: AB + C → ABC।"
+          }
+        },
+        {
+          "id": "question-8",
+          "label": "Q8",
+          "title": {
+            "en": "Which of the following best describes a combination reaction?",
+            "hi": "निम्नलिखित में से कौन संयोजन अभिक्रिया का सबसे अच्छा वर्णन करता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "A reaction where a product releases gas",
+              "hi": "एक अभिक्रिया जहाँ उत्पाद गैस छोड़ता है"
+            },
+            {
+              "key": "B",
+              "en": "A compound breaks down into simpler substances",
+              "hi": "एक यौगिक सरल पदार्थों में टूट जाता है"
+            },
+            {
+              "key": "C",
+              "en": "Ions exchange between two compounds",
+              "hi": "दो यौगिकों के बीच आयनों का आदान-प्रदान होता है"
+            },
+            {
+              "key": "D",
+              "en": "Two elements combine to form a compound",
+              "hi": "दो तत्व मिलकर एक यौगिक बनाते हैं"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "A combination reaction occurs when two or more elements or substances combine to form a single new compound.",
+            "hi": "संयोजन अभिक्रिया तब होती है जब दो या अधिक तत्व या पदार्थ मिलकर एक नया यौगिक बनाते हैं।"
+          }
+        },
+        {
+          "id": "question-9",
+          "label": "Q9",
+          "title": {
+            "en": "Oxidation of metals in the presence of acids or moisture is called:",
+            "hi": "अम्लों या नमी की उपस्थिति में धातुओं के ऑक्सीकरण को क्या कहा जाता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "neutralisation",
+              "hi": "उदासीनीकरण"
+            },
+            {
+              "key": "B",
+              "en": "corrosion",
+              "hi": "संक्षारण (कोरोजन)"
+            },
+            {
+              "key": "C",
+              "en": "rancidity",
+              "hi": "विकृतगंधिता"
+            },
+            {
+              "key": "D",
+              "en": "rusting",
+              "hi": "जंग लगना"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "The gradual deterioration (oxidation) of metals when exposed to moisture, air, or acids is called corrosion.",
+            "hi": "नमी, वायु या अम्लों के संपर्क में आने पर धातुओं के धीरे-धीरे ऑक्सीकरण (क्षरण) को संक्षारण (corrosion) कहते हैं।"
+          }
+        },
+        {
+          "id": "question-10",
+          "label": "Q10",
+          "title": {
+            "en": "When lead nitrate is heated, it decomposes to form lead monoxide (PbO), nitrogen dioxide (NO₂), and oxygen (O₂). The brown gas seen during the reaction is:",
+            "hi": "जब लेड नाइट्रेट को गर्म किया जाता है, तो यह अपघटित होकर लेड मोनोऑक्साइड (PbO), नाइट्रोजन डाइऑक्साइड (NO₂) और ऑक्सीजन (O₂) बनाता है। अभिक्रिया के दौरान दिखाई देने वाली भूरी गैस है:"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "nitric oxide (NO)",
+              "hi": "नाइट्रिक ऑक्साइड (NO)"
+            },
+            {
+              "key": "B",
+              "en": "nitrogen dioxide (NO₂)",
+              "hi": "नाइट्रोजन डाइऑक्साइड (NO₂)"
+            },
+            {
+              "key": "C",
+              "en": "lead monoxide (PbO)",
+              "hi": "लेड मोनोऑक्साइड (PbO)"
+            },
+            {
+              "key": "D",
+              "en": "oxygen (O₂)",
+              "hi": "ऑक्सीजन (O₂)"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Thermal decomposition of Pb(NO₃)₂ releases reddish-brown fumes of nitrogen dioxide (NO₂).",
+            "hi": "Pb(NO₃)₂ के ऊष्मीय अपघटन से नाइट्रोजन डाइऑक्साइड (NO₂) का भूरा धुआँ निकलता है।"
+          }
+        },
+        {
+          "id": "question-11",
+          "label": "Q11",
+          "title": {
+            "en": "What is formed when sodium sulfate reacts with barium chloride in a double displacement reaction?",
+            "hi": "जब द्विविस्थापन अभिक्रिया में सोडियम सल्फेट बेरियम क्लोराइड के साथ अभिक्रिया करता है, तो क्या बनता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Sodium chloride and barium hydroxide",
+              "hi": "सोडियम क्लोराइड और बेरियम हाइड्रॉक्साइड"
+            },
+            {
+              "key": "B",
+              "en": "Sodium hydroxide and barium chloride",
+              "hi": "सोडियम हाइड्रॉक्साइड और बेरियम क्लोराइड"
+            },
+            {
+              "key": "C",
+              "en": "Sodium sulfate and barium chloride",
+              "hi": "सोडियम सल्फेट और बेरियम क्लोराइड"
+            },
+            {
+              "key": "D",
+              "en": "Sodium chloride and barium sulfate",
+              "hi": "सोडियम क्लोराइड और बेरियम सल्फेट"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Na₂SO₄(aq) + BaCl₂(aq) → BaSO₄(s)↓ + 2NaCl(aq), producing sodium chloride and a white precipitate of barium sulfate.",
+            "hi": "Na₂SO₄ + BaCl₂ → BaSO₄↓ + 2NaCl, जिससे सोडियम क्लोराइड और बेरियम सल्फेट का सफेद अवक्षेप बनता है।"
+          }
+        },
+        {
+          "id": "question-12",
+          "label": "Q12",
+          "title": {
+            "en": "A double displacement reaction typically involves the exchange of:",
+            "hi": "द्विविस्थापन अभिक्रिया में सामान्यतः किसका आदान-प्रदान शामिल होता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "ions",
+              "hi": "आयन"
+            },
+            {
+              "key": "B",
+              "en": "protons",
+              "hi": "प्रोटॉन"
+            },
+            {
+              "key": "C",
+              "en": "electrons",
+              "hi": "इलेक्ट्रॉन"
+            },
+            {
+              "key": "D",
+              "en": "neutrons",
+              "hi": "न्यूट्रॉन"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Double displacement reactions occur via the mutual exchange of ions between two reacting compounds.",
+            "hi": "द्विविस्थापन अभिक्रियाओं में दो अभिकारक यौगिकों के बीच आयनों का परस्पर आदान-प्रदान होता है।"
+          }
+        },
+        {
+          "id": "question-13",
+          "label": "Q13",
+          "title": {
+            "en": "What is the result when sodium chloride and silver nitrate are mixed in a double displacement reaction?",
+            "hi": "जब द्विविस्थापन अभिक्रिया में सोडियम क्लोराइड और सिल्वर नाइट्रेट को मिलाया जाता है, तो क्या परिणाम होता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Formation of a precipitate",
+              "hi": "अवक्षेप का निर्माण"
+            },
+            {
+              "key": "B",
+              "en": "Formation of a salt",
+              "hi": "लवण का निर्माण"
+            },
+            {
+              "key": "C",
+              "en": "Formation of a gas",
+              "hi": "गैस का निर्माण"
+            },
+            {
+              "key": "D",
+              "en": "Formation of water",
+              "hi": "जल का निर्माण"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Mixing NaCl and AgNO₃ solutions forms an insoluble white precipitate of silver chloride (AgCl).",
+            "hi": "NaCl और AgNO₃ के विलयनों को मिलाने पर सिल्वर क्लोराइड (AgCl) का अघुलनशील सफेद अवक्षेप बनता है।"
+          }
+        },
+        {
+          "id": "question-14",
+          "label": "Q14",
+          "title": {
+            "en": "Which of the following statements best describes what happens in a double displacement reaction?",
+            "hi": "निम्नलिखित में से कौन-सा कथन द्विविस्थापन अभिक्रिया में होने वाली प्रक्रिया का सबसे अच्छा वर्णन करता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Two elements combine to form a compound.",
+              "hi": "दो तत्व मिलकर एक यौगिक बनाते हैं।"
+            },
+            {
+              "key": "B",
+              "en": "Electrons are transferred between atoms.",
+              "hi": "परमाणुओं के बीच इलेक्ट्रॉनों का स्थानांतरण होता है।"
+            },
+            {
+              "key": "C",
+              "en": "A compound breaks down into simpler substances.",
+              "hi": "एक यौगिक सरल पदार्थों में टूट जाता है।"
+            },
+            {
+              "key": "D",
+              "en": "Ions in two compounds switch places to form two new compounds.",
+              "hi": "दो यौगिकों में आयन अपना स्थान बदलकर दो नए यौगिक बनाते हैं।"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "In a double displacement reaction (AB + CD → AD + CB), the ions of two compounds exchange places to produce two new compounds.",
+            "hi": "द्विविस्थापन अभिक्रिया (AB + CD → AD + CB) में दो यौगिकों के आयन आपस में स्थान बदलकर दो नए यौगिक बनाते हैं।"
+          }
+        },
+        {
+          "id": "question-15",
+          "label": "Q15",
+          "title": {
+            "en": "Double displacement reactions usually occur in:",
+            "hi": "द्विविस्थापन अभिक्रियाएँ सामान्यतः किसमें होती हैं?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "gaseous state",
+              "hi": "गैसीय अवस्था"
+            },
+            {
+              "key": "B",
+              "en": "solid state",
+              "hi": "ठोस अवस्था"
+            },
+            {
+              "key": "C",
+              "en": "all three states",
+              "hi": "तीनों अवस्थाओं में"
+            },
+            {
+              "key": "D",
+              "en": "aqueous solution",
+              "hi": "जलीय विलयन"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Double displacement reactions typically occur in aqueous solutions where ionic compounds dissociate into free ions.",
+            "hi": "द्विविस्थापन अभिक्रियाएँ सामान्यतः जलीय विलयन में होती हैं जहाँ आयनिक यौगिक मुक्त आयनों में वियोजित हो जाते हैं।"
+          }
+        },
+        {
+          "id": "question-16",
+          "label": "Q16",
+          "title": {
+            "en": "Which of the following is an example of a decomposition reaction that occurs due to the application of electric current?",
+            "hi": "निम्नलिखित में से कौन विद्युत धारा के प्रवाह के कारण होने वाली अपघटन अभिक्रिया का उदाहरण है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Heating calcium carbonate",
+              "hi": "कैल्शियम कार्बोनेट को गर्म करना"
+            },
+            {
+              "key": "B",
+              "en": "Electrolysis of water",
+              "hi": "जल का विद्युत अपघटन"
+            },
+            {
+              "key": "C",
+              "en": "Decomposition of potassium permanganate by heat",
+              "hi": "ऊष्मा द्वारा पोटेशियम परमैंगनेट का अपघटन"
+            },
+            {
+              "key": "D",
+              "en": "Decomposition of sodium bicarbonate by heat",
+              "hi": "ऊष्मा द्वारा सोडियम बाइकार्बोनेट का अपघटन"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Electrolysis of water (2H₂O → 2H₂ + O₂) is an electrolytic decomposition reaction driven by electric current.",
+            "hi": "जल का विद्युत अपघटन (2H₂O → 2H₂ + O₂) विद्युत धारा द्वारा होने वाली अपघटन अभिक्रिया का उदाहरण है।"
+          }
+        },
+        {
+          "id": "question-17",
+          "label": "Q17",
+          "title": {
+            "en": "On oxidation, silver changes its colour to _______ and copper changes its colour to _______.",
+            "hi": "ऑक्सीकरण पर, चाँदी का रंग _______ हो जाता है और ताँबे का रंग _______ हो जाता है।"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "grey; blue",
+              "hi": "धूसर; नीला"
+            },
+            {
+              "key": "B",
+              "en": "black; green",
+              "hi": "काला; हरा"
+            },
+            {
+              "key": "C",
+              "en": "black; blue",
+              "hi": "काला; नीला"
+            },
+            {
+              "key": "D",
+              "en": "grey; green",
+              "hi": "धूसर; हरा"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "On corrosion/tarnishing in air, silver develops a black coating (Ag₂S) and copper develops a green coating (basic copper carbonate).",
+            "hi": "वायु में संक्षारण पर चाँदी पर काली परत (Ag₂S) और ताँबे पर हरी परत (क्षारीय कॉपर कार्बोनेट) जम जाती है।"
+          }
+        },
+        {
+          "id": "question-18",
+          "label": "Q18",
+          "title": {
+            "en": "When an aqueous solution of potassium iodide reacts with lead nitrate, what type of product is formed?",
+            "hi": "जब पोटेशियम आयोडाइड का जलीय विलयन लेड नाइट्रेट के साथ अभिक्रिया करता है, तो किस प्रकार का उत्पाद बनता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Lead iodide (precipitate)",
+              "hi": "लेड आयोडाइड (अवक्षेप)"
+            },
+            {
+              "key": "B",
+              "en": "Lead nitrate",
+              "hi": "लेड नाइट्रेट"
+            },
+            {
+              "key": "C",
+              "en": "Lead chloride",
+              "hi": "लेड क्लोराइड"
+            },
+            {
+              "key": "D",
+              "en": "Sodium nitrate",
+              "hi": "सोडियम नाइट्रेट"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Pb(NO₃)₂ + 2KI → PbI₂↓ + 2KNO₃ forms a yellow precipitate of lead iodide (PbI₂).",
+            "hi": "Pb(NO₃)₂ + 2KI → PbI₂↓ + 2KNO₃ अभिक्रिया में लेड आयोडाइड (PbI₂) का पीला अवक्षेप बनता है।"
+          }
+        },
+        {
+          "id": "question-19",
+          "label": "Q19",
+          "title": {
+            "en": "Which of the following reactions is an example of a precipitation reaction?",
+            "hi": "निम्नलिखित में से कौन-सी अभिक्रिया अवक्षेपण अभिक्रिया का उदाहरण है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "NaCl + AgNO₃ → NaNO₃ + AgCl",
+              "hi": "NaCl + AgNO₃ → NaNO₃ + AgCl"
+            },
+            {
+              "key": "B",
+              "en": "CaCO₃ → CaO + CO₂",
+              "hi": "CaCO₃ → CaO + CO₂"
+            },
+            {
+              "key": "C",
+              "en": "2H₂ + O₂ → 2H₂O",
+              "hi": "2H₂ + O₂ → 2H₂O"
+            },
+            {
+              "key": "D",
+              "en": "HCl + NaOH → NaCl + H₂O",
+              "hi": "HCl + NaOH → NaCl + H₂O"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "NaCl + AgNO₃ → NaNO₃ + AgCl produces an insoluble white precipitate of silver chloride (AgCl).",
+            "hi": "NaCl + AgNO₃ → NaNO₃ + AgCl में सिल्वर क्लोराइड (AgCl) का अघुलनशील सफेद अवक्षेप बनता है।"
+          }
+        },
+        {
+          "id": "question-20",
+          "label": "Q20",
+          "title": {
+            "en": "Which of the following combinations would produce a precipitate?",
+            "hi": "निम्नलिखित में से कौन-सा संयोजन अवक्षेप उत्पन्न करेगा?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "NaOH + FeCl₃",
+              "hi": "NaOH + FeCl₃"
+            },
+            {
+              "key": "B",
+              "en": "NaOH + NaCl",
+              "hi": "NaOH + NaCl"
+            },
+            {
+              "key": "C",
+              "en": "NaCl + KNO₃",
+              "hi": "NaCl + KNO₃"
+            },
+            {
+              "key": "D",
+              "en": "NaOH + Na₂SO₄",
+              "hi": "NaOH + Na₂SO₄"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "3NaOH + FeCl₃ → Fe(OH)₃↓ + 3NaCl forms a reddish-brown precipitate of iron(III) hydroxide.",
+            "hi": "3NaOH + FeCl₃ → Fe(OH)₃↓ + 3NaCl अभिक्रिया में आयरन(III) हाइड्रॉक्साइड का लाल-भूरा अवक्षेप बनता है।"
+          }
+        },
+        {
+          "id": "question-21",
+          "label": "Q21",
+          "title": {
+            "en": "What happens when sodium hydroxide reacts with copper (II) sulfate solution?",
+            "hi": "जब सोडियम हाइड्रॉक्साइड कॉपर (II) सल्फेट विलयन के साथ अभिक्रिया करता है तो क्या होता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Sodium sulfate is formed.",
+              "hi": "सोडियम सल्फेट बनता है।"
+            },
+            {
+              "key": "B",
+              "en": "Copper(II) hydroxide precipitates.",
+              "hi": "कॉपर(II) हाइड्रॉक्साइड अवक्षेपित होता है।"
+            },
+            {
+              "key": "C",
+              "en": "Copper metal is deposited.",
+              "hi": "ताँबा धातु जमा होती है।"
+            },
+            {
+              "key": "D",
+              "en": "No reaction occurs.",
+              "hi": "कोई अभिक्रिया नहीं होती।"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "2NaOH + CuSO₄ → Cu(OH)₂↓ + Na₂SO₄ produces a pale blue precipitate of copper(II) hydroxide.",
+            "hi": "2NaOH + CuSO₄ → Cu(OH)₂↓ + Na₂SO₄ में कॉपर(II) हाइड्रॉक्साइड का हल्का नीला अवक्षेप बनता है।"
+          }
+        },
+        {
+          "id": "question-22",
+          "label": "Q22",
+          "title": {
+            "en": "When sodium sulphate solution is added to barium chloride solution, precipitate of _______ is formed.",
+            "hi": "जब सोडियम सल्फेट विलयन को बेरियम क्लोराइड विलयन में मिलाया जाता है, तो _______ का अवक्षेप बनता है।"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "barium hydrogen sulphate",
+              "hi": "बेरियम हाइड्रोजन सल्फेट"
+            },
+            {
+              "key": "B",
+              "en": "barium sulphate",
+              "hi": "बेरियम सल्फेट"
+            },
+            {
+              "key": "C",
+              "en": "sodium hydrogen sulphate",
+              "hi": "सोडियम हाइड्रोजन सल्फेट"
+            },
+            {
+              "key": "D",
+              "en": "sodium chloride",
+              "hi": "सोडियम क्लोराइड"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Adding Na₂SO₄ to BaCl₂ yields an insoluble white precipitate of barium sulphate (BaSO₄).",
+            "hi": "Na₂SO₄ को BaCl₂ में मिलाने पर बेरियम सल्फेट (BaSO₄) का अघुलनशील सफेद अवक्षेप बनता है।"
+          }
+        },
+        {
+          "id": "question-23",
+          "label": "Q23",
+          "title": {
+            "en": "Which of the following represents a combination reaction?",
+            "hi": "निम्नलिखित में से कौन एक संयोजन अभिक्रिया को दर्शाता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "2KClO₃ → 2KCl + 3O₂",
+              "hi": "2KClO₃ → 2KCl + 3O₂"
+            },
+            {
+              "key": "B",
+              "en": "CaCO₃ → CaO + CO₂",
+              "hi": "CaCO₃ → CaO + CO₂"
+            },
+            {
+              "key": "C",
+              "en": "CaO + H₂O → Ca(OH)₂",
+              "hi": "CaO + H₂O → Ca(OH)₂"
+            },
+            {
+              "key": "D",
+              "en": "NaCl + AgNO₃ → AgCl + NaNO₃",
+              "hi": "NaCl + AgNO₃ → AgCl + NaNO₃"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Calcium oxide (quick lime) combines with water to form a single product, calcium hydroxide: CaO + H₂O → Ca(OH)₂.",
+            "hi": "कैल्शियम ऑक्साइड (बिना बुझा चूना) जल के साथ मिलकर एकल उत्पाद कैल्शियम हाइड्रॉक्साइड बनाता है: CaO + H₂O → Ca(OH)₂।"
+          }
+        },
+        {
+          "id": "question-24",
+          "label": "Q24",
+          "title": {
+            "en": "When two elements react to form a compound, it can be classified as:",
+            "hi": "जब दो तत्व अभिक्रिया करके एक यौगिक बनाते हैं, तो इसे किस रूप में वर्गीकृत किया जा सकता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "double displacement",
+              "hi": "द्विविस्थापन"
+            },
+            {
+              "key": "B",
+              "en": "combination",
+              "hi": "संयोजन"
+            },
+            {
+              "key": "C",
+              "en": "displacement",
+              "hi": "विस्थापन"
+            },
+            {
+              "key": "D",
+              "en": "decomposition",
+              "hi": "अपघटन"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Two elements reacting to form a single compound is a combination (synthesis) reaction.",
+            "hi": "दो तत्वों का मिलकर एक यौगिक बनाना संयोजन अभिक्रिया कहलाता है।"
+          }
+        },
+        {
+          "id": "question-25",
+          "label": "Q25",
+          "title": {
+            "en": "What is the general form of a combination reaction?",
+            "hi": "संयोजन अभिक्रिया का सामान्य रूप क्या है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "A → B + C",
+              "hi": "A → B + C"
+            },
+            {
+              "key": "B",
+              "en": "AB → A + B",
+              "hi": "AB → A + B"
+            },
+            {
+              "key": "C",
+              "en": "A + B → AB",
+              "hi": "A + B → AB"
+            },
+            {
+              "key": "D",
+              "en": "AB + CD → AC + BD",
+              "hi": "AB + CD → AC + BD"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "The general form of a combination reaction is A + B → AB.",
+            "hi": "संयोजन अभिक्रिया का सामान्य रूप A + B → AB होता है।"
+          }
+        },
+        {
+          "id": "question-26",
+          "label": "Q26",
+          "title": {
+            "en": "Neutralisation reaction is a type of:",
+            "hi": "उदासीनीकरण अभिक्रिया किसका एक प्रकार है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "combination reaction",
+              "hi": "संयोजन अभिक्रिया"
+            },
+            {
+              "key": "B",
+              "en": "displacement reaction",
+              "hi": "विस्थापन अभिक्रिया"
+            },
+            {
+              "key": "C",
+              "en": "decomposition reaction",
+              "hi": "अपघटन अभिक्रिया"
+            },
+            {
+              "key": "D",
+              "en": "double displacement reaction",
+              "hi": "द्विविस्थापन अभिक्रिया"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "In neutralisation (Acid + Base → Salt + Water), H⁺ and OH⁻ exchange partners with the salt ions, making it a double displacement reaction.",
+            "hi": "उदासीनीकरण (अम्ल + क्षार → लवण + जल) में आयनों का आदान-प्रदान होता है, इसलिए यह द्विविस्थापन अभिक्रिया का एक प्रकार है।"
+          }
+        },
+        {
+          "id": "question-27",
+          "label": "Q27",
+          "title": {
+            "en": "Which of the following is an example of exothermic combination reaction?",
+            "hi": "निम्नलिखित में से कौन ऊष्माक्षेपी संयोजन अभिक्रिया का उदाहरण है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Quick lime dissolved in water",
+              "hi": "बिना बुझे चूने को पानी में घोलना"
+            },
+            {
+              "key": "B",
+              "en": "Photosynthesis",
+              "hi": "प्रकाश संश्लेषण"
+            },
+            {
+              "key": "C",
+              "en": "Ammonium chloride dissolved in water",
+              "hi": "अमोनियम क्लोराइड को पानी में घोलना"
+            },
+            {
+              "key": "D",
+              "en": "Respiration",
+              "hi": "श्वसन"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Quick lime reacting with water (CaO + H₂O → Ca(OH)₂ + Heat) forms a single product while releasing a large amount of heat.",
+            "hi": "बिना बुझे चूने की जल से अभिक्रिया (CaO + H₂O → Ca(OH)₂ + ऊष्मा) में एकल उत्पाद बनता है और अधिक मात्रा में ऊष्मा निकलती है।"
+          }
+        },
+        {
+          "id": "question-28",
+          "label": "Q28",
+          "title": {
+            "en": "In a displacement reaction, if a more reactive metal displaces a less reactive metal from its salt solution, what is the result?",
+            "hi": "विस्थापन अभिक्रिया में, यदि अधिक अभिक्रियाशील धातु कम अभिक्रियाशील धातु को उसके लवण विलयन से विस्थापित करती है, तो इसका क्या परिणाम होता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "The less reactive metal is displaced and solidifies",
+              "hi": "कम अभिक्रियाशील धातु विस्थापित होकर ठोस हो जाती है"
+            },
+            {
+              "key": "B",
+              "en": "Formation of an insoluble salt",
+              "hi": "एक अघुलनशील लवण का निर्माण"
+            },
+            {
+              "key": "C",
+              "en": "The less reactive metal is displaced and the more reactive metal becomes a part of the compound",
+              "hi": "कम अभिक्रियाशील धातु विस्थापित हो जाती है और अधिक अभिक्रियाशील धातु यौगिक का हिस्सा बन जाती है"
+            },
+            {
+              "key": "D",
+              "en": "The more reactive metal remains unchanged",
+              "hi": "अधिक अभिक्रियाशील धातु अपरिवर्तित रहती है"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Official Testbook verified answer: Option C. In a displacement reaction (e.g., Fe + CuSO₄ → FeSO₄ + Cu), the less reactive metal is displaced and the more reactive metal becomes part of the salt compound.",
+            "hi": "टेस्टबुक सत्यापित उत्तर: विकल्प C। विस्थापन अभिक्रिया (जैसे Fe + CuSO₄ → FeSO₄ + Cu) में कम अभिक्रियाशील धातु विस्थापित होती है और अधिक अभिक्रियाशील धातु यौगिक का हिस्सा बन जाती है।"
+          }
+        },
+        {
+          "id": "question-29",
+          "label": "Q29",
+          "title": {
+            "en": "In a redox reaction, reduction can be described as:",
+            "hi": "रेडॉक्स अभिक्रिया में, अपचयन (reduction) को किस रूप में वर्णित किया जा सकता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "loss of electrons",
+              "hi": "इलेक्ट्रॉनों की हानि"
+            },
+            {
+              "key": "B",
+              "en": "addition of an electronegative element",
+              "hi": "विद्युत ऋणात्मक तत्व का जुड़ना"
+            },
+            {
+              "key": "C",
+              "en": "addition of oxygen",
+              "hi": "ऑक्सीजन का जुड़ना"
+            },
+            {
+              "key": "D",
+              "en": "addition of hydrogen",
+              "hi": "हाइड्रोजन का जुड़ना"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Reduction is defined as the gain of electrons, removal of oxygen, or addition of hydrogen.",
+            "hi": "अपचयन को इलेक्ट्रॉनों के ग्रहण, ऑक्सीजन के निष्कासन या हाइड्रोजन के जुड़ने के रूप में परिभाषित किया जाता है।"
+          }
+        },
+        {
+          "id": "question-30",
+          "label": "Q30",
+          "title": {
+            "en": "In the reaction MnO₂ + 4HCl → MnCl₂ + 2H₂O + Cl₂, what is being reduced?",
+            "hi": "अभिक्रिया MnO₂ + 4HCl → MnCl₂ + 2H₂O + Cl₂ में किसका अपचयन हो रहा है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Hydrogen (H)",
+              "hi": "हाइड्रोजन (H)"
+            },
+            {
+              "key": "B",
+              "en": "Oxygen (O)",
+              "hi": "ऑक्सीजन (O)"
+            },
+            {
+              "key": "C",
+              "en": "Manganese (Mn)",
+              "hi": "मैंगनीज (Mn)"
+            },
+            {
+              "key": "D",
+              "en": "Chlorine (Cl)",
+              "hi": "क्लोरीन (Cl)"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Manganese is reduced because its oxidation state decreases from +4 in MnO₂ to +2 in MnCl₂ (loss of oxygen).",
+            "hi": "मैंगनीज (Mn) का अपचयन होता है क्योंकि इसकी ऑक्सीकरण अवस्था MnO₂ में +4 से घटकर MnCl₂ में +2 हो जाती है।"
+          }
+        },
+        {
+          "id": "question-31",
+          "label": "Q31",
+          "title": {
+            "en": "In the reaction: Zn + CuSO₄ → ZnSO₄ + Cu, what happens to zinc?",
+            "hi": "अभिक्रिया Zn + CuSO₄ → ZnSO₄ + Cu में जिंक का क्या होता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Zinc is oxidised.",
+              "hi": "जिंक का ऑक्सीकरण होता है।"
+            },
+            {
+              "key": "B",
+              "en": "Zinc does not change.",
+              "hi": "जिंक में कोई परिवर्तन नहीं होता।"
+            },
+            {
+              "key": "C",
+              "en": "Zinc loses electrons.",
+              "hi": "जिंक इलेक्ट्रॉन खोता है।"
+            },
+            {
+              "key": "D",
+              "en": "Zinc is reduced.",
+              "hi": "जिंक का अपचयन होता है।"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Zinc is oxidised from Zn (0) to Zn²⁺ (+2) in ZnSO₄, while Cu²⁺ is reduced to Cu.",
+            "hi": "जिंक का Zn (0) से ZnSO₄ में Zn²⁺ (+2) तक ऑक्सीकरण होता है, जबकि Cu²⁺ का Cu में अपचयन होता है।"
+          }
+        },
+        {
+          "id": "question-32",
+          "label": "Q32",
+          "title": {
+            "en": "In the reaction CuO + H₂ → Cu + H₂O, the substance reduced is:",
+            "hi": "अभिक्रिया CuO + H₂ → Cu + H₂O में अपचयित होने वाला पदार्थ है:"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Cu",
+              "hi": "Cu"
+            },
+            {
+              "key": "B",
+              "en": "H₂",
+              "hi": "H₂"
+            },
+            {
+              "key": "C",
+              "en": "CuO",
+              "hi": "CuO"
+            },
+            {
+              "key": "D",
+              "en": "H₂O",
+              "hi": "H₂O"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Copper(II) oxide (CuO) loses oxygen to form Cu, so CuO is the substance reduced.",
+            "hi": "कॉपर(II) ऑक्साइड (CuO) ऑक्सीजन खोकर Cu बनाता है, इसलिए CuO अपचयित होने वाला पदार्थ है।"
+          }
+        },
+        {
+          "id": "question-33",
+          "label": "Q33",
+          "title": {
+            "en": "When hydrogen gas is passed through heated black copper (II) oxide, it:",
+            "hi": "जब गर्म काले कॉपर (II) ऑक्साइड के ऊपर से हाइड्रोजन गैस प्रवाहित की जाती है, तो यह:"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "oxidises to form bluish copper solution",
+              "hi": "ऑक्सीकृत होकर नीला कॉपर विलयन बनाता है"
+            },
+            {
+              "key": "B",
+              "en": "oxidises to form brownish copper metal",
+              "hi": "ऑक्सीकृत होकर भूरी ताँबा धातु बनाता है"
+            },
+            {
+              "key": "C",
+              "en": "reduces to form bluish copper solution",
+              "hi": "अपचयित होकर नीला कॉपर विलयन बनाता है"
+            },
+            {
+              "key": "D",
+              "en": "reduces to form brownish copper metal",
+              "hi": "अपचयित होकर भूरी ताँबा धातु बनाता है"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Hydrogen reduces heated black CuO to reddish-brown copper metal: CuO + H₂ → Cu + H₂O.",
+            "hi": "हाइड्रोजन गर्म काले CuO को अपचयित करके लाल-भूरी ताँबा धातु बनाता है: CuO + H₂ → Cu + H₂O।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "acids-bases-and-salts-upload-002",
+      "name": {
+        "en": "Acids, Bases and Salts",
+        "hi": "अम्ल, क्षारक एवं लवण"
+      },
+      "questions": [
+        {
+          "id": "question-34",
+          "label": "Q34",
+          "title": {
+            "en": "Which ion is responsible for the acidic properties of acids?",
+            "hi": "अम्लों के अम्लीय गुणों के लिए कौन-सा आयन उत्तरदायी है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "H⁺",
+              "hi": "H⁺"
+            },
+            {
+              "key": "B",
+              "en": "Cl⁻",
+              "hi": "Cl⁻"
+            },
+            {
+              "key": "C",
+              "en": "OH⁻",
+              "hi": "OH⁻"
+            },
+            {
+              "key": "D",
+              "en": "Na⁺",
+              "hi": "Na⁺"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Acids produce hydrogen ions (H⁺ / H₃O⁺) in aqueous solution, which are responsible for their acidic properties.",
+            "hi": "अम्ल जलीय विलयन में हाइड्रोजन आयन (H⁺ / H₃O⁺) उत्पन्न करते हैं, जो उनके अम्लीय गुणों के लिए उत्तरदायी होते हैं।"
+          }
+        },
+        {
+          "id": "question-35",
+          "label": "Q35",
+          "title": {
+            "en": "People having acidity problems are treated with antacids that contain which of the following?",
+            "hi": "एसिडिटी (अम्लता) की समस्या वाले लोगों का उपचार एंटासिड (प्रतिअम्ल) से किया जाता है, जिसमें निम्नलिखित में से क्या होता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Milk of magnesia",
+              "hi": "मिल्क ऑफ मैग्नेशिया"
+            },
+            {
+              "key": "B",
+              "en": "Quick lime",
+              "hi": "बिना बुझा चूना"
+            },
+            {
+              "key": "C",
+              "en": "Hydrochloric acid",
+              "hi": "हाइड्रोक्लोरिक अम्ल"
+            },
+            {
+              "key": "D",
+              "en": "Lime water",
+              "hi": "चूने का पानी"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Milk of magnesia (magnesium hydroxide, Mg(OH)₂) is a mild base commonly used in antacids to neutralise excess stomach acid.",
+            "hi": "मिल्क ऑफ मैग्नेशिया (मैग्नीशियम हाइड्रॉक्साइड, Mg(OH)₂) एक दुर्बल क्षार है जिसका उपयोग पेट के अतिरिक्त अम्ल को उदासीन करने के लिए एंटासिड में किया जाता है।"
+          }
+        },
+        {
+          "id": "question-36",
+          "label": "Q36",
+          "title": {
+            "en": "Baking soda, commonly used in households, is also known by its chemical name:",
+            "hi": "घरों में सामान्यतः उपयोग किए जाने वाले बेकिंग सोडा को इसके रासायनिक नाम से भी जाना जाता है:"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "sodium carbonate",
+              "hi": "सोडियम कार्बोनेट"
+            },
+            {
+              "key": "B",
+              "en": "magnesium hydroxide",
+              "hi": "मैग्नीशियम हाइड्रॉक्साइड"
+            },
+            {
+              "key": "C",
+              "en": "sodium bicarbonate",
+              "hi": "सोडियम बाइकार्बोनेट"
+            },
+            {
+              "key": "D",
+              "en": "calcium carbonate",
+              "hi": "कैल्शियम कार्बोनेट"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Baking soda has the chemical formula NaHCO₃ and chemical name sodium bicarbonate (sodium hydrogen carbonate).",
+            "hi": "बेकिंग सोडा का रासायनिक सूत्र NaHCO₃ और रासायनिक नाम सोडियम बाइकार्बोनेट (सोडियम हाइड्रोजन कार्बोनेट) है।"
+          }
+        },
+        {
+          "id": "question-37",
+          "label": "Q37",
+          "title": {
+            "en": "What is the difference between baking powder and baking soda?",
+            "hi": "बेकिंग पाउडर और बेकिंग सोडा के बीच क्या अंतर है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Baking powder is a mixture of baking soda and hydrochloric acid.",
+              "hi": "बेकिंग पाउडर, बेकिंग सोडा और हाइड्रोक्लोरिक अम्ल का मिश्रण है।"
+            },
+            {
+              "key": "B",
+              "en": "Baking powder is a mixture of baking soda and tartaric acid.",
+              "hi": "बेकिंग पाउडर, बेकिंग सोडा और टार्टरिक अम्ल का मिश्रण है।"
+            },
+            {
+              "key": "C",
+              "en": "Baking soda is a mixture of baking powder and hydrochloric acid.",
+              "hi": "बेकिंग सोडा, बेकिंग पाउडर और हाइड्रोक्लोरिक अम्ल का मिश्रण है।"
+            },
+            {
+              "key": "D",
+              "en": "Baking soda is a mixture of baking powder and tartaric acid.",
+              "hi": "बेकिंग सोडा, बेकिंग पाउडर और टार्टरिक अम्ल का मिश्रण है।"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Baking soda is pure NaHCO₃, whereas baking powder is a mixture of baking soda and a mild edible acid such as tartaric acid.",
+            "hi": "बेकिंग सोडा शुद्ध NaHCO₃ है, जबकि बेकिंग पाउडर, बेकिंग सोडा और टार्टरिक अम्ल जैसे मंद खाद्य अम्ल का मिश्रण है।"
+          }
+        },
+        {
+          "id": "question-38",
+          "label": "Q38",
+          "title": {
+            "en": "What is the role of chlorine gas in the preparation of bleaching powder?",
+            "hi": "विरंजक चूर्ण (ब्लीचिंग पाउडर) के निर्माण में क्लोरीन गैस की क्या भूमिका होती है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "It is used as a catalyst for the reaction.",
+              "hi": "इसका उपयोग अभिक्रिया के लिए उत्प्रेरक के रूप में किया जाता है।"
+            },
+            {
+              "key": "B",
+              "en": "It is used to neutralise calcium hydroxide.",
+              "hi": "इसका उपयोग कैल्शियम हाइड्रॉक्साइड को उदासीन करने के लिए किया जाता है।"
+            },
+            {
+              "key": "C",
+              "en": "It reacts with water to produce hydrogen peroxide.",
+              "hi": "यह जल से अभिक्रिया करके हाइड्रोजन पेरोक्साइड बनाती है।"
+            },
+            {
+              "key": "D",
+              "en": "It reacts with dry slaked lime to form bleaching powder.",
+              "hi": "यह शुष्क बुझे हुए चूने से अभिक्रिया करके विरंजक चूर्ण बनाती है।"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Bleaching powder (CaOCl₂) is produced by the action of chlorine gas on dry slaked lime [Ca(OH)₂].",
+            "hi": "शुष्क बुझे हुए चूने [Ca(OH)₂] पर क्लोरीन गैस की अभिक्रिया से विरंजक चूर्ण (CaOCl₂) बनता है।"
+          }
+        },
+        {
+          "id": "question-39",
+          "label": "Q39",
+          "title": {
+            "en": "Which reactants are used to prepare bleaching powder?",
+            "hi": "विरंजक चूर्ण (ब्लीचिंग पाउडर) तैयार करने के लिए किन अभिकारकों का उपयोग किया जाता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Calcium hydroxide and hydrochloric acid",
+              "hi": "कैल्शियम हाइड्रॉक्साइड और हाइड्रोक्लोरिक अम्ल"
+            },
+            {
+              "key": "B",
+              "en": "Chlorine and water",
+              "hi": "क्लोरीन और जल"
+            },
+            {
+              "key": "C",
+              "en": "Chlorine gas and dry calcium hydroxide",
+              "hi": "क्लोरीन गैस और शुष्क कैल्शियम हाइड्रॉक्साइड"
+            },
+            {
+              "key": "D",
+              "en": "Lime and sulphuric acid",
+              "hi": "चूना और सल्फ्यूरिक अम्ल"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Bleaching powder is manufactured by passing chlorine gas over dry calcium hydroxide (dry slaked lime).",
+            "hi": "शुष्क कैल्शियम हाइड्रॉक्साइड (बुझे चूने) पर क्लोरीन गैस प्रवाहित करके विरंजक चूर्ण बनाया जाता है।"
+          }
+        },
+        {
+          "id": "question-40",
+          "label": "Q40",
+          "title": {
+            "en": "The reactants that are used for the production of bleaching powder are:",
+            "hi": "विरंजक चूर्ण के उत्पादन के लिए उपयोग किए जाने वाले अभिकारक हैं:"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "CaOH + Cl₂",
+              "hi": "CaOH + Cl₂"
+            },
+            {
+              "key": "B",
+              "en": "CaO + Cl",
+              "hi": "CaO + Cl"
+            },
+            {
+              "key": "C",
+              "en": "Ca(OH)₂ + Cl₂",
+              "hi": "Ca(OH)₂ + Cl₂"
+            },
+            {
+              "key": "D",
+              "en": "CaO + Cl₂",
+              "hi": "CaO + Cl₂"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "The chemical reactants for producing bleaching powder are dry calcium hydroxide and chlorine gas: Ca(OH)₂ + Cl₂ → CaOCl₂ + H₂O.",
+            "hi": "विरंजक चूर्ण बनाने के अभिकारक शुष्क कैल्शियम हाइड्रॉक्साइड और क्लोरीन गैस हैं: Ca(OH)₂ + Cl₂ → CaOCl₂ + H₂O।"
+          }
+        },
+        {
+          "id": "question-41",
+          "label": "Q41",
+          "title": {
+            "en": "Why is bleaching powder used for disinfecting drinking water?",
+            "hi": "पीने के पानी को कीटाणुरहित करने के लिए विरंजक चूर्ण का उपयोग क्यों किया जाता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "It neutralises the water.",
+              "hi": "यह पानी को उदासीन करता है।"
+            },
+            {
+              "key": "B",
+              "en": "It reduces the hardness of water.",
+              "hi": "यह पानी की कठोरता को कम करता है।"
+            },
+            {
+              "key": "C",
+              "en": "It provides an acidic medium.",
+              "hi": "यह अम्लीय माध्यम प्रदान करता है।"
+            },
+            {
+              "key": "D",
+              "en": "It releases chlorine, which kills germs.",
+              "hi": "यह क्लोरीन मुक्त करता है, जो कीटाणुओं को मारता है।"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Bleaching powder releases free chlorine in water, which acts as a strong oxidising disinfectant that kills harmful germs.",
+            "hi": "विरंजक चूर्ण पानी में क्लोरीन मुक्त करता है, जो हानिकारक कीटाणुओं को नष्ट करके पानी को रोगाणुमुक्त बनाता है।"
+          }
+        },
+        {
+          "id": "question-42",
+          "label": "Q42",
+          "title": {
+            "en": "Which of the following reactions leads to the production of bleaching powder?",
+            "hi": "निम्नलिखित में से किस अभिक्रिया से विरंजक चूर्ण का उत्पादन होता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "CaO + H₂O → Ca(OH)₂",
+              "hi": "CaO + H₂O → Ca(OH)₂"
+            },
+            {
+              "key": "B",
+              "en": "Ca(OH)₂ + Cl₂ → CaOCl₂ + H₂O",
+              "hi": "Ca(OH)₂ + Cl₂ → CaOCl₂ + H₂O"
+            },
+            {
+              "key": "C",
+              "en": "CaCO₃ + HCl → CaCl₂ + CO₂ + H₂O",
+              "hi": "CaCO₃ + HCl → CaCl₂ + CO₂ + H₂O"
+            },
+            {
+              "key": "D",
+              "en": "Ca(OH)₂ + CO₂ → CaCO₃ + H₂O",
+              "hi": "Ca(OH)₂ + CO₂ → CaCO₃ + H₂O"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Dry slaked lime reacts with chlorine gas to form bleaching powder and water: Ca(OH)₂ + Cl₂ → CaOCl₂ + H₂O.",
+            "hi": "शुष्क बुझा चूना क्लोरीन गैस से अभिक्रिया कर विरंजक चूर्ण और जल बनाता है: Ca(OH)₂ + Cl₂ → CaOCl₂ + H₂O।"
+          }
+        },
+        {
+          "id": "question-43",
+          "label": "Q43",
+          "title": {
+            "en": "Which ion reduces at the cathode during electrolysis of fresh brine solution?",
+            "hi": "ताजे ब्राइन (लवण जल) विलयन के विद्युत अपघटन के दौरान कैथोड पर कौन-सा आयन अपचयित होता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Na⁺",
+              "hi": "Na⁺"
+            },
+            {
+              "key": "B",
+              "en": "OH⁻",
+              "hi": "OH⁻"
+            },
+            {
+              "key": "C",
+              "en": "H⁺",
+              "hi": "H⁺"
+            },
+            {
+              "key": "D",
+              "en": "Cl⁻",
+              "hi": "Cl⁻"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "In the electrolysis of aqueous NaCl (brine), H⁺ ions from water are preferentially reduced at the cathode to evolve H₂ gas (2H⁺ + 2e⁻ → H₂).",
+            "hi": "जलीय NaCl (ब्राइन) के विद्युत अपघटन में कैथोड पर जल के H⁺ आयन प्राथमिकता से अपचयित होकर H₂ गैस बनाते हैं।"
+          }
+        },
+        {
+          "id": "question-44",
+          "label": "Q44",
+          "title": {
+            "en": "20 ml of NaOH is neutralised by 10 ml of HNO₃. How much NaOH will be required to neutralise 15 ml of HNO₃?",
+            "hi": "20 मिली NaOH को 10 मिली HNO₃ द्वारा उदासीन किया जाता है। 15 मिली HNO₃ को उदासीन करने के लिए कितने NaOH की आवश्यकता होगी?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "25 ml",
+              "hi": "25 मिली"
+            },
+            {
+              "key": "B",
+              "en": "30 ml",
+              "hi": "30 मिली"
+            },
+            {
+              "key": "C",
+              "en": "20 ml",
+              "hi": "20 मिली"
+            },
+            {
+              "key": "D",
+              "en": "40 ml",
+              "hi": "40 मिली"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Since 10 ml of HNO₃ neutralises 20 ml of NaOH (a 1:2 ratio), 15 ml of HNO₃ requires 15 × 2 = 30 ml of NaOH.",
+            "hi": "चूंकि 10 मिली HNO₃, 20 मिली NaOH को उदासीन करता है (1:2 अनुपात), इसलिए 15 मिली HNO₃ के लिए 15 × 2 = 30 मिली NaOH की आवश्यकता होगी।"
+          }
+        },
+        {
+          "id": "question-45",
+          "label": "Q45",
+          "title": {
+            "en": "Which of the following is the product of the neutralisation of hydrochloric acid (HCl) with sodium hydroxide (NaOH)?",
+            "hi": "सोडियम हाइड्रॉक्साइड (NaOH) के साथ हाइड्रोक्लोरिक अम्ल (HCl) के उदासीनीकरण का उत्पाद निम्नलिखित में से कौन-सा है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Sodium hydroxide and water",
+              "hi": "सोडियम हाइड्रॉक्साइड और जल"
+            },
+            {
+              "key": "B",
+              "en": "Sodium chloride and water",
+              "hi": "सोडियम क्लोराइड और जल"
+            },
+            {
+              "key": "C",
+              "en": "Sodium chloride and hydrogen gas",
+              "hi": "सोडियम क्लोराइड और हाइड्रोजन गैस"
+            },
+            {
+              "key": "D",
+              "en": "Sodium hydroxide and hydrochloric acid",
+              "hi": "सोडियम हाइड्रॉक्साइड और हाइड्रोक्लोरिक अम्ल"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "HCl + NaOH → NaCl + H₂O produces sodium chloride (salt) and water.",
+            "hi": "HCl + NaOH → NaCl + H₂O अभिक्रिया से सोडियम क्लोराइड (लवण) और जल बनते हैं।"
+          }
+        },
+        {
+          "id": "question-46",
+          "label": "Q46",
+          "title": {
+            "en": "Which of the following reactions does NOT represent a neutralisation reaction?",
+            "hi": "निम्नलिखित में से कौन-सी अभिक्रिया उदासीनीकरण अभिक्रिया को नहीं दर्शाती है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "CH₃COOH + NaOH → CH₃COONa + H₂O",
+              "hi": "CH₃COOH + NaOH → CH₃COONa + H₂O"
+            },
+            {
+              "key": "B",
+              "en": "HCl + NaOH → NaCl + H₂O",
+              "hi": "HCl + NaOH → NaCl + H₂O"
+            },
+            {
+              "key": "C",
+              "en": "Na₂CO₃ + HCl → NaCl + CO₂ + H₂O",
+              "hi": "Na₂CO₃ + HCl → NaCl + CO₂ + H₂O"
+            },
+            {
+              "key": "D",
+              "en": "H₂SO₄ + Ca(OH)₂ → CaSO₄ + 2H₂O",
+              "hi": "H₂SO₄ + Ca(OH)₂ → CaSO₄ + 2H₂O"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "A classic neutralisation reaction is between an acid and a base forming only salt and water; Na₂CO₃ + HCl is a metal carbonate + acid reaction releasing CO₂.",
+            "hi": "मानक उदासीनीकरण अभिक्रिया अम्ल और क्षार के बीच होकर केवल लवण व जल बनाती है; Na₂CO₃ + HCl धातु कार्बोनेट की अम्ल से अभिक्रिया है जिसमें CO₂ निकलती है।"
+          }
+        },
+        {
+          "id": "question-47",
+          "label": "Q47",
+          "title": {
+            "en": "When Plaster of Paris is mixed with water, it undergoes which of the following changes?",
+            "hi": "जब प्लास्टर ऑफ पेरिस को पानी में मिलाया जाता है, तो इसमें निम्नलिखित में से कौन-सा परिवर्तन होता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "It dissolves completely.",
+              "hi": "यह पूरी तरह घुल जाता है।"
+            },
+            {
+              "key": "B",
+              "en": "It loses all its water molecules.",
+              "hi": "यह अपने सभी जल के अणु खो देता है।"
+            },
+            {
+              "key": "C",
+              "en": "It produces a gas.",
+              "hi": "यह एक गैस उत्पन्न करता है।"
+            },
+            {
+              "key": "D",
+              "en": "It changes to gypsum.",
+              "hi": "यह जिप्सम में बदल जाता है।"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Plaster of Paris (CaSO₄·½H₂O) absorbs water and sets into a hard solid mass of gypsum (CaSO₄·2H₂O).",
+            "hi": "प्लास्टर ऑफ पेरिस (CaSO₄·½H₂O) जल के साथ मिलकर कठोर ठोस जिप्सम (CaSO₄·2H₂O) में बदल जाता है।"
+          }
+        },
+        {
+          "id": "question-48",
+          "label": "Q48",
+          "title": {
+            "en": "The chemical name for 'Plaster of Paris' is:",
+            "hi": "'प्लास्टर ऑफ पेरिस' का रासायनिक नाम है:"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "calcium chloride hexahydrate",
+              "hi": "कैल्शियम क्लोराइड हेक्साहाइड्रेट"
+            },
+            {
+              "key": "B",
+              "en": "calcium sulphate dihydrate",
+              "hi": "कैल्शियम सल्फेट डाइहाइड्रेट"
+            },
+            {
+              "key": "C",
+              "en": "calcium chloride semihydrate",
+              "hi": "कैल्शियम क्लोराइड सेमीहाइड्रेट"
+            },
+            {
+              "key": "D",
+              "en": "calcium sulphate hemihydrate",
+              "hi": "कैल्शियम सल्फेट हेमीहाइड्रेट"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Plaster of Paris is calcium sulphate hemihydrate (CaSO₄·½H₂O).",
+            "hi": "प्लास्टर ऑफ पेरिस का रासायनिक नाम कैल्शियम सल्फेट हेमीहाइड्रेट (CaSO₄·½H₂O) है।"
+          }
+        },
+        {
+          "id": "question-49",
+          "label": "Q49",
+          "title": {
+            "en": "When sodium carbonate (Na₂CO₃) is dissolved in water, the resulting solution becomes:",
+            "hi": "जब सोडियम कार्बोनेट (Na₂CO₃) को पानी में घोला जाता है, तो परिणामी विलयन हो जाता है:"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "neutral",
+              "hi": "उदासीन"
+            },
+            {
+              "key": "B",
+              "en": "highly reactive with sodium chloride",
+              "hi": "सोडियम क्लोराइड के साथ अत्यधिक अभिक्रियाशील"
+            },
+            {
+              "key": "C",
+              "en": "acidic",
+              "hi": "अम्लीय"
+            },
+            {
+              "key": "D",
+              "en": "basic",
+              "hi": "क्षारीय"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Sodium carbonate is a salt of a strong base (NaOH) and a weak acid (H₂CO₃), so its aqueous solution is basic (pH > 7).",
+            "hi": "सोडियम कार्बोनेट प्रबल क्षार (NaOH) और दुर्बल अम्ल (H₂CO₃) का लवण है, इसलिए इसका जलीय विलयन क्षारीय होता है।"
+          }
+        },
+        {
+          "id": "question-50",
+          "label": "Q50",
+          "title": {
+            "en": "What is the process by which sodium hydroxide is prepared?",
+            "hi": "सोडियम हाइड्रॉक्साइड किस प्रक्रिया द्वारा तैयार किया जाता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Chlor-alkali process",
+              "hi": "क्लोर-क्षार प्रक्रिया"
+            },
+            {
+              "key": "B",
+              "en": "Solvay's process",
+              "hi": "सॉल्वे प्रक्रिया"
+            },
+            {
+              "key": "C",
+              "en": "Contact process",
+              "hi": "संपर्क प्रक्रिया"
+            },
+            {
+              "key": "D",
+              "en": "Haber's process",
+              "hi": "हैबर प्रक्रिया"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Sodium hydroxide (NaOH) is manufactured by the chlor-alkali process via electrolysis of aqueous NaCl (brine).",
+            "hi": "सोडियम हाइड्रॉक्साइड (NaOH) का निर्माण ब्राइन (जलीय NaCl) के विद्युत अपघटन द्वारा क्लोर-क्षार प्रक्रिया से किया जाता है।"
+          }
+        },
+        {
+          "id": "question-51",
+          "label": "Q51",
+          "title": {
+            "en": "What industrial method is most typically used to produce sodium hydroxide (NaOH)?",
+            "hi": "सोडियम हाइड्रॉक्साइड (NaOH) के उत्पादन के लिए सामान्यतः किस औद्योगिक विधि का उपयोग किया जाता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Electrolysis of brine",
+              "hi": "ब्राइन का विद्युत अपघटन"
+            },
+            {
+              "key": "B",
+              "en": "Castner-Kellner process",
+              "hi": "कास्टनर-केल्नर प्रक्रिया"
+            },
+            {
+              "key": "C",
+              "en": "Contact process",
+              "hi": "संपर्क प्रक्रिया"
+            },
+            {
+              "key": "D",
+              "en": "Haber process",
+              "hi": "हैबर प्रक्रिया"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Industrially, NaOH is most typically produced by the electrolysis of brine (chlor-alkali process).",
+            "hi": "औद्योगिक रूप से NaOH का उत्पादन मुख्यतः ब्राइन के विद्युत अपघटन (क्लोर-क्षार प्रक्रिया) द्वारा किया जाता है।"
+          }
+        },
+        {
+          "id": "question-52",
+          "label": "Q52",
+          "title": {
+            "en": "Washing soda (Na₂CO₃·10H₂O) is obtained from which compound in the Solvay process?",
+            "hi": "सॉल्वे प्रक्रिया में धावन सोडा (Na₂CO₃·10H₂O) किस यौगिक से प्राप्त किया जाता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Sodium sulphate",
+              "hi": "सोडियम सल्फेट"
+            },
+            {
+              "key": "B",
+              "en": "Sodium chloride",
+              "hi": "सोडियम क्लोराइड"
+            },
+            {
+              "key": "C",
+              "en": "Sodium bicarbonate",
+              "hi": "सोडियम बाइकार्बोनेट"
+            },
+            {
+              "key": "D",
+              "en": "Sodium hydroxide",
+              "hi": "सोडियम हाइड्रॉक्साइड"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "In the Solvay process, heating sodium bicarbonate (NaHCO₃) gives sodium carbonate, which upon recrystallisation yields washing soda (Na₂CO₃·10H₂O).",
+            "hi": "सॉल्वे प्रक्रिया में सोडियम बाइकार्बोनेट (NaHCO₃) को गर्म करके सोडियम कार्बोनेट प्राप्त किया जाता है, जिसके पुनः क्रिस्टलीकरण से धावन सोडा बनता है।"
+          }
+        },
+        {
+          "id": "question-53",
+          "label": "Q53",
+          "title": {
+            "en": "Which of the following best describes a common industrial use of washing soda?",
+            "hi": "निम्नलिखित में से कौन धावन सोडा के सामान्य औद्योगिक उपयोग का सबसे अच्छा वर्णन करता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Cement production",
+              "hi": "सीमेंट उत्पादन"
+            },
+            {
+              "key": "B",
+              "en": "Fertiliser manufacturing",
+              "hi": "उर्वरक निर्माण"
+            },
+            {
+              "key": "C",
+              "en": "Vinegar production",
+              "hi": "सिरका उत्पादन"
+            },
+            {
+              "key": "D",
+              "en": "Glass manufacturing",
+              "hi": "काँच निर्माण"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Washing soda (sodium carbonate) is widely used in glass, soap, and paper manufacturing industries.",
+            "hi": "धावन सोडा (सोडियम कार्बोनेट) का व्यापक उपयोग काँच, साबुन और कागज निर्माण उद्योगों में किया जाता है।"
+          }
+        },
+        {
+          "id": "question-54",
+          "label": "Q54",
+          "title": {
+            "en": "What is the molecular formula of washing soda?",
+            "hi": "धावन सोडा (वॉशिंग सोडा) का आणविक सूत्र क्या है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "NaCl",
+              "hi": "NaCl"
+            },
+            {
+              "key": "B",
+              "en": "NaHCO₃",
+              "hi": "NaHCO₃"
+            },
+            {
+              "key": "C",
+              "en": "Na₂CO₃",
+              "hi": "Na₂CO₃"
+            },
+            {
+              "key": "D",
+              "en": "Na₂CO₃·10H₂O",
+              "hi": "Na₂CO₃·10H₂O"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Washing soda is sodium carbonate decahydrate, with formula Na₂CO₃·10H₂O.",
+            "hi": "धावन सोडा सोडियम कार्बोनेट डेकाहाइड्रेट होता है, जिसका सूत्र Na₂CO₃·10H₂O है।"
+          }
+        },
+        {
+          "id": "question-55",
+          "label": "Q55",
+          "title": {
+            "en": "Washing soda is represented by Na₂CO₃·xH₂O. The value of 'x' is equal to:",
+            "hi": "धावन सोडा को Na₂CO₃·xH₂O द्वारा दर्शाया जाता है। 'x' का मान बराबर है:"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "6",
+              "hi": "6"
+            },
+            {
+              "key": "B",
+              "en": "8",
+              "hi": "8"
+            },
+            {
+              "key": "C",
+              "en": "10",
+              "hi": "10"
+            },
+            {
+              "key": "D",
+              "en": "2",
+              "hi": "2"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Washing soda contains 10 molecules of water of crystallisation (Na₂CO₃·10H₂O), so x = 10.",
+            "hi": "धावन सोडा में क्रिस्टलन जल के 10 अणु होते हैं (Na₂CO₃·10H₂O), अतः x = 10।"
+          }
+        },
+        {
+          "id": "question-56",
+          "label": "Q56",
+          "title": {
+            "en": "When washing soda is exposed to hot atmosphere for a long time, it:",
+            "hi": "जब धावन सोडा को लंबे समय तक गर्म वातावरण में खुला रखा जाता है, तो यह:"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "gains heat from the Sun and becomes dry",
+              "hi": "सूर्य से ऊष्मा प्राप्त करके सूख जाता है"
+            },
+            {
+              "key": "B",
+              "en": "loses water molecules but remains in crystal form",
+              "hi": "जल के अणु खो देता है लेकिन क्रिस्टल रूप में रहता है"
+            },
+            {
+              "key": "C",
+              "en": "loses water molecules and becomes powdery",
+              "hi": "जल के अणु खो देता है और चूर्ण (पाउडर) जैसा हो जाता है"
+            },
+            {
+              "key": "D",
+              "en": "gains water molecules and dissolves in them",
+              "hi": "जल के अणु ग्रहण कर उनमें घुल जाता है"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Due to efflorescence, washing soda loses water of crystallisation on exposure to dry/hot air and turns into a white powder (Na₂CO₃·H₂O).",
+            "hi": "उत्फुल्लन (efflorescence) के कारण धावन सोडा गर्म वायु में क्रिस्टलन जल खो देता है और सफेद पाउडर में बदल जाता है।"
+          }
+        },
+        {
+          "id": "question-57",
+          "label": "Q57",
+          "title": {
+            "en": "What is the pH of a solution containing significant concentrations of H⁺ ions?",
+            "hi": "H⁺ आयनों की महत्वपूर्ण सांद्रता वाले विलयन का pH क्या होता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Greater than 7",
+              "hi": "7 से अधिक"
+            },
+            {
+              "key": "B",
+              "en": "Less than 7",
+              "hi": "7 से कम"
+            },
+            {
+              "key": "C",
+              "en": "Cannot be determined",
+              "hi": "निर्धारित नहीं किया जा सकता"
+            },
+            {
+              "key": "D",
+              "en": "7",
+              "hi": "7"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "A high concentration of H⁺ ions makes a solution acidic, which corresponds to a pH value less than 7.",
+            "hi": "H⁺ आयनों की अधिक सांद्रता विलयन को अम्लीय बनाती है, जिसका pH मान 7 से कम होता है।"
+          }
+        },
+        {
+          "id": "question-58",
+          "label": "Q58",
+          "title": {
+            "en": "As the concentration of hydronium ions increases, the pH value _______.",
+            "hi": "जैसे-जैसे हाइड्रोनियम आयनों की सांद्रता बढ़ती है, pH मान _______।"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "increases",
+              "hi": "बढ़ता है"
+            },
+            {
+              "key": "B",
+              "en": "decreases",
+              "hi": "घटता है"
+            },
+            {
+              "key": "C",
+              "en": "decreases and then increases",
+              "hi": "घटता है और फिर बढ़ता है"
+            },
+            {
+              "key": "D",
+              "en": "remains the same",
+              "hi": "समान रहता है"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Since pH = -log[H₃O⁺], increasing the hydronium ion concentration lowers the pH value.",
+            "hi": "चूंकि pH = -log[H₃O⁺] होता है, हाइड्रोनियम आयनों की सांद्रता बढ़ने पर pH मान घटता है।"
+          }
+        },
+        {
+          "id": "question-59",
+          "label": "Q59",
+          "title": {
+            "en": "Which of the following statements is true about the pH of a neutral solution at 25°C?",
+            "hi": "25°C पर एक उदासीन विलयन के pH के बारे में निम्नलिखित में से कौन-सा कथन सत्य है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "The pH is greater than 7.",
+              "hi": "pH 7 से अधिक होता है।"
+            },
+            {
+              "key": "B",
+              "en": "The pH is less than 7.",
+              "hi": "pH 7 से कम होता है।"
+            },
+            {
+              "key": "C",
+              "en": "The pH is not equal to 7.",
+              "hi": "pH 7 के बराबर नहीं होता है।"
+            },
+            {
+              "key": "D",
+              "en": "The pH is equal to 7.",
+              "hi": "pH 7 के बराबर होता है।"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "At 25°C, a neutral solution has equal H⁺ and OH⁻ concentrations (10⁻⁷ M), giving pH = 7.",
+            "hi": "25°C पर उदासीन विलयन में H⁺ और OH⁻ आयनों की सांद्रता समान होती है, जिससे pH = 7 होता है।"
+          }
+        },
+        {
+          "id": "question-60",
+          "label": "Q60",
+          "title": {
+            "en": "What is the pH value of pure water at 25°C?",
+            "hi": "25°C पर शुद्ध जल का pH मान क्या होता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "7",
+              "hi": "7"
+            },
+            {
+              "key": "B",
+              "en": "5",
+              "hi": "5"
+            },
+            {
+              "key": "C",
+              "en": "3",
+              "hi": "3"
+            },
+            {
+              "key": "D",
+              "en": "1",
+              "hi": "1"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Pure water is neutral at 25°C, so its pH value is 7.",
+            "hi": "शुद्ध जल 25°C पर उदासीन होता है, इसलिए इसका pH मान 7 होता है।"
+          }
+        },
+        {
+          "id": "question-61",
+          "label": "Q61",
+          "title": {
+            "en": "What is the pH range of a strongly acidic solution?",
+            "hi": "प्रबल अम्लीय विलयन की pH परास (रेंज) क्या होती है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "7-8",
+              "hi": "7-8"
+            },
+            {
+              "key": "B",
+              "en": "10-11",
+              "hi": "10-11"
+            },
+            {
+              "key": "C",
+              "en": "12-14",
+              "hi": "12-14"
+            },
+            {
+              "key": "D",
+              "en": "0-3",
+              "hi": "0-3"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Strongly acidic solutions have very high H⁺ concentration and fall in the pH range of 0–3.",
+            "hi": "प्रबल अम्लीय विलयनों में H⁺ सांद्रता बहुत अधिक होती है और उनकी pH परास 0–3 होती है।"
+          }
+        },
+        {
+          "id": "question-62",
+          "label": "Q62",
+          "title": {
+            "en": "If a substance has a pH of 11, which of the following statements is true?",
+            "hi": "यदि किसी पदार्थ का pH 11 है, तो निम्नलिखित में से कौन-सा कथन सत्य है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "It is acidic and does not change the colour of the litmus paper.",
+              "hi": "यह अम्लीय है और लिटमस पेपर का रंग नहीं बदलता है।"
+            },
+            {
+              "key": "B",
+              "en": "It is acidic and can turn blue litmus paper red.",
+              "hi": "यह अम्लीय है और नीले लिटमस पेपर को लाल कर सकता है।"
+            },
+            {
+              "key": "C",
+              "en": "It is basic and can turn red litmus paper blue.",
+              "hi": "यह क्षारीय है और लाल लिटमस पेपर को नीला कर सकता है।"
+            },
+            {
+              "key": "D",
+              "en": "It is neutral and does not change the litmus colour.",
+              "hi": "यह उदासीन है और लिटमस का रंग नहीं बदलता है।"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "A pH of 11 (> 7) indicates a basic (alkaline) substance, which turns red litmus paper blue.",
+            "hi": "pH 11 (> 7) एक क्षारीय पदार्थ को दर्शाता है, जो लाल लिटमस पेपर को नीला कर देता है।"
+          }
+        },
+        {
+          "id": "question-63",
+          "label": "Q63",
+          "title": {
+            "en": "A solution has a pH of 12. Which ion concentration is higher in this solution?",
+            "hi": "एक विलयन का pH 12 है। इस विलयन में किस आयन की सांद्रता अधिक है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Only H⁺",
+              "hi": "केवल H⁺"
+            },
+            {
+              "key": "B",
+              "en": "Both H⁺ and OH⁻ are equal",
+              "hi": "H⁺ और OH⁻ दोनों समान हैं"
+            },
+            {
+              "key": "C",
+              "en": "Only OH⁻",
+              "hi": "केवल OH⁻"
+            },
+            {
+              "key": "D",
+              "en": "More number S²⁻ ions and more Cl⁻¹",
+              "hi": "अधिक संख्या में S²⁻ आयन और अधिक Cl⁻¹"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "A solution with pH 12 is strongly basic, meaning it has a much higher concentration of hydroxide (OH⁻) ions.",
+            "hi": "pH 12 वाला विलयन प्रबल क्षारीय होता है, जिसका अर्थ है कि इसमें हाइड्रॉक्साइड (OH⁻) आयनों की सांद्रता अधिक होती है।"
+          }
+        },
+        {
+          "id": "question-64",
+          "label": "Q64",
+          "title": {
+            "en": "When a solution contains an equal number of H⁺ and OH⁻ ions, then the pH of the solution is:",
+            "hi": "जब किसी विलयन में H⁺ और OH⁻ आयनों की संख्या समान होती है, तो विलयन का pH होता है:"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "pH > 12",
+              "hi": "pH > 12"
+            },
+            {
+              "key": "B",
+              "en": "pH < 3",
+              "hi": "pH < 3"
+            },
+            {
+              "key": "C",
+              "en": "pH > 3 but < 5",
+              "hi": "pH > 3 लेकिन < 5"
+            },
+            {
+              "key": "D",
+              "en": "pH = 7",
+              "hi": "pH = 7"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Equal numbers of H⁺ and OH⁻ ions yield a neutral solution with pH = 7.",
+            "hi": "H⁺ और OH⁻ आयनों की समान संख्या उदासीन विलयन बनाती है जिसका pH = 7 होता है।"
+          }
+        },
+        {
+          "id": "question-65",
+          "label": "Q65",
+          "title": {
+            "en": "A solution has a pH of 8. If it is diluted with an equal volume of water, what will happen to its pH?",
+            "hi": "एक विलयन का pH 8 है। यदि इसे पानी की समान मात्रा से तनुकृत किया जाए, तो इसके pH का क्या होगा?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "The pH will remain the same.",
+              "hi": "pH समान रहेगा।"
+            },
+            {
+              "key": "B",
+              "en": "The pH will increase.",
+              "hi": "pH बढ़ जाएगा।"
+            },
+            {
+              "key": "C",
+              "en": "It will become neutral.",
+              "hi": "यह उदासीन हो जाएगा।"
+            },
+            {
+              "key": "D",
+              "en": "The pH will decrease.",
+              "hi": "pH घट जाएगा।"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Official Testbook verified answer: Option D. Diluting a basic solution (pH 8) with water reduces its OH⁻ ion concentration, causing its pH to decrease toward 7 (without becoming completely neutral).",
+            "hi": "टेस्टबुक सत्यापित उत्तर: विकल्प D। क्षारीय विलयन (pH 8) को पानी से तनु करने पर OH⁻ आयनों की सांद्रता घटती है, जिससे इसका pH 7 की ओर घट जाता है।"
+          }
+        },
+        {
+          "id": "question-66",
+          "label": "Q66",
+          "title": {
+            "en": "The dark blue colour in the pH scale refers to __________.",
+            "hi": "pH स्केल में गहरा नीला रंग __________ को दर्शाता है।"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "weak basic solution",
+              "hi": "दुर्बल क्षारीय विलयन"
+            },
+            {
+              "key": "B",
+              "en": "strong acidic solution",
+              "hi": "प्रबल अम्लीय विलयन"
+            },
+            {
+              "key": "C",
+              "en": "strong basic solution",
+              "hi": "प्रबल क्षारीय विलयन"
+            },
+            {
+              "key": "D",
+              "en": "neutral solution",
+              "hi": "उदासीन विलयन"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Official Testbook verified answer: Option C. On the universal indicator pH scale, dark blue / violet indicates a strong basic (alkaline) solution.",
+            "hi": "टेस्टबुक सत्यापित उत्तर: विकल्प C। सार्वत्रिक सूचक pH स्केल पर गहरा नीला / बैंगनी रंग प्रबल क्षारीय विलयन को दर्शाता है।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "metals-and-non-metals",
+      "name": {
+        "en": "Metals and Non-metals",
+        "hi": "धातु एवं अधातु"
+      },
+      "questions": [
+        {
+          "id": "question-67",
+          "label": "Q67",
+          "title": {
+            "en": "When an atom of sodium reacts with an atom of chlorine to form sodium chloride, each sodium atom:",
+            "hi": "जब सोडियम का एक परमाणु क्लोरीन के एक परमाणु के साथ अभिक्रिया करके सोडियम क्लोराइड बनाता है, तो प्रत्येक सोडियम परमाणु:"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "loses one electron",
+              "hi": "एक इलेक्ट्रॉन खोता है"
+            },
+            {
+              "key": "B",
+              "en": "loses one proton",
+              "hi": "एक प्रोटॉन खोता है"
+            },
+            {
+              "key": "C",
+              "en": "gains one electron",
+              "hi": "एक इलेक्ट्रॉन ग्रहण करता है"
+            },
+            {
+              "key": "D",
+              "en": "gains one proton",
+              "hi": "एक प्रोटॉन ग्रहण करता है"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Sodium (2, 8, 1) loses one valence electron to form Na⁺, while chlorine gains that electron to form Cl⁻.",
+            "hi": "सोडियम (2, 8, 1) एक संयोजकता इलेक्ट्रॉन खोकर Na⁺ आयन बनाता है, जिसे क्लोरीन ग्रहण कर Cl⁻ बनाता है।"
+          }
+        },
+        {
+          "id": "question-68",
+          "label": "Q68",
+          "title": {
+            "en": "Which of the following best describes why ionic compounds like potassium bromide (KBr) do NOT conduct electricity in solid form but do in molten form?",
+            "hi": "निम्नलिखित में से कौन सबसे अच्छी तरह बताता है कि पोटेशियम ब्रोमाइड (KBr) जैसे आयनिक यौगिक ठोस रूप में विद्युत का चालन क्यों नहीं करते लेकिन गलित (पिघले) रूप में करते हैं?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Solid KBr consists of neutral atoms with no free electrons.",
+              "hi": "ठोस KBr में उदासीन परमाणु होते हैं जिनमें मुक्त इलेक्ट्रॉन नहीं होते।"
+            },
+            {
+              "key": "B",
+              "en": "Solid KBr has weak ions that do not conduct electricity.",
+              "hi": "ठोस KBr में कमजोर आयन होते हैं जो विद्युत का चालन नहीं करते।"
+            },
+            {
+              "key": "C",
+              "en": "Ionic bonds prevent ion movement in solid KBr.",
+              "hi": "ठोस KBr में आयनिक बंध आयनों की गति को रोकते हैं।"
+            },
+            {
+              "key": "D",
+              "en": "In molten form, KBr decomposes into gaseous atoms.",
+              "hi": "गलित रूप में KBr गैसीय परमाणुओं में अपघटित हो जाता है।"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "In solid KBr, strong electrostatic ionic bonds lock ions in a rigid lattice; in molten state, ions become free to move and conduct electricity.",
+            "hi": "ठोस KBr में प्रबल आयनिक बंध आयनों को गति करने से रोकते हैं, जबकि गलित अवस्था में आयन मुक्त होकर विद्युत का चालन करते हैं।"
+          }
+        },
+        {
+          "id": "question-69",
+          "label": "Q69",
+          "title": {
+            "en": "Which of the following metals is least likely to corrode in moist air?",
+            "hi": "निम्नलिखित में से किस धातु के नम हवा में संक्षारित होने की संभावना सबसे कम होती है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Magnesium",
+              "hi": "मैग्नीशियम"
+            },
+            {
+              "key": "B",
+              "en": "Copper",
+              "hi": "ताँबा (कॉपर)"
+            },
+            {
+              "key": "C",
+              "en": "Zinc",
+              "hi": "जिंक"
+            },
+            {
+              "key": "D",
+              "en": "Iron",
+              "hi": "लोहा"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Copper sits lowest in the reactivity series among these four metals, making it the least reactive and least likely to corrode rapidly in moist air.",
+            "hi": "इन चारों धातुओं में ताँबा अभिक्रियाशीलता श्रेणी में सबसे नीचे है, इसलिए नम हवा में इसके संक्षारित होने की संभावना सबसे कम होती है।"
+          }
+        },
+        {
+          "id": "question-70",
+          "label": "Q70",
+          "title": {
+            "en": "A piece of zinc is placed in three different solutions: lead nitrate, aluminium sulphate and silver nitrate. Which solution(s) will zinc be able to displace the metal from its solution?",
+            "hi": "जिंक के एक टुकड़े को तीन अलग-अलग विलयनों: लेड नाइट्रेट, एल्युमीनियम सल्फेट और सिल्वर नाइट्रेट में रखा जाता है। जिंक किस विलयन से धातु को विस्थापित कर पाएगा?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Aluminium sulphate and silver nitrate",
+              "hi": "एल्युमीनियम सल्फेट और सिल्वर नाइट्रेट"
+            },
+            {
+              "key": "B",
+              "en": "Lead nitrate and aluminium sulphate",
+              "hi": "लेड नाइट्रेट और एल्युमीनियम सल्फेट"
+            },
+            {
+              "key": "C",
+              "en": "Lead nitrate and silver nitrate",
+              "hi": "लेड नाइट्रेट और सिल्वर नाइट्रेट"
+            },
+            {
+              "key": "D",
+              "en": "Only silver nitrate",
+              "hi": "केवल सिल्वर नाइट्रेट"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Zinc is more reactive than lead and silver (so it displaces them), but less reactive than aluminium (so it cannot displace Al).",
+            "hi": "जिंक, लेड और सिल्वर से अधिक अभिक्रियाशील है (अतः उन्हें विस्थापित करता है), लेकिन एल्युमीनियम से कम अभिक्रियाशील है।"
+          }
+        },
+        {
+          "id": "question-71",
+          "label": "Q71",
+          "title": {
+            "en": "Which of the following metals will displace copper from copper sulfate solution?",
+            "hi": "निम्नलिखित में से कौन-सी धातु कॉपर सल्फेट विलयन से ताँबे को विस्थापित करेगी?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Platinum",
+              "hi": "प्लैटिनम"
+            },
+            {
+              "key": "B",
+              "en": "Silver",
+              "hi": "चाँदी"
+            },
+            {
+              "key": "C",
+              "en": "Iron",
+              "hi": "लोहा"
+            },
+            {
+              "key": "D",
+              "en": "Gold",
+              "hi": "सोना"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Iron is more reactive than copper in the reactivity series, so it displaces copper: Fe + CuSO₄ → FeSO₄ + Cu.",
+            "hi": "अभिक्रियाशीलता श्रेणी में लोहा ताँबे से अधिक अभिक्रियाशील है, इसलिए यह ताँबे को विस्थापित करता है: Fe + CuSO₄ → FeSO₄ + Cu।"
+          }
+        },
+        {
+          "id": "question-72",
+          "label": "Q72",
+          "title": {
+            "en": "Which metal is placed at the top of the reactivity series?",
+            "hi": "अभिक्रियाशीलता श्रेणी में सबसे ऊपर कौन-सी धातु रखी गई है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Copper",
+              "hi": "ताँबा"
+            },
+            {
+              "key": "B",
+              "en": "Iron",
+              "hi": "लोहा"
+            },
+            {
+              "key": "C",
+              "en": "Silver",
+              "hi": "चाँदी"
+            },
+            {
+              "key": "D",
+              "en": "Potassium",
+              "hi": "पोटेशियम"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Potassium (K) is placed at the top of the standard NCERT metal reactivity series as the most reactive metal.",
+            "hi": "पोटेशियम (K) सबसे अधिक अभिक्रियाशील धातु होने के कारण अभिक्रियाशीलता श्रेणी में सबसे ऊपर स्थित है।"
+          }
+        },
+        {
+          "id": "question-73",
+          "label": "Q73",
+          "title": {
+            "en": "Samples of four metals A, B, C and D were taken and added to a solution individually. The results obtained have been listed as follows. A can displace B from its solution. B can displace D from its solution. C can displace D from its solution. C can displace A from its solution. Which is the most reactive metal?",
+            "hi": "चार धातुओं A, B, C और D के नमूने लेकर अलग-अलग विलयन में डाले गए। प्राप्त परिणाम इस प्रकार हैं: A, B को उसके विलयन से विस्थापित कर सकता है। B, D को विस्थापित कर सकता है। C, D को विस्थापित कर सकता है। C, A को विस्थापित कर सकता है। सबसे अधिक अभिक्रियाशील धातु कौन-सी है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "D",
+              "hi": "D"
+            },
+            {
+              "key": "B",
+              "en": "C",
+              "hi": "C"
+            },
+            {
+              "key": "C",
+              "en": "A",
+              "hi": "A"
+            },
+            {
+              "key": "D",
+              "en": "B",
+              "hi": "B"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "From the displacement results, C > A > B > D, so metal C (Option B) is the most reactive.",
+            "hi": "विस्थापन परिणामों के अनुसार अभिक्रियाशीलता का क्रम C > A > B > D है, अतः C (विकल्प B) सबसे अधिक अभिक्रियाशील धातु है।"
+          }
+        },
+        {
+          "id": "question-74",
+          "label": "Q74",
+          "title": {
+            "en": "When a metal and sulphuric acid react with each other, metal displaces hydrogen, which is higher in the reactivity series. Identify the metal for which the bubbling of hydrogen gas will be the fastest.",
+            "hi": "जब कोई धातु और सल्फ्यूरिक अम्ल आपस में अभिक्रिया करते हैं, तो धातु हाइड्रोजन को विस्थापित करती है। उस धातु की पहचान करें जिसके लिए हाइड्रोजन गैस के बुलबुले सबसे तेज बनेंगे।"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Zinc",
+              "hi": "जिंक"
+            },
+            {
+              "key": "B",
+              "en": "Magnesium",
+              "hi": "मैग्नीशियम"
+            },
+            {
+              "key": "C",
+              "en": "Iron",
+              "hi": "लोहा"
+            },
+            {
+              "key": "D",
+              "en": "Aluminium",
+              "hi": "एल्युमीनियम"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Among Mg, Al, Zn, and Fe, magnesium is the most reactive (highest in the reactivity series), so it reacts fastest with dilute H₂SO₄.",
+            "hi": "Mg, Al, Zn और Fe में मैग्नीशियम सबसे अधिक अभिक्रियाशील है, इसलिए यह तनु H₂SO₄ के साथ सबसे तेज अभिक्रिया करके H₂ गैस के बुलबुले बनाता है।"
+          }
+        },
+        {
+          "id": "question-75",
+          "label": "Q75",
+          "title": {
+            "en": "What happens when zinc (Zn) reacts with hydrochloric acid (HCl)?",
+            "hi": "जब जिंक (Zn) हाइड्रोक्लोरिक अम्ल (HCl) के साथ अभिक्रिया करता है तो क्या होता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Hydrogen is oxidised.",
+              "hi": "हाइड्रोजन का ऑक्सीकरण होता है।"
+            },
+            {
+              "key": "B",
+              "en": "Zinc is reduced.",
+              "hi": "जिंक का अपचयन होता है।"
+            },
+            {
+              "key": "C",
+              "en": "Zinc is oxidised.",
+              "hi": "जिंक का ऑक्सीकरण होता है।"
+            },
+            {
+              "key": "D",
+              "en": "Both Zinc and Hydrogen are oxidised.",
+              "hi": "जिंक और हाइड्रोजन दोनों का ऑक्सीकरण होता है।"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "In Zn + 2HCl → ZnCl₂ + H₂, zinc loses electrons (0 → +2) so zinc is oxidised, while H⁺ is reduced to H₂.",
+            "hi": "Zn + 2HCl → ZnCl₂ + H₂ में जिंक इलेक्ट्रॉन खोकर (0 → +2) ऑक्सीकृत होता है, जबकि H⁺ का H₂ में अपचयन होता है।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "carbon-and-its-compounds-upload-002",
+      "name": {
+        "en": "Carbon and its Compounds",
+        "hi": "कार्बन एवं उसके यौगिक"
+      },
+      "questions": [
+        {
+          "id": "question-76",
+          "label": "Q76",
+          "title": {
+            "en": "Which of the following is the correct formula for the first member of the alkene series?",
+            "hi": "एल्कीन श्रेणी के प्रथम सदस्य का सही सूत्र निम्नलिखित में से कौन-सा है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "C₂H₄",
+              "hi": "C₂H₄"
+            },
+            {
+              "key": "B",
+              "en": "C₄H₈",
+              "hi": "C₄H₈"
+            },
+            {
+              "key": "C",
+              "en": "C₃H₆",
+              "hi": "C₃H₆"
+            },
+            {
+              "key": "D",
+              "en": "C₅H₁₀",
+              "hi": "C₅H₁₀"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Alkenes (CₙH₂ₙ) require at least one C=C double bond (n ≥ 2), so the first member is ethene (C₂H₄).",
+            "hi": "एल्कीन (CₙH₂ₙ) में कम से कम एक C=C द्वि-आबंध (n ≥ 2) आवश्यक है, इसलिए प्रथम सदस्य एथीन (C₂H₄) है।"
+          }
+        },
+        {
+          "id": "question-77",
+          "label": "Q77",
+          "title": {
+            "en": "What property of carbon allows it to form long chains and rings?",
+            "hi": "कार्बन का कौन-सा गुण इसे लंबी शृंखलाएँ और वलय बनाने की अनुमति देता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Ability to form multiple bonds",
+              "hi": "बहु-आबंध बनाने की क्षमता"
+            },
+            {
+              "key": "B",
+              "en": "Tendency to form single bonds",
+              "hi": "एकल आबंध बनाने की प्रवृत्ति"
+            },
+            {
+              "key": "C",
+              "en": "Ability to form covalent bonds",
+              "hi": "सहसंयोजक आबंध बनाने की क्षमता"
+            },
+            {
+              "key": "D",
+              "en": "Ability to form stable bonds with other elements",
+              "hi": "अन्य तत्वों के साथ स्थिर आबंध बनाने की क्षमता"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Official RRB JE / Testbook verified key: Option A (Ability to form multiple bonds). Carbon's self-linking (catenation) and ability to form strong covalent single/multiple bonds enable chains and rings.",
+            "hi": "आधिकारिक RRB JE / टेस्टबुक सत्यापित उत्तर: विकल्प A (बहु-आबंध बनाने की क्षमता)। कार्बन की शृंखलन और प्रबल सहसंयोजक/बहु-आबंध बनाने की क्षमता लंबी शृंखलाएँ व वलय बनाती है।"
+          }
+        },
+        {
+          "id": "question-78",
+          "label": "Q78",
+          "title": {
+            "en": "Which of the following statements is NOT a reason for the versatile nature of carbon?",
+            "hi": "निम्नलिखित में से कौन-सा कथन कार्बन की सर्वतोमुखी प्रकृति का कारण नहीं है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Carbon has tetravalency",
+              "hi": "कार्बन में चतुःसंयोजकता होती है"
+            },
+            {
+              "key": "B",
+              "en": "Carbon can form single, double, and triple bonds",
+              "hi": "कार्बन एकल, द्वि और त्रि-आबंध बना सकता है"
+            },
+            {
+              "key": "C",
+              "en": "Carbon can form ionic bonds with itself",
+              "hi": "कार्बन स्वयं के साथ आयनिक आबंध बना सकता है"
+            },
+            {
+              "key": "D",
+              "en": "Carbon exhibits catenation",
+              "hi": "कार्बन शृंखलन (कैटेनेशन) दर्शाता है"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Carbon shares electrons to form covalent bonds (not ionic bonds) with itself.",
+            "hi": "कार्बन इलेक्ट्रॉनों की साझेदारी करके स्वयं के साथ सहसंयोजक आबंध बनाता है, आयनिक आबंध नहीं।"
+          }
+        },
+        {
+          "id": "question-79",
+          "label": "Q79",
+          "title": {
+            "en": "Covalent molecules have low melting and boiling point because:",
+            "hi": "सहसंयोजक अणुओं के गलनांक और क्वथनांक कम होते हैं क्योंकि:"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "they have weak intermolecular forces",
+              "hi": "उनमें दुर्बल अंतर-आणविक बल होते हैं"
+            },
+            {
+              "key": "B",
+              "en": "they have strong electrostatic intermolecular forces",
+              "hi": "उनमें प्रबल स्थिरवैद्युत अंतर-आणविक बल होते हैं"
+            },
+            {
+              "key": "C",
+              "en": "they have strong bonds within the molecule",
+              "hi": "उनके अणु के भीतर प्रबल आबंध होते हैं"
+            },
+            {
+              "key": "D",
+              "en": "they are generally gaseous in nature",
+              "hi": "वे सामान्यतः गैसीय प्रकृति के होते हैं"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Although bonds within covalent molecules are strong, the intermolecular forces between separate molecules are weak, leading to low melting and boiling points.",
+            "hi": "सहसंयोजक अणुओं के बीच अंतर-आणविक बल दुर्बल होते हैं, जिसके कारण उनके गलनांक और क्वथनांक कम होते हैं।"
+          }
+        },
+        {
+          "id": "question-80",
+          "label": "Q80",
+          "title": {
+            "en": "Which of the following is the correct definition of a homologous series?",
+            "hi": "समजातीय श्रेणी (homologous series) की सही परिभाषा निम्नलिखित में से कौन-सी है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "A series of compounds having different functional groups",
+              "hi": "विभिन्न प्रकार्यात्मक समूहों वाले यौगिकों की श्रेणी"
+            },
+            {
+              "key": "B",
+              "en": "A series of compounds having the same functional group and similar chemical properties",
+              "hi": "समान प्रकार्यात्मक समूह और समान रासायनिक गुणों वाले यौगिकों की श्रेणी"
+            },
+            {
+              "key": "C",
+              "en": "A series of compounds having identical physical properties",
+              "hi": "समान भौतिक गुणों वाले यौगिकों की श्रेणी"
+            },
+            {
+              "key": "D",
+              "en": "A series of compounds with the same molecular mass",
+              "hi": "समान आणविक द्रव्यमान वाले यौगिकों की श्रेणी"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "A homologous series is a family of organic compounds having the same functional group and similar chemical properties, with successive members differing by a -CH₂- unit.",
+            "hi": "समजातीय श्रेणी ऐसे कार्बनिक यौगिकों की श्रेणी है जिनमें समान प्रकार्यात्मक समूह और समान रासायनिक गुण होते हैं तथा क्रमागत सदस्य -CH₂- इकाई से भिन्न होते हैं।"
+          }
+        },
+        {
+          "id": "question-81",
+          "label": "Q81",
+          "title": {
+            "en": "Which of the following statements is true about the physical properties of compounds in a homologous series?",
+            "hi": "समजातीय श्रेणी के यौगिकों के भौतिक गुणों के बारे में निम्नलिखित में से कौन-सा कथन सत्य है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Their physical properties do not change.",
+              "hi": "उनके भौतिक गुण नहीं बदलते हैं।"
+            },
+            {
+              "key": "B",
+              "en": "Their boiling points decrease as the number of carbon atoms increase.",
+              "hi": "कार्बन परमाणुओं की संख्या बढ़ने पर उनके क्वथनांक घटते हैं।"
+            },
+            {
+              "key": "C",
+              "en": "They have a regular change in melting and boiling points.",
+              "hi": "उनके गलनांक और क्वथनांक में नियमित परिवर्तन (क्रमबद्धता) होता है।"
+            },
+            {
+              "key": "D",
+              "en": "They have identical melting and boiling points.",
+              "hi": "उनके गलनांक और क्वथनांक एकसमान होते हैं।"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "As molecular mass increases down a homologous series, melting and boiling points show a regular, gradual increase.",
+            "hi": "समजातीय श्रेणी में आणविक द्रव्यमान बढ़ने के साथ गलनांक और क्वथनांक में नियमित वृद्धि (क्रमबद्ध परिवर्तन) होती है।"
+          }
+        },
+        {
+          "id": "question-82",
+          "label": "Q82",
+          "title": {
+            "en": "Which of the following is NOT a homologous series?",
+            "hi": "निम्नलिखित में से कौन समजातीय श्रेणी नहीं है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "C₂H₂, C₂H₄, C₃H₆, C₄H₈",
+              "hi": "C₂H₂, C₂H₄, C₃H₆, C₄H₈"
+            },
+            {
+              "key": "B",
+              "en": "C₃H₇OH, C₄H₉OH, C₅H₁₁OH, C₆H₁₁OH",
+              "hi": "C₃H₇OH, C₄H₉OH, C₅H₁₁OH, C₆H₁₁OH"
+            },
+            {
+              "key": "C",
+              "en": "CH₄, C₂H₆, C₃H₈, C₄H₁₀",
+              "hi": "CH₄, C₂H₆, C₃H₈, C₄H₁₀"
+            },
+            {
+              "key": "D",
+              "en": "C₂H₄, C₂H₆, C₃H₆, C₄H₈",
+              "hi": "C₂H₄, C₂H₆, C₃H₆, C₄H₈"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Option D mixes an alkane (C₂H₆) with alkenes (C₂H₄, C₃H₆, C₄H₈), so successive members do not belong to the same homologous series.",
+            "hi": "विकल्प D में एल्केन (C₂H₆) को एल्कीनों (C₂H₄, C₃H₆, C₄H₈) के साथ मिलाया गया है, इसलिए यह समजातीय श्रेणी नहीं है।"
+          }
+        },
+        {
+          "id": "question-83",
+          "label": "Q83",
+          "title": {
+            "en": "A homologous series is a group of organic compounds that have:",
+            "hi": "समजातीय श्रेणी कार्बनिक यौगिकों का एक समूह है जिसमें होते हैं:"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "the same molecular formula",
+              "hi": "समान आणविक सूत्र"
+            },
+            {
+              "key": "B",
+              "en": "the same structural formula",
+              "hi": "समान संरचनात्मक सूत्र"
+            },
+            {
+              "key": "C",
+              "en": "the same functional group but differ by a CH₂ group",
+              "hi": "समान प्रकार्यात्मक समूह लेकिन CH₂ समूह का अंतर"
+            },
+            {
+              "key": "D",
+              "en": "no relation to each other",
+              "hi": "एक-दूसरे से कोई संबंध नहीं"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Members of a homologous series share the same functional group and differ from adjacent members by a -CH₂- unit (14 u).",
+            "hi": "समजातीय श्रेणी के सदस्यों में समान प्रकार्यात्मक समूह होता है और क्रमागत सदस्यों में CH₂ समूह का अंतर होता है।"
+          }
+        },
+        {
+          "id": "question-84",
+          "label": "Q84",
+          "title": {
+            "en": "An unsaturated carbohydrate that has a double bond is:",
+            "hi": "द्वि-आबंध वाला एक असंतृप्त हाइड्रोकार्बन (मूल प्रश्न में 'carbohydrate') है:"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "C₃H₄",
+              "hi": "C₃H₄"
+            },
+            {
+              "key": "B",
+              "en": "C₃H₆",
+              "hi": "C₃H₆"
+            },
+            {
+              "key": "C",
+              "en": "C₃H₈",
+              "hi": "C₃H₈"
+            },
+            {
+              "key": "D",
+              "en": "C₂H₂",
+              "hi": "C₂H₂"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Propene (C₃H₆) follows the alkene general formula CₙH₂ₙ and contains a C=C double bond. (Note: 'carbohydrate' in the original exam paper is a typo for 'hydrocarbon'.)",
+            "hi": "प्रोपीन (C₃H₆) एल्कीन सूत्र CₙH₂ₙ का पालन करता है और इसमें द्वि-आबंध (C=C) होता है।"
+          }
+        },
+        {
+          "id": "question-85",
+          "label": "Q85",
+          "title": {
+            "en": "Which of the following options represents the correct Lewis structure for methane (CH₄)?",
+            "hi": "निम्नलिखित में से कौन-सा विकल्प मीथेन (CH₄) के लिए सही लुईस संरचना दर्शाता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "A carbon atom bonded to two hydrogen atoms with double bonds",
+              "hi": "दो हाइड्रोजन परमाणुओं से द्वि-आबंध द्वारा जुड़ा एक कार्बन परमाणु"
+            },
+            {
+              "key": "B",
+              "en": "A carbon atom bonded to four hydrogen atoms with single bonds",
+              "hi": "चार हाइड्रोजन परमाणुओं से एकल आबंध द्वारा जुड़ा एक कार्बन परमाणु"
+            },
+            {
+              "key": "C",
+              "en": "A carbon atom bonded to one hydrogen atom with a double bond",
+              "hi": "एक हाइड्रोजन परमाणु से द्वि-आबंध द्वारा जुड़ा एक कार्बन परमाणु"
+            },
+            {
+              "key": "D",
+              "en": "A carbon atom bonded to four hydrogen atoms with triple bonds",
+              "hi": "चार हाइड्रोजन परमाणुओं से त्रि-आबंध द्वारा जुड़ा एक कार्बन परमाणु"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "In methane (CH₄), one carbon atom forms four single covalent bonds with four hydrogen atoms.",
+            "hi": "मीथेन (CH₄) में एक कार्बन परमाणु चार हाइड्रोजन परमाणुओं के साथ चार एकल सहसंयोजक आबंध बनाता है।"
+          }
+        },
+        {
+          "id": "question-86",
+          "label": "Q86",
+          "title": {
+            "en": "Which of the following reactions represents the combustion of methane?",
+            "hi": "निम्नलिखित में से कौन-सी अभिक्रिया मीथेन के दहन को दर्शाती है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "CH₄ + Cl₂ → CH₃Cl + HCl",
+              "hi": "CH₄ + Cl₂ → CH₃Cl + HCl"
+            },
+            {
+              "key": "B",
+              "en": "CH₄ + O₂ → CO + H₂O",
+              "hi": "CH₄ + O₂ → CO + H₂O"
+            },
+            {
+              "key": "C",
+              "en": "CH₄ + O₂ → CO₂ + 2H₂O",
+              "hi": "CH₄ + O₂ → CO₂ + 2H₂O"
+            },
+            {
+              "key": "D",
+              "en": "CH₄ + H₂O → CO + H₂",
+              "hi": "CH₄ + H₂O → CO + H₂"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Complete combustion of methane in oxygen produces carbon dioxide and water (CH₄ + 2O₂ → CO₂ + 2H₂O; shown unbalanced as Option C in the exam paper).",
+            "hi": "ऑक्सीजन में मीथेन के पूर्ण दहन से कार्बन डाइऑक्साइड और जल बनता है (CH₄ + 2O₂ → CO₂ + 2H₂O; प्रश्न पत्र में विकल्प C)।"
+          }
+        },
+        {
+          "id": "question-87",
+          "label": "Q87",
+          "title": {
+            "en": "The product of the reaction between ethanol and acetic acid is:",
+            "hi": "एथेनॉल और एसिटिक अम्ल के बीच अभिक्रिया का उत्पाद है:"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "acetate",
+              "hi": "एसीटेट"
+            },
+            {
+              "key": "B",
+              "en": "ester",
+              "hi": "एस्टर"
+            },
+            {
+              "key": "C",
+              "en": "ethanal",
+              "hi": "एथेनल"
+            },
+            {
+              "key": "D",
+              "en": "methanol",
+              "hi": "मेथेनॉल"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Ethanol reacts with acetic acid (ethanoic acid) in the presence of an acid catalyst to form an ester (ethyl ethanoate) and water (esterification).",
+            "hi": "एथेनॉल और एसिटिक अम्ल की अभिक्रिया (एस्टरीकरण) से एस्टर (एथिल एथेनोएट) और जल बनता है।"
+          }
+        }
+      ]
+    }
+  ],
+  "year": 2024
+}
