@@ -1,0 +1,1176 @@
+{
+  "exam": "rrb-je",
+  "stage": "cbt-2",
+  "subject": {
+    "id": "computer",
+    "en": "Computer",
+    "hi": ""
+  },
+  "topics": [
+    {
+      "id": "computer-fundamentals",
+      "name": {
+        "en": "Computer Fundamentals",
+        "hi": "कंप्यूटर मूल बातें"
+      },
+      "questions": [
+        {
+          "id": "question-1",
+          "label": "Q1",
+          "title": {
+            "en": "What happens when a computer is put into Sleep mode?",
+            "hi": "What happens when a computer is put into Sleep mode?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "It stores data on the hard drive and powers off.",
+              "hi": "It stores data on the hard drive and powers off."
+            },
+            {
+              "key": "B",
+              "en": "It shuts down completely.",
+              "hi": "It shuts down completely."
+            },
+            {
+              "key": "C",
+              "en": "It restarts automatically after a few minutes.",
+              "hi": "It restarts automatically after a few minutes."
+            },
+            {
+              "key": "D",
+              "en": "It keeps the session active in RAM while using minimal power.",
+              "hi": "It keeps the session active in RAM while using minimal power."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option D (It keeps the session active in RAM while using minimal power.).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प D (It keeps the session active in RAM while using minimal power.)।"
+          }
+        },
+        {
+          "id": "question-2",
+          "label": "Q2",
+          "title": {
+            "en": "Which of the following is NOT a file management task?",
+            "hi": "Which of the following is NOT a file management task?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Deleting files",
+              "hi": "Deleting files"
+            },
+            {
+              "key": "B",
+              "en": "Browsing the internet",
+              "hi": "Browsing the internet"
+            },
+            {
+              "key": "C",
+              "en": "Renaming files",
+              "hi": "Renaming files"
+            },
+            {
+              "key": "D",
+              "en": "Creating files",
+              "hi": "Creating files"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option B (Browsing the internet).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प B (Browsing the internet)।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "computer-hardware",
+      "name": {
+        "en": "Computer Hardware",
+        "hi": "कंप्यूटर हार्डवेयर"
+      },
+      "questions": [
+        {
+          "id": "question-3",
+          "label": "Q3",
+          "title": {
+            "en": "Which of the following is NOT a component of a CPU?",
+            "hi": "Which of the following is NOT a component of a CPU?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Hard Disk",
+              "hi": "Hard Disk"
+            },
+            {
+              "key": "B",
+              "en": "Cache Memory",
+              "hi": "Cache Memory"
+            },
+            {
+              "key": "C",
+              "en": "Arithmetic Logic Unit (ALU)",
+              "hi": "Arithmetic Logic Unit (ALU)"
+            },
+            {
+              "key": "D",
+              "en": "Control Unit (CU)",
+              "hi": "Control Unit (CU)"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option A (Hard Disk).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प A (Hard Disk)।"
+          }
+        },
+        {
+          "id": "question-4",
+          "label": "Q4",
+          "title": {
+            "en": "What does PCB stand for?",
+            "hi": "What does PCB stand for?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Printed Circuit Board",
+              "hi": "Printed Circuit Board"
+            },
+            {
+              "key": "B",
+              "en": "Peripheral Connection Bus",
+              "hi": "Peripheral Connection Bus"
+            },
+            {
+              "key": "C",
+              "en": "Primary Controoard",
+              "hi": "Primary Controoard"
+            },
+            {
+              "key": "D",
+              "en": "Processing Circuit Board",
+              "hi": "Processing Circuit Board"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option A (Printed Circuit Board).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प A (Printed Circuit Board)।"
+          }
+        },
+        {
+          "id": "question-5",
+          "label": "Q5",
+          "title": {
+            "en": "Which type of RAM is faster and DOES NOT require refreshing?",
+            "hi": "Which type of RAM is faster and DOES NOT require refreshing?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "SRAM o",
+              "hi": "SRAM o"
+            },
+            {
+              "key": "B",
+              "en": "DRAM",
+              "hi": "DRAM"
+            },
+            {
+              "key": "C",
+              "en": "ROM",
+              "hi": "ROM"
+            },
+            {
+              "key": "D",
+              "en": "Flash Memory",
+              "hi": "Flash Memory"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option A (SRAM o).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प A (SRAM o)।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "computer-software",
+      "name": {
+        "en": "Computer Software",
+        "hi": "कंप्यूटर सॉफ्टवेयर"
+      },
+      "questions": [
+        {
+          "id": "question-6",
+          "label": "Q6",
+          "title": {
+            "en": "Which of the following is an example of database management software?",
+            "hi": "Which of the following is an example of database management software?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Notepad",
+              "hi": "Notepad"
+            },
+            {
+              "key": "B",
+              "en": "PowerPoint",
+              "hi": "PowerPoint"
+            },
+            {
+              "key": "C",
+              "en": "Microsoft Access",
+              "hi": "Microsoft Access"
+            },
+            {
+              "key": "D",
+              "en": "MS Paint",
+              "hi": "MS Paint"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option C (Microsoft Access).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प C (Microsoft Access)।"
+          }
+        },
+        {
+          "id": "question-7",
+          "label": "Q7",
+          "title": {
+            "en": "Which formula should be entered in cell C2 to multiply the values of cells A2 and B2 in Excel?",
+            "hi": "Which formula should be entered in cell C2 to multiply the values of cells A2 and B2 in Excel?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "=A2(B2)",
+              "hi": "=A2(B2)"
+            },
+            {
+              "key": "B",
+              "en": "=MULTIPLY(A2,B2)",
+              "hi": "=MULTIPLY(A2,B2)"
+            },
+            {
+              "key": "C",
+              "en": "=A2*B2",
+              "hi": "=A2*B2"
+            },
+            {
+              "key": "D",
+              "en": "=A2-B2",
+              "hi": "=A2-B2"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option C (=A2*B2).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प C (=A2*B2)।"
+          }
+        },
+        {
+          "id": "question-8",
+          "label": "Q8",
+          "title": {
+            "en": "Which of the following MS Excel functions is used to convert a numeric value into a text with a specific format?",
+            "hi": "Which of the following MS Excel functions is used to convert a numeric value into a text with a specific format?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "TEXT()",
+              "hi": "TEXT()"
+            },
+            {
+              "key": "B",
+              "en": "NUMBERTOTEXT()",
+              "hi": "NUMBERTOTEXT()"
+            },
+            {
+              "key": "C",
+              "en": "VALUE()",
+              "hi": "VALUE()"
+            },
+            {
+              "key": "D",
+              "en": "FORMAT()",
+              "hi": "FORMAT()"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option A (TEXT()).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प A (TEXT())।"
+          }
+        },
+        {
+          "id": "question-9",
+          "label": "Q9",
+          "title": {
+            "en": "What happens when you use the 'Sort A to Z' option on a column containing text?",
+            "hi": "What happens when you use the 'Sort A to Z' option on a column containing text?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "The text is sorted from Z to A.",
+              "hi": "The text is sorted from Z to A."
+            },
+            {
+              "key": "B",
+              "en": "The text is converted into numbers.",
+              "hi": "The text is converted into numbers."
+            },
+            {
+              "key": "C",
+              "en": "The text remains unchanged.",
+              "hi": "The text remains unchanged."
+            },
+            {
+              "key": "D",
+              "en": "The text is sorted alphabetically from A to Z.",
+              "hi": "The text is sorted alphabetically from A to Z."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option D (The text is sorted alphabetically from A to Z.).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प D (The text is sorted alphabetically from A to Z.)।"
+          }
+        },
+        {
+          "id": "question-10",
+          "label": "Q10",
+          "title": {
+            "en": "What is the function of the Linux Shell?",
+            "hi": "What is the function of the Linux Shell?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "To directly manage hardware resources",
+              "hi": "To directly manage hardware resources"
+            },
+            {
+              "key": "B",
+              "en": "To store user data",
+              "hi": "To store user data"
+            },
+            {
+              "key": "C",
+              "en": "To create and delete partitions",
+              "hi": "To create and delete partitions"
+            },
+            {
+              "key": "D",
+              "en": "To execute user commands and act as an interface between the user and the kernel",
+              "hi": "To execute user commands and act as an interface between the user and the kernel"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option D (To execute user commands and act as an interface between the user and the kernel).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प D (To execute user commands and act as an interface between the user and the kernel)।"
+          }
+        },
+        {
+          "id": "question-11",
+          "label": "Q11",
+          "title": {
+            "en": "Which operating system is known for its open-source nature and community-driven development for desktops and laptops?",
+            "hi": "Which operating system is known for its open-source nature and community-driven development for desktops and laptops?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Windows",
+              "hi": "Windows"
+            },
+            {
+              "key": "B",
+              "en": "Linux",
+              "hi": "Linux"
+            },
+            {
+              "key": "C",
+              "en": "iOS",
+              "hi": "iOS"
+            },
+            {
+              "key": "D",
+              "en": "macOS o",
+              "hi": "macOS o"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option B (Linux).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प B (Linux)।"
+          }
+        },
+        {
+          "id": "question-12",
+          "label": "Q12",
+          "title": {
+            "en": "Where can one find the option to change a PowerPoint template?",
+            "hi": "Where can one find the option to change a PowerPoint template?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Design → Themes",
+              "hi": "Design → Themes"
+            },
+            {
+              "key": "B",
+              "en": "View → Slide Master",
+              "hi": "View → Slide Master"
+            },
+            {
+              "key": "C",
+              "en": "Home → Layout",
+              "hi": "Home → Layout"
+            },
+            {
+              "key": "D",
+              "en": "Insert → Themes",
+              "hi": "Insert → Themes"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option A (Design → Themes).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प A (Design → Themes)।"
+          }
+        },
+        {
+          "id": "question-13",
+          "label": "Q13",
+          "title": {
+            "en": "What is the purpose of the Collation option in the Print settings?",
+            "hi": "What is the purpose of the Collation option in the Print settings?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "To select a custom print range",
+              "hi": "To select a custom print range"
+            },
+            {
+              "key": "B",
+              "en": "To change the printer selection",
+              "hi": "To change the printer selection"
+            },
+            {
+              "key": "C",
+              "en": "To print all the pages of a document as a set",
+              "hi": "To print all the pages of a document as a set"
+            },
+            {
+              "key": "D",
+              "en": "To adjust the page orientation",
+              "hi": "To adjust the page orientation"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option C (To print all the pages of a document as a set).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प C (To print all the pages of a document as a set)।"
+          }
+        },
+        {
+          "id": "question-14",
+          "label": "Q14",
+          "title": {
+            "en": "Which of the following is the correct way to insert a new column in a spreadsheet?",
+            "hi": "Which of the following is the correct way to insert a new column in a spreadsheet?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Go to Home > Inseart > Insert Sheet Columns.",
+              "hi": "Go to Home > Inseart > Insert Sheet Columns."
+            },
+            {
+              "key": "B",
+              "en": "Use Ctrl + Z to insert a column.",
+              "hi": "Use Ctrl + Z to insert a column."
+            },
+            {
+              "key": "C",
+              "en": "Press Ctrl + X and then Insert.",
+              "hi": "Press Ctrl + X and then Insert."
+            },
+            {
+              "key": "D",
+              "en": "Go to File > New > Column.",
+              "hi": "Go to File > New > Column."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option A (Go to Home > Inseart > Insert Sheet Columns.).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प A (Go to Home > Inseart > Insert Sheet Columns.)।"
+          }
+        },
+        {
+          "id": "question-15",
+          "label": "Q15",
+          "title": {
+            "en": "Which of the following is NOT an example of system software?",
+            "hi": "Which of the following is NOT an example of system software?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "macOS",
+              "hi": "macOS"
+            },
+            {
+              "key": "B",
+              "en": "Microsoft Word",
+              "hi": "Microsoft Word"
+            },
+            {
+              "key": "C",
+              "en": "Windows 10",
+              "hi": "Windows 10"
+            },
+            {
+              "key": "D",
+              "en": "Linux",
+              "hi": "Linux"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option B (Microsoft Word).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प B (Microsoft Word)।"
+          }
+        },
+        {
+          "id": "question-16",
+          "label": "Q16",
+          "title": {
+            "en": "Which mouse pointer appears when adjusting column width / cell width in a table?",
+            "hi": "Which mouse pointer appears when adjusting column width / cell width in a table?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "↔ (Horizontal double-headed arrow)",
+              "hi": "↔ (Horizontal double-headed arrow)"
+            },
+            {
+              "key": "B",
+              "en": "Hand cursor",
+              "hi": "Hand cursor"
+            },
+            {
+              "key": "C",
+              "en": "I-beam (Text cursor)",
+              "hi": "I-beam (Text cursor)"
+            },
+            {
+              "key": "D",
+              "en": "↕ (Vertical double-headed arrow)",
+              "hi": "↕ (Vertical double-headed arrow)"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option A (↔ (Horizontal double-headed arrow)).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प A (↔ (Horizontal double-headed arrow))।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "networking-internet",
+      "name": {
+        "en": "Networking & Internet",
+        "hi": "नेटवर्किंग और इंटरनेट"
+      },
+      "questions": [
+        {
+          "id": "question-17",
+          "label": "Q17",
+          "title": {
+            "en": "If you want the primary recipient to see that others have received a copy of an email, you should enter their email addresses in the ______ field.",
+            "hi": "If you want the primary recipient to see that others have received a copy of an email, you should enter their email addresses in the ______ field."
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Cc",
+              "hi": "Cc"
+            },
+            {
+              "key": "B",
+              "en": "Bcc",
+              "hi": "Bcc"
+            },
+            {
+              "key": "C",
+              "en": "To",
+              "hi": "To"
+            },
+            {
+              "key": "D",
+              "en": "Subject",
+              "hi": "Subject"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option A (Cc).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प A (Cc)।"
+          }
+        },
+        {
+          "id": "question-18",
+          "label": "Q18",
+          "title": {
+            "en": "What happens when you click on the 'Forward' button in an email?",
+            "hi": "What happens when you click on the 'Forward' button in an email?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "The email is permanently deleted.",
+              "hi": "The email is permanently deleted."
+            },
+            {
+              "key": "B",
+              "en": "The email is automatically sent to all contacts.",
+              "hi": "The email is automatically sent to all contacts."
+            },
+            {
+              "key": "C",
+              "en": "The original message is copied into a new email draft.",
+              "hi": "The original message is copied into a new email draft."
+            },
+            {
+              "key": "D",
+              "en": "A blank email opens.",
+              "hi": "A blank email opens."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option C (The original message is copied into a new email draft.).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प C (The original message is copied into a new email draft.)।"
+          }
+        },
+        {
+          "id": "question-19",
+          "label": "Q19",
+          "title": {
+            "en": "What is the purpose of the 'BCC' field in an email?",
+            "hi": "What is the purpose of the 'BCC' field in an email?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "It allows recipients to see each others' addresses.",
+              "hi": "It allows recipients to see each others' addresses."
+            },
+            {
+              "key": "B",
+              "en": "It marks an email as urgent.",
+              "hi": "It marks an email as urgent."
+            },
+            {
+              "key": "C",
+              "en": "It deletes an email after it is read.",
+              "hi": "It deletes an email after it is read."
+            },
+            {
+              "key": "D",
+              "en": "It hides recipients from each other.",
+              "hi": "It hides recipients from each other."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option D (It hides recipients from each other.).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प D (It hides recipients from each other.)।"
+          }
+        },
+        {
+          "id": "question-20",
+          "label": "Q20",
+          "title": {
+            "en": "What is the primary purpose of using a firewall on a Personal Computer? To block unauthorised access and protect the",
+            "hi": "What is the primary purpose of using a firewall on a Personal Computer? To block unauthorised access and protect the"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "computer",
+              "hi": "computer"
+            },
+            {
+              "key": "B",
+              "en": "To speed up internet connectivity",
+              "hi": "To speed up internet connectivity"
+            },
+            {
+              "key": "C",
+              "en": "To increase storage space",
+              "hi": "To increase storage space"
+            },
+            {
+              "key": "D",
+              "en": "To clean up temporary files",
+              "hi": "To clean up temporary files"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option A (computer).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प A (computer)।"
+          }
+        },
+        {
+          "id": "question-21",
+          "label": "Q21",
+          "title": {
+            "en": "What is the primary function of a computer firewall? To prevent unauthorised access to a private",
+            "hi": "What is the primary function of a computer firewall? To prevent unauthorised access to a private"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "network",
+              "hi": "network"
+            },
+            {
+              "key": "B",
+              "en": "To store user passwords securely",
+              "hi": "To store user passwords securely"
+            },
+            {
+              "key": "C",
+              "en": "To speed up internet connectivity",
+              "hi": "To speed up internet connectivity"
+            },
+            {
+              "key": "D",
+              "en": "To detect and remove computer viruses",
+              "hi": "To detect and remove computer viruses"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option A (network).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प A (network)।"
+          }
+        },
+        {
+          "id": "question-22",
+          "label": "Q22",
+          "title": {
+            "en": "What is the primary function of a firewall tool in a computer network? To monitor and control incoming and outgoing",
+            "hi": "What is the primary function of a firewall tool in a computer network? To monitor and control incoming and outgoing"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "network traffic",
+              "hi": "network traffic"
+            },
+            {
+              "key": "B",
+              "en": "To store data securely",
+              "hi": "To store data securely"
+            },
+            {
+              "key": "C",
+              "en": "To speed up internet connections",
+              "hi": "To speed up internet connections"
+            },
+            {
+              "key": "D",
+              "en": "To detect and remove viruses",
+              "hi": "To detect and remove viruses"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option A (network traffic).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प A (network traffic)।"
+          }
+        },
+        {
+          "id": "question-23",
+          "label": "Q23",
+          "title": {
+            "en": "What does LAN stand for?",
+            "hi": "What does LAN stand for?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Large Area Netwokrk",
+              "hi": "Large Area Netwokrk"
+            },
+            {
+              "key": "B",
+              "en": "Local Area Network",
+              "hi": "Local Area Network"
+            },
+            {
+              "key": "C",
+              "en": "Limited Access Node",
+              "hi": "Limited Access Node"
+            },
+            {
+              "key": "D",
+              "en": "Linked Access Network",
+              "hi": "Linked Access Network"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option B (Local Area Network).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प B (Local Area Network)।"
+          }
+        },
+        {
+          "id": "question-24",
+          "label": "Q24",
+          "title": {
+            "en": "What is the typical range of a Local Area Network (LAN)?",
+            "hi": "What is the typical range of a Local Area Network (LAN)?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "More than 50 km",
+              "hi": "More than 50 km"
+            },
+            {
+              "key": "B",
+              "en": "Up to 5 km",
+              "hi": "Up to 5 km"
+            },
+            {
+              "key": "C",
+              "en": "Up to 1 km",
+              "hi": "Up to 1 km"
+            },
+            {
+              "key": "D",
+              "en": "Up to 10 km",
+              "hi": "Up to 10 km"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option C (Up to 1 km).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प C (Up to 1 km)।"
+          }
+        },
+        {
+          "id": "question-25",
+          "label": "Q25",
+          "title": {
+            "en": "Which of the following lis an example of a WAN?",
+            "hi": "Which of the following lis an example of a WAN?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "A Bluetooth connection between a phone and a laptop",
+              "hi": "A Bluetooth connection between a phone and a laptop"
+            },
+            {
+              "key": "B",
+              "en": "A university campuBs network",
+              "hi": "A university campuBs network"
+            },
+            {
+              "key": "C",
+              "en": "A home Wi-Fi network",
+              "hi": "A home Wi-Fi network"
+            },
+            {
+              "key": "D",
+              "en": "The internet Computer Awareness",
+              "hi": "The internet Computer Awareness"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option D (The internet Computer Awareness).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प D (The internet Computer Awareness)।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "shortcuts-computer-terms",
+      "name": {
+        "en": "Shortcuts & Computer Terms",
+        "hi": "शॉर्टकट और कंप्यूटर शब्दावली"
+      },
+      "questions": [
+        {
+          "id": "question-26",
+          "label": "Q26",
+          "title": {
+            "en": "What is the primary function of the F4 key in MS Excel when editing a cell reference in a formula?",
+            "hi": "What is the primary function of the F4 key in MS Excel when editing a cell reference in a formula?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Refreshes the worksheet",
+              "hi": "Refreshes the worksheet"
+            },
+            {
+              "key": "B",
+              "en": "Repeats the last action",
+              "hi": "Repeats the last action"
+            },
+            {
+              "key": "C",
+              "en": "Opens the Find and Replace dialog",
+              "hi": "Opens the Find and Replace dialog"
+            },
+            {
+              "key": "D",
+              "en": "Toggles between absolute and relative references",
+              "hi": "Toggles between absolute and relative references"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option D (Toggles between absolute and relative references).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प D (Toggles between absolute and relative references)।"
+          }
+        },
+        {
+          "id": "question-27",
+          "label": "Q27",
+          "title": {
+            "en": "Which function key is used to move text or graphics in a document?",
+            "hi": "Which function key is used to move text or graphics in a document?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "F12",
+              "hi": "F12"
+            },
+            {
+              "key": "B",
+              "en": "F1",
+              "hi": "F1"
+            },
+            {
+              "key": "C",
+              "en": "F5",
+              "hi": "F5"
+            },
+            {
+              "key": "D",
+              "en": "F2",
+              "hi": "F2"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option D (F2).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प D (F2)।"
+          }
+        },
+        {
+          "id": "question-28",
+          "label": "Q28",
+          "title": {
+            "en": "What is the shortcut key to start a slideshow from the beginning?",
+            "hi": "What is the shortcut key to start a slideshow from the beginning?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Shift + F5",
+              "hi": "Shift + F5"
+            },
+            {
+              "key": "B",
+              "en": "F5",
+              "hi": "F5"
+            },
+            {
+              "key": "C",
+              "en": "Ctrl + P",
+              "hi": "Ctrl + P"
+            },
+            {
+              "key": "D",
+              "en": "Alt + Tab",
+              "hi": "Alt + Tab"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option B (F5).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प B (F5)।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "it-emerging-technology",
+      "name": {
+        "en": "IT & Emerging Technology",
+        "hi": "आईटी और उभरती प्रौद्योगिकी"
+      },
+      "questions": [
+        {
+          "id": "question-29",
+          "label": "Q29",
+          "title": {
+            "en": "What is the primary goal of application security?",
+            "hi": "What is the primary goal of application security?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "To enhance the graphical user interface of applications",
+              "hi": "To enhance the graphical user interface of applications"
+            },
+            {
+              "key": "B",
+              "en": "To increase the execution speed of applications",
+              "hi": "To increase the execution speed of applications"
+            },
+            {
+              "key": "C",
+              "en": "To reduce the size of application files",
+              "hi": "To reduce the size of application files"
+            },
+            {
+              "key": "D",
+              "en": "To protect applications from security threats by identifying and fixing vulnerabilities",
+              "hi": "To protect applications from security threats by identifying and fixing vulnerabilities"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option D (To protect applications from security threats by identifying and fixing vulnerabilities).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प D (To protect applications from security threats by identifying and fixing vulnerabilities)।"
+          }
+        },
+        {
+          "id": "question-30",
+          "label": "Q30",
+          "title": {
+            "en": "What is the first step to securing ones smartphone or tablet?",
+            "hi": "What is the first step to securing ones smartphone or tablet?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Installing more apps",
+              "hi": "Installing more apps"
+            },
+            {
+              "key": "B",
+              "en": "Turning off mobile data",
+              "hi": "Turning off mobile data"
+            },
+            {
+              "key": "C",
+              "en": "Setting a password/PIN-protected lock screen",
+              "hi": "Setting a password/PIN-protected lock screen"
+            },
+            {
+              "key": "D",
+              "en": "Using only free Wi-Fi networks",
+              "hi": "Using only free Wi-Fi networks"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option C (Setting a password/PIN-protected lock screen).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प C (Setting a password/PIN-protected lock screen)।"
+          }
+        }
+      ]
+    }
+  ],
+  "year": 2024
+}
