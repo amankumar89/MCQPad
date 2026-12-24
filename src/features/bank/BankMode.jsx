@@ -13,8 +13,10 @@ import { Quiz, QuizResults, QuizSetup } from "./components/QuizFlow.jsx";
 import { listBanks, loadBank as requestBank, userMessage } from "./services/banksApi.js";
 import { attemptError, createBankAttempt } from "../practice/services/attemptsApi.js";
 
-export function BankMode({ onBack, onResumeChange, initialTarget = null, initialSavedAttempt = null }) {
-  const [savedAttempt] = useState(readBankAttempt);
+export function BankMode({
+  onBack, onResumeChange, initialTarget = null, initialSavedAttempt = null, resumeAttempt = false,
+}) {
+  const [savedAttempt] = useState(() => resumeAttempt ? readBankAttempt() : null);
   const [banks, setBanks] = useState([]);
   const [exams, setExams] = useState(EXAM_PRESETS);
   const [loading, setLoading] = useState(true);
@@ -38,6 +40,7 @@ export function BankMode({ onBack, onResumeChange, initialTarget = null, initial
   const [historyError, setHistoryError] = useState("");
   const handledTarget = useRef(null);
   const historySaveStarted = useRef(false);
+  const reportedResume = useRef(false);
 
   async function refresh() {
     setLoading(true);
@@ -178,13 +181,17 @@ export function BankMode({ onBack, onResumeChange, initialTarget = null, initial
 
   useEffect(() => {
     if (stage === "quiz" && quiz) {
+      reportedResume.current = true;
       onResumeChange?.({
         mode: "bank",
         title: active?.name || "Question Bank",
         progress: `Question ${position} / ${quiz.questions.length}`,
         detail: `${Object.keys(quiz.answers).length} answered`,
       });
-    } else onResumeChange?.(null);
+    } else if (reportedResume.current) {
+      reportedResume.current = false;
+      onResumeChange?.(null);
+    }
   }, [active, onResumeChange, position, quiz, stage]);
 
   return (

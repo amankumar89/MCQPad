@@ -27,17 +27,15 @@ function Header({theme, switchTheme, show, mode, openHistory}) {
         <span>MCQ<span>Pad</span></span>
       </div>
       <nav aria-label="Tools" className="flex items-center">
-        {mode !== 'home' && <>
-          <button className="link flex items-center gap-2" onClick={()=>show('shortcuts')} aria-label="Keyboard shortcuts">
-            <Keyboard size={20}/><span>Shortcuts</span>
-          </button>
-          <div className="divider"/>
-          <button className="link flex items-center gap-2" onClick={openHistory}
-            aria-label="Open attempt history">
-            <History size={19}/><span>Attempt History</span>
-          </button>
-          <div className="divider"/>
-        </>}
+        <button className="link flex items-center gap-2" onClick={()=>show('shortcuts')} aria-label="Keyboard shortcuts">
+          <Keyboard size={20}/><span>Shortcuts</span>
+        </button>
+        <div className="divider"/>
+        <button className="link flex items-center gap-2" onClick={openHistory}
+          aria-label="Open attempt history">
+          <History size={19}/><span>Attempt History</span>
+        </button>
+        <div className="divider"/>
         <div className="themes flex items-center" role="group" aria-label="Colour theme">
           <button onClick={()=>switchTheme('light')} aria-label="Light mode" title="Light mode" aria-pressed={!dark}><Sun size={18}/></button>
           <button onClick={()=>switchTheme('dark')} aria-label="Dark mode" title="Dark mode" aria-pressed={dark}><Moon size={17}/></button>
@@ -146,6 +144,8 @@ function App() {
   const [pendingMode,setPendingMode] = useState(null)
   const [historyReturnMode,setHistoryReturnMode] = useState('practice')
   const [bankResume,setBankResume] = useState(()=>bankResumeInfo(readBankAttempt()))
+  const [resumeBankAttempt,setResumeBankAttempt] = useState(false)
+  const [bankQuizActive,setBankQuizActive] = useState(false)
   const [savedBankAttempt,setSavedBankAttempt] = useState(null)
   const [resumeMode,setResumeMode] = useState(
     initialSession.sheet && initialSession.sheet.page !== 'results' ? 'practice' : null
@@ -172,6 +172,7 @@ function App() {
   }
   const onBankResumeChange = useCallback(info => {
     setBankResume(info)
+    setBankQuizActive(!!info)
     if (info) setResumeMode('bank')
   },[])
   useEffect(()=>{
@@ -211,6 +212,8 @@ function App() {
     try {
       const data = await loadAttempt(id)
       if (data.bankAttempt) {
+        setResumeBankAttempt(false)
+        setBankQuizActive(false)
         setSavedBankAttempt(data.bankAttempt)
         setResumeMode(null)
         setMode('bank')
@@ -292,7 +295,7 @@ function App() {
     setModal(null)
   }
   const attempting = (mode === 'practice' && page === 'practice') ||
-    (mode === 'bank' && bankResume !== null)
+    (mode === 'bank' && bankQuizActive)
   return <>
     {!attempting && <Header theme={theme} switchTheme={changeTheme} show={setModal} mode={mode}
       openHistory={openHistory}/>}
@@ -302,18 +305,22 @@ function App() {
     {mode==='home' && <Home resume={resume} onResume={()=>{
       if (!resume) return
       setBankTarget(null)
+      setResumeBankAttempt(resume.mode === 'bank')
+      setBankQuizActive(resume.mode === 'bank')
       setResumeMode(resume.mode)
       setMode(resume.mode)
-    }} onQuestionBank={()=>{setBankTarget(null);setMode('bank')}}
-      onOmrSheet={()=>{setResumeMode('practice');setMode('practice')}}
+    }} onQuestionBank={()=>{setBankTarget(null);setResumeBankAttempt(false);setBankQuizActive(false);setMode('bank')}}
+      onOmrSheet={()=>{setResumeBankAttempt(false);setBankQuizActive(false);setResumeMode('practice');setMode('practice')}}
       onSyllabus={()=>setMode('syllabus')}/>}
     {mode==='syllabus' && <Syllabus onHome={goHome} onPractice={target=>{
+      setResumeBankAttempt(false)
+      setBankQuizActive(false)
       setBankTarget(target)
       setMode('bank')
     }}/>}
     {mode==='bank' && <div>
       <BankMode onBack={goHome} onResumeChange={onBankResumeChange} initialTarget={bankTarget}
-        initialSavedAttempt={savedBankAttempt}/>
+        initialSavedAttempt={savedBankAttempt} resumeAttempt={resumeBankAttempt}/>
     </div>}
     {mode==='history' ?
       <AttemptHistory attempts={attempts} loading={historyLoading} error={historyError}
