@@ -1,0 +1,1148 @@
+{
+  "exam": "rrb-je",
+  "stage": "cbt-2",
+  "subject": {
+    "id": "environment",
+    "en": "Environment",
+    "hi": ""
+  },
+  "topics": [
+    {
+      "id": "climate-change-atmosphere",
+      "name": {
+        "en": "Climate Change & Atmosphere",
+        "hi": "जलवायु परिवर्तन और वायुमंडल"
+      },
+      "questions": [
+        {
+          "id": "question-1",
+          "label": "Q1",
+          "title": {
+            "en": "The main use of chlorofluorocarbons is in __________.",
+            "hi": "The main use of chlorofluorocarbons is in __________."
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "smog",
+              "hi": "smog"
+            },
+            {
+              "key": "B",
+              "en": "vehicles",
+              "hi": "vehicles"
+            },
+            {
+              "key": "C",
+              "en": "chimneys",
+              "hi": "chimneys"
+            },
+            {
+              "key": "D",
+              "en": "refrigerants",
+              "hi": "refrigerants"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option D (refrigerants).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प D (refrigerants)।"
+          }
+        },
+        {
+          "id": "question-2",
+          "label": "Q2",
+          "title": {
+            "en": "The area termed as the ozone hole is known to mainly develop over ______.",
+            "hi": "The area termed as the ozone hole is known to mainly develop over ______."
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "America",
+              "hi": "America"
+            },
+            {
+              "key": "B",
+              "en": "India",
+              "hi": "India"
+            },
+            {
+              "key": "C",
+              "en": "Antartica",
+              "hi": "Antartica"
+            },
+            {
+              "key": "D",
+              "en": "Africa",
+              "hi": "Africa"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option C (Antartica).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प C (Antartica)।"
+          }
+        },
+        {
+          "id": "question-3",
+          "label": "Q3",
+          "title": {
+            "en": "Which of the following CANNOT be considered as a measure to control global warming?",
+            "hi": "Which of the following CANNOT be considered as a measure to control global warming?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Reduction in emission of greenhouse gases",
+              "hi": "Reduction in emission of greenhouse gases"
+            },
+            {
+              "key": "B",
+              "en": "Cutting down use of fossil fuel",
+              "hi": "Cutting down use of fossil fuel"
+            },
+            {
+              "key": "C",
+              "en": "Causing deforestation",
+              "hi": "Causing deforestation"
+            },
+            {
+              "key": "D",
+              "en": "Efficiently using energy",
+              "hi": "Efficiently using energy"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option C (Causing deforestation).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प C (Causing deforestation)।"
+          }
+        },
+        {
+          "id": "question-4",
+          "label": "Q4",
+          "title": {
+            "en": "Due to global warming, the temperature of the earth has increased by ________",
+            "hi": "Due to global warming, the temperature of the earth has increased by ________"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "0.5°C",
+              "hi": "0.5°C"
+            },
+            {
+              "key": "B",
+              "en": "0.7°C",
+              "hi": "0.7°C"
+            },
+            {
+              "key": "C",
+              "en": "0.8°C",
+              "hi": "0.8°C"
+            },
+            {
+              "key": "D",
+              "en": "0.6°C",
+              "hi": "0.6°C"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option D (0.6°C).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प D (0.6°C)।"
+          }
+        },
+        {
+          "id": "question-5",
+          "label": "Q5",
+          "title": {
+            "en": "The melting of snow and ice caps from the polar regions is responsible for ________.",
+            "hi": "The melting of snow and ice caps from the polar regions is responsible for ________."
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "condensation",
+              "hi": "condensation"
+            },
+            {
+              "key": "B",
+              "en": "the decline in sea levels",
+              "hi": "the decline in sea levels"
+            },
+            {
+              "key": "C",
+              "en": "rainfall",
+              "hi": "rainfall"
+            },
+            {
+              "key": "D",
+              "en": "the rise in sea levels",
+              "hi": "the rise in sea levels"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option D (the rise in sea levels).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प D (the rise in sea levels)।"
+          }
+        },
+        {
+          "id": "question-6",
+          "label": "Q6",
+          "title": {
+            "en": "The glass panel used in greenhouses is known to retain ________.",
+            "hi": "The glass panel used in greenhouses is known to retain ________."
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "pH o",
+              "hi": "pH o"
+            },
+            {
+              "key": "B",
+              "en": "rainfall",
+              "hi": "rainfall"
+            },
+            {
+              "key": "C",
+              "en": "heat",
+              "hi": "heat"
+            },
+            {
+              "key": "D",
+              "en": "humidity",
+              "hi": "humidity"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option C (heat).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प C (heat)।"
+          }
+        },
+        {
+          "id": "question-7",
+          "label": "Q7",
+          "title": {
+            "en": "Which of the following options is NOT a greenhouse gas?",
+            "hi": "Which of the following options is NOT a greenhouse gas?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Carbon tetrachloride",
+              "hi": "Carbon tetrachloride"
+            },
+            {
+              "key": "B",
+              "en": "Nitrous oxide",
+              "hi": "Nitrous oxide"
+            },
+            {
+              "key": "C",
+              "en": "Carbon dioxide",
+              "hi": "Carbon dioxide"
+            },
+            {
+              "key": "D",
+              "en": "Methane",
+              "hi": "Methane"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option A (Carbon tetrachloride).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प A (Carbon tetrachloride)।"
+          }
+        },
+        {
+          "id": "question-8",
+          "label": "Q8",
+          "title": {
+            "en": "The greenhouse gas that is known to contribute the least amount to global warming is ___________.",
+            "hi": "The greenhouse gas that is known to contribute the least amount to global warming is ___________."
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "carbon dioxide",
+              "hi": "carbon dioxide"
+            },
+            {
+              "key": "B",
+              "en": "CFCs",
+              "hi": "CFCs"
+            },
+            {
+              "key": "C",
+              "en": "methane",
+              "hi": "methane"
+            },
+            {
+              "key": "D",
+              "en": "nitrous oxide",
+              "hi": "nitrous oxide"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option D (nitrous oxide).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प D (nitrous oxide)।"
+          }
+        },
+        {
+          "id": "question-9",
+          "label": "Q9",
+          "title": {
+            "en": "The wavelength of ultraviolet radiations which is most powerful and causes damage to the DNA is _____.",
+            "hi": "The wavelength of ultraviolet radiations which is most powerful and causes damage to the DNA is _____."
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "UV-D",
+              "hi": "UV-D"
+            },
+            {
+              "key": "B",
+              "en": "UV-A a",
+              "hi": "UV-A a"
+            },
+            {
+              "key": "C",
+              "en": "UV-B",
+              "hi": "UV-B"
+            },
+            {
+              "key": "D",
+              "en": "UV-C",
+              "hi": "UV-C"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option C (UV-B).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प C (UV-B)।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "conservation-protected-areas",
+      "name": {
+        "en": "Conservation & Protected Areas",
+        "hi": "संरक्षण और संरक्षित क्षेत्र"
+      },
+      "questions": [
+        {
+          "id": "question-10",
+          "label": "Q10",
+          "title": {
+            "en": "The people of ___________ were famously involved in execution of the Chipko movement.",
+            "hi": "The people of ___________ were famously involved in execution of the Chipko movement."
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Garhwal Himalayas",
+              "hi": "Garhwal Himalayas"
+            },
+            {
+              "key": "B",
+              "en": "Delhi",
+              "hi": "Delhi"
+            },
+            {
+              "key": "C",
+              "en": "Gujarat",
+              "hi": "Gujarat"
+            },
+            {
+              "key": "D",
+              "en": "Assam",
+              "hi": "Assam"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option A (Garhwal Himalayas).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प A (Garhwal Himalayas)।"
+          }
+        },
+        {
+          "id": "question-11",
+          "label": "Q11",
+          "title": {
+            "en": "The loss of forests, which is remarkably seen in the tropical areas of India, is around __________.",
+            "hi": "The loss of forests, which is remarkably seen in the tropical areas of India, is around __________."
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "30% o",
+              "hi": "30% o"
+            },
+            {
+              "key": "B",
+              "en": "40%",
+              "hi": "40%"
+            },
+            {
+              "key": "C",
+              "en": "20%",
+              "hi": "20%"
+            },
+            {
+              "key": "D",
+              "en": "10%",
+              "hi": "10%"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option B (40%).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प B (40%)।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ecosystems-food-chains",
+      "name": {
+        "en": "Ecosystems & Food Chains",
+        "hi": "पारिस्थितिकी तंत्र और खाद्य श्रृंखलाएं"
+      },
+      "questions": [
+        {
+          "id": "question-12",
+          "label": "Q12",
+          "title": {
+            "en": "In an aquatic ecosystem, the phenomenon of biomagnification can best be studied in the case of _________.",
+            "hi": "In an aquatic ecosystem, the phenomenon of biomagnification can best be studied in the case of _________."
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "organochlorine",
+              "hi": "organochlorine"
+            },
+            {
+              "key": "B",
+              "en": "chlorine",
+              "hi": "chlorine"
+            },
+            {
+              "key": "C",
+              "en": "DDT",
+              "hi": "DDT"
+            },
+            {
+              "key": "D",
+              "en": "phosphates",
+              "hi": "phosphates"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option C (DDT).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प C (DDT)।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "environmental-laws-bodies",
+      "name": {
+        "en": "Environmental Laws & Bodies",
+        "hi": "पर्यावरण कानून और निकाय"
+      },
+      "questions": [
+        {
+          "id": "question-13",
+          "label": "Q13",
+          "title": {
+            "en": "For the protection and improvement of the environmental quality, the Environment Protection Act came into force in the year _________.",
+            "hi": "For the protection and improvement of the environmental quality, the Environment Protection Act came into force in the year _________."
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "1984",
+              "hi": "1984"
+            },
+            {
+              "key": "B",
+              "en": "1986",
+              "hi": "1986"
+            },
+            {
+              "key": "C",
+              "en": "1992",
+              "hi": "1992"
+            },
+            {
+              "key": "D",
+              "en": "1972",
+              "hi": "1972"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option B (1986).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प B (1986)।"
+          }
+        },
+        {
+          "id": "question-14",
+          "label": "Q14",
+          "title": {
+            "en": "Which country proposed the idea of holding a United Nations conference on human interactions with the environment in 1968?",
+            "hi": "Which country proposed the idea of holding a United Nations conference on human interactions with the environment in 1968?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "France",
+              "hi": "France"
+            },
+            {
+              "key": "B",
+              "en": "Canada",
+              "hi": "Canada"
+            },
+            {
+              "key": "C",
+              "en": "Sweden",
+              "hi": "Sweden"
+            },
+            {
+              "key": "D",
+              "en": "United States",
+              "hi": "United States"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option C (Sweden).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प C (Sweden)।"
+          }
+        },
+        {
+          "id": "question-15",
+          "label": "Q15",
+          "title": {
+            "en": "The Montreal Protocol came into force in the year ________.",
+            "hi": "The Montreal Protocol came into force in the year ________."
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "1989",
+              "hi": "1989"
+            },
+            {
+              "key": "B",
+              "en": "1992",
+              "hi": "1992"
+            },
+            {
+              "key": "C",
+              "en": "1990",
+              "hi": "1990"
+            },
+            {
+              "key": "D",
+              "en": "1986",
+              "hi": "1986"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option A (1989).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प A (1989)।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pollution",
+      "name": {
+        "en": "Pollution",
+        "hi": "प्रदूषण"
+      },
+      "questions": [
+        {
+          "id": "question-16",
+          "label": "Q16",
+          "title": {
+            "en": "Which of the following is NOT toxic to non-target organisms in the soil?",
+            "hi": "Which of the following is NOT toxic to non-target organisms in the soil?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Pesticides",
+              "hi": "Pesticides"
+            },
+            {
+              "key": "B",
+              "en": "Organic fertilisers",
+              "hi": "Organic fertilisers"
+            },
+            {
+              "key": "C",
+              "en": "Herbicides",
+              "hi": "Herbicides"
+            },
+            {
+              "key": "D",
+              "en": "Fungicides",
+              "hi": "Fungicides"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option B (Organic fertilisers).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प B (Organic fertilisers)।"
+          }
+        },
+        {
+          "id": "question-17",
+          "label": "Q17",
+          "title": {
+            "en": "Which of the following is NOT an example of an agrochemical?",
+            "hi": "Which of the following is NOT an example of an agrochemical?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Pesticides",
+              "hi": "Pesticides"
+            },
+            {
+              "key": "B",
+              "en": "Fungicides",
+              "hi": "Fungicides"
+            },
+            {
+              "key": "C",
+              "en": "Biogas",
+              "hi": "Biogas"
+            },
+            {
+              "key": "D",
+              "en": "Herbicides",
+              "hi": "Herbicides"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option C (Biogas).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प C (Biogas)।"
+          }
+        },
+        {
+          "id": "question-18",
+          "label": "Q18",
+          "title": {
+            "en": "The effect of particulate matter which is a common air pollutant is maximally seen on the _______.",
+            "hi": "The effect of particulate matter which is a common air pollutant is maximally seen on the _______."
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "intestines",
+              "hi": "intestines"
+            },
+            {
+              "key": "B",
+              "en": "kidneys",
+              "hi": "kidneys"
+            },
+            {
+              "key": "C",
+              "en": "liver",
+              "hi": "liver"
+            },
+            {
+              "key": "D",
+              "en": "lungs",
+              "hi": "lungs"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option D (lungs).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प D (lungs)।"
+          }
+        },
+        {
+          "id": "question-19",
+          "label": "Q19",
+          "title": {
+            "en": "Which of the following is NOT a source of release of smokestacks?",
+            "hi": "Which of the following is NOT a source of release of smokestacks?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Thermal power plants",
+              "hi": "Thermal power plants"
+            },
+            {
+              "key": "B",
+              "en": "Rivers",
+              "hi": "Rivers"
+            },
+            {
+              "key": "C",
+              "en": "Industries",
+              "hi": "Industries"
+            },
+            {
+              "key": "D",
+              "en": "Smelters",
+              "hi": "Smelters"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option B (Rivers).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प B (Rivers)।"
+          }
+        },
+        {
+          "id": "question-20",
+          "label": "Q20",
+          "title": {
+            "en": "The maximum sound is generated _________.",
+            "hi": "The maximum sound is generated _________."
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "from house chimneys",
+              "hi": "from house chimneys"
+            },
+            {
+              "key": "B",
+              "en": "by the take off of a jet plane",
+              "hi": "by the take off of a jet plane"
+            },
+            {
+              "key": "C",
+              "en": "from industrial smoke",
+              "hi": "from industrial smoke"
+            },
+            {
+              "key": "D",
+              "en": "from vehicular emissions",
+              "hi": "from vehicular emissions"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option B (by the take off of a jet plane).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प B (by the take off of a jet plane)।"
+          }
+        },
+        {
+          "id": "question-21",
+          "label": "Q21",
+          "title": {
+            "en": "Radiations that are emitted from nuclear wastes are known to cause ________ at a high rate.",
+            "hi": "Radiations that are emitted from nuclear wastes are known to cause ________ at a high rate."
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "syndromes",
+              "hi": "syndromes"
+            },
+            {
+              "key": "B",
+              "en": "diseases",
+              "hi": "diseases"
+            },
+            {
+              "key": "C",
+              "en": "mutations",
+              "hi": "mutations"
+            },
+            {
+              "key": "D",
+              "en": "emotional defects",
+              "hi": "emotional defects"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option C (mutations).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प C (mutations)।"
+          }
+        },
+        {
+          "id": "question-22",
+          "label": "Q22",
+          "title": {
+            "en": "The method of storage of nuclear wastes is to be done in _______.",
+            "hi": "The method of storage of nuclear wastes is to be done in _______."
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "shielded containers",
+              "hi": "shielded containers"
+            },
+            {
+              "key": "B",
+              "en": "bottles",
+              "hi": "bottles"
+            },
+            {
+              "key": "C",
+              "en": "dustbins",
+              "hi": "dustbins"
+            },
+            {
+              "key": "D",
+              "en": "open containers",
+              "hi": "open containers"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option A (shielded containers).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प A (shielded containers)।"
+          }
+        },
+        {
+          "id": "question-23",
+          "label": "Q23",
+          "title": {
+            "en": "The fine powder that is obtained from the modified and recycled form of plastic is called _______.",
+            "hi": "The fine powder that is obtained from the modified and recycled form of plastic is called _______."
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "polyblend",
+              "hi": "polyblend"
+            },
+            {
+              "key": "B",
+              "en": "polystyrene",
+              "hi": "polystyrene"
+            },
+            {
+              "key": "C",
+              "en": "polythene",
+              "hi": "polythene"
+            },
+            {
+              "key": "D",
+              "en": "polyethylene",
+              "hi": "polyethylene"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option A (polyblend).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प A (polyblend)।"
+          }
+        },
+        {
+          "id": "question-24",
+          "label": "Q24",
+          "title": {
+            "en": "The primary agent that helps in the decomposition of biodegradable matter in domestic sewage is __________.",
+            "hi": "The primary agent that helps in the decomposition of biodegradable matter in domestic sewage is __________."
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "chloride",
+              "hi": "chloride"
+            },
+            {
+              "key": "B",
+              "en": "phosphate",
+              "hi": "phosphate"
+            },
+            {
+              "key": "C",
+              "en": "bacterium",
+              "hi": "bacterium"
+            },
+            {
+              "key": "D",
+              "en": "nitrate",
+              "hi": "nitrate"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option C (bacterium).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प C (bacterium)।"
+          }
+        },
+        {
+          "id": "question-25",
+          "label": "Q25",
+          "title": {
+            "en": "Which of the following is NOT a source of collection of municipal solid waste?",
+            "hi": "Which of the following is NOT a source of collection of municipal solid waste?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Waste from schools",
+              "hi": "Waste from schools"
+            },
+            {
+              "key": "B",
+              "en": "Waste from homes",
+              "hi": "Waste from homes"
+            },
+            {
+              "key": "C",
+              "en": "Waste from hospitals",
+              "hi": "Waste from hospitals"
+            },
+            {
+              "key": "D",
+              "en": "Radioactive waste",
+              "hi": "Radioactive waste"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option D (Radioactive waste).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प D (Radioactive waste)।"
+          }
+        },
+        {
+          "id": "question-26",
+          "label": "Q26",
+          "title": {
+            "en": "______ is the most efficient method used for the disposal of hospital-generated waste.",
+            "hi": "______ is the most efficient method used for the disposal of hospital-generated waste."
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Furnace",
+              "hi": "Furnace"
+            },
+            {
+              "key": "B",
+              "en": "Sanitary landfills",
+              "hi": "Sanitary landfills"
+            },
+            {
+              "key": "C",
+              "en": "Incinerator",
+              "hi": "Incinerator"
+            },
+            {
+              "key": "D",
+              "en": "Open dumps",
+              "hi": "Open dumps"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option C (Incinerator).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प C (Incinerator)।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "renewable-energy",
+      "name": {
+        "en": "Renewable Energy",
+        "hi": "नवीकरणीय ऊर्जा"
+      },
+      "questions": [
+        {
+          "id": "question-27",
+          "label": "Q27",
+          "title": {
+            "en": "The energy that is derived from the use of radioactive isotopes is termed as _________.",
+            "hi": "The energy that is derived from the use of radioactive isotopes is termed as _________."
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "geothermal energy",
+              "hi": "geothermal energy"
+            },
+            {
+              "key": "B",
+              "en": "solar energy",
+              "hi": "solar energy"
+            },
+            {
+              "key": "C",
+              "en": "thermal energy",
+              "hi": "thermal energy"
+            },
+            {
+              "key": "D",
+              "en": "nuclear energy",
+              "hi": "nuclear energy"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option D (nuclear energy).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प D (nuclear energy)।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sustainable-development",
+      "name": {
+        "en": "Sustainable Development",
+        "hi": "सतत विकास"
+      },
+      "questions": [
+        {
+          "id": "question-28",
+          "label": "Q28",
+          "title": {
+            "en": "The Millennium Development Goals (MDGs) aimed to reduce extreme poverty by which year?",
+            "hi": "The Millennium Development Goals (MDGs) aimed to reduce extreme poverty by which year?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "2014",
+              "hi": "2014"
+            },
+            {
+              "key": "B",
+              "en": "2005",
+              "hi": "2005"
+            },
+            {
+              "key": "C",
+              "en": "2008",
+              "hi": "2008"
+            },
+            {
+              "key": "D",
+              "en": "2015",
+              "hi": "2015"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option D (2015).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प D (2015)।"
+          }
+        },
+        {
+          "id": "question-29",
+          "label": "Q29",
+          "title": {
+            "en": "Which of the following is a zero waste procedure?",
+            "hi": "Which of the following is a zero waste procedure?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Integrated organic farming",
+              "hi": "Integrated organic farming"
+            },
+            {
+              "key": "B",
+              "en": "Inorganic farming",
+              "hi": "Inorganic farming"
+            },
+            {
+              "key": "C",
+              "en": "Pest management",
+              "hi": "Pest management"
+            },
+            {
+              "key": "D",
+              "en": "Organic farming",
+              "hi": "Organic farming"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option A (Integrated organic farming).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प A (Integrated organic farming)।"
+          }
+        }
+      ]
+    }
+  ],
+  "year": 2024
+}
