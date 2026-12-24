@@ -1,1 +1,21 @@
-{}
+{
+  "rrb-je": {
+    "cbt-2": {
+      "biology": {
+        "biology": {
+          "path": "rrb-je/cbt-2/biology/001-biology.json",
+          "topicName": {
+            "en": "Biology",
+            "hi": "जीव विज्ञान"
+          },
+          "subjectName": {
+            "id": "biology",
+            "en": "Biology",
+            "hi": ""
+          },
+          "year": 2024
+        }
+      }
+    }
+  }
+}
