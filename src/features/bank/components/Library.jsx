@@ -16,8 +16,12 @@ import {
   saveBank,
   userMessage,
 } from "../services/banksApi.js";
+import {
+  applyUploadChoice,
+  CREATE_NEW_SUBJECT,
+} from "../uploadSelection.js";
 
-const CREATE_NEW = "__create_new__";
+const CREATE_NEW = CREATE_NEW_SUBJECT;
 const OTHER_BANKS = "Other saved banks";
 const NO_YEAR = "__no_year__";
 
@@ -227,6 +231,13 @@ export function Library({
   error,
 }) {
   const [uploads, setUploads] = useState([]);
+  const [bulkSelection, setBulkSelection] = useState({
+    examChoice: "",
+    stageChoice: "",
+    subjectChoice: "",
+    customSubject: "",
+    yearChoice: "",
+  });
   const [activeTab, setActiveTab] = useState("saved");
   const [uploadError, setUploadError] = useState("");
   const [uploadSuccess, setUploadSuccess] = useState("");
@@ -256,6 +267,27 @@ export function Library({
     (_, index) => String(currentYear + 1 - index),
   );
   const examOptions = EXAM_PRESETS.filter((exam) => exams.includes(exam));
+  const bulkExamOptions = orderedUnique([
+    ...examOptions,
+    bulkSelection.examChoice,
+  ]);
+  const bulkStageOptions = orderedUnique([
+    ...Object.values(EXAM_STAGE_PRESETS).flat(),
+    ...uploads.map((upload) => upload.stageChoice),
+    bulkSelection.stageChoice,
+  ]);
+  const bulkSubjectOptions = orderedUnique([
+    ...SUBJECT_PRESETS,
+    ...savedBanks.flatMap(bankSubjectNames),
+    ...uploads.map((upload) =>
+      upload.subjectChoice === CREATE_NEW ? "" : upload.subjectChoice,
+    ),
+    bulkSelection.subjectChoice === CREATE_NEW ? "" : bulkSelection.subjectChoice,
+  ]);
+  const bulkYearOptions = bulkSelection.yearChoice &&
+    !yearOptions.includes(bulkSelection.yearChoice)
+    ? [bulkSelection.yearChoice, ...yearOptions]
+    : yearOptions;
   const bankExam = (bank) =>
     exams.includes(bank.category?.exam) ? bank.category.exam : OTHER_BANKS;
   const browserExams = EXAM_PRESETS.filter((exam) =>
@@ -390,6 +422,15 @@ export function Library({
         );
       setExams(data.exams);
       setDeleteCandidate("");
+      if (bulkSelection.examChoice === name) {
+        setBulkSelection({
+          examChoice: "",
+          stageChoice: "",
+          subjectChoice: "",
+          customSubject: "",
+          yearChoice: bulkSelection.yearChoice,
+        });
+      }
       setUploads((current) => current.map((upload) =>
         upload.examChoice === name
           ? {
@@ -438,6 +479,13 @@ export function Library({
   async function readFiles(files) {
     const currentReadId = ++fileReadId.current;
     setUploads([]);
+    setBulkSelection({
+      examChoice: "",
+      stageChoice: "",
+      subjectChoice: "",
+      customSubject: "",
+      yearChoice: "",
+    });
     setUploadError("");
     setUploadSuccess("");
     if (!files.length) return;
@@ -458,6 +506,13 @@ export function Library({
       }
       if (currentReadId !== fileReadId.current) return;
       setUploads(parsedUploads);
+      setBulkSelection({
+        examChoice: parsedUploads[0]?.examChoice || "",
+        stageChoice: parsedUploads[0]?.stageChoice || "",
+        subjectChoice: parsedUploads[0]?.subjectChoice || "",
+        customSubject: parsedUploads[0]?.customSubject || "",
+        yearChoice: parsedUploads[0]?.yearChoice || "",
+      });
     } catch (reason) {
       if (currentReadId !== fileReadId.current) return;
       setUploadError(
@@ -470,6 +525,12 @@ export function Library({
     setUploads((current) => current.map((upload, uploadIndex) =>
       uploadIndex === index ? { ...upload, ...updates } : upload,
     ));
+  }
+
+  function applyToAllUploads(field) {
+    setUploads((current) =>
+      applyUploadChoice(current, field, bulkSelection[field], bulkSelection.customSubject),
+    );
   }
 
   async function saveUpload(event) {
@@ -911,6 +972,125 @@ export function Library({
                 ))}
               </ul>
             </div>
+          )}
+          {uploads.length > 1 && (
+            <section className="bank-upload-bulk" aria-label="Shared upload settings">
+              <h4>Apply a setting to multiple files</h4>
+              <p className="bank-hint">
+                Choose a value and apply it to all files, or set each file below.
+                Subject applies only to files with a selectable subject.
+              </p>
+              <div className="bank-upload-bulk-fields">
+                <div className="bank-upload-bulk-field">
+                  <CategoryField
+                    id="upload-bulk-exam"
+                    label="Exam"
+                    value={bulkSelection.examChoice}
+                    onChange={(value) => setBulkSelection((current) => ({
+                      ...current,
+                      examChoice: value,
+                      stageChoice: "",
+                      subjectChoice: "",
+                      customSubject: "",
+                    }))}
+                    options={bulkExamOptions}
+                  />
+                  <button
+                    className="secondary"
+                    type="button"
+                    disabled={saving || !bulkSelection.examChoice}
+                    onClick={() => applyToAllUploads("examChoice")}
+                  >
+                    Apply exam to all
+                  </button>
+                </div>
+                <div className="bank-upload-bulk-field">
+                  <CategoryField
+                    id="upload-bulk-stage"
+                    label="Test / stage"
+                    value={bulkSelection.stageChoice}
+                    onChange={(value) => setBulkSelection((current) => ({
+                      ...current,
+                      stageChoice: value,
+                      subjectChoice: "",
+                      customSubject: "",
+                    }))}
+                    options={bulkStageOptions}
+                    disabled={!bulkSelection.examChoice}
+                  />
+                  <button
+                    className="secondary"
+                    type="button"
+                    disabled={saving || !bulkSelection.stageChoice}
+                    onClick={() => applyToAllUploads("stageChoice")}
+                  >
+                    Apply stage to all
+                  </button>
+                </div>
+                <div className="bank-upload-bulk-field">
+                  <CategoryField
+                    id="upload-bulk-subject"
+                    label="Subject"
+                    value={bulkSelection.subjectChoice}
+                    onChange={(value) => setBulkSelection((current) => ({
+                      ...current,
+                      subjectChoice: value,
+                      ...(value === CREATE_NEW ? {} : { customSubject: "" }),
+                    }))}
+                    options={bulkSubjectOptions}
+                    newLabel="Add a new subject"
+                    customValue={bulkSelection.customSubject}
+                    onCustomChange={(value) =>
+                      setBulkSelection((current) => ({
+                        ...current,
+                        customSubject: value,
+                      }))
+                    }
+                    disabled={!bulkSelection.stageChoice}
+                  />
+                  <button
+                    className="secondary"
+                    type="button"
+                    disabled={
+                      saving ||
+                      !bulkSelection.subjectChoice ||
+                      (bulkSelection.subjectChoice === CREATE_NEW &&
+                        !bulkSelection.customSubject.trim()) ||
+                      uploads.every((upload) => upload.layout === "subjects")
+                    }
+                    onClick={() => applyToAllUploads("subjectChoice")}
+                  >
+                    Apply subject to all
+                  </button>
+                </div>
+                <div className="bank-upload-bulk-field">
+                  <div className="bank-setting">
+                    <label htmlFor="upload-bulk-year">Year tag (optional)</label>
+                    <select
+                      id="upload-bulk-year"
+                      value={bulkSelection.yearChoice}
+                      onChange={(event) => setBulkSelection((current) => ({
+                        ...current,
+                        yearChoice: event.target.value,
+                      }))}
+                    >
+                      <option value="">No year</option>
+                      {bulkYearOptions.map((year) => (
+                        <option key={year} value={year}>{year}</option>
+                      ))}
+                    </select>
+                  </div>
+                  <button
+                    className="secondary"
+                    type="button"
+                    disabled={saving}
+                    onClick={() => applyToAllUploads("yearChoice")}
+                  >
+                    Apply year to all
+                  </button>
+                </div>
+              </div>
+            </section>
           )}
           {uploads.map((upload, index) => {
             const fileExamOptions = orderedUnique([
