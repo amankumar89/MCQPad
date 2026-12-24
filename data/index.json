@@ -389,6 +389,21 @@
           },
           "year": 2024
         }
+      },
+      "physics": {
+        "physics": {
+          "path": "rrb-je/cbt-2/physics/001-physics.json",
+          "topicName": {
+            "en": "Physics",
+            "hi": "भौतिक विज्ञान"
+          },
+          "subjectName": {
+            "id": "physics",
+            "en": "Physics",
+            "hi": ""
+          },
+          "year": 2024
+        }
       }
     }
   }
