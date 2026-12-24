@@ -1,0 +1,1295 @@
+{
+  "exam": "rrb-je",
+  "stage": "cbt-2",
+  "subject": {
+    "id": "static-gk",
+    "en": "Static GK",
+    "hi": ""
+  },
+  "topics": [
+    {
+      "id": "physical-landmarks-ports-dams-lakes-passes",
+      "name": {
+        "en": "Physical Landmarks (Ports, Dams, Lakes, Passes)",
+        "hi": "भौतिक स्थल (बंदरगाह, बांध, झीलें, दर्रे)"
+      },
+      "questions": [
+        {
+          "id": "question-1",
+          "label": "Q1",
+          "title": {
+            "en": "Which of the following bridges is constructed over the Brahmaputra River in India?",
+            "hi": "Which of the following bridges is constructed over the Brahmaputra River in India?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Dhola-Sadiya Bridge",
+              "hi": "Dhola-Sadiya Bridge"
+            },
+            {
+              "key": "B",
+              "en": "Mahatma Gandhi Setu",
+              "hi": "Mahatma Gandhi Setu"
+            },
+            {
+              "key": "C",
+              "en": "Howrah Bridge",
+              "hi": "Howrah Bridge"
+            },
+            {
+              "key": "D",
+              "en": "Pamban Bridge",
+              "hi": "Pamban Bridge"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option A (Dhola-Sadiya Bridge).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प A (Dhola-Sadiya Bridge)।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ancient-indian-history",
+      "name": {
+        "en": "Ancient Indian History",
+        "hi": "प्राचीन भारतीय इतिहास"
+      },
+      "questions": [
+        {
+          "id": "question-2",
+          "label": "Q2",
+          "title": {
+            "en": "Which official in the Gupta administration was responsible for peace and war matters?",
+            "hi": "Which official in the Gupta administration was responsible for peace and war matters?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Vishayapati",
+              "hi": "Vishayapati"
+            },
+            {
+              "key": "B",
+              "en": "Sandhi-Vigrahika",
+              "hi": "Sandhi-Vigrahika"
+            },
+            {
+              "key": "C",
+              "en": "Mahapratihara",
+              "hi": "Mahapratihara"
+            },
+            {
+              "key": "D",
+              "en": "Mahadandanayaka",
+              "hi": "Mahadandanayaka"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option B (Sandhi-Vigrahika).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प B (Sandhi-Vigrahika)।"
+          }
+        },
+        {
+          "id": "question-3",
+          "label": "Q3",
+          "title": {
+            "en": "Which of the following was NOT an artisan guild during the Mauryan period?",
+            "hi": "Which of the following was NOT an artisan guild during the Mauryan period?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Bankers and Merchants",
+              "hi": "Bankers and Merchants"
+            },
+            {
+              "key": "B",
+              "en": "Astrologers",
+              "hi": "Astrologers"
+            },
+            {
+              "key": "C",
+              "en": "Potters",
+              "hi": "Potters"
+            },
+            {
+              "key": "D",
+              "en": "Carpenters",
+              "hi": "Carpenters"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option B (Astrologers).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प B (Astrologers)।"
+          }
+        },
+        {
+          "id": "question-4",
+          "label": "Q4",
+          "title": {
+            "en": "Which dynasty was overthrown by Chandragupta Maurya to establish the Mauryan Empire?",
+            "hi": "Which dynasty was overthrown by Chandragupta Maurya to establish the Mauryan Empire?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Shunga Dynasty",
+              "hi": "Shunga Dynasty"
+            },
+            {
+              "key": "B",
+              "en": "Gupta Dynasty",
+              "hi": "Gupta Dynasty"
+            },
+            {
+              "key": "C",
+              "en": "Kushan Dynasty",
+              "hi": "Kushan Dynasty"
+            },
+            {
+              "key": "D",
+              "en": "Nanda Dynasty",
+              "hi": "Nanda Dynasty"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option D (Nanda Dynasty).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प D (Nanda Dynasty)।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "medieval-indian-history",
+      "name": {
+        "en": "Medieval Indian History",
+        "hi": "मध्यकालीन भारतीय इतिहास"
+      },
+      "questions": [
+        {
+          "id": "question-5",
+          "label": "Q5",
+          "title": {
+            "en": "Under the Delhi Sultanate what was the name of the state laws that grew under the monarchy, even if they violated the Shari'at?",
+            "hi": "Under the Delhi Sultanate what was the name of the state laws that grew under the monarchy, even if they violated the Shari'at?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Iqta",
+              "hi": "Iqta"
+            },
+            {
+              "key": "B",
+              "en": "Zawabit",
+              "hi": "Zawabit"
+            },
+            {
+              "key": "C",
+              "en": "Fatwas",
+              "hi": "Fatwas"
+            },
+            {
+              "key": "D",
+              "en": "Farman",
+              "hi": "Farman"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option B (Zawabit).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प B (Zawabit)।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "modern-indian-history",
+      "name": {
+        "en": "Modern Indian History",
+        "hi": "आधुनिक भारतीय इतिहास"
+      },
+      "questions": [
+        {
+          "id": "question-6",
+          "label": "Q6",
+          "title": {
+            "en": "What was the main objective of the Extremists during the Indian National Movement?",
+            "hi": "What was the main objective of the Extremists during the Indian National Movement?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "To promote British goods in India",
+              "hi": "To promote British goods in India"
+            },
+            {
+              "key": "B",
+              "en": "To attain complete independence (Swaraj)",
+              "hi": "To attain complete independence (Swaraj)"
+            },
+            {
+              "key": "C",
+              "en": "To expand the legislative councils",
+              "hi": "To expand the legislative councils"
+            },
+            {
+              "key": "D",
+              "en": "To bring social reforms",
+              "hi": "To bring social reforms"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option B (To attain complete independence (Swaraj)).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प B (To attain complete independence (Swaraj))।"
+          }
+        },
+        {
+          "id": "question-7",
+          "label": "Q7",
+          "title": {
+            "en": "Who among the following established the Bengal Chemical Swadeshi Stores?",
+            "hi": "Who among the following established the Bengal Chemical Swadeshi Stores?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Acharya PC Ray",
+              "hi": "Acharya PC Ray"
+            },
+            {
+              "key": "B",
+              "en": "BG Tilak",
+              "hi": "BG Tilak"
+            },
+            {
+              "key": "C",
+              "en": "Dadabhai Naoroji",
+              "hi": "Dadabhai Naoroji"
+            },
+            {
+              "key": "D",
+              "en": "Surendranath Banerjee",
+              "hi": "Surendranath Banerjee"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option A (Acharya PC Ray).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प A (Acharya PC Ray)।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "indian-geography",
+      "name": {
+        "en": "Indian Geography",
+        "hi": "भारतीय भूगोल"
+      },
+      "questions": [
+        {
+          "id": "question-8",
+          "label": "Q8",
+          "title": {
+            "en": "In which of the following regions the Himalayas has the greatest width?",
+            "hi": "In which of the following regions the Himalayas has the greatest width?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Himachal Pradesh",
+              "hi": "Himachal Pradesh"
+            },
+            {
+              "key": "B",
+              "en": "Kashmir",
+              "hi": "Kashmir"
+            },
+            {
+              "key": "C",
+              "en": "Arunachal Pradesh",
+              "hi": "Arunachal Pradesh"
+            },
+            {
+              "key": "D",
+              "en": "Sikkim",
+              "hi": "Sikkim"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option B (Kashmir).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प B (Kashmir)।"
+          }
+        },
+        {
+          "id": "question-9",
+          "label": "Q9",
+          "title": {
+            "en": "What is the general orientation of the Himalayan ranges in the northwestern part of India?",
+            "hi": "What is the general orientation of the Himalayan ranges in the northwestern part of India?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "East-South",
+              "hi": "East-South"
+            },
+            {
+              "key": "B",
+              "en": "South-North",
+              "hi": "South-North"
+            },
+            {
+              "key": "C",
+              "en": "Northeast to Southwest",
+              "hi": "Northeast to Southwest"
+            },
+            {
+              "key": "D",
+              "en": "Northwest to Southeast",
+              "hi": "Northwest to Southeast"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option D (Northwest to Southeast).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प D (Northwest to Southeast)।"
+          }
+        },
+        {
+          "id": "question-10",
+          "label": "Q10",
+          "title": {
+            "en": "The Indian Desert lies towards the western margins of which mountain range?",
+            "hi": "The Indian Desert lies towards the western margins of which mountain range?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Satpura Hills",
+              "hi": "Satpura Hills"
+            },
+            {
+              "key": "B",
+              "en": "Vindhya Hills",
+              "hi": "Vindhya Hills"
+            },
+            {
+              "key": "C",
+              "en": "Aravali Hills",
+              "hi": "Aravali Hills"
+            },
+            {
+              "key": "D",
+              "en": "Western Ghats",
+              "hi": "Western Ghats"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option C (Aravali Hills).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प C (Aravali Hills)।"
+          }
+        },
+        {
+          "id": "question-11",
+          "label": "Q11",
+          "title": {
+            "en": "The Punjab Plain is formed by which river system?",
+            "hi": "The Punjab Plain is formed by which river system?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Ganga and its tributaries",
+              "hi": "Ganga and its tributaries"
+            },
+            {
+              "key": "B",
+              "en": "Brahmaputra and its tributaries",
+              "hi": "Brahmaputra and its tributaries"
+            },
+            {
+              "key": "C",
+              "en": "Indus and its tributaries",
+              "hi": "Indus and its tributaries"
+            },
+            {
+              "key": "D",
+              "en": "Narmada and its tributaries",
+              "hi": "Narmada and its tributaries"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option C (Indus and its tributaries).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प C (Indus and its tributaries)।"
+          }
+        },
+        {
+          "id": "question-12",
+          "label": "Q12",
+          "title": {
+            "en": "The practice of Jhum cultivation is prevalent in the __________.",
+            "hi": "The practice of Jhum cultivation is prevalent in the __________."
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "South west",
+              "hi": "South west"
+            },
+            {
+              "key": "B",
+              "en": "North west",
+              "hi": "North west"
+            },
+            {
+              "key": "C",
+              "en": "South east",
+              "hi": "South east"
+            },
+            {
+              "key": "D",
+              "en": "North east",
+              "hi": "North east"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option D (North east).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प D (North east)।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "physical-geography",
+      "name": {
+        "en": "Physical Geography",
+        "hi": "भौतिक भूगोल"
+      },
+      "questions": [
+        {
+          "id": "question-13",
+          "label": "Q13",
+          "title": {
+            "en": "What are the sand dunes commonly found in the Indian Desert called?",
+            "hi": "What are the sand dunes commonly found in the Indian Desert called?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Moraines",
+              "hi": "Moraines"
+            },
+            {
+              "key": "B",
+              "en": "Loess",
+              "hi": "Loess"
+            },
+            {
+              "key": "C",
+              "en": "Barchans",
+              "hi": "Barchans"
+            },
+            {
+              "key": "D",
+              "en": "Cirques",
+              "hi": "Cirques"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option C (Barchans).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प C (Barchans)।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "constitution-of-india",
+      "name": {
+        "en": "Constitution of India",
+        "hi": "भारत का संविधान"
+      },
+      "questions": [
+        {
+          "id": "question-14",
+          "label": "Q14",
+          "title": {
+            "en": "What is the maximum number of Ministers allowed in the Council of Ministers, including the Prime Minister, as per the 91st Amendment Act?",
+            "hi": "What is the maximum number of Ministers allowed in the Council of Ministers, including the Prime Minister, as per the 91st Amendment Act?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "12% of Lok Sabha strength",
+              "hi": "12% of Lok Sabha strength"
+            },
+            {
+              "key": "B",
+              "en": "20% of Lok Sabha strength",
+              "hi": "20% of Lok Sabha strength"
+            },
+            {
+              "key": "C",
+              "en": "15% of Lok Sabha strength",
+              "hi": "15% of Lok Sabha strength"
+            },
+            {
+              "key": "D",
+              "en": "10% of Lok Sabha strength",
+              "hi": "10% of Lok Sabha strength"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option C (15% of Lok Sabha strength).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प C (15% of Lok Sabha strength)।"
+          }
+        },
+        {
+          "id": "question-15",
+          "label": "Q15",
+          "title": {
+            "en": "Dr. BR Ambedkar described which part of the Indian Constitution as its 'novel features', while Granville Austin referred to it as the 'Conscience of the Constitution'?",
+            "hi": "Dr. BR Ambedkar described which part of the Indian Constitution as its 'novel features', while Granville Austin referred to it as the 'Conscience of the Constitution'?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Fundamental Rights",
+              "hi": "Fundamental Rights"
+            },
+            {
+              "key": "B",
+              "en": "Directive Principles of State Policy",
+              "hi": "Directive Principles of State Policy"
+            },
+            {
+              "key": "C",
+              "en": "Fundamental Duties",
+              "hi": "Fundamental Duties"
+            },
+            {
+              "key": "D",
+              "en": "Preamble",
+              "hi": "Preamble"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option B (Directive Principles of State Policy).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प B (Directive Principles of State Policy)।"
+          }
+        },
+        {
+          "id": "question-16",
+          "label": "Q16",
+          "title": {
+            "en": "Who among the following referred to the Directive Principles as the 'life-giving provisions' of the Constitution of India?",
+            "hi": "Who among the following referred to the Directive Principles as the 'life-giving provisions' of the Constitution of India?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "BR Ambedkar",
+              "hi": "BR Ambedkar"
+            },
+            {
+              "key": "B",
+              "en": "HM Seervai",
+              "hi": "HM Seervai"
+            },
+            {
+              "key": "C",
+              "en": "LM Singhvi",
+              "hi": "LM Singhvi"
+            },
+            {
+              "key": "D",
+              "en": "Ivor Jennings",
+              "hi": "Ivor Jennings"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option C (LM Singhvi).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प C (LM Singhvi)।"
+          }
+        },
+        {
+          "id": "question-17",
+          "label": "Q17",
+          "title": {
+            "en": "Which Article provides Ministers the right to participate in parliamentary proceedings but without voting rights?",
+            "hi": "Which Article provides Ministers the right to participate in parliamentary proceedings but without voting rights?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Article 78",
+              "hi": "Article 78"
+            },
+            {
+              "key": "B",
+              "en": "Article 53",
+              "hi": "Article 53"
+            },
+            {
+              "key": "C",
+              "en": "Article 88",
+              "hi": "Article 88"
+            },
+            {
+              "key": "D",
+              "en": "Article 77",
+              "hi": "Article 77"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option C (Article 88).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प C (Article 88)।"
+          }
+        },
+        {
+          "id": "question-18",
+          "label": "Q18",
+          "title": {
+            "en": "The power to issue an ordinance when Parliament is NOT in session is given to the President under which Article?",
+            "hi": "The power to issue an ordinance when Parliament is NOT in session is given to the President under which Article?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Article 72",
+              "hi": "Article 72"
+            },
+            {
+              "key": "B",
+              "en": "Article 110",
+              "hi": "Article 110"
+            },
+            {
+              "key": "C",
+              "en": "Article 356",
+              "hi": "Article 356"
+            },
+            {
+              "key": "D",
+              "en": "Article 123",
+              "hi": "Article 123"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option D (Article 123).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प D (Article 123)।"
+          }
+        },
+        {
+          "id": "question-19",
+          "label": "Q19",
+          "title": {
+            "en": "The President has the power to dissolve which house of Parliament?",
+            "hi": "The President has the power to dissolve which house of Parliament?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Rajya Sabha only",
+              "hi": "Rajya Sabha only"
+            },
+            {
+              "key": "B",
+              "en": "Both Rajya Sabha and Lok Sabha",
+              "hi": "Both Rajya Sabha and Lok Sabha"
+            },
+            {
+              "key": "C",
+              "en": "Legislative Assembbly",
+              "hi": "Legislative Assembbly"
+            },
+            {
+              "key": "D",
+              "en": "Lok Sabha only",
+              "hi": "Lok Sabha only"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option D (Lok Sabha only).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प D (Lok Sabha only)।"
+          }
+        },
+        {
+          "id": "question-20",
+          "label": "Q20",
+          "title": {
+            "en": "Who among the following is NOT appointed by the President of India?",
+            "hi": "Who among the following is NOT appointed by the President of India?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Vice President",
+              "hi": "Vice President"
+            },
+            {
+              "key": "B",
+              "en": "Governors of States",
+              "hi": "Governors of States"
+            },
+            {
+              "key": "C",
+              "en": "Chief Election Commissioner",
+              "hi": "Chief Election Commissioner"
+            },
+            {
+              "key": "D",
+              "en": "Comptroller and Auditor General",
+              "hi": "Comptroller and Auditor General"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option A (Vice President).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प A (Vice President)।"
+          }
+        },
+        {
+          "id": "question-21",
+          "label": "Q21",
+          "title": {
+            "en": "As per Article 78, it is the duty of the Prime Minister to communicate all decisions of the Council of Ministers to whom?",
+            "hi": "As per Article 78, it is the duty of the Prime Minister to communicate all decisions of the Council of Ministers to whom?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "President",
+              "hi": "President"
+            },
+            {
+              "key": "B",
+              "en": "Chief Justice of India",
+              "hi": "Chief Justice of India"
+            },
+            {
+              "key": "C",
+              "en": "Vice President",
+              "hi": "Vice President"
+            },
+            {
+              "key": "D",
+              "en": "Speaker of Lok Sabh",
+              "hi": "Speaker of Lok Sabh"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option A (President).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प A (President)।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "governance-administration",
+      "name": {
+        "en": "Governance & Administration",
+        "hi": "शासन और प्रशासन"
+      },
+      "questions": [
+        {
+          "id": "question-22",
+          "label": "Q22",
+          "title": {
+            "en": "The Railways Employment of Members of the Armed Forces Act was passed in which of the following years?",
+            "hi": "The Railways Employment of Members of the Armed Forces Act was passed in which of the following years?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "1951",
+              "hi": "1951"
+            },
+            {
+              "key": "B",
+              "en": "1965",
+              "hi": "1965"
+            },
+            {
+              "key": "C",
+              "en": "1957",
+              "hi": "1957"
+            },
+            {
+              "key": "D",
+              "en": "1962",
+              "hi": "1962"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option B (1965).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प B (1965)।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "basic-economic-concepts",
+      "name": {
+        "en": "Basic Economic Concepts",
+        "hi": "बुनियादी आर्थिक अवधारणाएं"
+      },
+      "questions": [
+        {
+          "id": "question-23",
+          "label": "Q23",
+          "title": {
+            "en": "Electricity production is categorised under which of the following economic sectors?",
+            "hi": "Electricity production is categorised under which of the following economic sectors?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Tertiary sector",
+              "hi": "Tertiary sector"
+            },
+            {
+              "key": "B",
+              "en": "Primary sector",
+              "hi": "Primary sector"
+            },
+            {
+              "key": "C",
+              "en": "Quaternary sector",
+              "hi": "Quaternary sector"
+            },
+            {
+              "key": "D",
+              "en": "Secondary sector",
+              "hi": "Secondary sector"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option D (Secondary sector).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प D (Secondary sector)।"
+          }
+        },
+        {
+          "id": "question-24",
+          "label": "Q24",
+          "title": {
+            "en": "Who is known as the leader of the Green Revolution in India?",
+            "hi": "Who is known as the leader of the Green Revolution in India?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Prof. MS Swaminathan",
+              "hi": "Prof. MS Swaminathan"
+            },
+            {
+              "key": "B",
+              "en": "Dr. Rajendra Prasad",
+              "hi": "Dr. Rajendra Prasad"
+            },
+            {
+              "key": "C",
+              "en": "C Subramaniam",
+              "hi": "C Subramaniam"
+            },
+            {
+              "key": "D",
+              "en": "Tribhuvandas Kishibhai Patel",
+              "hi": "Tribhuvandas Kishibhai Patel"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option A (Prof. MS Swaminathan).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प A (Prof. MS Swaminathan)।"
+          }
+        },
+        {
+          "id": "question-25",
+          "label": "Q25",
+          "title": {
+            "en": "The Industrial Policy Resolution of 1956 categorised industries into how many groups?",
+            "hi": "The Industrial Policy Resolution of 1956 categorised industries into how many groups?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Three",
+              "hi": "Three"
+            },
+            {
+              "key": "B",
+              "en": "Five",
+              "hi": "Five"
+            },
+            {
+              "key": "C",
+              "en": "Nine",
+              "hi": "Nine"
+            },
+            {
+              "key": "D",
+              "en": "Seven",
+              "hi": "Seven"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option A (Three).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प A (Three)।"
+          }
+        },
+        {
+          "id": "question-26",
+          "label": "Q26",
+          "title": {
+            "en": "Which of the following economic estimators provided estimates of India's national and per capita income during the colonial period?",
+            "hi": "Which of the following economic estimators provided estimates of India's national and per capita income during the colonial period?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Adam Smith",
+              "hi": "Adam Smith"
+            },
+            {
+              "key": "B",
+              "en": "John Maynard Keynes",
+              "hi": "John Maynard Keynes"
+            },
+            {
+              "key": "C",
+              "en": "Karl Marx",
+              "hi": "Karl Marx"
+            },
+            {
+              "key": "D",
+              "en": "VKRV Rao",
+              "hi": "VKRV Rao"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option D (VKRV Rao).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प D (VKRV Rao)।"
+          }
+        },
+        {
+          "id": "question-27",
+          "label": "Q27",
+          "title": {
+            "en": "According to the Tendulkar methodology, what was the estimated percentage of people below the poverty line in rural areas in 2011-12?",
+            "hi": "According to the Tendulkar methodology, what was the estimated percentage of people below the poverty line in rural areas in 2011-12?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "27.5%",
+              "hi": "27.5%"
+            },
+            {
+              "key": "B",
+              "en": "20% b",
+              "hi": "20% b"
+            },
+            {
+              "key": "C",
+              "en": "25.7%",
+              "hi": "25.7%"
+            },
+            {
+              "key": "D",
+              "en": "15.5%",
+              "hi": "15.5%"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option C (25.7%).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प C (25.7%)।"
+          }
+        },
+        {
+          "id": "question-28",
+          "label": "Q28",
+          "title": {
+            "en": "According to the Tenduklkar methodology, what was the estimated national poverty line for rural areas in 2011-12?",
+            "hi": "According to the Tenduklkar methodology, what was the estimated national poverty line for rural areas in 2011-12?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "₹816 per month",
+              "hi": "₹816 per month"
+            },
+            {
+              "key": "B",
+              "en": "₹512 per month",
+              "hi": "₹512 per month"
+            },
+            {
+              "key": "C",
+              "en": "₹1,200 per month",
+              "hi": "₹1,200 per month"
+            },
+            {
+              "key": "D",
+              "en": "₹1,000 per month",
+              "hi": "₹1,000 per month"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option A (₹816 per month).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प A (₹816 per month)।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "music",
+      "name": {
+        "en": "Music",
+        "hi": "संगीत"
+      },
+      "questions": [
+        {
+          "id": "question-29",
+          "label": "Q29",
+          "title": {
+            "en": "The Rudra Veena is predominantly associated with which genre of Hindustani music?",
+            "hi": "The Rudra Veena is predominantly associated with which genre of Hindustani music?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Thumri",
+              "hi": "Thumri"
+            },
+            {
+              "key": "B",
+              "en": "Khayal",
+              "hi": "Khayal"
+            },
+            {
+              "key": "C",
+              "en": "Dhrupad",
+              "hi": "Dhrupad"
+            },
+            {
+              "key": "D",
+              "en": "Ghazal",
+              "hi": "Ghazal"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option C (Dhrupad).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प C (Dhrupad)।"
+          }
+        },
+        {
+          "id": "question-30",
+          "label": "Q30",
+          "title": {
+            "en": "Who among the following developed the notation system for Hindustani classical music?",
+            "hi": "Who among the following developed the notation system for Hindustani classical music?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Pandit Vishnu Naraoyan Bhatkhande",
+              "hi": "Pandit Vishnu Naraoyan Bhatkhande"
+            },
+            {
+              "key": "B",
+              "en": "Ustad Bismillah Khan",
+              "hi": "Ustad Bismillah Khan"
+            },
+            {
+              "key": "C",
+              "en": "Pandit Ravi Shankar",
+              "hi": "Pandit Ravi Shankar"
+            },
+            {
+              "key": "D",
+              "en": "Ustad Amjad Ali Khan",
+              "hi": "Ustad Amjad Ali Khan"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option A (Pandit Vishnu Naraoyan Bhatkhande).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प A (Pandit Vishnu Naraoyan Bhatkhande)।"
+          }
+        },
+        {
+          "id": "question-31",
+          "label": "Q31",
+          "title": {
+            "en": "Which of the following is a string instrument?",
+            "hi": "Which of the following is a string instrument?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Flute",
+              "hi": "Flute"
+            },
+            {
+              "key": "B",
+              "en": "Sitar",
+              "hi": "Sitar"
+            },
+            {
+              "key": "C",
+              "en": "Shehnai",
+              "hi": "Shehnai"
+            },
+            {
+              "key": "D",
+              "en": "Tabla",
+              "hi": "Tabla"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option B (Sitar).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प B (Sitar)।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "government-schemes-programs",
+      "name": {
+        "en": "Government Schemes & Programs",
+        "hi": "सरकारी योजनाएं और कार्यक्रम"
+      },
+      "questions": [
+        {
+          "id": "question-32",
+          "label": "Q32",
+          "title": {
+            "en": "Which of the following states is NOT covered under the Athujal Yojana?",
+            "hi": "Which of the following states is NOT covered under the Athujal Yojana?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Rajasthan",
+              "hi": "Rajasthan"
+            },
+            {
+              "key": "B",
+              "en": "Jharkhand",
+              "hi": "Jharkhand"
+            },
+            {
+              "key": "C",
+              "en": "Maharashtra",
+              "hi": "Maharashtra"
+            },
+            {
+              "key": "D",
+              "en": "Uttar Pradesh",
+              "hi": "Uttar Pradesh"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option B (Jharkhand).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प B (Jharkhand)।"
+          }
+        }
+      ]
+    }
+  ],
+  "year": 2024
+}
