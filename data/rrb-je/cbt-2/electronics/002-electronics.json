@@ -1,0 +1,3802 @@
+{
+  "exam": "rrb-je",
+  "stage": "cbt-2",
+  "subject": {
+    "id": "electronics",
+    "en": "Electronics",
+    "hi": ""
+  },
+  "topics": [
+    {
+      "id": "electronic-components-and-materials-upload-002",
+      "name": {
+        "en": "Electronic Components and Materials",
+        "hi": "इलेक्ट्रॉनिक घटक और सामग्री"
+      },
+      "questions": [
+        {
+          "id": "question-1",
+          "label": "Q1",
+          "title": {
+            "en": "Which mechanical property allows a conductor to be drawn into thin wires without breaking?",
+            "hi": "कौन सा यांत्रिक गुण किसी चालक को बिना टूटे पतले तारों में खींचे जाने की अनुमति देता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Brittleness",
+              "hi": "भंगुरता (Brittleness)"
+            },
+            {
+              "key": "B",
+              "en": "Hardness",
+              "hi": "कठोरता (Hardness)"
+            },
+            {
+              "key": "C",
+              "en": "Elasticity",
+              "hi": "प्रत्यास्थता (Elasticity)"
+            },
+            {
+              "key": "D",
+              "en": "Ductility",
+              "hi": "तन्यता (Ductility)"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Ductility is the mechanical property that allows a metal/conductor to be stretched or drawn into thin wires without fracturing.",
+            "hi": "तन्यता (Ductility) वह यांत्रिक गुण है जो किसी धातु या चालक को बिना टूटे पतले तारों के रूप में खींचे जाने की अनुमति देता है।"
+          }
+        },
+        {
+          "id": "question-2",
+          "label": "Q2",
+          "title": {
+            "en": "The primary reason for the increase in resistance of metallic conductors with temperature is",
+            "hi": "तापमान के साथ धात्विक चालकों के प्रतिरोध में वृद्धि का प्राथमिक कारण है:"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Atomic vibrations inside the conductor decrease",
+              "hi": "चालक के अंदर परमाणु कंपन कम हो जाते हैं"
+            },
+            {
+              "key": "B",
+              "en": "Atomic collisions inside the conductor increase",
+              "hi": "चालक के अंदर परमाणु टकराव बढ़ जाते हैं"
+            },
+            {
+              "key": "C",
+              "en": "Number of free electrons becomes zero",
+              "hi": "मुक्त इलेक्ट्रॉनों की संख्या शून्य हो जाती है"
+            },
+            {
+              "key": "D",
+              "en": "Conducting path inside the material becomes shorter",
+              "hi": "पदार्थ के अंदर चालन पथ छोटा हो जाता है"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "As temperature rises, lattice ions vibrate more vigorously, increasing collisions with free electrons and thus increasing electrical resistance.",
+            "hi": "तापमान बढ़ने पर परमाणु कंपन तेज हो जाते हैं, जिससे मुक्त इलेक्ट्रॉनों के साथ टकराव बढ़ता है और प्रतिरोध बढ़ जाता है।"
+          }
+        },
+        {
+          "id": "question-3",
+          "label": "Q3",
+          "title": {
+            "en": "During insulation testing of a long underground cable, a technician observes higher leakage current compared to a shorter cable of the same type. What is the most likely reason?",
+            "hi": "एक लंबी भूमिगत केबल के इन्सुलेशन परीक्षण के दौरान, एक तकनीशियन उसी प्रकार की छोटी केबल की तुलना में अधिक लीकेज करंट देखता है। इसका सबसे संभावित कारण क्या है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "The larger insulation surface area provides more leakage paths to ground.",
+              "hi": "बड़ा इन्सुलेशन सतह क्षेत्र ग्राउंड तक अधिक लीकेज पथ प्रदान करता है।"
+            },
+            {
+              "key": "B",
+              "en": "A longer cable always has higher insulation resistance than a shorter cable.",
+              "hi": "एक लंबी केबल में हमेशा छोटी केबल की तुलना में अधिक इन्सुलेशन प्रतिरोध होता है।"
+            },
+            {
+              "key": "C",
+              "en": "Leakage current is independent of cable length for the same insulation material.",
+              "hi": "समान इन्सुलेशन सामग्री के लिए लीकेज करंट केबल की लंबाई से स्वतंत्र होता है।"
+            },
+            {
+              "key": "D",
+              "en": "The increased cable length reduces the dielectric strength of the insulation.",
+              "hi": "बढ़ी हुई केबल लंबाई इन्सुलेशन की डाइइलेक्ट्रिक शक्ति को कम करती है।"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Insulation resistance is inversely proportional to cable length (R_ins ∝ 1/L). A longer cable has a larger insulation area in parallel, providing more leakage paths to ground.",
+            "hi": "इन्सुलेशन प्रतिरोध केबल की लंबाई के व्युत्क्रमानुपाती होता है। लंबी केबल में अधिक सतह क्षेत्र होने से ग्राउंड की ओर अधिक लीकेज पथ बनते हैं।"
+          }
+        },
+        {
+          "id": "question-4",
+          "label": "Q4",
+          "title": {
+            "en": "What happens to the amount of substance deposited if the time for which current flows through an electrolyte is doubled?",
+            "hi": "यदि किसी इलेक्ट्रोलाइट में धारा प्रवाहित होने का समय दोगुना कर दिया जाए, तो निक्षेपित (deposited) पदार्थ की मात्रा पर क्या प्रभाव पड़ता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "It remains unchanged",
+              "hi": "यह अपरिवर्तित रहती है"
+            },
+            {
+              "key": "B",
+              "en": "It becomes zero",
+              "hi": "यह शून्य हो जाती है"
+            },
+            {
+              "key": "C",
+              "en": "It becomes half",
+              "hi": "यह आधी हो जाती है"
+            },
+            {
+              "key": "D",
+              "en": "It also doubles",
+              "hi": "यह भी दोगुनी हो जाती है"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "By Faraday's first law of electrolysis (m = Z·I·t), the mass deposited is directly proportional to time t; doubling t doubles the deposited mass.",
+            "hi": "फैराडे के विद्युत अपघटन के प्रथम नियम (m = Z·I·t) के अनुसार, निक्षेपित द्रव्यमान समय t के अनुक्रमानुपाती होता है, इसलिए समय दोगुना करने पर मात्रा भी दोगुनी हो जाती है।"
+          }
+        },
+        {
+          "id": "question-5",
+          "label": "Q5",
+          "title": {
+            "en": "Why does charging a lead-acid secondary cell increase the specific gravity of the electrolyte?",
+            "hi": "लेड-एसिड द्वितीयक सेल को चार्ज करने से इलेक्ट्रोलाइट का विशिष्ट गुरुत्व (specific gravity) क्यों बढ़ता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Active materials reform and increase acid concentration",
+              "hi": "सक्रिय पदार्थ पुनः बनते हैं और अम्ल (एसिड) की सांद्रता बढ़ाते हैं"
+            },
+            {
+              "key": "B",
+              "en": "It decreases due to formation of water from hydrogen and oxygen",
+              "hi": "हाइड्रोजन और ऑक्सीजन से पानी बनने के कारण यह घटता है"
+            },
+            {
+              "key": "C",
+              "en": "It increases due to hydrogen gas raising electrolyte density",
+              "hi": "हाइड्रोजन गैस द्वारा इलेक्ट्रोलाइट घनत्व बढ़ाने के कारण यह बढ़ता है"
+            },
+            {
+              "key": "D",
+              "en": "It stays the same because separators control dilution",
+              "hi": "यह समान रहता है क्योंकि सेपरेटर तनुकरण को नियंत्रित करते हैं"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "During charging, PbSO4 converts back to Pb and PbO2 while releasing H2SO4 into the electrolyte, increasing acid concentration and specific gravity.",
+            "hi": "चार्जिंग के दौरान सक्रिय पदार्थ पुनः बनते हैं और सल्फ्यूरिक अम्ल (H2SO4) की सांद्रता बढ़ती है, जिससे इलेक्ट्रोलाइट का विशिष्ट गुरुत्व बढ़ जाता है।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "electronic-devices-and-circuits-upload-002",
+      "name": {
+        "en": "Electronic Devices and Circuits",
+        "hi": "इलेक्ट्रॉनिक उपकरण और परिपथ"
+      },
+      "questions": [
+        {
+          "id": "question-6",
+          "label": "Q6",
+          "title": {
+            "en": "How many PN junctions are present in the structure of a Silicon Controlled Rectifier (SCR)?",
+            "hi": "सिलिकॉन कंट्रोल्ड रेक्टिफायर (SCR) की संरचना में कितने PN जंक्शन होते हैं?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "One",
+              "hi": "एक"
+            },
+            {
+              "key": "B",
+              "en": "Four",
+              "hi": "चार"
+            },
+            {
+              "key": "C",
+              "en": "Two",
+              "hi": "दो"
+            },
+            {
+              "key": "D",
+              "en": "Three",
+              "hi": "तीन"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "An SCR is a four-layer (PNPN) semiconductor device containing three PN junctions (J1, J2, and J3).",
+            "hi": "SCR एक चार-परत (PNPN) अर्धचालक उपकरण है जिसमें तीन PN जंक्शन (J1, J2 और J3) होते हैं।"
+          }
+        },
+        {
+          "id": "question-7",
+          "label": "Q7",
+          "title": {
+            "en": "A designer is selecting an LED driver for an outdoor display exposed to dust and rain. Which specification should be examined first to determine whether the driver can withstand these environmental conditions?",
+            "hi": "एक डिज़ाइनर धूल और बारिश के संपर्क में आने वाले आउटडोर डिस्प्ले के लिए LED ड्राइवर का चयन कर रहा है। यह निर्धारित करने के लिए कि ड्राइवर इन पर्यावरणीय परिस्थितियों को सहन कर सकता है या नहीं, सबसे पहले किस विनिर्देश (specification) की जाँच की जानी चाहिए?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Ingress Protection (IP) rating",
+              "hi": "इनग्रेस प्रोटेक्शन (IP) रेटिंग"
+            },
+            {
+              "key": "B",
+              "en": "Dimming compatibility",
+              "hi": "डिमिंग संगतता"
+            },
+            {
+              "key": "C",
+              "en": "Output current tolerance",
+              "hi": "आउटपुट करंट टॉलरेंस"
+            },
+            {
+              "key": "D",
+              "en": "Power factor rating",
+              "hi": "पावर फैक्टर रेटिंग"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "The Ingress Protection (IP) rating specifies the degree of protection an enclosure provides against solid particles (dust) and liquids (rain/water).",
+            "hi": "इनग्रेस प्रोटेक्शन (IP) रेटिंग यह बताती है कि कोई उपकरण धूल (ठोस कणों) और बारिश (पानी) से कितनी सुरक्षा प्रदान करता है।"
+          }
+        },
+        {
+          "id": "question-8",
+          "label": "Q8",
+          "title": {
+            "en": "Consider an abrupt p-n junction under thermal equilibrium. If the acceptor doping concentration (NA) in the p-region is made significantly larger than the donor doping concentration (ND) in the n-region (i.e., NA >> ND), how is the depletion region physically distributed?",
+            "hi": "तापीय संतुलन के अंतर्गत एक अचानक (abrupt) p-n जंक्शन पर विचार करें। यदि p-क्षेत्र में ग्राही डोपिंग सांद्रता (NA) को n-क्षेत्र में दाता डोपिंग सांद्रता (ND) की तुलना में काफी बड़ा (अर्थात NA >> ND) कर दिया जाए, तो अवक्षय क्षेत्र (depletion region) भौतिक रूप से कैसे वितरित होता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "It extends equally into both the p-type and n-type regions.",
+              "hi": "यह p-प्रकार और n-प्रकार दोनों क्षेत्रों में समान रूप से फैलता है।"
+            },
+            {
+              "key": "B",
+              "en": "It extends primarily into the lightly doped n-type region.",
+              "hi": "यह मुख्य रूप से हल्के डोपित (lightly doped) n-प्रकार के क्षेत्र में फैलता है।"
+            },
+            {
+              "key": "C",
+              "en": "It is confined strictly to the metallurgical junction with zero penetration into either region.",
+              "hi": "यह किसी भी क्षेत्र में शून्य प्रवेश के साथ केवल धातुकर्मीय जंक्शन तक ही सीमित रहता है।"
+            },
+            {
+              "key": "D",
+              "en": "It extends primarily into the heavily doped p-type region.",
+              "hi": "यह मुख्य रूप से भारी डोपित p-प्रकार के क्षेत्र में फैलता है।"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Charge neutrality requires NA·xp = ND·xn. When NA >> ND, xn >> xp, so the depletion region extends primarily into the lightly doped n-type region.",
+            "hi": "आवेश तटस्थता के अनुसार NA·xp = ND·xn होता है। जब NA >> ND हो, तो अवक्षय क्षेत्र मुख्य रूप से हल्के डोपित n-प्रकार के क्षेत्र में फैलता है।"
+          }
+        },
+        {
+          "id": "question-9",
+          "label": "Q9",
+          "title": {
+            "en": "Assume an SCR is operating in the forward blocking state. Once a sufficient positive current pulse is applied to the gate terminal, the SCR triggers into the conduction state. What happens if the gate signal is completely removed immediately after conduction starts?",
+            "hi": "मान लें कि एक SCR फॉरवर्ड ब्लॉकिंग अवस्था में कार्य कर रहा है। गेट टर्मिनल पर पर्याप्त धनात्मक धारा पल्स लगाने पर SCR चालन अवस्था में ट्रिगर हो जाता है। यदि चालन शुरू होने के तुरंत बाद गेट सिग्नल को पूरी तरह से हटा दिया जाए, तो क्या होगा?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "The SCR will immediately turn off.",
+              "hi": "SCR तुरंत बंद हो जाएगा।"
+            },
+            {
+              "key": "B",
+              "en": "The SCR will continue to conduct until the anode current drops below the holding current.",
+              "hi": "SCR तब तक चालन जारी रखेगा जब तक कि एनोड धारा होल्डिंग करंट से नीचे न गिर जाए।"
+            },
+            {
+              "key": "C",
+              "en": "The anode current will drop by exactly 50%.",
+              "hi": "एनोड धारा ठीक 50% कम हो जाएगी।"
+            },
+            {
+              "key": "D",
+              "en": "The SCR will begin to oscillate between the ON and OFF states.",
+              "hi": "SCR चालू और बंद अवस्थाओं के बीच दोलन करना शुरू कर देगा।"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Once latched ON, an SCR loses gate control and remains conducting until anode current falls below the holding current.",
+            "hi": "एक बार चालन शुरू होने के बाद SCR पर गेट का नियंत्रण समाप्त हो जाता है और यह तब तक चालू रहता है जब तक एनोड धारा होल्डिंग करंट से कम न हो जाए।"
+          }
+        },
+        {
+          "id": "question-10",
+          "label": "Q10",
+          "title": {
+            "en": "At room temperature, the region in a PN junction diode where there are no mobile electrons or holes is called",
+            "hi": "कमरे के तापमान पर, PN जंक्शन डायोड में वह क्षेत्र जहाँ कोई गतिशील इलेक्ट्रॉन या होल नहीं होते हैं, क्या कहलाता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Ohmic terminal interface",
+              "hi": "ओमिक टर्मिनल इंटरफ़ेस"
+            },
+            {
+              "key": "B",
+              "en": "Depletion region",
+              "hi": "अवक्षय क्षेत्र (Depletion region)"
+            },
+            {
+              "key": "C",
+              "en": "P-type region",
+              "hi": "P-प्रकार का क्षेत्र"
+            },
+            {
+              "key": "D",
+              "en": "N-type region",
+              "hi": "N-प्रकार का क्षेत्र"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "The region around the PN junction depleted of mobile charge carriers (electrons and holes) is called the depletion region.",
+            "hi": "PN जंक्शन के आसपास वह क्षेत्र जो गतिशील आवेश वाहकों (इलेक्ट्रॉन और होल) से रहित होता है, अवक्षय क्षेत्र (Depletion region) कहलाता है।"
+          }
+        },
+        {
+          "id": "question-11",
+          "label": "Q11",
+          "title": {
+            "en": "Under forward-bias conditions, what is the primary mechanism that creates forward current across a PN junction?",
+            "hi": "अग्र-अभिनति (forward-bias) की स्थिति में, PN जंक्शन के आर-पार अग्र धारा उत्पन्न करने वाला प्राथमिक तंत्र क्या है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "The millions of protons creation inside the depletion region",
+              "hi": "अवक्षय क्षेत्र के अंदर लाखों प्रोटॉन का निर्माण"
+            },
+            {
+              "key": "B",
+              "en": "The freezing of movement for free electrons across the metallurgical junction.",
+              "hi": "धातुकर्मीय जंक्शन के पार मुक्त इलेक्ट्रॉनों की गति का रुकना।"
+            },
+            {
+              "key": "C",
+              "en": "Majority carriers crossing the junction to become injected minority carriers that diffuse through the neutral regions",
+              "hi": "बहुसंख्यक वाहकों का जंक्शन पार करके अंतःक्षिप्त अल्पसंख्यक वाहक बनना जो उदासीन क्षेत्रों में विसरित होते हैं"
+            },
+            {
+              "key": "D",
+              "en": "The drift of majority carriers due to the enhanced internal barrier electric field.",
+              "hi": "बढ़े हुए आंतरिक अवरोधक विद्युत क्षेत्र के कारण बहुसंख्यक वाहकों का अपवाह।"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Forward bias lowers the potential barrier, allowing majority carriers to cross the junction and diffuse as injected minority carriers into the opposite neutral regions.",
+            "hi": "अग्र-अभिनति विभव प्राचीर को कम करती है, जिससे बहुसंख्यक वाहक जंक्शन पार करके विपरीत उदासीन क्षेत्रों में अल्पसंख्यक वाहक के रूप में विसरित होते हैं।"
+          }
+        },
+        {
+          "id": "question-12",
+          "label": "Q12",
+          "title": {
+            "en": "The transition of an SCR from the forward blocking state to the conduction state is called:",
+            "hi": "SCR का फॉरवर्ड ब्लॉकिंग अवस्था से चालन अवस्था में संक्रमण क्या कहलाता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Avalanche breakdown",
+              "hi": "एवलांच ब्रेकडाउन"
+            },
+            {
+              "key": "B",
+              "en": "Commutation",
+              "hi": "कम्यूटेशन"
+            },
+            {
+              "key": "C",
+              "en": "Triggering",
+              "hi": "ट्रिगरिंग (Triggering)"
+            },
+            {
+              "key": "D",
+              "en": "Forward recovery",
+              "hi": "फॉरवर्ड रिकवरी"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Turning an SCR ON from its forward blocking state to the forward conducting state is called triggering.",
+            "hi": "SCR को फॉरवर्ड ब्लॉकिंग अवस्था से चालन अवस्था में लाने की प्रक्रिया को ट्रिगरिंग (Triggering) कहा जाता है।"
+          }
+        },
+        {
+          "id": "question-13",
+          "label": "Q13",
+          "title": {
+            "en": "The holding current of an SCR is defined as the:",
+            "hi": "SCR के होल्डिंग करंट (holding current) को इस प्रकार परिभाषित किया गया है:"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Maximum anode current the SCR can withstand",
+              "hi": "अधिकतम एनोड धारा जिसे SCR सहन कर सकता है"
+            },
+            {
+              "key": "B",
+              "en": "Minimum anode current required to turn on the SCR",
+              "hi": "SCR को चालू करने के लिए आवश्यक न्यूनतम एनोड धारा"
+            },
+            {
+              "key": "C",
+              "en": "Minimum anode current required to keep the SCR in conduction state",
+              "hi": "SCR को चालन अवस्था में बनाए रखने के लिए आवश्यक न्यूनतम एनोड धारा"
+            },
+            {
+              "key": "D",
+              "en": "Gate current required to turn off the SCR",
+              "hi": "SCR को बंद करने के लिए आवश्यक गेट धारा"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Holding current is the minimum anode current required to maintain the SCR in its ON (conduction) state after the gate signal is removed.",
+            "hi": "होल्डिंग करंट वह न्यूनतम एनोड धारा है जो गेट सिग्नल हटाने के बाद SCR को चालन अवस्था में बनाए रखने के लिए आवश्यक होती है।"
+          }
+        },
+        {
+          "id": "question-14",
+          "label": "Q14",
+          "title": {
+            "en": "In an LCD display, what is the main purpose of the liquid crystal layer positioned between the two glass plates?",
+            "hi": "LCD डिस्प्ले में, दो कांच की प्लेटों के बीच स्थित लिक्विड क्रिस्टल परत का मुख्य उद्देश्य क्या है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "To store electrical energy for the display circuit",
+              "hi": "डिस्प्ले सर्किट के लिए विद्युत ऊर्जा संग्रहीत करना"
+            },
+            {
+              "key": "B",
+              "en": "To act as a light source for displaying characters",
+              "hi": "अक्षरों को प्रदर्शित करने के लिए प्रकाश स्रोत के रूप में कार्य करना"
+            },
+            {
+              "key": "C",
+              "en": "To control the transmission of light through the display",
+              "hi": "डिस्प्ले के माध्यम से प्रकाश के संचरण को नियंत्रित करना"
+            },
+            {
+              "key": "D",
+              "en": "To increase the operating voltage of the display segment",
+              "hi": "डिस्प्ले सेगमेंट के ऑपरेटिंग वोल्टेज को बढ़ाना"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Liquid crystals do not emit light themselves; they twist/untwist under an electric field to modulate (control) light transmission through polarizers.",
+            "hi": "लिक्विड क्रिस्टल स्वयं प्रकाश उत्सर्जित नहीं करते, बल्कि विद्युत क्षेत्र के प्रभाव में डिस्प्ले से गुजरने वाले प्रकाश के संचरण को नियंत्रित करते हैं।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "digital-electronics-upload-002",
+      "name": {
+        "en": "Digital Electronics",
+        "hi": "डिजिटल इलेक्ट्रॉनिक्स"
+      },
+      "questions": [
+        {
+          "id": "question-15",
+          "label": "Q15",
+          "title": {
+            "en": "What is the BCD code for decimal digit 3?",
+            "hi": "दशमलव अंक 3 के लिए BCD कोड क्या है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "0001",
+              "hi": "0001"
+            },
+            {
+              "key": "B",
+              "en": "0011",
+              "hi": "0011"
+            },
+            {
+              "key": "C",
+              "en": "0110",
+              "hi": "0110"
+            },
+            {
+              "key": "D",
+              "en": "0101",
+              "hi": "0101"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "In 8421 BCD, each decimal digit is represented by its 4-bit binary equivalent; decimal 3 is 0011.",
+            "hi": "8421 BCD में प्रत्येक दशमलव अंक को उसके 4-बिट बाइनरी समतुल्य से दर्शाया जाता है; दशमलव 3 का BCD कोड 0011 है।"
+          }
+        },
+        {
+          "id": "question-16",
+          "label": "Q16",
+          "title": {
+            "en": "When a NOR-based SR flip-flop with active HIGH inputs receives a momentary logic high on its S (set) input while the R (reset) input remains low, what will be the resulting state of the Q output?",
+            "hi": "जब सक्रिय HIGH इनपुट वाले NOR-आधारित SR फ्लिप-फ्लॉप को उसके S (सेट) इनपुट पर क्षणिक लॉजिक HIGH प्राप्त होता है जबकि R (रीसेट) इनपुट LOW रहता है, तो Q आउटपुट की परिणामी अवस्था क्या होगी?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "The Q output will toggle between high and low repeatedly",
+              "hi": "Q आउटपुट बार-बार HIGH और LOW के बीच टॉगल करेगा"
+            },
+            {
+              "key": "B",
+              "en": "The Q output will become low after S returns to low",
+              "hi": "S के LOW होने के बाद Q आउटपुट LOW हो जाएगा"
+            },
+            {
+              "key": "C",
+              "en": "Q becomes HIGH and remains latched HIGH",
+              "hi": "Q HIGH हो जाता है और HIGH पर लैच (latched) रहता है"
+            },
+            {
+              "key": "D",
+              "en": "Both outputs will become high during the pulse",
+              "hi": "पल्स के दौरान दोनों आउटपुट HIGH हो जाएंगे"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Applying S=1, R=0 sets Q=1. When S returns to 0 (S=0, R=0), the NOR SR latch holds its state, keeping Q latched HIGH.",
+            "hi": "S=1, R=0 देने पर Q=1 (HIGH) हो जाता है। S के पुनः 0 होने पर (S=0, R=0) फ्लिप-फ्लॉप अपनी अवस्था बनाए रखता है और Q HIGH पर लैच रहता है।"
+          }
+        },
+        {
+          "id": "question-17",
+          "label": "Q17",
+          "title": {
+            "en": "A synchronous counter is a counter in which:",
+            "hi": "सिंक्रोनस काउंटर (synchronous counter) वह काउंटर है जिसमें:"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "No clock is used",
+              "hi": "किसी क्लॉक का उपयोग नहीं होता"
+            },
+            {
+              "key": "B",
+              "en": "Flip-flops are triggered one by one",
+              "hi": "फ्लिप-फ्लॉप एक-एक करके ट्रिगर होते हैं"
+            },
+            {
+              "key": "C",
+              "en": "Only one flip-flop is used",
+              "hi": "केवल एक फ्लिप-फ्लॉप का उपयोग होता है"
+            },
+            {
+              "key": "D",
+              "en": "All flip-flops are triggered simultaneously",
+              "hi": "सभी फ्लिप-फ्लॉप एक साथ ट्रिगर होते हैं"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "In a synchronous counter, a common clock signal is applied simultaneously to all flip-flops.",
+            "hi": "सिंक्रोनस काउंटर में सभी फ्लिप-फ्लॉप को एक ही क्लॉक सिग्नल द्वारा एक साथ ट्रिगर किया जाता है।"
+          }
+        },
+        {
+          "id": "question-18",
+          "label": "Q18",
+          "title": {
+            "en": "Which of the following contains only valid octal digits?",
+            "hi": "निम्नलिखित में से किसमें केवल वैध ऑक्टल (octal) अंक हैं?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "3, 5, 7, 9",
+              "hi": "3, 5, 7, 9"
+            },
+            {
+              "key": "B",
+              "en": "0, 3, 5, 7",
+              "hi": "0, 3, 5, 7"
+            },
+            {
+              "key": "C",
+              "en": "2, 4, 6, 9",
+              "hi": "2, 4, 6, 9"
+            },
+            {
+              "key": "D",
+              "en": "1, 5, 7, 8",
+              "hi": "1, 5, 7, 8"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "The octal (base-8) number system uses only digits 0 through 7. Only option B (0, 3, 5, 7) contains valid octal digits.",
+            "hi": "ऑक्टल (आधार-8) संख्या प्रणाली में केवल 0 से 7 तक के अंक उपयोग होते हैं। केवल विकल्प B (0, 3, 5, 7) में सभी वैध ऑक्टल अंक हैं।"
+          }
+        },
+        {
+          "id": "question-19",
+          "label": "Q19",
+          "title": {
+            "en": "In a 4-to-2 priority encoder, if both D1 and D3 are HIGH, which input determines the output and why?",
+            "hi": "4-टू-2 प्रायोरिटी एनकोडर में, यदि D1 और D3 दोनों HIGH हैं, तो कौन सा इनपुट आउटपुट निर्धारित करता है और क्यों?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "D3 determines the output because it has higher priority",
+              "hi": "D3 आउटपुट निर्धारित करता है क्योंकि इसकी प्राथमिकता (priority) अधिक है"
+            },
+            {
+              "key": "B",
+              "en": "Both D1 and D3 set the output together",
+              "hi": "D1 और D3 दोनों मिलकर आउटपुट सेट करते हैं"
+            },
+            {
+              "key": "C",
+              "en": "The output is undefined due to multiple actives",
+              "hi": "एकाधिक सक्रिय इनपुट के कारण आउटपुट अपरिभाषित है"
+            },
+            {
+              "key": "D",
+              "en": "D1 determines the output because it is the lower number",
+              "hi": "D1 आउटपुट निर्धारित करता है क्योंकि यह छोटी संख्या है"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "In a standard 4-to-2 priority encoder, higher-indexed inputs have higher priority; therefore D3 overrides D1 and determines the output (11).",
+            "hi": "मानक 4-टू-2 प्रायोरिटी एनकोडर में उच्चतर क्रमांक वाले इनपुट की प्राथमिकता अधिक होती है, इसलिए D3 आउटपुट निर्धारित करता है।"
+          }
+        },
+        {
+          "id": "question-20",
+          "label": "Q20",
+          "title": {
+            "en": "A 4 KB EPROM is organized with 8 data lines. How many address lines does it have?",
+            "hi": "एक 4 KB EPROM को 8 डेटा लाइनों के साथ व्यवस्थित किया गया है। इसमें कितनी एड्रेस लाइनें हैं?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "14",
+              "hi": "14"
+            },
+            {
+              "key": "B",
+              "en": "8",
+              "hi": "8"
+            },
+            {
+              "key": "C",
+              "en": "10",
+              "hi": "10"
+            },
+            {
+              "key": "D",
+              "en": "12",
+              "hi": "12"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "4 KB with 8-bit (1 byte) word size has 4 × 1024 = 4096 = 2^12 memory locations, requiring 12 address lines.",
+            "hi": "8-बिट (1 बाइट) डेटा लाइनों वाले 4 KB EPROM में 4 × 1024 = 4096 = 2^12 मेमोरी लोकेशन होती हैं, जिसके लिए 12 एड्रेस लाइनों की आवश्यकता होती है।"
+          }
+        },
+        {
+          "id": "question-21",
+          "label": "Q21",
+          "title": {
+            "en": "In Boolean algebra, what is the value of C + C'?",
+            "hi": "बूलियन बीजगणित में, C + C' का मान क्या होता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "CC'",
+              "hi": "CC'"
+            },
+            {
+              "key": "B",
+              "en": "C",
+              "hi": "C"
+            },
+            {
+              "key": "C",
+              "en": "0",
+              "hi": "0"
+            },
+            {
+              "key": "D",
+              "en": "1",
+              "hi": "1"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "By the Complement Law of Boolean algebra, a variable ORed with its complement always equals 1 (C + C' = 1).",
+            "hi": "बूलियन बीजगणित के पूरक नियम (Complement Law) के अनुसार, C + C' = 1 होता है।"
+          }
+        },
+        {
+          "id": "question-22",
+          "label": "Q22",
+          "title": {
+            "en": "A 2-input NOR gate has one input permanently connected to logic LOW (0). How does the output behave with respect to the other input?",
+            "hi": "एक 2-इनपुट NOR गेट का एक इनपुट स्थायी रूप से लॉजिक LOW (0) से जुड़ा है। दूसरे इनपुट के सापेक्ष आउटपुट कैसा व्यवहार करेगा?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Output is always HIGH",
+              "hi": "आउटपुट हमेशा HIGH होता है"
+            },
+            {
+              "key": "B",
+              "en": "Output follows the other input directly",
+              "hi": "आउटपुट सीधे दूसरे इनपुट का अनुसरण करता है"
+            },
+            {
+              "key": "C",
+              "en": "Output is always LOW",
+              "hi": "आउटपुट हमेशा LOW होता है"
+            },
+            {
+              "key": "D",
+              "en": "Output is the complement of the other input",
+              "hi": "आउटपुट दूसरे इनपुट का पूरक (complement) होता है"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "For a NOR gate with inputs A and 0: Y = (A + 0)' = A'. Thus it acts as a NOT gate (complement of the other input).",
+            "hi": "NOR गेट के लिए Y = (A + 0)' = A' होता है। अतः आउटपुट दूसरे इनपुट का पूरक (NOT गेट की तरह) होता है।"
+          }
+        },
+        {
+          "id": "question-23",
+          "label": "Q23",
+          "title": {
+            "en": "Using De Morgan's law, what is the equivalent of (P·Q·R)'?",
+            "hi": "डी मॉर्गन के नियम का उपयोग करते हुए, (P·Q·R)' किसके समतुल्य है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "P + Q + R",
+              "hi": "P + Q + R"
+            },
+            {
+              "key": "B",
+              "en": "P'·Q'·R'",
+              "hi": "P'·Q'·R'"
+            },
+            {
+              "key": "C",
+              "en": "P·Q·R",
+              "hi": "P·Q·R"
+            },
+            {
+              "key": "D",
+              "en": "P' + Q' + R'",
+              "hi": "P' + Q' + R'"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "By De Morgan's theorem, the complement of a product equals the sum of the complements: (P·Q·R)' = P' + Q' + R'.",
+            "hi": "डी मॉर्गन प्रमेय के अनुसार, गुणनफल का पूरक, पूरकों के योग के बराबर होता है: (P·Q·R)' = P' + Q' + R'।"
+          }
+        },
+        {
+          "id": "question-24",
+          "label": "Q24",
+          "title": {
+            "en": "Signal A passes through a NOT gate and then through an AND gate where the second input is permanently set to logic 1. What is the final output expression?",
+            "hi": "सिग्नल A एक NOT गेट से गुजरता है और फिर एक AND गेट से गुजरता है जिसका दूसरा इनपुट स्थायी रूप से लॉजिक 1 पर सेट है। अंतिम आउटपुट व्यंजक क्या है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Y = A'",
+              "hi": "Y = A'"
+            },
+            {
+              "key": "B",
+              "en": "Y = Always 1",
+              "hi": "Y = हमेशा 1"
+            },
+            {
+              "key": "C",
+              "en": "Y = A",
+              "hi": "Y = A"
+            },
+            {
+              "key": "D",
+              "en": "Y = Always 0",
+              "hi": "Y = हमेशा 0"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "After the NOT gate, the signal is A'. Passing A' and 1 through an AND gate yields Y = A' · 1 = A'.",
+            "hi": "NOT गेट के बाद सिग्नल A' हो जाता है। इसे 1 के साथ AND गेट से गुजारने पर अंतिम आउटपुट Y = A' · 1 = A' प्राप्त होता है।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "linear-integrated-circuit-upload-002",
+      "name": {
+        "en": "Linear Integrated Circuit",
+        "hi": "रैखिक एकीकृत परिपथ"
+      },
+      "questions": [
+        {
+          "id": "question-25",
+          "label": "Q25",
+          "title": {
+            "en": "Which internal component of the IC 555 is responsible for resetting the flip-flop when the voltage at Pin 6 exceeds two-thirds of Vcc supply?",
+            "hi": "IC 555 का कौन सा आंतरिक घटक पिन 6 पर वोल्टेज Vcc आपूर्ति के दो-तिहाई (2/3 Vcc) से अधिक होने पर फ्लिप-फ्लॉप को रीसेट करने के लिए उत्तरदायी है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "The Upper Comparator",
+              "hi": "अपर कम्पैरेटर (Upper Comparator)"
+            },
+            {
+              "key": "B",
+              "en": "The Voltage Divider Network",
+              "hi": "वोल्टेज डिवाइडर नेटवर्क"
+            },
+            {
+              "key": "C",
+              "en": "The Lower Comparator",
+              "hi": "लोअर कम्पैरेटर (Lower Comparator)"
+            },
+            {
+              "key": "D",
+              "en": "The Discharge Transistor",
+              "hi": "डिस्चार्ज ट्रांजिस्टर"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Pin 6 (Threshold) connects to the non-inverting input of the Upper Comparator, whose inverting input is at 2/3 Vcc. When V6 > 2/3 Vcc, it resets the internal SR flip-flop.",
+            "hi": "पिन 6 (थ्रेशोल्ड) अपर कम्पैरेटर से जुड़ा होता है। जब पिन 6 का वोल्टेज 2/3 Vcc से अधिक हो जाता है, तो अपर कम्पैरेटर आंतरिक फ्लिप-फ्लॉप को रीसेट कर देता है।"
+          }
+        },
+        {
+          "id": "question-26",
+          "label": "Q26",
+          "title": {
+            "en": "In a monostable configuration of IC 555, why is the Discharge pin (Pin 7) connected directly to the Threshold pin (Pin 6)?",
+            "hi": "IC 555 के मोनोस्टेबल विन्यास में, डिस्चार्ज पिन (पिन 7) को सीधे थ्रेशोल्ड पिन (पिन 6) से क्यों जोड़ा जाता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "To ensure the capacitor is instantly discharged once the threshold is reached.",
+              "hi": "यह सुनिश्चित करने के लिए कि थ्रेशोल्ड तक पहुँचते ही कैपेसिटर तुरंत डिस्चार्ज हो जाए।"
+            },
+            {
+              "key": "B",
+              "en": "To allow the capacitor to charge very slowly for stable output.",
+              "hi": "स्थिर आउटपुट के लिए कैपेसिटर को बहुत धीरे चार्ज होने देने के लिए।"
+            },
+            {
+              "key": "C",
+              "en": "To prevent the capacitor from ever reaching 2/3 Vcc",
+              "hi": "कैपेसिटर को कभी भी 2/3 Vcc तक पहुँचने से रोकने के लिए"
+            },
+            {
+              "key": "D",
+              "en": "To trigger the next pulse automatically.",
+              "hi": "अगली पल्स को स्वचालित रूप से ट्रिगर करने के लिए।"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Connecting Pin 7 to Pin 6 allows the internal discharge transistor to rapidly discharge the timing capacitor once its voltage reaches the 2/3 Vcc threshold.",
+            "hi": "पिन 7 को पिन 6 से जोड़ने पर, जैसे ही कैपेसिटर वोल्टेज 2/3 Vcc थ्रेशोल्ड पर पहुँचता है, आंतरिक डिस्चार्ज ट्रांजिस्टर कैपेसिटर को तुरंत डिस्चार्ज कर देता है।"
+          }
+        },
+        {
+          "id": "question-27",
+          "label": "Q27",
+          "title": {
+            "en": "For Astable Multivibrator using IC 555, to increase the frequency of an astable 555 circuit without changing the duty cycle ratio, what should a designer do? Assume standard terminologies and resistor names.",
+            "hi": "IC 555 का उपयोग करने वाले एस्टेबल मल्टीवाइब्रेटर में, ड्यूटी साइकिल अनुपात को बदले बिना एस्टेबल 555 सर्किट की आवृत्ति बढ़ाने के लिए डिज़ाइनर को क्या करना चाहिए? मानक शब्दावली और प्रतिरोधक नाम मान लें।"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Increase the value of Capacitor C",
+              "hi": "कैपेसिटर C का मान बढ़ाएँ"
+            },
+            {
+              "key": "B",
+              "en": "Decrease the supply voltage",
+              "hi": "सप्लाई वोल्टेज कम करें"
+            },
+            {
+              "key": "C",
+              "en": "Increase the value of RA",
+              "hi": "RA का मान बढ़ाएँ"
+            },
+            {
+              "key": "D",
+              "en": "Decrease the value of C while keeping resistors RA and RB constant",
+              "hi": "प्रतिरोधक RA और RB को स्थिर रखते हुए C का मान कम करें"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Frequency f = 1.44 / ((RA + 2RB)·C), while duty cycle D = (RA + RB) / (RA + 2RB) depends only on RA and RB. Decreasing C increases f without altering D.",
+            "hi": "आवृत्ति f = 1.44 / ((RA + 2RB)·C) होती है, जबकि ड्यूटी साइकिल केवल RA और RB पर निर्भर करता है। RA और RB को स्थिर रखकर C घटाने से आवृत्ति बढ़ जाती है और ड्यूटी साइकिल नहीं बदलता।"
+          }
+        },
+        {
+          "id": "question-28",
+          "label": "Q28",
+          "title": {
+            "en": "Which of the following is a false statement regarding the non-inverting amplifier using OP-AMP?",
+            "hi": "OP-AMP का उपयोग करने वाले नॉन-इनवर्टिंग एम्पलीफायर के संबंध में निम्नलिखित में से कौन सा कथन असत्य है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "It provides higher magnitude gain for the same resistor values when compared to the inverting amplifier",
+              "hi": "इनवर्टिंग एम्पलीफायर की तुलना में समान प्रतिरोध मानों के लिए यह अधिक परिमाण का गेन प्रदान करता है"
+            },
+            {
+              "key": "B",
+              "en": "It is limited to handling only DC signals",
+              "hi": "यह केवल DC सिग्नलों को संभालने तक ही सीमित है"
+            },
+            {
+              "key": "C",
+              "en": "It is ideal for use in instrumentation and buffer circuits",
+              "hi": "यह इंस्ट्रूमेंटेशन और बफर सर्किट में उपयोग के लिए आदर्श है"
+            },
+            {
+              "key": "D",
+              "en": "It offers high input impedance",
+              "hi": "यह उच्च इनपुट प्रतिबाधा (impedance) प्रदान करता है"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "A non-inverting op-amp amplifier amplifies both AC and DC signals; claiming it is limited only to DC signals is false.",
+            "hi": "नॉन-इनवर्टिंग ऑप-एम्प एम्पलीफायर AC और DC दोनों सिग्नलों को प्रवर्धित कर सकता है; यह कथन कि यह केवल DC तक सीमित है, असत्य है।"
+          }
+        },
+        {
+          "id": "question-29",
+          "label": "Q29",
+          "title": {
+            "en": "An op amp acting as a comparator typically operates in:",
+            "hi": "तुलनित्र (comparator) के रूप में कार्य करने वाला ऑप-एम्प आमतौर पर किस मोड में कार्य करता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Open-loop mode",
+              "hi": "ओपन-लूप मोड"
+            },
+            {
+              "key": "B",
+              "en": "Linear region only",
+              "hi": "केवल रैखिक (linear) क्षेत्र में"
+            },
+            {
+              "key": "C",
+              "en": "Closed-loop mode with negative feedback",
+              "hi": "नेगेटिव फीडबैक के साथ क्लोज्ड-लूप मोड"
+            },
+            {
+              "key": "D",
+              "en": "Unity gain mode",
+              "hi": "यूनिटी गेन मोड"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "A comparator uses the op-amp's very high open-loop gain (without negative feedback) so the output saturates to +Vsat or -Vsat.",
+            "hi": "तुलनित्र (comparator) के रूप में ऑप-एम्प ओपन-लूप मोड (बिना नेगेटिव फीडबैक) में कार्य करता है ताकि आउटपुट संतृप्ति (+Vsat या -Vsat) पर पहुँच सके।"
+          }
+        },
+        {
+          "id": "question-30",
+          "label": "Q30",
+          "title": {
+            "en": "A constant negative DC voltage is applied to the input of an inverting integrator. Assuming the op-amp starts at zero volts and remains unsaturated, the output will be:",
+            "hi": "एक इनवर्टिंग इंटीग्रेटर के इनपुट पर एक स्थिर ऋणात्मक DC वोल्टेज लगाया जाता है। यह मानते हुए कि ऑप-एम्प शून्य वोल्ट से शुरू होता है और असंतृप्त रहता है, आउटपुट क्या होगा?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "A constant DC voltage",
+              "hi": "एक स्थिर DC वोल्टेज"
+            },
+            {
+              "key": "B",
+              "en": "A positive-going linear ramp",
+              "hi": "एक धनात्मक दिशा में बढ़ने वाला रैखिक रैंप (positive-going linear ramp)"
+            },
+            {
+              "key": "C",
+              "en": "A negative-going linear ramp",
+              "hi": "एक ऋणात्मक दिशा में जाने वाला रैखिक रैंप"
+            },
+            {
+              "key": "D",
+              "en": "A square wave",
+              "hi": "एक वर्ग तरंग (square wave)"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "For an inverting integrator, Vout = -(1/RC) ∫ Vin dt. With constant negative Vin, -Vin is positive, producing a positive-going linear ramp.",
+            "hi": "इनवर्टिंग इंटीग्रेटर के लिए Vout = -(1/RC) ∫ Vin dt होता है। स्थिर ऋणात्मक Vin के लिए आउटपुट धनात्मक दिशा में बढ़ने वाला रैखिक रैंप होगा।"
+          }
+        },
+        {
+          "id": "question-31",
+          "label": "Q31",
+          "title": {
+            "en": "The current flows directly into the input terminals of an ideal op-amp is ______ due to ______ input impedance.",
+            "hi": "एक आदर्श ऑप-एम्प के इनपुट टर्मिनलों में सीधे प्रवाहित होने वाली धारा ______ होती है क्योंकि इसकी इनपुट प्रतिबाधा ______ होती है।"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "zero; infinite",
+              "hi": "शून्य; अनंत"
+            },
+            {
+              "key": "B",
+              "en": "dependent on the supply voltage; zero",
+              "hi": "आपूर्ति वोल्टेज पर निर्भर; शून्य"
+            },
+            {
+              "key": "C",
+              "en": "1 milliAmpere; zero",
+              "hi": "1 मिलीएम्पीयर; शून्य"
+            },
+            {
+              "key": "D",
+              "en": "1 Ampere; moderate",
+              "hi": "1 एम्पीयर; मध्यम"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "An ideal op-amp has infinite input impedance, so zero current flows into its inverting and non-inverting input terminals.",
+            "hi": "एक आदर्श ऑप-एम्प की इनपुट प्रतिबाधा अनंत होती है, इसलिए इसके इनपुट टर्मिनलों में शून्य धारा प्रवाहित होती है।"
+          }
+        },
+        {
+          "id": "question-32",
+          "label": "Q32",
+          "title": {
+            "en": "What happens to the frequency of an astable multivibrator if the value of ONLY the timing capacitor is doubled?",
+            "hi": "यदि केवल टाइमिंग कैपेसिटर का मान दोगुना कर दिया जाए, तो एस्टेबल मल्टीवाइब्रेटर की आवृत्ति पर क्या प्रभाव पड़ेगा?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "The frequency increases fourfold.",
+              "hi": "आवृत्ति चार गुना बढ़ जाती है।"
+            },
+            {
+              "key": "B",
+              "en": "The frequency remains the same.",
+              "hi": "आवृत्ति समान रहती है।"
+            },
+            {
+              "key": "C",
+              "en": "The frequency is reduced by half.",
+              "hi": "आवृत्ति आधी हो जाती है।"
+            },
+            {
+              "key": "D",
+              "en": "The frequency doubles.",
+              "hi": "आवृत्ति दोगुनी हो जाती है।"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "The oscillation frequency of an astable multivibrator is inversely proportional to capacitance C (f ∝ 1/C). Doubling C halves the frequency.",
+            "hi": "एस्टेबल मल्टीवाइब्रेटर की आवृत्ति कैपेसिटर C के व्युत्क्रमानुपाती (f ∝ 1/C) होती है। C को दोगुना करने पर आवृत्ति आधी हो जाती है।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "microprocessor-and-microcontroller-upload-002",
+      "name": {
+        "en": "Microprocessor and Microcontroller",
+        "hi": "माइक्रोप्रोसेसर और माइक्रोकंट्रोलर"
+      },
+      "questions": [
+        {
+          "id": "question-33",
+          "label": "Q33",
+          "title": {
+            "en": "In the 8085 microprocessor, what does the instruction PCHL do?",
+            "hi": "8085 माइक्रोप्रोसेसर में, निर्देश PCHL क्या करता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Pops the PC from the stack",
+              "hi": "स्टैक से PC को पॉप करता है"
+            },
+            {
+              "key": "B",
+              "en": "Loads HL with the PC",
+              "hi": "HL को PC के मान से लोड करता है"
+            },
+            {
+              "key": "C",
+              "en": "Loads the PC with HL",
+              "hi": "PC को HL के मान से लोड करता है"
+            },
+            {
+              "key": "D",
+              "en": "Pushes PC onto the stack",
+              "hi": "PC को स्टैक पर पुश करता है"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "The PCHL instruction copies the 16-bit contents of the HL register pair into the Program Counter (PC ← HL).",
+            "hi": "PCHL निर्देश HL रजिस्टर पेयर की 16-बिट सामग्री को प्रोग्राम काउंटर (PC) में लोड करता है (PC ← HL)।"
+          }
+        },
+        {
+          "id": "question-34",
+          "label": "Q34",
+          "title": {
+            "en": "In the 8085 microprocessor, what happens to the Stack Pointer after execution of PUSH instruction?",
+            "hi": "8085 माइक्रोप्रोसेसर में, PUSH निर्देश के निष्पादन के बाद स्टैक पॉइंटर (Stack Pointer) का क्या होता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Incremented by 1",
+              "hi": "1 से बढ़ता है"
+            },
+            {
+              "key": "B",
+              "en": "Decremented by 2",
+              "hi": "2 से घटता है"
+            },
+            {
+              "key": "C",
+              "en": "Incremented by 2",
+              "hi": "2 से बढ़ता है"
+            },
+            {
+              "key": "D",
+              "en": "Unchanged",
+              "hi": "अपरिवर्तित रहता है"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "In 8085, the stack grows downward in memory. PUSH stores 2 bytes (a register pair) onto the stack, decrementing the Stack Pointer (SP) by 2.",
+            "hi": "8085 में स्टैक नीचे की ओर बढ़ता है। PUSH निर्देश 2 बाइट्स स्टैक में संग्रहीत करता है, जिससे स्टैक पॉइंटर (SP) 2 से घट जाता है।"
+          }
+        },
+        {
+          "id": "question-35",
+          "label": "Q35",
+          "title": {
+            "en": "In the 8085 microprocessor, what will be the value of the Program Counter after execution of the instruction RST 3?",
+            "hi": "8085 माइक्रोप्रोसेसर में, निर्देश RST 3 के निष्पादन के बाद प्रोग्राम काउंटर (PC) का मान क्या होगा?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "0003H",
+              "hi": "0003H"
+            },
+            {
+              "key": "B",
+              "en": "0018H",
+              "hi": "0018H"
+            },
+            {
+              "key": "C",
+              "en": "0024H",
+              "hi": "0024H"
+            },
+            {
+              "key": "D",
+              "en": "0030H",
+              "hi": "0030H"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "The vector address for RST n in 8085 is n × 8 in hexadecimal. For RST 3: 3 × 8 = 24 (decimal) = 0018H.",
+            "hi": "8085 में RST n का वेक्टर पता n × 8 (हेक्साडेसिमल में) होता है। RST 3 के लिए: 3 × 8 = 24 (दशमलव) = 0018H।"
+          }
+        },
+        {
+          "id": "question-36",
+          "label": "Q36",
+          "title": {
+            "en": "In 8051, consider the following instructions:\nMOV PSW, #18H\nMOV R3, #55H\nMOV A, R3\nFrom which register bank is R3 selected in the instruction MOV A, R3?",
+            "hi": "8051 में, निम्नलिखित निर्देशों पर विचार करें:\nMOV PSW, #18H\nMOV R3, #55H\nMOV A, R3\nनिर्देश MOV A, R3 में R3 को किस रजिस्टर बैंक से चुना गया है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Bank 0",
+              "hi": "बैंक 0"
+            },
+            {
+              "key": "B",
+              "en": "Bank 1",
+              "hi": "बैंक 1"
+            },
+            {
+              "key": "C",
+              "en": "Bank 2",
+              "hi": "बैंक 2"
+            },
+            {
+              "key": "D",
+              "en": "Bank 3",
+              "hi": "बैंक 3"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "18H in binary is 00011000. Bits RS1 (bit 4) = 1 and RS0 (bit 3) = 1, which selects Register Bank 3.",
+            "hi": "18H का बाइनरी 00011000 है। इसमें बिट RS1 = 1 और RS0 = 1 हैं, जो रजिस्टर बैंक 3 को चुनते हैं।"
+          }
+        },
+        {
+          "id": "question-37",
+          "label": "Q37",
+          "title": {
+            "en": "Which instruction is used to return from a subroutine in 8085?",
+            "hi": "8085 में सबरूटीन से वापस लौटने के लिए किस निर्देश का उपयोग किया जाता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "RET",
+              "hi": "RET"
+            },
+            {
+              "key": "B",
+              "en": "JMP",
+              "hi": "JMP"
+            },
+            {
+              "key": "C",
+              "en": "RST",
+              "hi": "RST"
+            },
+            {
+              "key": "D",
+              "en": "CALL",
+              "hi": "CALL"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "The RET instruction pops the return address from the stack into the Program Counter to return from a subroutine.",
+            "hi": "सबरूटीन से वापस लौटने के लिए RET निर्देश का उपयोग किया जाता है, जो स्टैक से रिटर्न एड्रेस को PC में वापस लाता है।"
+          }
+        },
+        {
+          "id": "question-38",
+          "label": "Q38",
+          "title": {
+            "en": "Which of the following statements about the Harvard architecture used in the 8051 microcontroller is correct?",
+            "hi": "8051 माइक्रोकंट्रोलर में प्रयुक्त हार्वर्ड आर्किटेक्चर के बारे में निम्नलिखित में से कौन सा कथन सही है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Uses separate memory for program and data",
+              "hi": "प्रोग्राम और डेटा के लिए अलग-अलग मेमोरी का उपयोग करता है"
+            },
+            {
+              "key": "B",
+              "en": "Has no external memory support",
+              "hi": "इसमें बाहरी मेमोरी का समर्थन नहीं है"
+            },
+            {
+              "key": "C",
+              "en": "Uses only RAM",
+              "hi": "केवल RAM का उपयोग करता है"
+            },
+            {
+              "key": "D",
+              "en": "Uses single memory for program and data",
+              "hi": "प्रोग्राम और डेटा के लिए एक ही मेमोरी का उपयोग करता है"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Harvard architecture uses physically separate memory spaces and buses for program instructions (ROM) and data (RAM).",
+            "hi": "हार्वर्ड आर्किटेक्चर में प्रोग्राम निर्देशों (ROM) और डेटा (RAM) के लिए अलग-अलग मेमोरी और बसों का उपयोग किया जाता है।"
+          }
+        },
+        {
+          "id": "question-39",
+          "label": "Q39",
+          "title": {
+            "en": "What does the instruction ORA B do in 8085?",
+            "hi": "8085 में निर्देश ORA B क्या करता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Adds B to accumulator",
+              "hi": "B को एक्यूमुलेटर में जोड़ता है"
+            },
+            {
+              "key": "B",
+              "en": "Performs logical OR between accumulator and B",
+              "hi": "एक्यूमुलेटर और B के बीच लॉजिकल OR करता है"
+            },
+            {
+              "key": "C",
+              "en": "Performs AND between accumulator and B",
+              "hi": "एक्यूमुलेटर और B के बीच AND करता है"
+            },
+            {
+              "key": "D",
+              "en": "Subtracts B from accumulator",
+              "hi": "एक्यूमुलेटर से B को घटाता है"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "ORA B performs a bitwise logical OR operation between the contents of the accumulator (A) and register B, storing the result in A.",
+            "hi": "ORA B एक्यूमुलेटर (A) और रजिस्टर B की सामग्री के बीच बिटवाइज़ लॉजिकल OR करता है और परिणाम को A में संग्रहीत करता है।"
+          }
+        },
+        {
+          "id": "question-40",
+          "label": "Q40",
+          "title": {
+            "en": "What is the function of the INTA' signal in the 8085 microprocessor?",
+            "hi": "8085 माइक्रोप्रोसेसर में INTA' सिग्नल का कार्य क्या है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "To reset the processor",
+              "hi": "प्रोसेसर को रीसेट करना"
+            },
+            {
+              "key": "B",
+              "en": "To acknowledge an interrupt request",
+              "hi": "इंटरप्ट अनुरोध को स्वीकार (acknowledge) करना"
+            },
+            {
+              "key": "C",
+              "en": "To disable interrupts",
+              "hi": "इंटरप्ट को अक्षम करना"
+            },
+            {
+              "key": "D",
+              "en": "To enable interrupts",
+              "hi": "इंटरप्ट को सक्षम करना"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "INTA' (Interrupt Acknowledge, active LOW) is an output signal sent by the 8085 to acknowledge an INTR interrupt request.",
+            "hi": "INTA' (इंटरप्ट एकनॉलेज) एक आउटपुट सिग्नल है जिसे 8085 किसी इंटरप्ट अनुरोध (INTR) को स्वीकार करने के लिए भेजता है।"
+          }
+        },
+        {
+          "id": "question-41",
+          "label": "Q41",
+          "title": {
+            "en": "In the 8085 microprocessor, what operation is performed by the instruction SUI 20H?",
+            "hi": "8085 माइक्रोप्रोसेसर में, निर्देश SUI 20H द्वारा कौन सी संक्रिया की जाती है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Subtracts 20H from the accumulator with borrow",
+              "hi": "एक्यूमुलेटर से बॉरो के साथ 20H घटाता है"
+            },
+            {
+              "key": "B",
+              "en": "Adds 20H to the accumulator",
+              "hi": "एक्यूमुलेटर में 20H जोड़ता है"
+            },
+            {
+              "key": "C",
+              "en": "Compares with 20H with the accumulator",
+              "hi": "एक्यूमुलेटर की 20H से तुलना करता है"
+            },
+            {
+              "key": "D",
+              "en": "Subtracts 20H from the accumulator",
+              "hi": "एक्यूमुलेटर से 20H घटाता है"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "SUI (Subtract Immediate) subtracts the immediate 8-bit data (20H) directly from the accumulator without borrow (A ← A - 20H).",
+            "hi": "SUI (Subtract Immediate) निर्देश एक्यूमुलेटर से सीधे तात्कालिक डेटा 20H को घटाता है (A ← A - 20H)।"
+          }
+        },
+        {
+          "id": "question-42",
+          "label": "Q42",
+          "title": {
+            "en": "In the 8085 microprocessor, if SP = 3FFFH and memory contains:\n3FFEH = 20H\n3FFFH = 20H\n4000H = 10H\n4001H = 10H\nAfter executing POP H, what will be the contents of HL?",
+            "hi": "8085 माइक्रोप्रोसेसर में, यदि SP = 3FFFH है और मेमोरी में निम्नलिखित डेटा है:\n3FFEH = 20H\n3FFFH = 20H\n4000H = 10H\n4001H = 10H\nPOP H निष्पादित करने के बाद HL की सामग्री क्या होगी?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "1020H",
+              "hi": "1020H"
+            },
+            {
+              "key": "B",
+              "en": "1010H",
+              "hi": "1010H"
+            },
+            {
+              "key": "C",
+              "en": "2020H",
+              "hi": "2020H"
+            },
+            {
+              "key": "D",
+              "en": "2010H",
+              "hi": "2010H"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "POP H loads L from [SP] = [3FFFH] = 20H, increments SP to 4000H, loads H from [4000H] = 10H, and increments SP to 4001H. Thus HL = 1020H.",
+            "hi": "POP H पहले L में [SP] = [3FFFH] = 20H लोड करता है, फिर H में [SP+1] = [4000H] = 10H लोड करता है। अतः HL = 1020H होगा।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "electronic-measurements-upload-002",
+      "name": {
+        "en": "Electronic Measurements",
+        "hi": "इलेक्ट्रॉनिक मापन"
+      },
+      "questions": [
+        {
+          "id": "question-43",
+          "label": "Q43",
+          "title": {
+            "en": "If the same quantity is measured several times and the readings vary slightly each time, which type of error is most likely present?",
+            "hi": "यदि एक ही राशि को कई बार मापा जाता है और हर बार रीडिंग थोड़ी भिन्न होती है, तो किस प्रकार की त्रुटि होने की सबसे अधिक संभावना है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Random error",
+              "hi": "यादृच्छिक त्रुटि (Random error)"
+            },
+            {
+              "key": "B",
+              "en": "Calibration error",
+              "hi": "कैलिब्रेशन त्रुटि"
+            },
+            {
+              "key": "C",
+              "en": "Systematic error",
+              "hi": "व्यवस्थित त्रुटि (Systematic error)"
+            },
+            {
+              "key": "D",
+              "en": "Parallax error",
+              "hi": "लंबन त्रुटि (Parallax error)"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Random errors cause unpredictable, slight variations in repeated measurements of the same quantity.",
+            "hi": "यादृच्छिक त्रुटि (Random error) के कारण एक ही राशि के बार-बार मापन में छोटे और अप्रत्याशित बदलाव आते हैं।"
+          }
+        },
+        {
+          "id": "question-44",
+          "label": "Q44",
+          "title": {
+            "en": "Which action is the most important for maintaining accurate measurements in an instrument?",
+            "hi": "किसी उपकरण में सटीक माप बनाए रखने के लिए कौन सी कार्रवाई सबसे महत्वपूर्ण है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Operating the instrument always at maximum frequency range.",
+              "hi": "उपकरण को हमेशा अधिकतम आवृत्ति रेंज पर चलाना।"
+            },
+            {
+              "key": "B",
+              "en": "Reduce the sensitivity of the instrument",
+              "hi": "उपकरण की संवेदनशीलता कम करना"
+            },
+            {
+              "key": "C",
+              "en": "Calibrate the instrument using a standard reference",
+              "hi": "मानक संदर्भ (standard reference) का उपयोग करके उपकरण को कैलिब्रेट करना"
+            },
+            {
+              "key": "D",
+              "en": "Setting the amplifier gain of the instrument to zero",
+              "hi": "उपकरण के एम्पलीफायर गेन को शून्य पर सेट करना"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Regular calibration against a known standard reference ensures instrument accuracy and eliminates systematic drift.",
+            "hi": "मानक संदर्भ के विरुद्ध नियमित कैलिब्रेशन से मापन उपकरण की सटीकता बनी रहती है।"
+          }
+        },
+        {
+          "id": "question-45",
+          "label": "Q45",
+          "title": {
+            "en": "Which characteristic primarily defines how accurately the vertical deflection system of a CRO displays signals of different amplitudes and frequencies?",
+            "hi": "कौन सी विशेषता मुख्य रूप से यह परिभाषित करती है कि CRO का वर्टिकल डिफ्लेक्शन सिस्टम विभिन्न आयामों और आवृत्तियों के सिग्नलों को कितनी सटीकता से प्रदर्शित करता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Phosphor persistence on the CRT screen",
+              "hi": "CRT स्क्रीन पर फॉस्फर की दृढ़ता (persistence)"
+            },
+            {
+              "key": "B",
+              "en": "Operation of the sweep circuit and retrace interval",
+              "hi": "स्वीप सर्किट और रिट्रेस अंतराल का संचालन"
+            },
+            {
+              "key": "C",
+              "en": "The gain and frequency response of the vertical amplifier",
+              "hi": "वर्टिकल एम्पलीफायर का गेन और फ़्रीक्वेंसी रिस्पॉन्स"
+            },
+            {
+              "key": "D",
+              "en": "Accelerating anode voltage in the electron gun",
+              "hi": "इलेक्ट्रॉन गन में त्वरित एनोड वोल्टेज"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "The vertical amplifier's gain (sensitivity) and bandwidth (frequency response) directly determine amplitude and frequency accuracy of the displayed waveform.",
+            "hi": "वर्टिकल एम्पलीफायर का गेन और फ़्रीक्वेंसी रिस्पॉन्स यह तय करते हैं कि CRO विभिन्न आयामों और आवृत्तियों के सिग्नलों को कितनी सटीकता से दिखाता है।"
+          }
+        },
+        {
+          "id": "question-46",
+          "label": "Q46",
+          "title": {
+            "en": "Which arrangement is used in a CRT of Cathode Ray Oscilloscope (CRO) to achieve proper electrostatic focusing of the electron beam?",
+            "hi": "कैथोड रे ऑसिलोस्कोप (CRO) के CRT में इलेक्ट्रॉन बीम के उचित इलेक्ट्रोस्टैटिक फ़ोकसिंग को प्राप्त करने के लिए किस व्यवस्था का उपयोग किया जाता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Two accelerating anodes at equal potential without a focusing anode",
+              "hi": "बिना फ़ोकसिंग एनोड के समान विभव पर दो त्वरित एनोड"
+            },
+            {
+              "key": "B",
+              "en": "A fluorescent screen at lower potential placed after the high potential accelerating anodes",
+              "hi": "उच्च विभव वाले त्वरित एनोड के बाद कम विभव पर रखा गया फ्लोरोसेंट स्क्रीन"
+            },
+            {
+              "key": "C",
+              "en": "A focusing anode at lower potential placed between two high potential accelerating anodes",
+              "hi": "दो उच्च विभव वाले त्वरित एनोड के बीच कम विभव पर रखा गया एक फ़ोकसिंग एनोड"
+            },
+            {
+              "key": "D",
+              "en": "A cathode at high potential followed by only high potential accelerating anodes",
+              "hi": "उच्च विभव पर कैथोड जिसके बाद केवल उच्च विभव वाले त्वरित एनोड हों"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Electrostatic focusing uses an Einzel-like lens formed by a lower-potential focusing anode sandwiched between two higher-potential accelerating anodes (pre-accelerating and accelerating).",
+            "hi": "इलेक्ट्रोस्टैटिक फ़ोकसिंग में दो उच्च विभव वाले त्वरित एनोड के बीच कम विभव वाला फ़ोकसिंग एनोड रखा जाता है जो इलेक्ट्रॉन लेंस की तरह कार्य करता है।"
+          }
+        },
+        {
+          "id": "question-47",
+          "label": "Q47",
+          "title": {
+            "en": "An engineer is designing a feedback control system using a potentiometer transducer to measure angular position. What is the primary effect if a voltmeter with low resistance is connected to measure the potentiometer output?",
+            "hi": "एक इंजीनियर कोणीय स्थिति को मापने के लिए पोटेंशियोमीटर ट्रांसड्यूसर का उपयोग करके एक फीडबैक नियंत्रण प्रणाली डिज़ाइन कर रहा है। यदि पोटेंशियोमीटर आउटपुट को मापने के लिए कम प्रतिरोध वाला वोल्टमीटर जोड़ा जाए, तो इसका प्राथमिक प्रभाव क्या होगा?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "It increases output signal noise regardless of wiper position",
+              "hi": "यह वाइपर स्थिति की परवाह किए बिना आउटपुट सिग्नल शोर बढ़ाता है"
+            },
+            {
+              "key": "B",
+              "en": "It causes loading error, resulting in nonlinear output voltage relative to wiper position",
+              "hi": "यह लोडिंग त्रुटि (loading error) उत्पन्न करता है, जिससे वाइपर स्थिति के सापेक्ष अरेखीय आउटपुट वोल्टेज प्राप्त होता है"
+            },
+            {
+              "key": "C",
+              "en": "It reduces the mechanical lifespan of the potentiometer due to excess current",
+              "hi": "अतिरिक्त धारा के कारण यह पोटेंशियोमीटर के यांत्रिक जीवनकाल को कम करता है"
+            },
+            {
+              "key": "D",
+              "en": "It maximizes sensitivity and accuracy of the measuring instrument",
+              "hi": "यह मापन उपकरण की संवेदनशीलता और सटीकता को अधिकतम करता है"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "A low-resistance voltmeter draws significant current in parallel with the lower portion of the potentiometer, introducing loading error and making the voltage-vs-position curve nonlinear.",
+            "hi": "कम प्रतिरोध वाला वोल्टमीटर पोटेंशियोमीटर के निचले भाग के समानांतर आकर लोडिंग त्रुटि पैदा करता है, जिससे आउटपुट वोल्टेज अरेखीय (nonlinear) हो जाता है।"
+          }
+        },
+        {
+          "id": "question-48",
+          "label": "Q48",
+          "title": {
+            "en": "In a CRO time-base circuit, why is constant-current charging preferred for generating the sweep voltage?",
+            "hi": "CRO टाइम-बेस सर्किट में, स्वीप वोल्टेज उत्पन्न करने के लिए स्थिर-धारा (constant-current) चार्जिंग को प्राथमिकता क्यों दी जाती है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "It relies on the transistor's collector current to set the linearity",
+              "hi": "यह रैखिकता सेट करने के लिए ट्रांजिस्टर के कलेक्टर करंट पर निर्भर करता है"
+            },
+            {
+              "key": "B",
+              "en": "It makes the retrace interval longer than the sweep interval",
+              "hi": "यह रिट्रेस अंतराल को स्वीप अंतराल से लंबा बनाता है"
+            },
+            {
+              "key": "C",
+              "en": "It ensures the capacitor voltage rises uniformly over time, forming a linear sweep",
+              "hi": "यह सुनिश्चित करता है कि कैपेसिटर वोल्टेज समय के साथ एकसमान रूप से बढ़े, जिससे एक रैखिक स्वीप बनता है"
+            },
+            {
+              "key": "D",
+              "en": "It causes the capacitor voltage to rise exponentially with time, distorting the sweep",
+              "hi": "यह कैपेसिटर वोल्टेज को समय के साथ चरघातांकी रूप से बढ़ाता है, जिससे स्वीप विकृत होता है"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Since Vc(t) = (I/C)·t for constant current I, the capacitor voltage rises linearly with time, producing an accurate linear time-base sweep.",
+            "hi": "स्थिर धारा I के लिए Vc(t) = (I/C)·t होता है, जिससे कैपेसिटर वोल्टेज समय के साथ एकसमान रूप से बढ़ता है और रैखिक स्वीप प्राप्त होता है।"
+          }
+        },
+        {
+          "id": "question-49",
+          "label": "Q49",
+          "title": {
+            "en": "A 1 mA, 100 Ω meter movement is converted to a 100 mA ammeter using a parallel shunt resistor. If this shunt resistor suddenly becomes open-circuited while a steady line current of 80 mA is passing through the meter, what is the most likely outcome?",
+            "hi": "एक 1 mA, 100 Ω मीटर मूवमेंट को समानांतर शंट प्रतिरोधक का उपयोग करके 100 mA एमीटर में बदला गया है। यदि मीटर से 80 mA की स्थिर लाइन धारा गुजरते समय यह शंट प्रतिरोधक अचानक ओपन-सर्किट हो जाए, तो सबसे संभावित परिणाम क्या होगा?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "The meter becomes more sensitive and shows larger deflections",
+              "hi": "मीटर अधिक संवेदनशील हो जाता है और बड़े विक्षेपण दिखाता है"
+            },
+            {
+              "key": "B",
+              "en": "The meter continues to indicate the measured current correctly",
+              "hi": "मीटर मापी गई धारा को सही ढंग से दिखाना जारी रखता है"
+            },
+            {
+              "key": "C",
+              "en": "The meter indication drops to zero due to loss of shunt current",
+              "hi": "शंट धारा के नुकसान के कारण मीटर का संकेत शून्य हो जाता है"
+            },
+            {
+              "key": "D",
+              "en": "Excessive current may flow through the meter movement and damage it",
+              "hi": "मीटर मूवमेंट के माध्यम से अत्यधिक धारा प्रवाहित हो सकती है और इसे क्षतिग्रस्त कर सकती है"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "If the shunt opens, the entire 80 mA line current is forced through the 1 mA meter movement, causing severe overload and burning/damaging the coil.",
+            "hi": "शंट के ओपन-सर्किट होने पर पूरी 80 mA धारा 1 mA क्षमता वाले मीटर मूवमेंट से होकर गुजरेगी, जिससे अत्यधिक धारा के कारण मीटर क्षतिग्रस्त हो सकता है।"
+          }
+        },
+        {
+          "id": "question-50",
+          "label": "Q50",
+          "title": {
+            "en": "Why is a high-sensitivity voltmeter preferred for accurate circuit measurements?",
+            "hi": "सटीक सर्किट माप के लिए उच्च-संवेदनशीलता (high-sensitivity) वाले वोल्टमीटर को प्राथमिकता क्यों दी जाती है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "It increases the power consumption of the measuring circuit",
+              "hi": "यह मापन सर्किट की बिजली खपत को बढ़ाता है"
+            },
+            {
+              "key": "B",
+              "en": "It minimizes loading effect by drawing very small current",
+              "hi": "यह बहुत कम धारा खींचकर लोडिंग प्रभाव (loading effect) को कम करता है"
+            },
+            {
+              "key": "C",
+              "en": "It reduces the response time of the instrument",
+              "hi": "यह उपकरण के प्रतिक्रिया समय को कम करता है"
+            },
+            {
+              "key": "D",
+              "en": "It increases the operating frequency of the circuit",
+              "hi": "यह सर्किट की ऑपरेटिंग आवृत्ति को बढ़ाता है"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "High sensitivity (high Ω/V) means high internal resistance, so the voltmeter draws minimal current and causes negligible loading effect.",
+            "hi": "उच्च संवेदनशीलता (उच्च Ω/V) का अर्थ उच्च आंतरिक प्रतिरोध है, जिससे वोल्टमीटर बहुत कम धारा खींचता है और लोडिंग प्रभाव न्यूनतम रहता है।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "communication-engineering-upload-002",
+      "name": {
+        "en": "Communication Engineering",
+        "hi": "संचार अभियांत्रिकी"
+      },
+      "questions": [
+        {
+          "id": "question-51",
+          "label": "Q51",
+          "title": {
+            "en": "In a centralized switching system, what is the Control Unit responsible for?",
+            "hi": "केंद्रीकृत स्विचिंग सिस्टम (centralized switching system) में, कंट्रोल यूनिट किसके लिए उत्तरदायी होती है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Generating the ringing voltage only",
+              "hi": "केवल रिंगिंग वोल्टेज उत्पन्न करना"
+            },
+            {
+              "key": "B",
+              "en": "Physically moving the copper wires",
+              "hi": "तांबे के तारों को भौतिक रूप से हिलाना"
+            },
+            {
+              "key": "C",
+              "en": "Generating the voice of the caller",
+              "hi": "कॉलर की आवाज़ उत्पन्न करना"
+            },
+            {
+              "key": "D",
+              "en": "Processing dialed digits and managing call setup",
+              "hi": "डायल किए गए अंकों को प्रोसेस करना और कॉल सेटअप का प्रबंधन करना"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "In a centralized switching system (such as SPC), the Control Unit processes dialed digits, determines routing, and manages call setup and release.",
+            "hi": "केंद्रीकृत स्विचिंग सिस्टम में कंट्रोल यूनिट डायल किए गए अंकों को प्रोसेस करती है और कॉल सेटअप तथा समाप्ति का प्रबंधन करती है।"
+          }
+        },
+        {
+          "id": "question-52",
+          "label": "Q52",
+          "title": {
+            "en": "If the modulating signal is a constant DC voltage, the output of a Phase Modulator will be:",
+            "hi": "यदि मॉड्यूलेटिंग सिग्नल एक स्थिर DC वोल्टेज है, तो फेज़ मॉड्यूलेटर (Phase Modulator) का आउटपुट क्या होगा?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "A signal with increasing frequency.",
+              "hi": "बढ़ती आवृत्ति वाला सिग्नल।"
+            },
+            {
+              "key": "B",
+              "en": "Zero.",
+              "hi": "शून्य।"
+            },
+            {
+              "key": "C",
+              "en": "A constant frequency signal with a fixed phase shift.",
+              "hi": "निश्चित फेज़ शिफ्ट के साथ एक स्थिर आवृत्ति वाला सिग्नल।"
+            },
+            {
+              "key": "D",
+              "en": "A signal with varying amplitude.",
+              "hi": "परिवर्ती आयाम वाला सिग्नल।"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "In PM, phase shift Δφ = kp·m(t). A constant DC m(t) produces a constant phase shift with zero frequency deviation (dφ/dt = 0).",
+            "hi": "फेज़ मॉड्यूलेशन में फेज़ शिफ्ट मॉड्यूलेटिंग सिग्नल के समानुपाती होता है। स्थिर DC सिग्नल के लिए आवृत्ति स्थिर रहती है और एक निश्चित फेज़ शिफ्ट प्राप्त होता है।"
+          }
+        },
+        {
+          "id": "question-53",
+          "label": "Q53",
+          "title": {
+            "en": "The output of the phase detector in a phase-locked loop is",
+            "hi": "फेज़-लॉक्ड लूप (PLL) में फेज़ डिटेक्टर का आउटपुट होता है:"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "A proportional error voltage when the phase detector identifies a phase difference between input and the VCO signal",
+              "hi": "एक आनुपातिक त्रुटि वोल्टेज जब फेज़ डिटेक्टर इनपुट और VCO सिग्नल के बीच फेज़ अंतर की पहचान करता है"
+            },
+            {
+              "key": "B",
+              "en": "Zero when the phase detector finds the input and oscillator phases are perfectly aligned.",
+              "hi": "शून्य जब फेज़ डिटेक्टर पाता है कि इनपुट और ऑसिलेटर फेज़ पूरी तरह संरेखित हैं।"
+            },
+            {
+              "key": "C",
+              "en": "An alternating current signal when the phase detector locks the loop.",
+              "hi": "एक प्रत्यावर्ती धारा सिग्नल जब फेज़ डिटेक्टर लूप को लॉक करता है।"
+            },
+            {
+              "key": "D",
+              "en": "A maximum constant voltage when the phase detector is in a free-running state.",
+              "hi": "एक अधिकतम स्थिर वोल्टेज जब फेज़ डिटेक्टर फ्री-रनिंग अवस्था में होता है।"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "A phase detector compares the input signal and VCO signal phases and outputs an error voltage proportional to their phase difference.",
+            "hi": "PLL में फेज़ डिटेक्टर इनपुट और VCO सिग्नल के फेज़ की तुलना करता है और उनके फेज़ अंतर के समानुपाती त्रुटि वोल्टेज उत्पन्न करता है।"
+          }
+        },
+        {
+          "id": "question-54",
+          "label": "Q54",
+          "title": {
+            "en": "In an analog Stored Program Control (SPC) system, the Program manages:",
+            "hi": "एनालॉग स्टोर्ड प्रोग्राम कंट्रोल (SPC) सिस्टम में, प्रोग्राम क्या प्रबंधित करता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "The digital conversion of the voice signal",
+              "hi": "वॉइस सिग्नल का डिजिटल रूपांतरण"
+            },
+            {
+              "key": "B",
+              "en": "The electronic connection of the analog matrix",
+              "hi": "एनालॉग मैट्रिक्स का इलेक्ट्रॉनिक कनेक्शन"
+            },
+            {
+              "key": "C",
+              "en": "The brightness of the telephone screen",
+              "hi": "टेलीफोन स्क्रीन की चमक"
+            },
+            {
+              "key": "D",
+              "en": "The internet connection of the subscriber",
+              "hi": "ग्राहक का इंटरनेट कनेक्शन"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "In an analog SPC exchange, the voice path remains analog through a switching matrix, while the stored program electronically controls the matrix connections.",
+            "hi": "एनालॉग SPC सिस्टम में, स्टोर्ड प्रोग्राम एनालॉग स्विचिंग मैट्रिक्स के इलेक्ट्रॉनिक कनेक्शनों को नियंत्रित और प्रबंधित करता है।"
+          }
+        },
+        {
+          "id": "question-55",
+          "label": "Q55",
+          "title": {
+            "en": "In a pulsed radar system, the ______ power is the maximum instantaneous power delivered during the pulse width, whereas the ______ power is the mean power output calculated over the total transmission cycle.",
+            "hi": "पल्स्ड रडार सिस्टम में, ______ शक्ति पल्स चौड़ाई के दौरान दी गई अधिकतम तात्कालिक शक्ति है, जबकि ______ शक्ति कुल संचरण चक्र पर गणना की गई औसत शक्ति आउटपुट है।"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Effective; Gain",
+              "hi": "प्रभावी (Effective); गेन (Gain)"
+            },
+            {
+              "key": "B",
+              "en": "Peak; Average",
+              "hi": "पीक (Peak); औसत (Average)"
+            },
+            {
+              "key": "C",
+              "en": "Pulsed; Continuous",
+              "hi": "पल्स्ड (Pulsed); सतत (Continuous)"
+            },
+            {
+              "key": "D",
+              "en": "Average; Peak",
+              "hi": "औसत (Average); पीक (Peak)"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Peak power is the maximum instantaneous power during the transmitted pulse, while average power is the mean power over the full Pulse Repetition Time (PRT).",
+            "hi": "पल्स्ड रडार में पल्स के दौरान अधिकतम तात्कालिक शक्ति को पीक (Peak) पावर और पूरे संचरण चक्र की औसत शक्ति को एवरेज (Average) पावर कहते हैं।"
+          }
+        },
+        {
+          "id": "question-56",
+          "label": "Q56",
+          "title": {
+            "en": "The LPF in a PLL determines which of the following dynamic characteristics?",
+            "hi": "PLL में लो-पास फ़िल्टर (LPF) निम्नलिखित में से किस गतिशील विशेषता (dynamic characteristic) को निर्धारित करता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "The maximum output power of the circuit.",
+              "hi": "सर्किट की अधिकतम आउटपुट शक्ति।"
+            },
+            {
+              "key": "B",
+              "en": "The input impedance of the phase detector.",
+              "hi": "फेज़ डिटेक्टर की इनपुट प्रतिबाधा।"
+            },
+            {
+              "key": "C",
+              "en": "The free-running frequency of the VCO.",
+              "hi": "VCO की फ्री-रनिंग आवृत्ति।"
+            },
+            {
+              "key": "D",
+              "en": "Settling time and loop stability.",
+              "hi": "सेटलिंग टाइम और लूप स्थिरता।"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "The loop low-pass filter (LPF) removes high-frequency components and controls key dynamic parameters such as capture range, settling time, and loop stability.",
+            "hi": "PLL में LPF उच्च-आवृत्ति घटकों को हटाता है और लूप की गतिशील विशेषताओं जैसे सेटलिंग टाइम और लूप स्थिरता को निर्धारित करता है।"
+          }
+        },
+        {
+          "id": "question-57",
+          "label": "Q57",
+          "title": {
+            "en": "In the Hexagonal cell model, where is the Base Transceiver Station (BTS) typically located to provide uniform coverage?",
+            "hi": "हेक्सागोनल (षट्कोणीय) सेल मॉडल में, एकसमान कवरेज प्रदान करने के लिए बेस ट्रांसीवर स्टेशन (BTS) आमतौर पर कहाँ स्थित होता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Exactly at the center of the hexagon",
+              "hi": "ठीक षट्कोण के केंद्र में"
+            },
+            {
+              "key": "B",
+              "en": "Along the longest edge of the cell",
+              "hi": "सेल के सबसे लंबे किनारे पर"
+            },
+            {
+              "key": "C",
+              "en": "Outside the cell boundary to avoid interference",
+              "hi": "हस्तक्षेप से बचने के लिए सेल सीमा के बाहर"
+            },
+            {
+              "key": "D",
+              "en": "At any one of the six corners",
+              "hi": "छह कोनों में से किसी एक पर"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "With omnidirectional antennas, placing the BTS at the exact center of the hexagonal cell provides uniform radial coverage.",
+            "hi": "एकसमान कवरेज प्रदान करने के लिए हेक्सागोनल सेल मॉडल में BTS को ठीक षट्कोण के केंद्र में स्थापित किया जाता है।"
+          }
+        },
+        {
+          "id": "question-58",
+          "label": "Q58",
+          "title": {
+            "en": "What allows a Radar system to detect the presence of a target?",
+            "hi": "रडार (Radar) सिस्टम को किसी लक्ष्य की उपस्थिति का पता लगाने में क्या सक्षम बनाता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Acoustic resonance",
+              "hi": "ध्वनिक अनुनाद"
+            },
+            {
+              "key": "B",
+              "en": "Chemical ionization",
+              "hi": "रासायनिक आयनीकरण"
+            },
+            {
+              "key": "C",
+              "en": "Electromagnetic wave reflection",
+              "hi": "विद्युतचुंबकीय तरंग परावर्तन"
+            },
+            {
+              "key": "D",
+              "en": "Atmospheric refraction",
+              "hi": "वायुमंडलीय अपवर्तन"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "RADAR transmits electromagnetic (radio) waves and detects targets by receiving the waves reflected back from the target.",
+            "hi": "रडार विद्युतचुंबकीय तरंगें भेजता है और लक्ष्य से टकराकर परावर्तित होने वाली तरंगों को प्राप्त करके लक्ष्य का पता लगाता है।"
+          }
+        },
+        {
+          "id": "question-59",
+          "label": "Q59",
+          "title": {
+            "en": "In a graded-index Optical fiber, how is the refractive index distributed?",
+            "hi": "ग्रेडेड-इंडेक्स ऑप्टिकल फाइबर में अपवर्तनांक (refractive index) कैसे वितरित होता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Higher in the cladding than the core",
+              "hi": "कोर की तुलना में क्लैडिंग में अधिक"
+            },
+            {
+              "key": "B",
+              "en": "Decreasing continuously from center to edge",
+              "hi": "केंद्र से किनारे की ओर लगातार घटता हुआ"
+            },
+            {
+              "key": "C",
+              "en": "Uniformly throughout the core",
+              "hi": "पूरे कोर में एकसमान"
+            },
+            {
+              "key": "D",
+              "en": "Increasing from center to edge",
+              "hi": "केंद्र से किनारे की ओर बढ़ता हुआ"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "In a graded-index fiber, the core refractive index is highest at the center axis and decreases gradually (parabolically) toward the core-cladding boundary.",
+            "hi": "ग्रेडेड-इंडेक्स फाइबर में कोर का अपवर्तनांक केंद्र में अधिकतम होता है और किनारे की ओर लगातार घटता जाता है।"
+          }
+        },
+        {
+          "id": "question-60",
+          "label": "Q60",
+          "title": {
+            "en": "According to Carson's Rule, the approximate bandwidth of a frequency modulation signal is",
+            "hi": "कार्सन के नियम (Carson's Rule) के अनुसार, फ़्रीक्वेंसी मॉड्यूलेशन (FM) सिग्नल की अनुमानित बैंडविड्थ होती है:"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Infinite",
+              "hi": "अनंत"
+            },
+            {
+              "key": "B",
+              "en": "Equal to the carrier frequency",
+              "hi": "वाहक आवृत्ति के बराबर"
+            },
+            {
+              "key": "C",
+              "en": "Twice the carrier frequency",
+              "hi": "वाहक आवृत्ति का दोगुना"
+            },
+            {
+              "key": "D",
+              "en": "Twice the sum of the frequency deviation and the highest modulating frequency",
+              "hi": "आवृत्ति विचलन और उच्चतम मॉड्यूलेटिंग आवृत्ति के योग का दोगुना"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Carson's Rule states BW ≈ 2(Δf + fm), i.e., twice the sum of peak frequency deviation and maximum modulating frequency.",
+            "hi": "कार्सन के नियम के अनुसार FM बैंडविड्थ ≈ 2(Δf + fm) होती है, अर्थात आवृत्ति विचलन और उच्चतम मॉड्यूलेटिंग आवृत्ति के योग का दोगुना।"
+          }
+        },
+        {
+          "id": "question-61",
+          "label": "Q61",
+          "title": {
+            "en": "If a communication system performs effectively in between 200 Hz to 3.4 kHz, what is its bandwidth?",
+            "hi": "यदि कोई संचार प्रणाली 200 Hz से 3.4 kHz के बीच प्रभावी रूप से कार्य करती है, तो इसकी बैंडविड्थ क्या है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "3.2 kHz",
+              "hi": "3.2 kHz"
+            },
+            {
+              "key": "B",
+              "en": "200 Hz",
+              "hi": "200 Hz"
+            },
+            {
+              "key": "C",
+              "en": "3.6 kHz",
+              "hi": "3.6 kHz"
+            },
+            {
+              "key": "D",
+              "en": "3.4 kHz",
+              "hi": "3.4 kHz"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Bandwidth = f_max - f_min = 3400 Hz - 200 Hz = 3200 Hz = 3.2 kHz.",
+            "hi": "बैंडविड्थ = अधिकतम आवृत्ति - न्यूनतम आवृत्ति = 3400 Hz - 200 Hz = 3200 Hz = 3.2 kHz।"
+          }
+        },
+        {
+          "id": "question-62",
+          "label": "Q62",
+          "title": {
+            "en": "What is the purpose of the Back-off technique in transponder power amplifiers related to Satellite communication?",
+            "hi": "उपग्रह संचार से संबंधित ट्रांसपोंडर पावर एम्पलीफायरों में बैक-ऑफ (Back-off) तकनीक का उद्देश्य क्या है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "To save satellite battery life during the night",
+              "hi": "रात के समय उपग्रह की बैटरी लाइफ बचाने के लिए"
+            },
+            {
+              "key": "B",
+              "en": "To increase the speed of data transmission",
+              "hi": "डेटा संचरण की गति बढ़ाने के लिए"
+            },
+            {
+              "key": "C",
+              "en": "To increase the maximum output power",
+              "hi": "अधिकतम आउटपुट शक्ति बढ़ाने के लिए"
+            },
+            {
+              "key": "D",
+              "en": "To reduce intermodulation distortion when multiple carriers are present",
+              "hi": "जब कई वाहक (carriers) मौजूद हों तो इंटरमॉड्यूलेशन विरूपण (distortion) को कम करने के लिए"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Operating a TWTA/HPA backed off from saturation keeps it in a more linear region, minimizing intermodulation distortion (IMD) among multiple carriers.",
+            "hi": "बैक-ऑफ तकनीक एम्पलीफायर को संतृप्ति बिंदु से नीचे रैखिक क्षेत्र में संचालित करती है, जिससे एकाधिक वाहकों के बीच इंटरमॉड्यूलेशन विरूपण कम होता है।"
+          }
+        },
+        {
+          "id": "question-63",
+          "label": "Q63",
+          "title": {
+            "en": "What is the main reason high-frequency Carrier signals are used in modulation?",
+            "hi": "मॉड्यूलेशन में उच्च-आवृत्ति वाहक (Carrier) सिग्नलों का उपयोग करने का मुख्य कारण क्या है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "To reduce the physical size of the required antenna.",
+              "hi": "आवश्यक एंटीना के भौतिक आकार को कम करने के लिए।"
+            },
+            {
+              "key": "B",
+              "en": "To amplify the original message signal.",
+              "hi": "मूल संदेश सिग्नल को प्रवर्धित करने के लिए।"
+            },
+            {
+              "key": "C",
+              "en": "To make the signal move at the speed of light.",
+              "hi": "सिग्नल को प्रकाश की गति से चलाने के लिए।"
+            },
+            {
+              "key": "D",
+              "en": "To eliminate the need for a receiver.",
+              "hi": "रिसीवर की आवश्यकता को समाप्त करने के लिए।"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Antenna length is proportional to wavelength (λ = c/f). Higher carrier frequency means shorter wavelength and a practically small antenna size.",
+            "hi": "एंटीना की लंबाई तरंगदैर्घ्य (λ = c/f) के समानुपाती होती है। उच्च आवृत्ति के वाहक सिग्नल से तरंगदैर्घ्य कम हो जाता है, जिससे एंटीना का आकार छोटा और व्यावहारिक हो जाता है।"
+          }
+        },
+        {
+          "id": "question-64",
+          "label": "Q64",
+          "title": {
+            "en": "A transmission line has a characteristic impedance of 50 ohm and is connected to a load of 100 ohm. The VSWR is",
+            "hi": "एक ट्रांसमिशन लाइन की अभिलक्षणिक प्रतिबाधा (characteristic impedance) 50 ओम है और यह 100 ओम के लोड से जुड़ी है। इसका VSWR क्या होगा?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "2",
+              "hi": "2"
+            },
+            {
+              "key": "B",
+              "en": "0.5",
+              "hi": "0.5"
+            },
+            {
+              "key": "C",
+              "en": "4",
+              "hi": "4"
+            },
+            {
+              "key": "D",
+              "en": "1",
+              "hi": "1"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "For a purely resistive load ZL > Z0, VSWR = ZL / Z0 = 100 / 50 = 2.",
+            "hi": "शुद्ध प्रतिरोधी लोड के लिए (जब ZL > Z0), VSWR = ZL / Z0 = 100 / 50 = 2 होता है।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "data-communication-and-network-upload-002",
+      "name": {
+        "en": "Data Communication and Network",
+        "hi": "डेटा संचार और नेटवर्क"
+      },
+      "questions": [
+        {
+          "id": "question-65",
+          "label": "Q65",
+          "title": {
+            "en": "Consider the following statements about routing in computer networks.\nS1: Routers operate at the network layer\nS2: Routing determines packet forwarding paths\nS3: Static routing updates automatically\nS4: Dynamic routing protocols exchange routing information\nWhich of the given statements are TRUE?",
+            "hi": "कंप्यूटर नेटवर्क में रूटिंग के बारे में निम्नलिखित कथनों पर विचार करें।\nS1: राउटर नेटवर्क लेयर पर काम करते हैं\nS2: रूटिंग पैकेट फ़ॉरवर्डिंग पथ निर्धारित करती है\nS3: स्टैटिक रूटिंग स्वचालित रूप से अपडेट होती है\nS4: डायनेमिक रूटिंग प्रोटोकॉल रूटिंग जानकारी का आदान-प्रदान करते हैं\nदिए गए कथनों में से कौन से सत्य हैं?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Only S2 and S3",
+              "hi": "केवल S2 और S3"
+            },
+            {
+              "key": "B",
+              "en": "Only S1 and S2",
+              "hi": "केवल S1 और S2"
+            },
+            {
+              "key": "C",
+              "en": "Only S1, S2 and S4",
+              "hi": "केवल S1, S2 और S4"
+            },
+            {
+              "key": "D",
+              "en": "Only S1 and S4",
+              "hi": "केवल S1 और S4"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "S1, S2, and S4 are true. S3 is false because static routes are configured manually and do not update automatically.",
+            "hi": "S1, S2 और S4 सत्य हैं। S3 असत्य है क्योंकि स्टैटिक रूटिंग मैन्युअल रूप से सेट की जाती है और स्वचालित रूप से अपडेट नहीं होती।"
+          }
+        },
+        {
+          "id": "question-66",
+          "label": "Q66",
+          "title": {
+            "en": "Which protocol is responsible for delivering web pages over the Internet?",
+            "hi": "इंटरनेट पर वेब पेज वितरित करने के लिए कौन सा प्रोटोकॉल उत्तरदायी है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "ARP",
+              "hi": "ARP"
+            },
+            {
+              "key": "B",
+              "en": "HTTP",
+              "hi": "HTTP"
+            },
+            {
+              "key": "C",
+              "en": "FTP",
+              "hi": "FTP"
+            },
+            {
+              "key": "D",
+              "en": "SMTP",
+              "hi": "SMTP"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "HTTP (Hypertext Transfer Protocol) is the application-layer protocol used to transfer web pages over the Internet.",
+            "hi": "HTTP (हाइपरटेक्स्ट ट्रांसफर प्रोटोकॉल) इंटरनेट पर वेब पेजों को वितरित करने के लिए उपयोग किया जाता है।"
+          }
+        },
+        {
+          "id": "question-67",
+          "label": "Q67",
+          "title": {
+            "en": "Which of the following statements is TRUE about data transmission modes?",
+            "hi": "डेटा संचरण (transmission) मोड के बारे में निम्नलिखित में से कौन सा कथन सत्य है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Parallel transmission can transmit multiple bits simultaneously",
+              "hi": "समानांतर (Parallel) संचरण एक साथ कई बिट्स संचारित कर सकता है"
+            },
+            {
+              "key": "B",
+              "en": "Serial transmission sends multiple bits simultaneously",
+              "hi": "सीरियल संचरण एक साथ कई बिट्स भेजता है"
+            },
+            {
+              "key": "C",
+              "en": "Parallel transmission sends one bit at a time",
+              "hi": "समानांतर संचरण एक बार में एक बिट भेजता है"
+            },
+            {
+              "key": "D",
+              "en": "Serial transmission always requires more communication lines",
+              "hi": "सीरियल संचरण में हमेशा अधिक संचार लाइनों की आवश्यकता होती है"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Parallel transmission uses multiple lines to send multiple bits simultaneously, whereas serial transmission sends one bit at a time over a single channel.",
+            "hi": "समानांतर संचरण में कई लाइनों के माध्यम से एक साथ कई बिट्स भेजे जाते हैं, जबकि सीरियल संचरण में एक बार में एक बिट भेजा जाता है।"
+          }
+        },
+        {
+          "id": "question-68",
+          "label": "Q68",
+          "title": {
+            "en": "Which type of network typically experiences the lowest transmission delay?",
+            "hi": "किस प्रकार का नेटवर्क आमतौर पर सबसे कम संचरण विलंब (transmission delay) का अनुभव करता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Satellite Network",
+              "hi": "सैटेलाइट नेटवर्क"
+            },
+            {
+              "key": "B",
+              "en": "MAN",
+              "hi": "MAN"
+            },
+            {
+              "key": "C",
+              "en": "LAN",
+              "hi": "LAN"
+            },
+            {
+              "key": "D",
+              "en": "WAN",
+              "hi": "WAN"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "A Local Area Network (LAN) covers a small geographic area with high data rates, resulting in the lowest propagation and transmission delay.",
+            "hi": "लोकल एरिया नेटवर्क (LAN) छोटे भौगोलिक क्षेत्र और उच्च डेटा दर के कारण सबसे कम संचरण विलंब दर्शाता है।"
+          }
+        },
+        {
+          "id": "question-69",
+          "label": "Q69",
+          "title": {
+            "en": "What does PPP stand for in Wide Area Network (WAN) communication?",
+            "hi": "वाइड एरिया नेटवर्क (WAN) संचार में PPP का पूरा नाम क्या है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Private Port Protocol",
+              "hi": "प्राइवेट पोर्ट प्रोटोकॉल"
+            },
+            {
+              "key": "B",
+              "en": "Public Packet Protocol",
+              "hi": "पब्लिक पैकेट प्रोटोकॉल"
+            },
+            {
+              "key": "C",
+              "en": "Packet Transfer Protocol",
+              "hi": "पैकेट ट्रांसफर प्रोटोकॉल"
+            },
+            {
+              "key": "D",
+              "en": "Point-to-Point Protocol",
+              "hi": "पॉइंट-टू-पॉइंट प्रोटोकॉल"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "PPP stands for Point-to-Point Protocol, a data-link layer protocol used to establish direct connections between two network nodes.",
+            "hi": "PPP का पूरा नाम पॉइंट-टू-पॉइंट प्रोटोकॉल (Point-to-Point Protocol) है।"
+          }
+        },
+        {
+          "id": "question-70",
+          "label": "Q70",
+          "title": {
+            "en": "Which cable transmits data using light signals?",
+            "hi": "कौन सी केबल प्रकाश संकेतों का उपयोग करके डेटा संचारित करती है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Twisted pair cable",
+              "hi": "ट्विस्टेड पेयर केबल"
+            },
+            {
+              "key": "B",
+              "en": "Fiber optic cable",
+              "hi": "फाइबर ऑप्टिक केबल"
+            },
+            {
+              "key": "C",
+              "en": "Coaxial cable",
+              "hi": "कोएक्सियल केबल"
+            },
+            {
+              "key": "D",
+              "en": "USB cable",
+              "hi": "USB केबल"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Fiber optic cables transmit data as pulses of light through glass or plastic fibers via total internal reflection.",
+            "hi": "फाइबर ऑप्टिक केबल पूर्ण आंतरिक परावर्तन के माध्यम से प्रकाश संकेतों के रूप में डेटा संचारित करती है।"
+          }
+        },
+        {
+          "id": "question-71",
+          "label": "Q71",
+          "title": {
+            "en": "Which of the following best describes packet switching in computer network?",
+            "hi": "निम्नलिखित में से कौन कंप्यूटर नेटवर्क में पैकेट स्विचिंग का सबसे अच्छा वर्णन करता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Entire message transmitted as one continuous signal",
+              "hi": "संपूर्ण संदेश एक निरंतर सिग्नल के रूप में प्रसारित होता है"
+            },
+            {
+              "key": "B",
+              "en": "Fixed bandwidth allocated permanently to users",
+              "hi": "उपयोगकर्ताओं को स्थायी रूप से निश्चित बैंडविड्थ आवंटित की जाती है"
+            },
+            {
+              "key": "C",
+              "en": "Data divided into smaller packets transmitted independently",
+              "hi": "डेटा को छोटे पैकेटों में विभाजित कर स्वतंत्र रूप से प्रसारित किया जाता है"
+            },
+            {
+              "key": "D",
+              "en": "Dedicated physical path between sender and receiver",
+              "hi": "प्रेषक और प्राप्तकर्ता के बीच समर्पित भौतिक पथ होता है"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "In packet switching, messages are broken into smaller packets that are routed independently across the network and reassembled at the destination.",
+            "hi": "पैकेट स्विचिंग में डेटा को छोटे पैकेटों में बांटा जाता है जो नेटवर्क पर स्वतंत्र रूप से यात्रा करते हैं और गंतव्य पर पुनः जुड़ जाते हैं।"
+          }
+        },
+        {
+          "id": "question-72",
+          "label": "Q72",
+          "title": {
+            "en": "Consider the following statements regarding modems used in computer network:\nS1: Modems are required when communication medium carries analog signals\nS2: Modulation converts digital data into analog form\nS3: Demodulation converts analog data into digital form\nS4: Modems assign MAC addresses to computers\nWhich statements are TRUE?",
+            "hi": "कंप्यूटर नेटवर्क में उपयोग किए जाने वाले मॉडेम के संबंध में निम्नलिखित कथनों पर विचार करें:\nS1: जब संचार माध्यम एनालॉग सिग्नल ले जाता है तो मॉडेम की आवश्यकता होती है\nS2: मॉड्यूलेशन डिजिटल डेटा को एनालॉग रूप में परिवर्तित करता है\nS3: डीमॉड्यूलेशन एनालॉग डेटा को डिजिटल रूप में परिवर्तित करता है\nS4: मॉडेम कंप्यूटरों को MAC एड्रेस प्रदान करते हैं\nकौन से कथन सत्य हैं?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Only S1, S2 and S3",
+              "hi": "केवल S1, S2 और S3"
+            },
+            {
+              "key": "B",
+              "en": "Only S1 and S2",
+              "hi": "केवल S1 और S2"
+            },
+            {
+              "key": "C",
+              "en": "Only S1, S3 and S4",
+              "hi": "केवल S1, S3 और S4"
+            },
+            {
+              "key": "D",
+              "en": "Only S1 and S4",
+              "hi": "केवल S1 और S4"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Modems modulate digital data to analog and demodulate analog back to digital over analog media (S1, S2, S3). MAC addresses are burned into NICs by manufacturers, not assigned by modems (S4 is false).",
+            "hi": "मॉडेम डिजिटल को एनालॉग (मॉड्यूलेशन) और एनालॉग को डिजिटल (डीमॉड्यूलेशन) में बदलते हैं (S1, S2, S3 सत्य हैं)। MAC एड्रेस मॉडेम द्वारा नहीं दिए जाते (S4 असत्य है)।"
+          }
+        },
+        {
+          "id": "question-73",
+          "label": "Q73",
+          "title": {
+            "en": "In a LAN environment, switches improve network efficiency primarily by:",
+            "hi": "LAN वातावरण में, स्विच मुख्य रूप से किसके द्वारा नेटवर्क दक्षता में सुधार करते हैं?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Forwarding frames selectively using MAC addresses",
+              "hi": "MAC एड्रेस का उपयोग करके फ़्रेम को चुनिंदा रूप से अग्रेषित (forward) करके"
+            },
+            {
+              "key": "B",
+              "en": "Broadcasting all frames to every device in the network",
+              "hi": "नेटवर्क के प्रत्येक डिवाइस पर सभी फ़्रेम प्रसारित करके"
+            },
+            {
+              "key": "C",
+              "en": "Converting digital signal to analog signal",
+              "hi": "डिजिटल सिग्नल को एनालॉग सिग्नल में परिवर्तित करके"
+            },
+            {
+              "key": "D",
+              "en": "Increasing collision occurrences and retransmitting",
+              "hi": "टकराव (collision) बढ़ाकर और पुनः प्रसारण करके"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Layer-2 switches learn device MAC addresses and forward frames only to the destination port, reducing collisions and unnecessary traffic.",
+            "hi": "स्विच MAC एड्रेस टेबल का उपयोग करके डेटा फ़्रेम को केवल लक्षित पोर्ट पर ही भेजते हैं, जिससे अनावश्यक ट्रैफ़िक और टकराव कम होता है।"
+          }
+        },
+        {
+          "id": "question-74",
+          "label": "Q74",
+          "title": {
+            "en": "Which class of IPv4 addresses supports the largest number of host addresses in a computer network?",
+            "hi": "कंप्यूटर नेटवर्क में IPv4 एड्रेस की कौन सी श्रेणी सबसे अधिक संख्या में होस्ट एड्रेस का समर्थन करती है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Class D",
+              "hi": "क्लास D"
+            },
+            {
+              "key": "B",
+              "en": "Class A",
+              "hi": "क्लास A"
+            },
+            {
+              "key": "C",
+              "en": "Class C",
+              "hi": "क्लास C"
+            },
+            {
+              "key": "D",
+              "en": "Class B",
+              "hi": "क्लास B"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Class A uses 24 bits for the host ID, supporting 2^24 - 2 = 16,777,214 hosts per network—the largest among all classes.",
+            "hi": "क्लास A में होस्ट ID के लिए 24 बिट्स होते हैं, जो प्रति नेटवर्क सबसे अधिक (16,777,214) होस्ट एड्रेस का समर्थन करता है।"
+          }
+        },
+        {
+          "id": "question-75",
+          "label": "Q75",
+          "title": {
+            "en": "Consider the following statements about RS-232 ports and connectors.\nS1: DB9 connector is associated with RS-232\nS2: RS-232 uses RJ45 connector for standard serial communication\nS3: RS-232 communication is point-to-point\nWhich statements are TRUE?",
+            "hi": "RS-232 पोर्ट और कनेक्टर के बारे में निम्नलिखित कथनों पर विचार करें।\nS1: DB9 कनेक्टर RS-232 से जुड़ा है\nS2: RS-232 मानक सीरियल संचार के लिए RJ45 कनेक्टर का उपयोग करता है\nS3: RS-232 संचार पॉइंट-टू-पॉइंट है\nकौन से कथन सत्य हैं?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Only S2 and S3",
+              "hi": "केवल S2 और S3"
+            },
+            {
+              "key": "B",
+              "en": "Only S1",
+              "hi": "केवल S1"
+            },
+            {
+              "key": "C",
+              "en": "Only S1 and S3",
+              "hi": "केवल S1 और S3"
+            },
+            {
+              "key": "D",
+              "en": "Only S1 and S2",
+              "hi": "केवल S1 और S2"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "RS-232 is a point-to-point serial communication standard commonly using DB9 or DB25 connectors (S1 and S3 are true; RJ45 is standard for Ethernet).",
+            "hi": "RS-232 एक पॉइंट-टू-पॉइंट सीरियल संचार मानक है जिसमें सामान्यतः DB9 या DB25 कनेक्टर का उपयोग होता है (S1 और S3 सत्य हैं)।"
+          }
+        },
+        {
+          "id": "question-76",
+          "label": "Q76",
+          "title": {
+            "en": "A user wants to transmit uncompressed digital audio and video between a computer and a display using a single cable. Which connector type is most appropriate?",
+            "hi": "एक उपयोगकर्ता एक ही केबल का उपयोग करके कंप्यूटर और डिस्प्ले के बीच असम्पीडित (uncompressed) डिजिटल ऑडियो और वीडियो प्रसारित करना चाहता है। कौन सा कनेक्टर प्रकार सबसे उपयुक्त है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "BNC connector",
+              "hi": "BNC कनेक्टर"
+            },
+            {
+              "key": "B",
+              "en": "F connector",
+              "hi": "F कनेक्टर"
+            },
+            {
+              "key": "C",
+              "en": "HDMI connector",
+              "hi": "HDMI कनेक्टर"
+            },
+            {
+              "key": "D",
+              "en": "RCA connector",
+              "hi": "RCA कनेक्टर"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "HDMI (High-Definition Multimedia Interface) carries both uncompressed digital video and multi-channel digital audio over a single cable.",
+            "hi": "HDMI कनेक्टर एक ही केबल के माध्यम से असम्पीडित डिजिटल ऑडियो और वीडियो दोनों को प्रसारित करता है।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "computer-programming-upload-002",
+      "name": {
+        "en": "Computer Programming",
+        "hi": "कंप्यूटर प्रोग्रामिंग"
+      },
+      "questions": [
+        {
+          "id": "question-77",
+          "label": "Q77",
+          "title": {
+            "en": "What are the statements that begin with # symbol called in C programming language?",
+            "hi": "C प्रोग्रामिंग भाषा में # चिह्न से शुरू होने वाले कथनों को क्या कहा जाता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Preprocessor Directives",
+              "hi": "प्रीप्रोसेसर डायरेक्टिव्स (Preprocessor Directives)"
+            },
+            {
+              "key": "B",
+              "en": "Comments",
+              "hi": "कमेंट्स (Comments)"
+            },
+            {
+              "key": "C",
+              "en": "Function declarations",
+              "hi": "फ़ंक्शन घोषणाएँ (Function declarations)"
+            },
+            {
+              "key": "D",
+              "en": "Control statements",
+              "hi": "नियंत्रण कथन (Control statements)"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Statements starting with # (such as #include, #define) are preprocessor directives processed before compilation.",
+            "hi": "C में # से शुरू होने वाले कथन (जैसे #include, #define) प्रीप्रोसेसर डायरेक्टिव्स कहलाते हैं।"
+          }
+        },
+        {
+          "id": "question-78",
+          "label": "Q78",
+          "title": {
+            "en": "Which shape is used to represent a decision in a flowchart?",
+            "hi": "फ़्लोचार्ट में निर्णय (decision) को दर्शाने के लिए किस आकृति का उपयोग किया जाता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Rectangle",
+              "hi": "आयत (Rectangle)"
+            },
+            {
+              "key": "B",
+              "en": "Diamond",
+              "hi": "डायमंड / समचतुर्भुज (Diamond)"
+            },
+            {
+              "key": "C",
+              "en": "Parallelogram",
+              "hi": "समांतर चतुर्भुज (Parallelogram)"
+            },
+            {
+              "key": "D",
+              "en": "Oval",
+              "hi": "अंडाकार (Oval)"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "A diamond shape represents a decision/branching point (Yes/No or True/False) in a flowchart.",
+            "hi": "फ़्लोचार्ट में निर्णय (decision) या शर्त को दर्शाने के लिए डायमंड (समचतुर्भुज) आकृति का उपयोग किया जाता है।"
+          }
+        },
+        {
+          "id": "question-79",
+          "label": "Q79",
+          "title": {
+            "en": "Which operator is used for dynamic memory allocation in C++?",
+            "hi": "C++ में डायनेमिक मेमोरी आवंटन (dynamic memory allocation) के लिए किस ऑपरेटर का उपयोग किया जाता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "allocate",
+              "hi": "allocate"
+            },
+            {
+              "key": "B",
+              "en": "alloc",
+              "hi": "alloc"
+            },
+            {
+              "key": "C",
+              "en": "delete",
+              "hi": "delete"
+            },
+            {
+              "key": "D",
+              "en": "new",
+              "hi": "new"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "In C++, the 'new' operator dynamically allocates memory on the heap (and 'delete' frees it).",
+            "hi": "C++ में हीप पर डायनेमिक मेमोरी आवंटित करने के लिए 'new' ऑपरेटर का उपयोग किया जाता है।"
+          }
+        },
+        {
+          "id": "question-80",
+          "label": "Q80",
+          "title": {
+            "en": "What is the output of the given C language code snippet?\nvoid f(int x) {\n  x = x + 5;\n}\nint main() {\n  int a = 10;\n  f(a);\n  printf(\"%d\", a);\n  return 0;\n}",
+            "hi": "दिए गए C भाषा कोड स्निपेट का आउटपुट क्या है?\nvoid f(int x) {\n  x = x + 5;\n}\nint main() {\n  int a = 10;\n  f(a);\n  printf(\"%d\", a);\n  return 0;\n}"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "10",
+              "hi": "10"
+            },
+            {
+              "key": "B",
+              "en": "15",
+              "hi": "15"
+            },
+            {
+              "key": "C",
+              "en": "Garbage value",
+              "hi": "गार्बेज मान"
+            },
+            {
+              "key": "D",
+              "en": "5",
+              "hi": "5"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "C passes arguments by value. Modifying local parameter x inside f() does not change variable a in main(), so printf prints 10.",
+            "hi": "C में फ़ंक्शन कॉल बाई वैल्यू (call by value) होता है। f() के अंदर x बदलने से main() के वेरिएबल a का मान नहीं बदलता, इसलिए आउटपुट 10 होगा।"
+          }
+        },
+        {
+          "id": "question-81",
+          "label": "Q81",
+          "title": {
+            "en": "You need to read a floating-point value from the user in the C programming language. Which of the following statements correctly performs this task?",
+            "hi": "आपको C प्रोग्रामिंग भाषा में उपयोगकर्ता से एक फ़्लोटिंग-पॉइंट मान पढ़ना है। निम्नलिखित में से कौन सा कथन इस कार्य को सही ढंग से करता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "float x; scanf(\"%f\", *x);",
+              "hi": "float x; scanf(\"%f\", *x);"
+            },
+            {
+              "key": "B",
+              "en": "float x; scanf(\"%d\", &x);",
+              "hi": "float x; scanf(\"%d\", &x);"
+            },
+            {
+              "key": "C",
+              "en": "float x; scanf(\"%f\", &x);",
+              "hi": "float x; scanf(\"%f\", &x);"
+            },
+            {
+              "key": "D",
+              "en": "float x; scanf(\"%f\", x);",
+              "hi": "float x; scanf(\"%f\", x);"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "To read a float in C, use format specifier \"%f\" along with the address-of operator &x: scanf(\"%f\", &x);.",
+            "hi": "C में फ़्लोट मान पढ़ने के लिए \"%f\" फ़ॉर्मेट स्पेसिफ़ायर और &x (एड्रेस ऑपरेटर) का उपयोग किया जाता है: scanf(\"%f\", &x);।"
+          }
+        },
+        {
+          "id": "question-82",
+          "label": "Q82",
+          "title": {
+            "en": "What is the output of the given C language code snippet?\n#include<stdio.h>\nint main() {\n  int x[] = {10, 20, 30};\n  int *p = x;\n  p++;\n  printf(\"%d\", *p);\n  return 0;\n}",
+            "hi": "दिए गए C भाषा कोड स्निपेट का आउटपुट क्या है?\n#include<stdio.h>\nint main() {\n  int x[] = {10, 20, 30};\n  int *p = x;\n  p++;\n  printf(\"%d\", *p);\n  return 0;\n}"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "30",
+              "hi": "30"
+            },
+            {
+              "key": "B",
+              "en": "10",
+              "hi": "10"
+            },
+            {
+              "key": "C",
+              "en": "Garbage value",
+              "hi": "गार्बेज मान"
+            },
+            {
+              "key": "D",
+              "en": "20",
+              "hi": "20"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Initially p points to x[0] (10). After p++, p points to x[1], so *p evaluates to 20.",
+            "hi": "प्रारंभ में p, x[0] (10) को इंगित करता है। p++ के बाद p, x[1] को इंगित करता है, अतः *p का मान 20 होगा।"
+          }
+        },
+        {
+          "id": "question-83",
+          "label": "Q83",
+          "title": {
+            "en": "What is the output of the given C language code snippet?\n#include<stdio.h>\nvoid f(int n) {\n  if(n == 0)\n    return;\n  printf(\"%d \", n);\n  f(n - 1);\n}\nint main() {\n  f(3);\n  return 0;\n}",
+            "hi": "दिए गए C भाषा कोड स्निपेट का आउटपुट क्या है?\n#include<stdio.h>\nvoid f(int n) {\n  if(n == 0)\n    return;\n  printf(\"%d \", n);\n  f(n - 1);\n}\nint main() {\n  f(3);\n  return 0;\n}"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "3 2 1 0",
+              "hi": "3 2 1 0"
+            },
+            {
+              "key": "B",
+              "en": "3 2 1",
+              "hi": "3 2 1"
+            },
+            {
+              "key": "C",
+              "en": "1 2 3",
+              "hi": "1 2 3"
+            },
+            {
+              "key": "D",
+              "en": "Infinite loop",
+              "hi": "अनंत लूप"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "f(3) prints 3, calls f(2) which prints 2, calls f(1) which prints 1, and f(0) returns immediately. Output: 3 2 1.",
+            "hi": "f(3) पहले 3 प्रिंट करता है, फिर f(2) 2 और f(1) 1 प्रिंट करता है; f(0) पर फ़ंक्शन लौट जाता है। आउटपुट: 3 2 1।"
+          }
+        },
+        {
+          "id": "question-84",
+          "label": "Q84",
+          "title": {
+            "en": "What is the output of the following C programming language code?\n#include<stdio.h>\nint main() {\n  int x = 10;\n  int *p = &x;\n  *p = *p + 5;\n  printf(\"%d %d\", x, *p);\n  return 0;\n}",
+            "hi": "निम्नलिखित C प्रोग्रामिंग भाषा कोड का आउटपुट क्या है?\n#include<stdio.h>\nint main() {\n  int x = 10;\n  int *p = &x;\n  *p = *p + 5;\n  printf(\"%d %d\", x, *p);\n  return 0;\n}"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "10 10",
+              "hi": "10 10"
+            },
+            {
+              "key": "B",
+              "en": "10 15",
+              "hi": "10 15"
+            },
+            {
+              "key": "C",
+              "en": "15 15",
+              "hi": "15 15"
+            },
+            {
+              "key": "D",
+              "en": "15 10",
+              "hi": "15 10"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "p points to x. Executing *p = *p + 5 updates x directly to 15, so both x and *p print 15 15.",
+            "hi": "p, x का पता रखता है। *p = *p + 5 करने से x का मान सीधे 15 हो जाता है, इसलिए x और *p दोनों 15 15 प्रिंट करते हैं।"
+          }
+        },
+        {
+          "id": "question-85",
+          "label": "Q85",
+          "title": {
+            "en": "Consider the following code snippet in C programming language.\nint n = 5;\nint m = n++;\nWhat is the value of m after execution?",
+            "hi": "C प्रोग्रामिंग भाषा में निम्नलिखित कोड स्निपेट पर विचार करें।\nint n = 5;\nint m = n++;\nनिष्पादन के बाद m का मान क्या होगा?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "5",
+              "hi": "5"
+            },
+            {
+              "key": "B",
+              "en": "1",
+              "hi": "1"
+            },
+            {
+              "key": "C",
+              "en": "6",
+              "hi": "6"
+            },
+            {
+              "key": "D",
+              "en": "0",
+              "hi": "0"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Post-increment (n++) assigns the current value of n (5) to m first, and then increments n to 6. Thus m = 5.",
+            "hi": "पोस्ट-इंक्रीमेंट (n++) पहले n का वर्तमान मान (5) m को असाइन करता है, और बाद में n को 6 करता है। अतः m = 5 होगा।"
+          }
+        },
+        {
+          "id": "question-86",
+          "label": "Q86",
+          "title": {
+            "en": "Which statement is TRUE about if statement in the C programming language?",
+            "hi": "C प्रोग्रामिंग भाषा में if कथन (statement) के बारे में कौन सा कथन सत्य है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "A value of 0 written in the condition means True",
+              "hi": "शर्त में लिखा गया 0 का मान True होता है"
+            },
+            {
+              "key": "B",
+              "en": "Every if statement must have a matching else",
+              "hi": "प्रत्येक if कथन के साथ एक else होना आवश्यक है"
+            },
+            {
+              "key": "C",
+              "en": "A non-zero value written in the condition means True",
+              "hi": "शर्त में लिखा गया शून्येतर (non-zero) मान True होता है"
+            },
+            {
+              "key": "D",
+              "en": "if statement cannot be nested",
+              "hi": "if कथन को नेस्ट (nested) नहीं किया जा सकता"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "In C, 0 is treated as False and any non-zero value in a condition is evaluated as True.",
+            "hi": "C भाषा में 0 को False (असत्य) और किसी भी शून्येतर (non-zero) मान को True (सत्य) माना जाता है।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "basic-electrical-engineering-upload-002",
+      "name": {
+        "en": "Basic Electrical Engineering",
+        "hi": "मूल विद्युत अभियांत्रिकी"
+      },
+      "questions": [
+        {
+          "id": "question-87",
+          "label": "Q87",
+          "title": {
+            "en": "If the strength of the current in a straight wire is doubled, how does the magnitude of the magnetic field at a fixed distance from the wire change?",
+            "hi": "यदि किसी सीधे तार में विद्युत धारा की प्रबलता दोगुनी कर दी जाए, तो तार से एक निश्चित दूरी पर चुंबकीय क्षेत्र के परिमाण में क्या परिवर्तन होगा?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "The field strength doubles",
+              "hi": "चुंबकीय क्षेत्र की प्रबलता दोगुनी हो जाती है"
+            },
+            {
+              "key": "B",
+              "en": "The field strength quadruples",
+              "hi": "चुंबकीय क्षेत्र की प्रबलता चार गुनी हो जाती है"
+            },
+            {
+              "key": "C",
+              "en": "The field strength is halved",
+              "hi": "चुंबकीय क्षेत्र की प्रबलता आधी हो जाती है"
+            },
+            {
+              "key": "D",
+              "en": "The field strength remains unchanged",
+              "hi": "चुंबकीय क्षेत्र की प्रबलता अपरिवर्तित रहती है"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "For a long straight conductor, B = μ0·I / (2πr). Since B ∝ I, doubling the current doubles the magnetic field strength.",
+            "hi": "सीधे तार के लिए B = μ0·I / (2πr) होता है। चूँकि B ∝ I, धारा दोगुनी करने पर चुंबकीय क्षेत्र की प्रबलता दोगुनी हो जाती है।"
+          }
+        },
+        {
+          "id": "question-88",
+          "label": "Q88",
+          "title": {
+            "en": "A single-phase AC circuit contains a resistive inductive load. The current lags behind the voltage by an angle greater than 0° and less than 90°. What is the power factor of the circuit called?",
+            "hi": "एक सिंगल-फेज़ AC परिपथ में प्रतिरोधी-प्रेरक (resistive inductive) लोड है। धारा वोल्टेज से 0° से अधिक और 90° से कम कोण से पीछे (lag) रहती है। परिपथ का पावर फैक्टर क्या कहलाता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Lagging power factor",
+              "hi": "पश्चगामी (Lagging) पावर फैक्टर"
+            },
+            {
+              "key": "B",
+              "en": "Zero power factor",
+              "hi": "शून्य पावर फैक्टर"
+            },
+            {
+              "key": "C",
+              "en": "Unity power factor",
+              "hi": "इकाई (Unity) पावर फैक्टर"
+            },
+            {
+              "key": "D",
+              "en": "Leading power factor",
+              "hi": "अग्रगामी (Leading) पावर फैक्टर"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "When current lags behind voltage (as in an RL load), the circuit has a lagging power factor.",
+            "hi": "जब धारा वोल्टेज से पीछे (lag) होती है (RL लोड में), तो परिपथ का पावर फैक्टर पश्चगामी (Lagging) कहलाता है।"
+          }
+        },
+        {
+          "id": "question-89",
+          "label": "Q89",
+          "title": {
+            "en": "A resistor connected to a DC supply of 20 V produces the same heating effect as an AC supply connected across the same resistor. What is the RMS value of the AC voltage?",
+            "hi": "20 V की DC आपूर्ति से जुड़ा एक प्रतिरोधक वही ऊष्मीय प्रभाव उत्पन्न करता है जो उसी प्रतिरोधक के आर-पार जुड़ी AC आपूर्ति उत्पन्न करती है। AC वोल्टेज का RMS मान क्या है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "20 V",
+              "hi": "20 V"
+            },
+            {
+              "key": "B",
+              "en": "10 V",
+              "hi": "10 V"
+            },
+            {
+              "key": "C",
+              "en": "14.14 V",
+              "hi": "14.14 V"
+            },
+            {
+              "key": "D",
+              "en": "28.28 V",
+              "hi": "28.28 V"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "By definition, the RMS value of an AC voltage equals the steady DC voltage that produces the same heating effect in the same resistor: 20 V.",
+            "hi": "परिभाषा के अनुसार, AC वोल्टेज का RMS मान उस DC वोल्टेज के बराबर होता है जो समान प्रतिरोधक में समान ऊष्मीय प्रभाव उत्पन्न करता है, अर्थात 20 V।"
+          }
+        },
+        {
+          "id": "question-90",
+          "label": "Q90",
+          "title": {
+            "en": "What would happen if an electrical device is not earthed and a fault occurs?",
+            "hi": "यदि कोई विद्युत उपकरण अर्थ (earthed) नहीं किया गया है और कोई दोष (fault) उत्पन्न होता है, तो क्या होगा?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "The device will automatically shut down",
+              "hi": "उपकरण स्वचालित रूप से बंद हो जाएगा"
+            },
+            {
+              "key": "B",
+              "en": "The exposed metal parts may carry dangerous voltage",
+              "hi": "खुले धातु के हिस्सों में खतरनाक वोल्टेज आ सकता है"
+            },
+            {
+              "key": "C",
+              "en": "The resistance of the device will increase",
+              "hi": "उपकरण का प्रतिरोध बढ़ जाएगा"
+            },
+            {
+              "key": "D",
+              "en": "The supply voltage will decrease",
+              "hi": "आपूर्ति वोल्टेज कम हो जाएगा"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Without earthing, an insulation fault connecting a live wire to the metal body leaves the exposed metal casing at dangerous voltage, risking electric shock.",
+            "hi": "अर्थिंग के बिना, लाइव तार के धातु के आवरण के संपर्क में आने पर खुले धातु के हिस्सों में खतरनाक वोल्टेज आ सकता है, जिससे बिजली का झटका लग सकता है।"
+          }
+        },
+        {
+          "id": "question-91",
+          "label": "Q91",
+          "title": {
+            "en": "A magnetic material has a hysteresis loop area of 0.4 J for each cycle. If the material is subjected to a frequency of 40 Hz, what is the total hysteresis loss per second?",
+            "hi": "एक चुंबकीय पदार्थ के प्रत्येक चक्र के लिए हिस्टैरिसीस लूप का क्षेत्रफल 0.4 J है। यदि पदार्थ को 40 Hz की आवृत्ति के अधीन किया जाए, तो प्रति सेकंड कुल हिस्टैरिसीस हानि क्या होगी?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "12 W",
+              "hi": "12 W"
+            },
+            {
+              "key": "B",
+              "en": "10 W",
+              "hi": "10 W"
+            },
+            {
+              "key": "C",
+              "en": "16 W",
+              "hi": "16 W"
+            },
+            {
+              "key": "D",
+              "en": "20 W",
+              "hi": "20 W"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Hysteresis power loss = (Energy loss per cycle) × frequency = 0.4 J × 40 Hz = 16 W.",
+            "hi": "हिस्टैरिसीस शक्ति हानि = (प्रति चक्र ऊर्जा हानि) × आवृत्ति = 0.4 J × 40 Hz = 16 W।"
+          }
+        },
+        {
+          "id": "question-92",
+          "label": "Q92",
+          "title": {
+            "en": "How does the shading coil in an AC relay minimize contact chatter during operation?",
+            "hi": "AC रिले में शेडिंग कॉइल (shading coil) संचालन के दौरान कॉन्टैक्ट चैटर (contact chatter) को कैसे कम करती है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "It maintains the spacing between relay contacts during operation.",
+              "hi": "यह संचालन के दौरान रिले संपर्कों के बीच की दूरी बनाए रखती है।"
+            },
+            {
+              "key": "B",
+              "en": "It maintains a holding magnetic force during current zero crossing.",
+              "hi": "यह धारा के शून्य-क्रॉसिंग (zero crossing) के दौरान होल्डिंग चुंबकीय बल बनाए रखती है।"
+            },
+            {
+              "key": "C",
+              "en": "It delays the movement of the relay armature during release.",
+              "hi": "यह रिलीज के दौरान रिले आर्मेचर की गति में देरी करती है।"
+            },
+            {
+              "key": "D",
+              "en": "It changes the relay's operating voltage rating.",
+              "hi": "यह रिले की ऑपरेटिंग वोल्टेज रेटिंग को बदलती है।"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "The shading coil produces an out-of-phase auxiliary magnetic flux so total flux never drops to zero during AC zero crossings, preventing armature chatter.",
+            "hi": "शेडिंग कॉइल फेज़ से भिन्न एक सहायक चुंबकीय फ्लक्स उत्पन्न करती है, जिससे AC के शून्य-क्रॉसिंग के समय भी होल्डिंग चुंबकीय बल बना रहता है और चैटर नहीं होता।"
+          }
+        },
+        {
+          "id": "question-93",
+          "label": "Q93",
+          "title": {
+            "en": "What does the remanence (Br) indicate in a magnetic hysteresis loop?",
+            "hi": "चुंबकीय हिस्टैरिसीस लूप में अवशिष्ट चुंबकत्व / रेमनेंस (Br) क्या दर्शाता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "It is the area enclosed by the hysteresis loop.",
+              "hi": "यह हिस्टैरिसीस लूप द्वारा घेरा गया क्षेत्रफल है।"
+            },
+            {
+              "key": "B",
+              "en": "It is the applied field needed to reduce flux to zero.",
+              "hi": "यह फ्लक्स को शून्य करने के लिए आवश्यक आरोपित क्षेत्र है।"
+            },
+            {
+              "key": "C",
+              "en": "It is the maximum magnetic flux density reached in the loop.",
+              "hi": "यह लूप में पहुँचा गया अधिकतम चुंबकीय फ्लक्स घनत्व है।"
+            },
+            {
+              "key": "D",
+              "en": "It is the residual magnetic flux density after removing the applied field.",
+              "hi": "यह आरोपित क्षेत्र को हटाने के बाद बचा हुआ अवशिष्ट चुंबकीय फ्लक्स घनत्व है।"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Remanence (Br) is the residual magnetic flux density remaining in a ferromagnetic material when the magnetizing field H is reduced to zero.",
+            "hi": "रेमनेंस (Br) वह अवशिष्ट चुंबकीय फ्लक्स घनत्व है जो बाहरी चुंबकीय क्षेत्र (H) हटाने के बाद भी पदार्थ में बना रहता है।"
+          }
+        },
+        {
+          "id": "question-94",
+          "label": "Q94",
+          "title": {
+            "en": "Why is earthing necessary for electrical equipment?",
+            "hi": "विद्युत उपकरणों के लिए अर्थिंग क्यों आवश्यक है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "To improve light brightness",
+              "hi": "प्रकाश की चमक बढ़ाने के लिए"
+            },
+            {
+              "key": "B",
+              "en": "To decrease power consumption",
+              "hi": "बिजली की खपत कम करने के लिए"
+            },
+            {
+              "key": "C",
+              "en": "To increase wire length",
+              "hi": "तार की लंबाई बढ़ाने के लिए"
+            },
+            {
+              "key": "D",
+              "en": "To protect people from electric shock",
+              "hi": "लोगों को बिजली के झटके से बचाने के लिए"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Earthing provides a low-resistance path for fault currents to ground, protecting people from electric shock.",
+            "hi": "अर्थिंग दोष धारा को जमीन में जाने के लिए कम प्रतिरोध का मार्ग प्रदान करती है, जिससे लोगों को बिजली के झटके से सुरक्षा मिलती है।"
+          }
+        },
+        {
+          "id": "question-95",
+          "label": "Q95",
+          "title": {
+            "en": "A technician is troubleshooting a circuit where the fuse does not blow during an overcurrent fault. What is the most likely cause?",
+            "hi": "एक तकनीशियन एक ऐसे सर्किट की समस्या निवारण कर रहा है जहाँ ओवरकरंट दोष के दौरान फ्यूज नहीं उड़ता है। इसका सबसे संभावित कारण क्या है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "The fuse wire has low resistance",
+              "hi": "फ्यूज तार का प्रतिरोध कम है"
+            },
+            {
+              "key": "B",
+              "en": "The fuse is installed after the protective relay.",
+              "hi": "फ्यूज सुरक्षात्मक रिले के बाद लगाया गया है।"
+            },
+            {
+              "key": "C",
+              "en": "The fuse rating is higher than the circuit's safe current.",
+              "hi": "फ्यूज की रेटिंग सर्किट की सुरक्षित धारा से अधिक है।"
+            },
+            {
+              "key": "D",
+              "en": "The fuse is connected in parallel with the load.",
+              "hi": "फ्यूज लोड के समानांतर जुड़ा हुआ है।"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "If an oversized fuse (rating higher than the circuit's safe current) is installed, it will not melt/blow during an overcurrent condition.",
+            "hi": "यदि फ्यूज की करंट रेटिंग सर्किट की सुरक्षित धारा से अधिक है, तो ओवरकरंट की स्थिति में भी फ्यूज नहीं पिघलेगा।"
+          }
+        },
+        {
+          "id": "question-96",
+          "label": "Q96",
+          "title": {
+            "en": "A coil is placed in a uniform magnetic field. If the area of the coil is doubled while the magnetic field strength and orientation remain unchanged, how will the magnetic flux through the coil be affected assuming the initial magnetic flux is a non-zero finite value?",
+            "hi": "एक कुंडली को एकसमान चुंबकीय क्षेत्र में रखा गया है। यदि चुंबकीय क्षेत्र की प्रबलता और अभिविन्यास को अपरिवर्तित रखते हुए कुंडली का क्षेत्रफल दोगुना कर दिया जाए, तो कुंडली से गुजरने वाले चुंबकीय फ्लक्स पर क्या प्रभाव पड़ेगा (मान लें कि प्रारंभिक फ्लक्स शून्येतर परिमित है)?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "The magnetic flux will remain the same",
+              "hi": "चुंबकीय फ्लक्स समान रहेगा"
+            },
+            {
+              "key": "B",
+              "en": "The magnetic flux will double",
+              "hi": "चुंबकीय फ्लक्स दोगुना हो जाएगा"
+            },
+            {
+              "key": "C",
+              "en": "The magnetic flux will decrease to half",
+              "hi": "चुंबकीय फ्लक्स आधा हो जाएगा"
+            },
+            {
+              "key": "D",
+              "en": "The magnetic flux will become four times",
+              "hi": "चुंबकीय फ्लक्स चार गुना हो जाएगा"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Magnetic flux Φ = B·A·cos(θ). Doubling area A while keeping B and θ constant doubles the magnetic flux.",
+            "hi": "चुंबकीय फ्लक्स Φ = B·A·cos(θ) होता है। B और θ को स्थिर रखते हुए क्षेत्रफल A दोगुना करने पर चुंबकीय फ्लक्स दोगुना हो जाता है।"
+          }
+        },
+        {
+          "id": "question-97",
+          "label": "Q97",
+          "title": {
+            "en": "Why should electrical connections be regularly tightened in high-current circuits?",
+            "hi": "उच्च-धारा वाले परिपथों में विद्युत कनेक्शनों को नियमित रूप से क्यों कसा जाना चाहिए?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "It prevents accidental current reversal",
+              "hi": "यह आकस्मिक धारा उलटाव को रोकता है"
+            },
+            {
+              "key": "B",
+              "en": "Tight connections ensure lower circuit voltage",
+              "hi": "कसे हुए कनेक्शन कम सर्किट वोल्टेज सुनिश्चित करते हैं"
+            },
+            {
+              "key": "C",
+              "en": "Loose connections cause localized heating and fire risk",
+              "hi": "ढीले कनेक्शन स्थानीय तापन (heating) और आग का खतरा पैदा करते हैं"
+            },
+            {
+              "key": "D",
+              "en": "It avoids electromagnetic interference",
+              "hi": "यह विद्युतचुंबकीय हस्तक्षेप से बचाता है"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Loose joints increase contact resistance, generating excessive I²R heat that can cause insulation failure, arcing, and fire.",
+            "hi": "ढीले कनेक्शनों से संपर्क प्रतिरोध बढ़ जाता है, जिससे अत्यधिक I²R ऊष्मा उत्पन्न होती है और आग लगने का खतरा बढ़ जाता है।"
+          }
+        },
+        {
+          "id": "question-98",
+          "label": "Q98",
+          "title": {
+            "en": "In the magnetic trip mechanism of an MCB, which sequence correctly describes the tripping action during a short circuit?",
+            "hi": "MCB के चुंबकीय ट्रिप तंत्र में, कौन सा क्रम शॉर्ट सर्किट के दौरान ट्रिपिंग क्रिया का सही वर्णन करता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Fault current -> magnetic field generated -> plunger attracted -> latch released",
+              "hi": "दोष धारा -> चुंबकीय क्षेत्र उत्पन्न -> प्लंजर आकर्षित -> लैच मुक्त"
+            },
+            {
+              "key": "B",
+              "en": "Fault current -> bimetal strip bends -> latch released -> contacts open",
+              "hi": "दोष धारा -> द्विधातु पट्टी मुड़ती है -> लैच मुक्त -> संपर्क खुलते हैं"
+            },
+            {
+              "key": "C",
+              "en": "Fault current -> plunger released -> magnetic field generated -> contacts open",
+              "hi": "दोष धारा -> प्लंजर मुक्त -> चुंबकीय क्षेत्र उत्पन्न -> संपर्क खुलते हैं"
+            },
+            {
+              "key": "D",
+              "en": "Fault current -> contact resistance increases -> plunger attracted -> latch released",
+              "hi": "दोष धारा -> संपर्क प्रतिरोध बढ़ता है -> प्लंजर आकर्षित -> लैच मुक्त"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "During a short circuit, high fault current energizes the solenoid coil, creating a strong magnetic field that pulls the plunger and releases the latch to open the contacts instantaneously.",
+            "hi": "शॉर्ट सर्किट के दौरान उच्च दोष धारा कॉइल में प्रबल चुंबकीय क्षेत्र बनाती है, जो प्लंजर को आकर्षित कर लैच को मुक्त करता है और संपर्क तुरंत खुल जाते हैं।"
+          }
+        },
+        {
+          "id": "question-99",
+          "label": "Q99",
+          "title": {
+            "en": "A motor draws a starting current much higher than its running current. What should be considered when selecting a relay?",
+            "hi": "एक मोटर अपनी रनिंग करंट की तुलना में बहुत अधिक स्टार्टिंग करंट खींचती है। रिले का चयन करते समय किस बात का ध्यान रखा जाना चाहिए?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Relay selection depends solely on the coil voltage specification.",
+              "hi": "रिले का चयन केवल कॉइल वोल्टेज विनिर्देश पर निर्भर करता है।"
+            },
+            {
+              "key": "B",
+              "en": "Relay contact rating should match only the motor running current",
+              "hi": "रिले की संपर्क रेटिंग केवल मोटर की रनिंग करंट से मेल खानी चाहिए"
+            },
+            {
+              "key": "C",
+              "en": "Relay contact rating must exceed the motor's peak starting current",
+              "hi": "रिले की संपर्क रेटिंग मोटर की पीक स्टार्टिंग करंट से अधिक होनी चाहिए"
+            },
+            {
+              "key": "D",
+              "en": "Relay selection should focus only on minimum coil voltage",
+              "hi": "रिले का चयन केवल न्यूनतम कॉइल वोल्टेज पर केंद्रित होना चाहिए"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "To prevent contact welding or arcing damage during motor startup, the relay contact rating must safely exceed the motor's peak inrush/starting current.",
+            "hi": "मोटर चालू होते समय संपर्कों को क्षति से बचाने के लिए रिले की संपर्क रेटिंग मोटर की अधिकतम स्टार्टिंग करंट से अधिक होनी चाहिए।"
+          }
+        },
+        {
+          "id": "question-100",
+          "label": "Q100",
+          "title": {
+            "en": "A DC node has 1.8 A entering it. Two branches carry 0.6 A and 0.9 A away from the node. Assuming the remaining branch current is also leaving the node, what is its value?",
+            "hi": "एक DC नोड में 1.8 A धारा प्रवेश कर रही है। दो शाखाएँ नोड से 0.6 A और 0.9 A धारा बाहर ले जाती हैं। यह मानते हुए कि शेष शाखा की धारा भी नोड से बाहर जा रही है, इसका मान क्या है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "0.9 A",
+              "hi": "0.9 A"
+            },
+            {
+              "key": "B",
+              "en": "0.3 A",
+              "hi": "0.3 A"
+            },
+            {
+              "key": "C",
+              "en": "0.5 A",
+              "hi": "0.5 A"
+            },
+            {
+              "key": "D",
+              "en": "1.2 A",
+              "hi": "1.2 A"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "By Kirchhoff's Current Law (KCL), sum of currents entering equals sum leaving: 1.8 = 0.6 + 0.9 + I => I = 1.8 - 1.5 = 0.3 A.",
+            "hi": "किरचॉफ के धारा नियम (KCL) के अनुसार, प्रवेश करने वाली धारा = बाहर जाने वाली धारा: 1.8 = 0.6 + 0.9 + I => I = 1.8 - 1.5 = 0.3 A।"
+          }
+        }
+      ]
+    }
+  ],
+  "year": 2025
+}
