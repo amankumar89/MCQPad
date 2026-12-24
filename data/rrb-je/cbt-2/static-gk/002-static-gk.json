@@ -1,0 +1,436 @@
+{
+  "exam": "rrb-je",
+  "stage": "cbt-2",
+  "subject": {
+    "id": "static-gk",
+    "en": "Static GK",
+    "hi": ""
+  },
+  "topics": [
+    {
+      "id": "history",
+      "name": {
+        "en": "History",
+        "hi": "इतिहास"
+      },
+      "questions": [
+        {
+          "id": "question-1",
+          "label": "Q1",
+          "title": {
+            "en": "The Mappila Uprisings of the 19th century occurred mainly in which region of India?",
+            "hi": "19वीं शताब्दी के माप्पिला (मोपला) विद्रोह मुख्य रूप से भारत के किस क्षेत्र में हुए थे?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Coromandel Coast of Tamil Nadu",
+              "hi": "तमिलनाडु का कोरोमंडल तट"
+            },
+            {
+              "key": "B",
+              "en": "Malabar region of Kerala",
+              "hi": "केरल का मालाबार क्षेत्र"
+            },
+            {
+              "key": "C",
+              "en": "Konkan region of Maharashtra",
+              "hi": "महाराष्ट्र का कोंकण क्षेत्र"
+            },
+            {
+              "key": "D",
+              "en": "Sunderbans region of West Bengal",
+              "hi": "पश्चिम बंगाल का सुंदरबन क्षेत्र"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "The Mappila Uprisings occurred in the Malabar region of Kerala.",
+            "hi": "माप्पिला (मोपला) विद्रोह केरल के मालाबार क्षेत्र में हुए थे।"
+          }
+        },
+        {
+          "id": "question-2",
+          "label": "Q2",
+          "title": {
+            "en": "The Kol Rebellion (1831-32) mainly affected which plateau region?",
+            "hi": "कोल विद्रोह (1831-32) ने मुख्य रूप से किस पठारी क्षेत्र को प्रभावित किया?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Meghalaya Plateau",
+              "hi": "मेघालय का पठार"
+            },
+            {
+              "key": "B",
+              "en": "Deccan Plateau",
+              "hi": "दक्कन का पठार"
+            },
+            {
+              "key": "C",
+              "en": "Chotanagpur Plateau",
+              "hi": "छोटा नागपुर का पठार"
+            },
+            {
+              "key": "D",
+              "en": "Malwa Plateau",
+              "hi": "मालवा का पठार"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "The Kol Rebellion of 1831-32 took place primarily in the Chotanagpur Plateau region.",
+            "hi": "1831-32 का कोल विद्रोह मुख्य रूप से छोटा नागपुर पठार क्षेत्र में हुआ था।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "geography",
+      "name": {
+        "en": "Geography",
+        "hi": "भूगोल"
+      },
+      "questions": [
+        {
+          "id": "question-3",
+          "label": "Q3",
+          "title": {
+            "en": "Which of the following rivers forms a delta along the eastern coastal plains?",
+            "hi": "निम्नलिखित में से कौन सी नदी पूर्वी तटीय मैदानों के साथ डेल्टा बनाती है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Ganga",
+              "hi": "गंगा"
+            },
+            {
+              "key": "B",
+              "en": "Godavari",
+              "hi": "गोदावरी"
+            },
+            {
+              "key": "C",
+              "en": "Narmada",
+              "hi": "नर्मदा"
+            },
+            {
+              "key": "D",
+              "en": "Tapi",
+              "hi": "तापी"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Godavari is an east-flowing peninsular river that forms a large delta along the eastern coastal plains (note: Ganga is primarily Himalayan/eastern plains; Narmada and Tapi form estuaries on the west coast).",
+            "hi": "गोदावरी एक पूर्व की ओर बहने वाली प्रायद्वीपीय नदी है जो पूर्वी तटीय मैदानों में डेल्टा बनाती है (नर्मदा और तापी पश्चिम की ओर बहकर ज्वारनदमुख बनाती हैं)।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "polity-constitution",
+      "name": {
+        "en": "Polity/Constitution",
+        "hi": "राजव्यवस्था और संविधान"
+      },
+      "questions": [
+        {
+          "id": "question-4",
+          "label": "Q4",
+          "title": {
+            "en": "Which of the following Articles states about the right of individual to form associations or unions or co-operative societies?",
+            "hi": "निम्नलिखित में से कौन सा अनुच्छेद व्यक्ति के संघ या यूनियन या सहकारी समितियाँ बनाने के अधिकार के बारे में बताता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Article 19 (1) (a)",
+              "hi": "अनुच्छेद 19 (1) (a)"
+            },
+            {
+              "key": "B",
+              "en": "Article 19 (1) (c)",
+              "hi": "अनुच्छेद 19 (1) (c)"
+            },
+            {
+              "key": "C",
+              "en": "Article 19 (1) (d)",
+              "hi": "अनुच्छेद 19 (1) (d)"
+            },
+            {
+              "key": "D",
+              "en": "Article 19 (1) (b)",
+              "hi": "अनुच्छेद 19 (1) (b)"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Article 19(1)(c) guarantees citizens the right to form associations, unions, or co-operative societies.",
+            "hi": "अनुच्छेद 19(1)(c) नागरिकों को संघ, यूनियन या सहकारी समितियाँ बनाने का अधिकार प्रदान करता है।"
+          }
+        },
+        {
+          "id": "question-5",
+          "label": "Q5",
+          "title": {
+            "en": "According to the Article 75 of the Indian Constitution, the total number of ministers (including the Prime Minister) in the Council of Ministers shall NOT exceed what percentage of the total members of the House of the People, i.e., Lok Sabha?",
+            "hi": "भारतीय संविधान के अनुच्छेद 75 के अनुसार, मंत्रिपरिषद में मंत्रियों (प्रधानमंत्री सहित) की कुल संख्या लोकसभा के कुल सदस्यों के कितने प्रतिशत से अधिक नहीं होनी चाहिए?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "15%",
+              "hi": "15%"
+            },
+            {
+              "key": "B",
+              "en": "10%",
+              "hi": "10%"
+            },
+            {
+              "key": "C",
+              "en": "25%",
+              "hi": "25%"
+            },
+            {
+              "key": "D",
+              "en": "20%",
+              "hi": "20%"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "By the 91st Constitutional Amendment Act (2003), the total number of ministers including the PM cannot exceed 15% of the total strength of the Lok Sabha.",
+            "hi": "91वें संविधान संशोधन अधिनियम (2003) के अनुसार, प्रधानमंत्री सहित मंत्रियों की कुल संख्या लोकसभा की कुल सदस्य संख्या के 15% से अधिक नहीं हो सकती।"
+          }
+        },
+        {
+          "id": "question-6",
+          "label": "Q6",
+          "title": {
+            "en": "Match the following columns.\nPardoning power:\n1. Commutation\n2. Reprieve\n3. Respite\n4. Remission\n5. Pardon\n\nFunction:\na. Removes both sentence and the conviction.\nb. Lesser sentence than originally given, in special cases.\nc. Reducing the period of sentence without changing the character of the sentence.\nd. Temporary stay on the execution of a sentence.\ne. Substitution of one form of punishment to a lighter one.",
+            "hi": "निम्नलिखित स्तंभों का मिलान करें।\nक्षमादान शक्ति:\n1. लघुकरण (Commutation)\n2. प्रलंबन (Reprieve)\n3. विराम (Respite)\n4. परिहार (Remission)\n5. क्षमा (Pardon)\n\nकार्य:\na. सजा और दोषसिद्धि दोनों को हटा देता है।\nb. विशेष मामलों में मूल रूप से दी गई सजा से कम सजा।\nc. सजा की प्रकृति बदले बिना उसकी अवधि कम करना।\nd. सजा के निष्पादन पर अस्थायी रोक।\ne. एक प्रकार की सजा को हल्के रूप में बदलना।"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "1-d, 2-b, 3-e, 4-c, 5-a",
+              "hi": "1-d, 2-b, 3-e, 4-c, 5-a"
+            },
+            {
+              "key": "B",
+              "en": "1-a, 2-c, 3-d, 4-e, 5-b",
+              "hi": "1-a, 2-c, 3-d, 4-e, 5-b"
+            },
+            {
+              "key": "C",
+              "en": "1-c, 2-e, 3-b, 4-a, 5-d",
+              "hi": "1-c, 2-e, 3-b, 4-a, 5-d"
+            },
+            {
+              "key": "D",
+              "en": "1-e, 2-d, 3-b, 4-c, 5-a",
+              "hi": "1-e, 2-d, 3-b, 4-c, 5-a"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Commutation (1-e), Reprieve (2-d), Respite (3-b), Remission (4-c), Pardon (5-a).",
+            "hi": "लघुकरण (1-e), प्रलंबन (2-d), विराम (3-b), परिहार (4-c), क्षमा (5-a)।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "landmarks",
+      "name": {
+        "en": "Landmarks",
+        "hi": "प्रमुख स्थल और विरासत"
+      },
+      "questions": [
+        {
+          "id": "question-7",
+          "label": "Q7",
+          "title": {
+            "en": "Which British colonial building in Mumbai, completed in 1888, showcases a blend of Victorian Gothic and Indian architectural elements?",
+            "hi": "1888 में पूर्ण हुई मुंबई की कौन सी ब्रिटिश औपनिवेशिक इमारत विक्टोरियन गोथिक और भारतीय स्थापत्य तत्वों के मिश्रण को दर्शाती है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Rajabai Clock Tower",
+              "hi": "राजाबाई क्लॉक टॉवर"
+            },
+            {
+              "key": "B",
+              "en": "Bombay Town Hall",
+              "hi": "बॉम्बे टाउन हॉल"
+            },
+            {
+              "key": "C",
+              "en": "Gateway of India",
+              "hi": "गेटवे ऑफ इंडिया"
+            },
+            {
+              "key": "D",
+              "en": "Chhatrapati Shivaji Maharaj Terminus",
+              "hi": "छत्रपति शिवाजी महाराज टर्मिनस"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Chhatrapati Shivaji Maharaj Terminus (CSMT), completed in 1888, is a UNESCO World Heritage Site blending Victorian Gothic Revival with traditional Indian architecture.",
+            "hi": "1888 में निर्मित छत्रपति शिवाजी महाराज टर्मिनस (CSMT) एक यूनेस्को विश्व धरोहर स्थल है जो विक्टोरियन गोथिक और भारतीय स्थापत्य शैली का संगम है।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "government-schemes",
+      "name": {
+        "en": "Government Schemes",
+        "hi": "सरकारी योजनाएँ"
+      },
+      "questions": [
+        {
+          "id": "question-8",
+          "label": "Q8",
+          "title": {
+            "en": "The primary goal of the Pradhan Mantri Gram Sadak Yojana (PMGSY) is to:",
+            "hi": "प्रधानमंत्री ग्राम सड़क योजना (PMGSY) का प्राथमिक लक्ष्य क्या है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Enhance telecommunication services in cities",
+              "hi": "शहरों में दूरसंचार सेवाओं को बढ़ाना"
+            },
+            {
+              "key": "B",
+              "en": "Promote renewable energy usage",
+              "hi": "नवीकरणीय ऊर्जा के उपयोग को बढ़ावा देना"
+            },
+            {
+              "key": "C",
+              "en": "Develop urban infrastructure",
+              "hi": "शहरी बुनियादी ढांचे का विकास करना"
+            },
+            {
+              "key": "D",
+              "en": "Provide rural connectivity through road construction",
+              "hi": "सड़क निर्माण के माध्यम से ग्रामीण संपर्क (कनेक्टिविटी) प्रदान करना"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "PMGSY aims to provide all-weather road connectivity to unconnected rural habitations.",
+            "hi": "PMGSY का उद्देश्य असंबद्ध ग्रामीण बस्तियों को बारहमासी सड़क संपर्क प्रदान करना है।"
+          }
+        },
+        {
+          "id": "question-9",
+          "label": "Q9",
+          "title": {
+            "en": "The Atal Bhujal Yojana 2020 focused on improving water resources management of how many states?",
+            "hi": "अटल भूजल योजना 2020 कितने राज्यों के जल संसाधन प्रबंधन में सुधार पर केंद्रित थी?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "ten",
+              "hi": "दस"
+            },
+            {
+              "key": "B",
+              "en": "eight",
+              "hi": "आठ"
+            },
+            {
+              "key": "C",
+              "en": "seven",
+              "hi": "सात"
+            },
+            {
+              "key": "D",
+              "en": "five",
+              "hi": "पाँच"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Atal Bhujal Yojana was implemented in 7 states: Gujarat, Haryana, Karnataka, Madhya Pradesh, Maharashtra, Rajasthan, and Uttar Pradesh.",
+            "hi": "अटल भूजल योजना 7 राज्यों में लागू की गई थी: गुजरात, हरियाणा, कर्नाटक, मध्य प्रदेश, महाराष्ट्र, राजस्थान और उत्तर प्रदेश।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "important-days-dates",
+      "name": {
+        "en": "Important Days & Dates",
+        "hi": "महत्वपूर्ण दिवस और तिथियाँ"
+      },
+      "questions": [
+        {
+          "id": "question-10",
+          "label": "Q10",
+          "title": {
+            "en": "On which date is National Handloom Day observed in India?",
+            "hi": "भारत में राष्ट्रीय हथकरघा दिवस किस तिथि को मनाया जाता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "18 August",
+              "hi": "18 अगस्त"
+            },
+            {
+              "key": "B",
+              "en": "5 September",
+              "hi": "5 सितंबर"
+            },
+            {
+              "key": "C",
+              "en": "7 August",
+              "hi": "7 अगस्त"
+            },
+            {
+              "key": "D",
+              "en": "2 October",
+              "hi": "2 अक्टूबर"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "National Handloom Day is observed every year on 7 August to commemorate the Swadeshi Movement launched on that date in 1905.",
+            "hi": "1905 में इसी दिन शुरू हुए स्वदेशी आंदोलन की स्मृति में भारत में प्रतिवर्ष 7 अगस्त को राष्ट्रीय हथकरघा दिवस मनाया जाता है।"
+          }
+        }
+      ]
+    }
+  ],
+  "year": 2025
+}
