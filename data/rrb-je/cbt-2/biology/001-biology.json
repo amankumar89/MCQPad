@@ -1,0 +1,95 @@
+{
+  "exam": "rrb-je",
+  "stage": "cbt-2",
+  "subject": {
+    "id": "biology",
+    "en": "Biology",
+    "hi": ""
+  },
+  "topics": [
+    {
+      "id": "biology",
+      "name": {
+        "en": "Biology",
+        "hi": "जीव विज्ञान"
+      },
+      "questions": [
+        {
+          "id": "question-1",
+          "label": "Q1",
+          "title": {
+            "en": "Which defect of vision occurs due to the weakening of ciliary muscles with age?",
+            "hi": "Which defect of vision occurs due to the weakening of ciliary muscles with age?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Presbyopia",
+              "hi": "Presbyopia"
+            },
+            {
+              "key": "B",
+              "en": "Hypermetropia",
+              "hi": "Hypermetropia"
+            },
+            {
+              "key": "C",
+              "en": "Astigmatism",
+              "hi": "Astigmatism"
+            },
+            {
+              "key": "D",
+              "en": "Myopia",
+              "hi": "Myopia"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option A (Presbyopia).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प A (Presbyopia)।"
+          }
+        },
+        {
+          "id": "question-2",
+          "label": "Q2",
+          "title": {
+            "en": "The main reason for which we are dependent on air is our _____.",
+            "hi": "The main reason for which we are dependent on air is our _____."
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "respiration",
+              "hi": "respiration"
+            },
+            {
+              "key": "B",
+              "en": "excretion",
+              "hi": "excretion"
+            },
+            {
+              "key": "C",
+              "en": "osmoregulation",
+              "hi": "osmoregulation"
+            },
+            {
+              "key": "D",
+              "en": "digestion",
+              "hi": "digestion"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option A (respiration).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प A (respiration)।"
+          }
+        }
+      ]
+    }
+  ],
+  "year": 2024
+}
