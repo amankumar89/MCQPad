@@ -1,0 +1,196 @@
+{
+  "exam": "rrb-je",
+  "stage": "cbt-2",
+  "subject": {
+    "id": "current-affairs",
+    "en": "Current Affairs",
+    "hi": ""
+  },
+  "topics": [
+    {
+      "id": "national-defence",
+      "name": {
+        "en": "National & Defence",
+        "hi": "राष्ट्रीय और रक्षा"
+      },
+      "questions": [
+        {
+          "id": "question-1",
+          "label": "Q1",
+          "title": {
+            "en": "Which new warship was commissioned by the Indian Navy in November, 2025, to strengthen anti-submarine and coastal defence capabilities?",
+            "hi": "पनडुब्बी रोधी और तटीय रक्षा क्षमताओं को मजबूत करने के लिए भारतीय नौसेना द्वारा नवंबर 2025 में किस नए युद्धपोत को शामिल (कमीशन) किया गया था?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "INS Mahe",
+              "hi": "आईएनएस माहे"
+            },
+            {
+              "key": "B",
+              "en": "INS Vikrant",
+              "hi": "आईएनएस विक्रांत"
+            },
+            {
+              "key": "C",
+              "en": "INS Arnala",
+              "hi": "आईएनएस अर्नाला"
+            },
+            {
+              "key": "D",
+              "en": "INS Ikshak",
+              "hi": "आईएनएस इक्षक"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "INS Mahe (an Anti-Submarine Warfare Shallow Water Craft) was commissioned by the Indian Navy in November 2025.",
+            "hi": "भारतीय नौसेना द्वारा नवंबर 2025 में पनडुब्बी रोधी और तटीय रक्षा क्षमताओं को बढ़ाने के लिए आईएनएस माहे को कमीशन किया गया था।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "science-tech",
+      "name": {
+        "en": "Science & Tech",
+        "hi": "विज्ञान और प्रौद्योगिकी"
+      },
+      "questions": [
+        {
+          "id": "question-2",
+          "label": "Q2",
+          "title": {
+            "en": "Which of the following satellites was launched on November 2, 2025, to enhance the Indian Navy's secure communication network and maritime surveillance capabilities?",
+            "hi": "भारतीय नौसेना के सुरक्षित संचार नेटवर्क और समुद्री निगरानी क्षमताओं को बढ़ाने के लिए 2 नवंबर 2025 को निम्नलिखित में से कौन सा उपग्रह लॉन्च किया गया था?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "GSAT-6A",
+              "hi": "GSAT-6A"
+            },
+            {
+              "key": "B",
+              "en": "CMS-03 (GSAT-7R)",
+              "hi": "CMS-03 (GSAT-7R)"
+            },
+            {
+              "key": "C",
+              "en": "RISAT-2B",
+              "hi": "RISAT-2B"
+            },
+            {
+              "key": "D",
+              "en": "Cartosat-3",
+              "hi": "Cartosat-3"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "CMS-03 (GSAT-7R) was launched on November 2, 2025, to strengthen the Indian Navy's communication network.",
+            "hi": "भारतीय नौसेना के संचार नेटवर्क को मजबूत करने के लिए 2 नवंबर 2025 को CMS-03 (GSAT-7R) उपग्रह लॉन्च किया गया था।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sports",
+      "name": {
+        "en": "Sports",
+        "hi": "खेल"
+      },
+      "questions": [
+        {
+          "id": "question-3",
+          "label": "Q3",
+          "title": {
+            "en": "Who won the maximum number of medals at the 38th National Games of India?",
+            "hi": "भारत के 38वें राष्ट्रीय खेलों में सर्वाधिक पदक किसने जीते?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Dhinidhi Desinghu",
+              "hi": "धिनिधि देसिंघु"
+            },
+            {
+              "key": "B",
+              "en": "Manu Bhaker",
+              "hi": "मनु भाकर"
+            },
+            {
+              "key": "C",
+              "en": "Bajrang Punia",
+              "hi": "बजरंग पुनिया"
+            },
+            {
+              "key": "D",
+              "en": "Neeraj Chopra",
+              "hi": "नीरज चोपड़ा"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Swimmer Dhinidhi Desinghu won the maximum number of medals (including multiple golds) at the 38th National Games.",
+            "hi": "तैराक धिनिधि देसिंघु ने 38वें राष्ट्रीय खेलों में सर्वाधिक पदक जीते।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "important-days-themes",
+      "name": {
+        "en": "Important Days & Themes",
+        "hi": "महत्वपूर्ण दिवस और थीम"
+      },
+      "questions": [
+        {
+          "id": "question-4",
+          "label": "Q4",
+          "title": {
+            "en": "When was the 11th National Handloom Day celebrated across India under the coordination of the Ministry of Textiles?",
+            "hi": "वस्त्र मंत्रालय के समन्वय में भारत भर में 11वां राष्ट्रीय हथकरघा दिवस कब मनाया गया?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "August 7, 2025",
+              "hi": "7 अगस्त, 2025"
+            },
+            {
+              "key": "B",
+              "en": "November 7, 2025",
+              "hi": "7 नवंबर, 2025"
+            },
+            {
+              "key": "C",
+              "en": "October 7, 2025",
+              "hi": "7 अक्टूबर, 2025"
+            },
+            {
+              "key": "D",
+              "en": "September 7, 2025",
+              "hi": "7 सितंबर, 2025"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "National Handloom Day is celebrated annually on August 7; the 11th edition was observed on August 7, 2025.",
+            "hi": "राष्ट्रीय हथकरघा दिवस प्रतिवर्ष 7 अगस्त को मनाया जाता है; इसका 11वां संस्करण 7 अगस्त, 2025 को मनाया गया।"
+          }
+        }
+      ]
+    }
+  ],
+  "year": 2025
+}
