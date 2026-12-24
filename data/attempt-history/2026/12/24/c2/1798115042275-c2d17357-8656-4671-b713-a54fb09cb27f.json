@@ -1,0 +1,183 @@
+{
+  "type": "bank",
+  "title": "Coding-Decoding",
+  "language": "English",
+  "quiz": {
+    "questions": [
+      {
+        "id": "question-1",
+        "label": "Q1",
+        "text": {
+          "en": "In this question, a group of number/symbol is coded using letter codes as per the codes given below and the conditions which\nfollow. The correct combination of codes following the conditions is your answer. If none of the conditions follow, then codes for\nthe respective Number/Symbol to be followed directly as given in the table.\nNumber/symbol: 7 $ 8 6 & # 3 + 5 4 2 9 @ *\nCode: B C R T H U L P A Q V N J M\nConditions –\n(i) If the first element is a symbol and the last a number, the codes for these two (the first and\nthe last elements) are to be interchanged.\n(ii) If the first element is an odd number and the last an even number, the first and last\nelements are to be coded as ©\n(iii) If both second and third elements are perfect squares, the third element is to be coded as\nthe code for the second element.\n7 & * 8 4",
+          "hi": "नीचे दी गई तालिका और शर्तों के अनुसार समूह का कूट चुनें। कोई शर्त लागू न हो तो तालिका का कूट सीधे लें।\nसंख्या/प्रतीक: 7 $ 8 6 & # 3 + 5 4 2 9 @ *\nकूट: B C R T H U L P A Q V N J M\n(i) यदि पहला पद प्रतीक और अंतिम संख्या है तो उनके कूट आपस में बदलें।\n(ii) यदि पहला पद विषम और अंतिम सम संख्या है तो दोनों के लिए © लिखें।\n(iii) यदि दूसरा और तीसरा पद दोनों पूर्ण वर्ग हैं तो तीसरे पद के लिए दूसरे का कूट लिखें।\nसमूह: 7 & * 8 4"
+        },
+        "options": [
+          {
+            "key": "A",
+            "text": {
+              "en": "M H M R ©",
+              "hi": "M H M R ©"
+            }
+          },
+          {
+            "key": "B",
+            "text": {
+              "en": "B H M R Q",
+              "hi": "B H M R Q"
+            }
+          },
+          {
+            "key": "C",
+            "text": {
+              "en": "© H M R ©",
+              "hi": "© H M R ©"
+            }
+          },
+          {
+            "key": "D",
+            "text": {
+              "en": "© H M Q ©",
+              "hi": "© H M Q ©"
+            }
+          }
+        ],
+        "answer": "C",
+        "explanation": {
+          "en": "7 is odd and 4 is even. Replace both end codes with © and retain H, M and R in the middle.",
+          "hi": "7 विषम और 4 सम है। दोनों सिरों पर © लिखें। बीच के कूट H, M और R हैं।"
+        }
+      },
+      {
+        "id": "question-2",
+        "label": "Q2",
+        "text": {
+          "en": "In this question, a group of number/symbol is coded using letter codes as per the codes given below and the conditions which\nfollow. The correct combination of codes following the conditions is your answer. If none of the conditions follow, then codes for\nthe respective Number/Symbol to be followed directly as given in the table.\nNumber/symbol: 2 @ 9 5 $ 3 & % # 7 + 4 8 6\nCode: P T L J A W E Q D R S B U F\nConditions –\ni. If the first element is a number and the last a symbol, the codes for these two (the first and the last elements) are to be\ninterchanged.\nii. If the first element is an odd number and the last an even number, the first and last elements are to be coded as *\niii. If both second and third elements are perfect squares, the third element is to be coded as the code for the second\nelement.\nWhat will be the code for the following group of number-symbol?\n537+",
+          "hi": "नीचे दी गई तालिका और शर्तों के अनुसार समूह का कूट चुनें। कोई शर्त लागू न हो तो तालिका का कूट सीधे लें।\nसंख्या/प्रतीक: 2 @ 9 5 $ 3 & % # 7 + 4 8 6\nकूट: P T L J A W E Q D R S B U F\n(i) यदि पहला पद संख्या और अंतिम प्रतीक है तो उनके कूट आपस में बदलें।\n(ii) यदि पहला पद विषम और अंतिम सम संख्या है तो दोनों के लिए * लिखें।\n(iii) यदि दूसरा और तीसरा पद दोनों पूर्ण वर्ग हैं तो तीसरे पद के लिए दूसरे का कूट लिखें।\nसमूह: 537+"
+        },
+        "options": [
+          {
+            "key": "A",
+            "text": {
+              "en": "JRWS",
+              "hi": "JRWS"
+            }
+          },
+          {
+            "key": "B",
+            "text": {
+              "en": "SRWJ",
+              "hi": "SRWJ"
+            }
+          },
+          {
+            "key": "C",
+            "text": {
+              "en": "JWRS",
+              "hi": "JWRS"
+            }
+          },
+          {
+            "key": "D",
+            "text": {
+              "en": "SWRJ",
+              "hi": "SWRJ"
+            }
+          }
+        ],
+        "answer": "D",
+        "explanation": {
+          "en": "The direct codes are J W R S. The group starts with a number and ends with a symbol, so swapping the end codes gives S W R J.",
+          "hi": "तालिका से J W R S मिलता है। पहला पद संख्या और अंतिम प्रतीक है। सिरों के कूट बदलने पर S W R J मिलता है।"
+        }
+      },
+      {
+        "id": "question-3",
+        "label": "Q3",
+        "text": {
+          "en": "In this question, a group of numbers/symbols is coded using letter codes as per the codes given below and the conditions which\nfollow. The correct combination of codes following the conditions is your answer. If none of the conditions follow, then codes for\nthe respective Number/Symbol are to be followed directly as given in the table.\nNumber/symbol: 2 @ 5 8 $ 9 & % # 6 + 7 3 1\nCode: P T F J W A E R D Q S B U L\nConditions:\ni. If the first element is a number and the last a symbol, the codes for these two (the first and the last elements) are to be\ninterchanged.\nii. If the first element is an even number and the last an odd number, the first and last elements are to be coded as $.\niii. If both the second and third elements are perfect cubes, the third element is to be coded as the code for the second\nelement.\nWhat is the code for the following group of numbers/symbols?\n28%5",
+          "hi": "नीचे दी गई तालिका और शर्तों के अनुसार समूह का कूट चुनें। कोई शर्त लागू न हो तो तालिका का कूट सीधे लें।\nसंख्या/प्रतीक: 2 @ 5 8 $ 9 & % # 6 + 7 3 1\nकूट: P T F J W A E R D Q S B U L\n(i) यदि पहला पद संख्या और अंतिम प्रतीक है तो उनके कूट आपस में बदलें।\n(ii) यदि पहला पद सम और अंतिम विषम संख्या है तो दोनों के लिए $ लिखें।\n(iii) यदि दूसरा और तीसरा पद दोनों पूर्ण घन हैं तो तीसरे पद के लिए दूसरे का कूट लिखें।\nसमूह: 28%5"
+        },
+        "options": [
+          {
+            "key": "A",
+            "text": {
+              "en": "$JR$",
+              "hi": "$JR$"
+            }
+          },
+          {
+            "key": "B",
+            "text": {
+              "en": "PJRF",
+              "hi": "PJRF"
+            }
+          },
+          {
+            "key": "C",
+            "text": {
+              "en": "$RJ$",
+              "hi": "$RJ$"
+            }
+          },
+          {
+            "key": "D",
+            "text": {
+              "en": "PRJF",
+              "hi": "PRJF"
+            }
+          }
+        ],
+        "answer": "A",
+        "explanation": {
+          "en": "2 is even and 5 is odd. Replace their codes with $ and retain J and R for 8 and %.",
+          "hi": "2 सम और 5 विषम है। दोनों के लिए $ लिखें। बीच में 8 और % के कूट J और R हैं।"
+        }
+      },
+      {
+        "id": "question-4",
+        "label": "Q4",
+        "text": {
+          "en": "In this question, a group of number/symbol is coded using letter codes as per the codes given below and the conditions which\nfollow. The correct combination of codes following the conditions is your answer. If none of the conditions follow, then codes for\nthe respective Number/Symbol to be followed directly as given in the table.\nNumber/symbol: 7 $ 8 6 & # 3 + 5 4 2 9 @ *\nCode: A E R T H U K L P Z C V N Q\nConditions –\n(i) If the first element is a symbol and the last a number, the codes for these two (the first and\nthe last elements) are to be interchanged.\n(ii) If the first element is an odd number and the last an even number, the first and last\nelements are to be coded as ©\n(iii) If both second and third elements are perfect squares, the third element is to be coded as\nthe code for the second element.\nWhat will be the code for the following group?\n7 4 9 @ $",
+          "hi": "नीचे दी गई तालिका और शर्तों के अनुसार समूह का कूट चुनें। कोई शर्त लागू न हो तो तालिका का कूट सीधे लें।\nसंख्या/प्रतीक: 7 $ 8 6 & # 3 + 5 4 2 9 @ *\nकूट: A E R T H U K L P Z C V N Q\n(i) यदि पहला पद प्रतीक और अंतिम संख्या है तो उनके कूट आपस में बदलें।\n(ii) यदि पहला पद विषम और अंतिम सम संख्या है तो दोनों के लिए © लिखें।\n(iii) यदि दूसरा और तीसरा पद दोनों पूर्ण वर्ग हैं तो तीसरे पद के लिए दूसरे का कूट लिखें।\nसमूह: 749@$"
+        },
+        "options": [
+          {
+            "key": "A",
+            "text": {
+              "en": "A V Z N E",
+              "hi": "A V Z N E"
+            }
+          },
+          {
+            "key": "B",
+            "text": {
+              "en": "E Z Z N E",
+              "hi": "E Z Z N E"
+            }
+          },
+          {
+            "key": "C",
+            "text": {
+              "en": "A Z Z N E",
+              "hi": "A Z Z N E"
+            }
+          },
+          {
+            "key": "D",
+            "text": {
+              "en": "A Z Z R E Blackbook",
+              "hi": "A Z Z R E Blackbook"
+            }
+          }
+        ],
+        "answer": "C",
+        "explanation": {
+          "en": "4 and 9 are perfect squares, so use Z for both. The codes for 7, @ and $ remain A, N and E.",
+          "hi": "4 और 9 पूर्ण वर्ग हैं, इसलिए दोनों का कूट Z होगा। 7, @ और $ के कूट क्रमशः A, N और E हैं।"
+        }
+      }
+    ],
+    "answers": {},
+    "flags": {}
+  }
+}
