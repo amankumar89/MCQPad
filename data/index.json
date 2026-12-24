@@ -1492,6 +1492,58 @@
             "hi": ""
           },
           "year": 2018
+        },
+        "light-reflection-and-refraction": {
+          "path": "rrb-je/cbt-1/physics/002-physics.json",
+          "topicName": {
+            "en": "Light – Reflection and Refraction",
+            "hi": "प्रकाश – परावर्तन तथा अपवर्तन"
+          },
+          "subjectName": {
+            "id": "physics",
+            "en": "Physics",
+            "hi": ""
+          },
+          "year": 2024
+        },
+        "the-human-eye-and-the-colourful-world": {
+          "path": "rrb-je/cbt-1/physics/002-physics.json",
+          "topicName": {
+            "en": "The Human Eye and the Colourful World",
+            "hi": "मानव नेत्र तथा रंगबिरंगा संसार"
+          },
+          "subjectName": {
+            "id": "physics",
+            "en": "Physics",
+            "hi": ""
+          },
+          "year": 2024
+        },
+        "electricity": {
+          "path": "rrb-je/cbt-1/physics/002-physics.json",
+          "topicName": {
+            "en": "Electricity",
+            "hi": "विद्युत"
+          },
+          "subjectName": {
+            "id": "physics",
+            "en": "Physics",
+            "hi": ""
+          },
+          "year": 2024
+        },
+        "magnetic-effects-of-electric-current": {
+          "path": "rrb-je/cbt-1/physics/002-physics.json",
+          "topicName": {
+            "en": "Magnetic Effects of Electric Current",
+            "hi": "विद्युत धारा के चुंबकीय प्रभाव"
+          },
+          "subjectName": {
+            "id": "physics",
+            "en": "Physics",
+            "hi": ""
+          },
+          "year": 2024
         }
       }
     }
