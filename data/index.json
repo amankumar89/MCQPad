@@ -1360,6 +1360,58 @@
             "hi": ""
           },
           "year": 2018
+        },
+        "chemical-reactions-and-equations": {
+          "path": "rrb-je/cbt-1/chemistry/002-chemistry.json",
+          "topicName": {
+            "en": "Chemical Reactions and Equations",
+            "hi": "रासायनिक अभिक्रियाएँ एवं समीकरण"
+          },
+          "subjectName": {
+            "id": "chemistry",
+            "en": "Chemistry",
+            "hi": ""
+          },
+          "year": 2024
+        },
+        "acids-bases-and-salts-upload-002": {
+          "path": "rrb-je/cbt-1/chemistry/002-chemistry.json",
+          "topicName": {
+            "en": "Acids, Bases and Salts",
+            "hi": "अम्ल, क्षारक एवं लवण"
+          },
+          "subjectName": {
+            "id": "chemistry",
+            "en": "Chemistry",
+            "hi": ""
+          },
+          "year": 2024
+        },
+        "metals-and-non-metals": {
+          "path": "rrb-je/cbt-1/chemistry/002-chemistry.json",
+          "topicName": {
+            "en": "Metals and Non-metals",
+            "hi": "धातु एवं अधातु"
+          },
+          "subjectName": {
+            "id": "chemistry",
+            "en": "Chemistry",
+            "hi": ""
+          },
+          "year": 2024
+        },
+        "carbon-and-its-compounds-upload-002": {
+          "path": "rrb-je/cbt-1/chemistry/002-chemistry.json",
+          "topicName": {
+            "en": "Carbon and its Compounds",
+            "hi": "कार्बन एवं उसके यौगिक"
+          },
+          "subjectName": {
+            "id": "chemistry",
+            "en": "Chemistry",
+            "hi": ""
+          },
+          "year": 2024
         }
       },
       "physics": {
