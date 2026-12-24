@@ -1477,6 +1477,97 @@
             "hi": ""
           },
           "year": 2024
+        },
+        "matter-in-our-surroundings": {
+          "path": "rrb-je/cbt-1/chemistry/003-chemistry.json",
+          "topicName": {
+            "en": "Matter in Our Surroundings",
+            "hi": "हमारे आस-पास के पदार्थ"
+          },
+          "subjectName": {
+            "id": "chemistry",
+            "en": "Chemistry",
+            "hi": ""
+          },
+          "year": 2025
+        },
+        "is-matter-around-us-pure": {
+          "path": "rrb-je/cbt-1/chemistry/003-chemistry.json",
+          "topicName": {
+            "en": "Is Matter Around Us Pure",
+            "hi": "क्या हमारे आस-पास के पदार्थ शुद्ध हैं"
+          },
+          "subjectName": {
+            "id": "chemistry",
+            "en": "Chemistry",
+            "hi": ""
+          },
+          "year": 2025
+        },
+        "atoms-molecules-and-structure-of-the-atom": {
+          "path": "rrb-je/cbt-1/chemistry/003-chemistry.json",
+          "topicName": {
+            "en": "Atoms, Molecules and Structure of the Atom",
+            "hi": "परमाणु, अणु और परमाणु की संरचना"
+          },
+          "subjectName": {
+            "id": "chemistry",
+            "en": "Chemistry",
+            "hi": ""
+          },
+          "year": 2025
+        },
+        "chemical-reactions-and-equations-upload-003": {
+          "path": "rrb-je/cbt-1/chemistry/003-chemistry.json",
+          "topicName": {
+            "en": "Chemical Reactions and Equations",
+            "hi": "रासायनिक अभिक्रियाएँ एवं समीकरण"
+          },
+          "subjectName": {
+            "id": "chemistry",
+            "en": "Chemistry",
+            "hi": ""
+          },
+          "year": 2025
+        },
+        "acids-bases-and-salts-upload-003": {
+          "path": "rrb-je/cbt-1/chemistry/003-chemistry.json",
+          "topicName": {
+            "en": "Acids, Bases and Salts",
+            "hi": "अम्ल, क्षारक एवं लवण"
+          },
+          "subjectName": {
+            "id": "chemistry",
+            "en": "Chemistry",
+            "hi": ""
+          },
+          "year": 2025
+        },
+        "metals-and-non-metals-upload-003": {
+          "path": "rrb-je/cbt-1/chemistry/003-chemistry.json",
+          "topicName": {
+            "en": "Metals and Non-metals",
+            "hi": "धातु एवं अधातु"
+          },
+          "subjectName": {
+            "id": "chemistry",
+            "en": "Chemistry",
+            "hi": ""
+          },
+          "year": 2025
+        },
+        "carbon-and-its-compounds-upload-003": {
+          "path": "rrb-je/cbt-1/chemistry/003-chemistry.json",
+          "topicName": {
+            "en": "Carbon and Its Compounds",
+            "hi": "कार्बन एवं उसके यौगिक"
+          },
+          "subjectName": {
+            "id": "chemistry",
+            "en": "Chemistry",
+            "hi": ""
+          },
+          "year": 2025
         }
       },
       "physics": {
