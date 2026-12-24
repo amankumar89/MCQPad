@@ -1,0 +1,409 @@
+{
+  "exam": "rrb-je",
+  "stage": "cbt-2",
+  "subject": {
+    "id": "environment",
+    "en": "Environment",
+    "hi": ""
+  },
+  "topics": [
+    {
+      "id": "climate-change",
+      "name": {
+        "en": "Climate Change",
+        "hi": "जलवायु परिवर्तन"
+      },
+      "questions": [
+        {
+          "id": "question-1",
+          "label": "Q1",
+          "title": {
+            "en": "Which of the following is a primary mission under India's National Action Plan on Climate Change (NAPCC)?",
+            "hi": "निम्नलिखित में से कौन सा भारत की जलवायु परिवर्तन पर राष्ट्रीय कार्य योजना (NAPCC) के अंतर्गत एक प्राथमिक मिशन है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "National Solar Mission",
+              "hi": "राष्ट्रीय सौर मिशन"
+            },
+            {
+              "key": "B",
+              "en": "National Nutrition Mission",
+              "hi": "राष्ट्रीय पोषण मिशन"
+            },
+            {
+              "key": "C",
+              "en": "National Highway Development Project",
+              "hi": "राष्ट्रीय राजमार्ग विकास परियोजना"
+            },
+            {
+              "key": "D",
+              "en": "National Rural Livelihood Mission",
+              "hi": "राष्ट्रीय ग्रामीण आजीविका मिशन"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "The Jawaharlal Nehru National Solar Mission is one of the eight core national missions under NAPCC.",
+            "hi": "जवाहरलाल नेहरू राष्ट्रीय सौर मिशन NAPCC के आठ प्रमुख राष्ट्रीय मिशनों में से एक है।"
+          }
+        },
+        {
+          "id": "question-2",
+          "label": "Q2",
+          "title": {
+            "en": "Which pair of sectors is commonly addressed together in State Action Plan on Climate Change (SAPCC) adaptation planning?",
+            "hi": "जलवायु परिवर्तन पर राज्य कार्य योजना (SAPCC) अनुकूलन योजना में किन दो क्षेत्रों को आमतौर पर एक साथ संबोधित किया जाता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Heavy industry and entertainment",
+              "hi": "भारी उद्योग और मनोरंजन"
+            },
+            {
+              "key": "B",
+              "en": "Information technology and space research",
+              "hi": "सूचना प्रौद्योगिकी और अंतरिक्ष अनुसंधान"
+            },
+            {
+              "key": "C",
+              "en": "Water resources and health systems",
+              "hi": "जल संसाधन और स्वास्थ्य प्रणाली"
+            },
+            {
+              "key": "D",
+              "en": "Textile design and fashion marketing",
+              "hi": "वस्त्र डिजाइन और फैशन मार्केटिंग"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "SAPCC adaptation plans heavily focus on vulnerable sectors like agriculture, water resources, and public health systems.",
+            "hi": "SAPCC अनुकूलन योजनाएँ मुख्य रूप से कृषि, जल संसाधन और स्वास्थ्य प्रणाली जैसे संवेदनशील क्षेत्रों पर केंद्रित होती हैं।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pollution-upload-002",
+      "name": {
+        "en": "Pollution",
+        "hi": "प्रदूषण"
+      },
+      "questions": [
+        {
+          "id": "question-3",
+          "label": "Q3",
+          "title": {
+            "en": "Biomedical waste handlers in a hospital are at risk of occupational hazards. The most effective way to protect them from exposure to infectious materials is:",
+            "hi": "एक अस्पताल में बायोमेडिकल कचरा संभालने वालों को व्यावसायिक खतरों का जोखिम होता है। संक्रामक सामग्री के संपर्क से उनकी रक्षा करने का सबसे प्रभावी तरीका क्या है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Use of protective equipment and safe handling",
+              "hi": "सुरक्षात्मक उपकरणों का उपयोग और सुरक्षित प्रबंधन"
+            },
+            {
+              "key": "B",
+              "en": "Segregation of waste into color-coded bins",
+              "hi": "रंग-कोडित डिब्बों में कचरे का पृथक्करण"
+            },
+            {
+              "key": "C",
+              "en": "Vaccination against common infections",
+              "hi": "सामान्य संक्रमणों के खिलाफ टीकाकरण"
+            },
+            {
+              "key": "D",
+              "en": "Regular medical check-ups",
+              "hi": "नियमित चिकित्सा जाँच"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Using personal protective equipment (PPE) and following safe handling practices directly shields handlers from exposure.",
+            "hi": "व्यक्तिगत सुरक्षा उपकरण (PPE) का उपयोग और सुरक्षित प्रबंधन प्रथाएँ सीधे तौर पर संपर्क के जोखिम से बचाती हैं।"
+          }
+        },
+        {
+          "id": "question-4",
+          "label": "Q4",
+          "title": {
+            "en": "The primary method of managing biodegradable domestic waste after collection is",
+            "hi": "एकत्र करने के बाद बायोडिग्रेडेबल घरेलू कचरे के प्रबंधन की प्राथमिक विधि क्या है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "throwing into sewers",
+              "hi": "सीवरों में फेंकना"
+            },
+            {
+              "key": "B",
+              "en": "conversion into compost",
+              "hi": "खाद (कंपोस्ट) में बदलना"
+            },
+            {
+              "key": "C",
+              "en": "sending for recycling",
+              "hi": "पुनर्चक्रण (रीसाइक्लिंग) के लिए भेजना"
+            },
+            {
+              "key": "D",
+              "en": "burnt in open air",
+              "hi": "खुली हवा में जलाना"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Biodegradable organic waste is best managed by composting, turning it into nutrient-rich fertilizer.",
+            "hi": "बायोडिग्रेडेबल जैविक कचरे को कंपोस्टिंग द्वारा खाद में बदलना इसका सबसे अच्छा प्रबंधन है।"
+          }
+        },
+        {
+          "id": "question-5",
+          "label": "Q5",
+          "title": {
+            "en": "The pollutant group commonly associated with oil spills in oceans is",
+            "hi": "महासागरों में तेल रिसाव (oil spills) से आमतौर पर जुड़ा प्रदूषक समूह है:"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "synthetic detergents",
+              "hi": "सिंथेटिक डिटर्जेंट"
+            },
+            {
+              "key": "B",
+              "en": "chemical fertilizers",
+              "hi": "रासायनिक उर्वरक"
+            },
+            {
+              "key": "C",
+              "en": "agricultural pesticides",
+              "hi": "कृषि कीटनाशक"
+            },
+            {
+              "key": "D",
+              "en": "petroleum products",
+              "hi": "पेट्रोलियम उत्पाद"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Oil spills release crude oil and other petroleum products into marine ecosystems.",
+            "hi": "तेल रिसाव से समुद्री पारिस्थितिकी तंत्र में कच्चा तेल और अन्य पेट्रोलियम उत्पाद फैल जाते हैं।"
+          }
+        },
+        {
+          "id": "question-6",
+          "label": "Q6",
+          "title": {
+            "en": "What is the main reason sulfur dioxide irritates the upper respiratory mucous membrane?",
+            "hi": "सल्फर डाइऑक्साइड ऊपरी श्वसन श्लेष्मा झिल्ली को परेशान करने का मुख्य कारण क्या है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "It combines with haemoglobin and effect the oxygen transport",
+              "hi": "यह हीमोग्लोबिन के साथ मिलकर ऑक्सीजन परिवहन को प्रभावित करता है"
+            },
+            {
+              "key": "B",
+              "en": "It oxidizes to sulphur trioxide and inhaled deep into lung",
+              "hi": "यह सल्फर ट्राइऑक्साइड में ऑक्सीकृत होकर फेफड़ों में गहराई तक जाता है"
+            },
+            {
+              "key": "C",
+              "en": "It dissolves in moisture in upper respiratory tract and forms irritant",
+              "hi": "यह ऊपरी श्वसन पथ की नमी में घुलकर जलन पैदा करने वाला पदार्थ बनाता है"
+            },
+            {
+              "key": "D",
+              "en": "It combines with other pollutants and polymerizes in the lungs",
+              "hi": "यह अन्य प्रदूषकों के साथ मिलकर फेफड़ों में पॉलिमराइज हो जाता है"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "SO2 is highly water-soluble; it dissolves in the moisture of the upper respiratory tract to form sulfurous acid, which irritates the mucous membrane.",
+            "hi": "SO2 पानी में अत्यधिक घुलनशील है; यह ऊपरी श्वसन पथ की नमी में घुलकर सल्फ्यूरस एसिड बनाता है जो श्लेष्मा झिल्ली में जलन पैदा करता है।"
+          }
+        },
+        {
+          "id": "question-7",
+          "label": "Q7",
+          "title": {
+            "en": "The term 'smog' is a combination of",
+            "hi": "'स्मॉग' (smog) शब्द किन दो शब्दों का संयोजन है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Fog and clouds",
+              "hi": "कोहरा और बादल"
+            },
+            {
+              "key": "B",
+              "en": "Smoke and haze",
+              "hi": "धुआं और धुंध"
+            },
+            {
+              "key": "C",
+              "en": "Smoke and fog",
+              "hi": "धुआं और कोहरा"
+            },
+            {
+              "key": "D",
+              "en": "Smog and mist",
+              "hi": "स्मॉग और कुहासा"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Smog is a portmanteau of 'smoke' and 'fog'.",
+            "hi": "स्मॉग शब्द 'स्मोक' (धुआं) और 'फॉग' (कोहरा) के मेल से बना है।"
+          }
+        },
+        {
+          "id": "question-8",
+          "label": "Q8",
+          "title": {
+            "en": "A field exposed to excessive pesticide use shows a sharp decline in earthworm population. The resulting effect on soil is:",
+            "hi": "अत्यधिक कीटनाशक के उपयोग वाले खेत में केंचुओं की आबादी में भारी गिरावट देखी जाती है। मिट्टी पर इसका परिणामी प्रभाव क्या होगा?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Increased water retention",
+              "hi": "जल धारण क्षमता में वृद्धि"
+            },
+            {
+              "key": "B",
+              "en": "Improved aeration",
+              "hi": "बेहतर वायु संचार"
+            },
+            {
+              "key": "C",
+              "en": "Enhanced decomposition",
+              "hi": "बढ़ा हुआ अपघटन"
+            },
+            {
+              "key": "D",
+              "en": "Reduced soil fertility",
+              "hi": "मिट्टी की उर्वरता में कमी"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Earthworms aerate soil and decompose organic matter; their decline reduces soil fertility.",
+            "hi": "केंचुए मिट्टी में वायु संचार करते हैं और जैविक पदार्थों को विघटित करते हैं; उनकी कमी से मिट्टी की उर्वरता कम हो जाती है।"
+          }
+        },
+        {
+          "id": "question-9",
+          "label": "Q9",
+          "title": {
+            "en": "A farmer applies large amounts of chemical fertilizers over several years. Which consequence most likely results from this practice leading to soil pollution?",
+            "hi": "एक किसान कई वर्षों तक बड़ी मात्रा में रासायनिक उर्वरकों का उपयोग करता है। इस प्रथा से मृदा प्रदूषण होने के कारण सबसे संभावित परिणाम क्या है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Increase in earthworm population",
+              "hi": "केंचुओं की आबादी में वृद्धि"
+            },
+            {
+              "key": "B",
+              "en": "Faster plant growth every season",
+              "hi": "हर मौसम में पौधों की तेज वृद्धि"
+            },
+            {
+              "key": "C",
+              "en": "Erosion of surface soil layers",
+              "hi": "सतही मिट्टी की परतों का कटाव"
+            },
+            {
+              "key": "D",
+              "en": "Accumulation of toxic substances in soil",
+              "hi": "मिट्टी में विषाक्त पदार्थों का संचय"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Excessive chemical fertilizer use over years leads to the accumulation of toxic salts and heavy metals in the soil.",
+            "hi": "कई वर्षों तक अत्यधिक रासायनिक उर्वरकों का उपयोग मिट्टी में विषाक्त पदार्थों और लवणों के संचय का कारण बनता है।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sustainable-development-upload-002",
+      "name": {
+        "en": "Sustainable Development",
+        "hi": "सतत विकास"
+      },
+      "questions": [
+        {
+          "id": "question-10",
+          "label": "Q10",
+          "title": {
+            "en": "Which of the following indicators is NOT typically used to measure sustainable development?",
+            "hi": "निम्नलिखित में से किस संकेतक का उपयोग आमतौर पर सतत विकास को मापने के लिए नहीं किया जाता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Ecological Footprint",
+              "hi": "पारिस्थितिक पदचिह्न (Ecological Footprint)"
+            },
+            {
+              "key": "B",
+              "en": "Gross Domestic Product (GDP) growth rate",
+              "hi": "सकल घरेलू उत्पाद (GDP) वृद्धि दर"
+            },
+            {
+              "key": "C",
+              "en": "Biocapacity",
+              "hi": "जैव-क्षमता (Biocapacity)"
+            },
+            {
+              "key": "D",
+              "en": "Human Development Index (HDI)",
+              "hi": "मानव विकास सूचकांक (HDI)"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "GDP growth rate measures purely economic output without accounting for environmental depletion or social equity.",
+            "hi": "GDP वृद्धि दर केवल आर्थिक उत्पादन को मापती है और पर्यावरणीय क्षरण या सामाजिक समानता को ध्यान में नहीं रखती।"
+          }
+        }
+      ]
+    }
+  ],
+  "year": 2025
+}
