@@ -1,0 +1,2940 @@
+{
+  "type": "bank",
+  "title": "Physics — All topics",
+  "language": "English",
+  "quiz": {
+    "questions": [
+      {
+        "id": "question-1",
+        "label": "Q1",
+        "text": {
+          "en": "A cyclist increases her speed from 6 m/s to 12 m/s in 3 seconds on a straight road. What is her acceleration during this period?",
+          "hi": "एक साइकिल चालक सीधी सड़क पर 3 सेकंड में अपनी चाल 6 m/s से बढ़ाकर 12 m/s कर लेती है। इस अवधि के दौरान उसका त्वरण क्या है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "text": {
+              "en": "3 m/s²",
+              "hi": "3 m/s²"
+            }
+          },
+          {
+            "key": "B",
+            "text": {
+              "en": "0.5 m/s²",
+              "hi": "0.5 m/s²"
+            }
+          },
+          {
+            "key": "C",
+            "text": {
+              "en": "2 m/s²",
+              "hi": "2 m/s²"
+            }
+          },
+          {
+            "key": "D",
+            "text": {
+              "en": "6 m/s²",
+              "hi": "6 m/s²"
+            }
+          }
+        ],
+        "answer": "C",
+        "explanation": {
+          "en": "Acceleration a = (v - u) / t = (12 - 6) / 3 = 2 m/s². Correct option: C (2 m/s²).",
+          "hi": "त्वरण a = (v - u) / t = (12 - 6) / 3 = 2 m/s²। सही विकल्प: C (2 m/s²)।"
+        }
+      },
+      {
+        "id": "question-2",
+        "label": "Q2",
+        "text": {
+          "en": "In the context of uniform circular motion, which of the following examples from everyday life best illustrates this concept?",
+          "hi": "एकसमान वृत्तीय गति के संदर्भ में, दैनिक जीवन का निम्नलिखित में से कौन-सा उदाहरण इस अवधारणा को सबसे अच्छी तरह दर्शाता है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "text": {
+              "en": "A car moving with changing speed along a circular track",
+              "hi": "वृत्ताकार पथ पर बदलती चाल से चलती हुई कार"
+            }
+          },
+          {
+            "key": "B",
+            "text": {
+              "en": "A pendulum bob swinging to and fro",
+              "hi": "इधर-उधर झूलता हुआ पेंडुलम का गोलक"
+            }
+          },
+          {
+            "key": "C",
+            "text": {
+              "en": "A satellite revolving around the Earth at a fixed speed in a circular orbit",
+              "hi": "वृत्ताकार कक्षा में निश्चित चाल से पृथ्वी के चारों ओर घूमता हुआ उपग्रह"
+            }
+          },
+          {
+            "key": "D",
+            "text": {
+              "en": "A person walking randomly in a park",
+              "hi": "पार्क में अनियमित रूप से टहलता हुआ व्यक्ति"
+            }
+          }
+        ],
+        "answer": "C",
+        "explanation": {
+          "en": "Uniform circular motion means moving in a circular path at constant speed, as seen in a satellite in a circular orbit at fixed speed. Correct option: C.",
+          "hi": "एकसमान वृत्तीय गति का अर्थ निश्चित चाल से वृत्ताकार पथ पर गति करना है, जैसे वृत्ताकार कक्षा में घूमता उपग्रह। सही विकल्प: C।"
+        }
+      },
+      {
+        "id": "question-3",
+        "label": "Q3",
+        "text": {
+          "en": "Suppose a student wants to design an amusement park ride that moves people in a circle at uniform speed. Which concept should the student apply to ensure riders stay safely in their seats during the circular motion?",
+          "hi": "मान लीजिए एक छात्र एक मनोरंजन पार्क की सवारी (राइड) डिजाइन करना चाहता है जो लोगों को एकसमान चाल से वृत्त में घुमाती है। वृत्तीय गति के दौरान सवारों को अपनी सीटों पर सुरक्षित रखने के लिए छात्र को कौन-सी अवधारणा लागू करनी चाहिए?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "text": {
+              "en": "A constant inward (centripetal) force is needed on the riders to keep them in uniform circular motion",
+              "hi": "सवारों को एकसमान वृत्तीय गति में बनाए रखने के लिए उन पर एक निरंतर अंदर की ओर (अभिकेंद्रीय) बल आवश्यक है"
+            }
+          },
+          {
+            "key": "B",
+            "text": {
+              "en": "Increasing speed randomly will keep them safe",
+              "hi": "चाल को अनियमित रूप से बढ़ाने से वे सुरक्षित रहेंगे"
+            }
+          },
+          {
+            "key": "C",
+            "text": {
+              "en": "A constant outward force is needed to keep riders pressed against their seats",
+              "hi": "सवारों को सीटों से चिपकाए रखने के लिए निरंतर बाहर की ओर बल आवश्यक है"
+            }
+          },
+          {
+            "key": "D",
+            "text": {
+              "en": "Gravity alone is sufficient to keep the riders in place",
+              "hi": "सवारों को स्थान पर रखने के लिए केवल गुरुत्वाकर्षण पर्याप्त है"
+            }
+          }
+        ],
+        "answer": "A",
+        "explanation": {
+          "en": "Uniform circular motion requires a continuous inward (centripetal) force directed towards the center of the circular path. Correct option: A.",
+          "hi": "एकसमान वृत्तीय गति बनाए रखने के लिए केंद्र की ओर निरंतर अभिकेंद्रीय बल की आवश्यकता होती है। सही विकल्प: A।"
+        }
+      },
+      {
+        "id": "question-4",
+        "label": "Q4",
+        "text": {
+          "en": "A car travels 120 meters north in 10 seconds and then instantly returns to its original position in the next 10 seconds. Which statement best describes the car's average velocity for the entire trip?",
+          "hi": "एक कार 10 सेकंड में 120 मीटर उत्तर की ओर जाती है और फिर अगले 10 सेकंड में तुरंत अपनी मूल स्थिति में लौट आती है। पूरी यात्रा के लिए कार के औसत वेग का सबसे अच्छा वर्णन कौन-सा कथन करता है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "text": {
+              "en": "The average velocity is 6 m/s because the total distance is 240 m in 20 seconds.",
+              "hi": "औसत वेग 6 m/s है क्योंकि 20 सेकंड में कुल दूरी 240 m है।"
+            }
+          },
+          {
+            "key": "B",
+            "text": {
+              "en": "The average velocity is 12 m/s because the total time is 10 seconds.",
+              "hi": "औसत वेग 12 m/s है क्योंकि कुल समय 10 सेकंड है।"
+            }
+          },
+          {
+            "key": "C",
+            "text": {
+              "en": "The average velocity is 12 m/s because the car covered 120 m in 10 seconds.",
+              "hi": "औसत वेग 12 m/s है क्योंकि कार ने 10 सेकंड में 120 m तय किया।"
+            }
+          },
+          {
+            "key": "D",
+            "text": {
+              "en": "The average velocity is zero because the displacement is zero.",
+              "hi": "औसत वेग शून्य है क्योंकि विस्थापन शून्य है।"
+            }
+          }
+        ],
+        "answer": "D",
+        "explanation": {
+          "en": "Average velocity = Total displacement / Total time. Since the car returns to its starting point, displacement is zero, so average velocity is zero. Correct option: D.",
+          "hi": "औसत वेग = कुल विस्थापन / कुल समय। चूँकि कार अपनी प्रारंभिक स्थिति में लौट आती है, विस्थापन शून्य है, इसलिए औसत वेग शून्य है। सही विकल्प: D।"
+        }
+      },
+      {
+        "id": "question-5",
+        "label": "Q5",
+        "text": {
+          "en": "Which of the following does NOT define the motion of a pendulum swinging back and forth?",
+          "hi": "निम्नलिखित में से कौन-सा कथन आगे-पीछे झूलते हुए पेंडुलम की गति को परिभाषित नहीं करता है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "text": {
+              "en": "The pendulum exhibits uniform motion",
+              "hi": "पेंडुलम एकसमान गति प्रदर्शित करता है"
+            }
+          },
+          {
+            "key": "B",
+            "text": {
+              "en": "The pendulum exhibits periodic motion",
+              "hi": "पेंडुलम आवर्ती गति प्रदर्शित करता है"
+            }
+          },
+          {
+            "key": "C",
+            "text": {
+              "en": "The pendulum exhibits accelerated motion",
+              "hi": "पेंडुलम त्वरित गति प्रदर्शित करता है"
+            }
+          },
+          {
+            "key": "D",
+            "text": {
+              "en": "The pendulum exhibits non-uniform motion",
+              "hi": "पेंडुलम असमान गति प्रदर्शित करता है"
+            }
+          }
+        ],
+        "answer": "A",
+        "explanation": {
+          "en": "A swinging pendulum continuously changes both speed and direction, so it is non-uniform, periodic, and accelerated—NOT uniform motion. Correct option: A.",
+          "hi": "झूलते पेंडुलम की चाल और दिशा लगातार बदलती है, इसलिए यह एकसमान गति नहीं है। सही विकल्प: A।"
+        }
+      },
+      {
+        "id": "question-6",
+        "label": "Q6",
+        "text": {
+          "en": "Which of the following situations is NOT an example of action and reaction forces?",
+          "hi": "निम्नलिखित में से कौन-सी स्थिति क्रिया और प्रतिक्रिया बलों का उदाहरण नहीं है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "text": {
+              "en": "A bat hitting a cricket ball",
+              "hi": "बल्ले से क्रिकेट की गेंद को मारना"
+            }
+          },
+          {
+            "key": "B",
+            "text": {
+              "en": "A rocket launching upwards",
+              "hi": "रॉकेट का ऊपर की ओर प्रक्षेपण"
+            }
+          },
+          {
+            "key": "C",
+            "text": {
+              "en": "A ball thrown upward comes back down due to the pull of gravity.",
+              "hi": "ऊपर की ओर फेंकी गई गेंद गुरुत्वाकर्षण के खिंचाव के कारण वापस नीचे आ जाती है।"
+            }
+          },
+          {
+            "key": "D",
+            "text": {
+              "en": "A swimmer pushing water backwards",
+              "hi": "तैराक द्वारा पानी को पीछे की ओर धकेलना"
+            }
+          }
+        ],
+        "answer": "C",
+        "explanation": {
+          "en": "A ball falling back down is due to a single gravitational pull by Earth on the ball, not an action-reaction interaction pair demonstrated by mutual contact/thrust. Correct option: C.",
+          "hi": "ऊपर फेंकी गई गेंद का गुरुत्वाकर्षण के कारण नीचे आना पृथ्वी के गुरुत्वीय खिंचाव को दर्शाता है, न कि क्रिया-प्रतिक्रिया बल युग्म को। सही विकल्प: C।"
+        }
+      },
+      {
+        "id": "question-7",
+        "label": "Q7",
+        "text": {
+          "en": "A car suddenly changes direction while moving at constant speed. Which aspect of inertia is being demonstrated, and how does the car's mass influence this effect?",
+          "hi": "एक कार स्थिर चाल से चलते हुए अचानक दिशा बदलती है। यहाँ जड़त्व का कौन-सा पहलू प्रदर्शित हो रहा है, और कार का द्रव्यमान इस प्रभाव को कैसे प्रभावित करता है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "text": {
+              "en": "The inertia of direction is demonstrated, and a car with greater mass will resist the change in direction more.",
+              "hi": "दिशा का जड़त्व प्रदर्शित हो रहा है, और अधिक द्रव्यमान वाली कार दिशा परिवर्तन का अधिक विरोध करेगी।"
+            }
+          },
+          {
+            "key": "B",
+            "text": {
+              "en": "The inertia of speed is demonstrated, and a lighter car resists direction change more.",
+              "hi": "चाल का जड़त्व प्रदर्शित हो रहा है, और हल्की कार दिशा परिवर्तन का अधिक विरोध करती है।"
+            }
+          },
+          {
+            "key": "C",
+            "text": {
+              "en": "Mass only affects speed, not direction, when a car turns.",
+              "hi": "कार के मुड़ने पर द्रव्यमान केवल चाल को प्रभावित करता है, दिशा को नहीं।"
+            }
+          },
+          {
+            "key": "D",
+            "text": {
+              "en": "The inertia of rest is demonstrated, and the car's mass does not affect direction changes.",
+              "hi": "विराम का जड़त्व प्रदर्शित हो रहा है, और कार का द्रव्यमान दिशा परिवर्तन को प्रभावित नहीं करता।"
+            }
+          }
+        ],
+        "answer": "A",
+        "explanation": {
+          "en": "Resistance to a change in direction is inertia of direction, and since mass is a measure of inertia, greater mass means greater resistance to change. Correct option: A.",
+          "hi": "दिशा में परिवर्तन का विरोध दिशा का जड़त्व है, और अधिक द्रव्यमान होने पर जड़त्व अधिक होता है। सही विकल्प: A।"
+        }
+      },
+      {
+        "id": "question-8",
+        "label": "Q8",
+        "text": {
+          "en": "A passenger in a moving car feels a jerk backward when the car suddenly starts. How does the first law of motion explain this experience?",
+          "hi": "कार के अचानक चलने पर उसमें बैठा यात्री पीछे की ओर झटका महसूस करता है। गति का पहला नियम इस अनुभव की व्याख्या कैसे करता है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "text": {
+              "en": "The passenger tends to remain at rest while the car moves forward, showing inertia.",
+              "hi": "यात्री विराम अवस्था में बने रहने की प्रवृत्ति रखता है जबकि कार आगे बढ़ती है, जो जड़त्व को दर्शाता है।"
+            }
+          },
+          {
+            "key": "B",
+            "text": {
+              "en": "Friction from the seat creates the backward jerk.",
+              "hi": "सीट से घर्षण पीछे की ओर झटका पैदा करता है।"
+            }
+          },
+          {
+            "key": "C",
+            "text": {
+              "en": "The seat pushes the passenger forward, causing the sensation.",
+              "hi": "सीट यात्री को आगे धकेलती है, जिससे यह अनुभव होता है।"
+            }
+          },
+          {
+            "key": "D",
+            "text": {
+              "en": "The passenger is pushed backward by the air inside the car.",
+              "hi": "कार के अंदर की हवा यात्री को पीछे धकेलती है।"
+            }
+          }
+        ],
+        "answer": "A",
+        "explanation": {
+          "en": "By Newton's first law (inertia of rest), the passenger's upper body tends to stay at rest while the car accelerates forward. Correct option: A.",
+          "hi": "न्यूटन के प्रथम नियम (विराम के जड़त्व) के अनुसार, कार आगे बढ़ती है जबकि यात्री का शरीर विराम में बने रहने की प्रवृत्ति रखता है। सही विकल्प: A।"
+        }
+      },
+      {
+        "id": "question-9",
+        "label": "Q9",
+        "text": {
+          "en": "An object of mass 3 kg initially at rest is subjected to a constant force of 9 N for 2 seconds. What will be its final velocity?",
+          "hi": "प्रारंभ में विराम अवस्था में स्थित 3 kg द्रव्यमान की एक वस्तु पर 2 सेकंड के लिए 9 N का स्थिर बल लगाया जाता है। इसका अंतिम वेग क्या होगा?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "text": {
+              "en": "18 m/s",
+              "hi": "18 m/s"
+            }
+          },
+          {
+            "key": "B",
+            "text": {
+              "en": "6 m/s",
+              "hi": "6 m/s"
+            }
+          },
+          {
+            "key": "C",
+            "text": {
+              "en": "3 m/s",
+              "hi": "3 m/s"
+            }
+          },
+          {
+            "key": "D",
+            "text": {
+              "en": "9 m/s",
+              "hi": "9 m/s"
+            }
+          }
+        ],
+        "answer": "B",
+        "explanation": {
+          "en": "Acceleration a = F / m = 9 / 3 = 3 m/s². Final velocity v = u + at = 0 + 3 × 2 = 6 m/s. Correct option: B (6 m/s).",
+          "hi": "त्वरण a = F / m = 9 / 3 = 3 m/s²। अंतिम वेग v = u + at = 0 + 3 × 2 = 6 m/s। सही विकल्प: B (6 m/s)।"
+        }
+      },
+      {
+        "id": "question-10",
+        "label": "Q10",
+        "text": {
+          "en": "If a constant force acts on two objects of different masses, which statement best describes their acceleration according to the second law of motion?",
+          "hi": "यदि एक स्थिर बल अलग-अलग द्रव्यमान की दो वस्तुओं पर कार्य करता है, तो गति के दूसरे नियम के अनुसार उनके त्वरण का सबसे अच्छा वर्णन कौन-सा कथन करता है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "text": {
+              "en": "The object with greater mass will have greater acceleration.",
+              "hi": "अधिक द्रव्यमान वाली वस्तु का त्वरण अधिक होगा।"
+            }
+          },
+          {
+            "key": "B",
+            "text": {
+              "en": "The object with smaller mass will have greater acceleration.",
+              "hi": "कम द्रव्यमान वाली वस्तु का त्वरण अधिक होगा।"
+            }
+          },
+          {
+            "key": "C",
+            "text": {
+              "en": "Acceleration does not depend on mass.",
+              "hi": "त्वरण द्रव्यमान पर निर्भर नहीं करता।"
+            }
+          },
+          {
+            "key": "D",
+            "text": {
+              "en": "Both objects will have the same acceleration.",
+              "hi": "दोनों वस्तुओं का त्वरण समान होगा।"
+            }
+          }
+        ],
+        "answer": "B",
+        "explanation": {
+          "en": "From Newton's second law (a = F / m), for a constant force, acceleration is inversely proportional to mass, so the smaller mass has greater acceleration. Correct option: B.",
+          "hi": "न्यूटन के दूसरे नियम (a = F / m) के अनुसार, स्थिर बल के लिए कम द्रव्यमान वाली वस्तु का त्वरण अधिक होता है। सही विकल्प: B।"
+        }
+      },
+      {
+        "id": "question-11",
+        "label": "Q11",
+        "text": {
+          "en": "When a gun is fired, it recoils backward as the bullet moves forward. How does this demonstrate Newton's third law of motion?",
+          "hi": "जब बंदूक चलाई जाती है, तो गोली आगे की ओर बढ़ती है और बंदूक पीछे की ओर झटका (प्रतिक्षेप) खाती है। यह न्यूटन के गति के तीसरे नियम को कैसे दर्शाता है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "text": {
+              "en": "The bullet moves forward only because the gun has stored energy.",
+              "hi": "गोली केवल इसलिए आगे बढ़ती है क्योंकि बंदूक में संचित ऊर्जा होती है।"
+            }
+          },
+          {
+            "key": "B",
+            "text": {
+              "en": "The gun pushes the bullet forward, and the bullet pushes the gun backward with an equal and opposite force.",
+              "hi": "बंदूक गोली को आगे धकेलती है, और गोली बंदूक को समान और विपरीत बल से पीछे धकेलती है।"
+            }
+          },
+          {
+            "key": "C",
+            "text": {
+              "en": "The gun moves backward because it is heavier than the bullet.",
+              "hi": "बंदूक पीछे की ओर जाती है क्योंकि यह गोली से भारी होती है।"
+            }
+          },
+          {
+            "key": "D",
+            "text": {
+              "en": "The gun recoils because the bullet moves faster than the gun.",
+              "hi": "बंदूक पीछे झटका खाती है क्योंकि गोली बंदूक से तेज चलती है।"
+            }
+          }
+        ],
+        "answer": "B",
+        "explanation": {
+          "en": "Newton's third law states that every action has an equal and opposite reaction: the gun exerts a forward force on the bullet, and the bullet exerts an equal backward force on the gun. Correct option: B.",
+          "hi": "न्यूटन के तीसरे नियम के अनुसार बंदूक गोली पर आगे की ओर बल लगाती है और गोली बंदूक पर बराबर और विपरीत दिशा में बल लगाती है। सही विकल्प: B।"
+        }
+      },
+      {
+        "id": "question-12",
+        "label": "Q12",
+        "text": {
+          "en": "A student claims that the force exerted by the Earth on the Moon is much stronger than the force exerted by the Moon on the Earth. Based on Newton's third law and the Universal Law of Gravitation, is this claim correct?",
+          "hi": "एक छात्र दावा करता है कि पृथ्वी द्वारा चंद्रमा पर लगाया गया बल, चंद्रमा द्वारा पृथ्वी पर लगाए गए बल से बहुत अधिक प्रबल है। न्यूटन के तीसरे नियम और सार्वत्रिक गुरुत्वाकर्षण के नियम के आधार पर, क्या यह दावा सही है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "text": {
+              "en": "No, both forces are equal in magnitude but opposite in direction",
+              "hi": "नहीं, दोनों बल परिमाण में समान लेकिन दिशा में विपरीत होते हैं"
+            }
+          },
+          {
+            "key": "B",
+            "text": {
+              "en": "Yes, because Earth is more massive, it exerts more force",
+              "hi": "हाँ, क्योंकि पृथ्वी अधिक भारी है, वह अधिक बल लगाती है"
+            }
+          },
+          {
+            "key": "C",
+            "text": {
+              "en": "No, Earth exerts a much smaller force on the Moon",
+              "hi": "नहीं, पृथ्वी चंद्रमा पर बहुत कम बल लगाती है"
+            }
+          },
+          {
+            "key": "D",
+            "text": {
+              "en": "No, the Moon exerts a stronger force because it is closer to Earth",
+              "hi": "नहीं, चंद्रमा अधिक प्रबल बल लगाता है क्योंकि वह पृथ्वी के करीब है"
+            }
+          }
+        ],
+        "answer": "A",
+        "explanation": {
+          "en": "Gravitational attraction between Earth and Moon is a mutual action-reaction pair, so both exert forces of equal magnitude and opposite direction on each other. Correct option: A.",
+          "hi": "पृथ्वी और चंद्रमा के बीच गुरुत्वाकर्षण बल परिमाण में समान और दिशा में विपरीत होते हैं। सही विकल्प: A।"
+        }
+      },
+      {
+        "id": "question-13",
+        "label": "Q13",
+        "text": {
+          "en": "A ball at rest is dropped from the top of a 20 m high building. Calculate the speed with which it hits the ground. (Take g = 10 m/s²)",
+          "hi": "विराम अवस्था में स्थित एक गेंद को 20 m ऊँची इमारत की चोटी से गिराया जाता है। उस चाल की गणना कीजिए जिससे वह जमीन से टकराती है। (g = 10 m/s² लें)"
+        },
+        "options": [
+          {
+            "key": "A",
+            "text": {
+              "en": "10 m/s",
+              "hi": "10 m/s"
+            }
+          },
+          {
+            "key": "B",
+            "text": {
+              "en": "40 m/s",
+              "hi": "40 m/s"
+            }
+          },
+          {
+            "key": "C",
+            "text": {
+              "en": "14 m/s",
+              "hi": "14 m/s"
+            }
+          },
+          {
+            "key": "D",
+            "text": {
+              "en": "20 m/s",
+              "hi": "20 m/s"
+            }
+          }
+        ],
+        "answer": "D",
+        "explanation": {
+          "en": "Using v² = u² + 2gh: v² = 0 + 2 × 10 × 20 = 400, so v = 20 m/s. Correct option: D (20 m/s).",
+          "hi": "v² = u² + 2gh से: v² = 0 + 2 × 10 × 20 = 400, अतः v = 20 m/s। सही विकल्प: D (20 m/s)।"
+        }
+      },
+      {
+        "id": "question-14",
+        "label": "Q14",
+        "text": {
+          "en": "When an object is in free fall near the Earth's surface, which of the following physical quantities remains constant if air resistance is neglected?",
+          "hi": "जब कोई वस्तु पृथ्वी की सतह के निकट मुक्त पतन में होती है, तो यदि वायु प्रतिरोध को नगण्य माना जाए तो निम्नलिखित में से कौन-सी भौतिक राशि स्थिर रहती है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "text": {
+              "en": "Energy remains constant.",
+              "hi": "ऊर्जा स्थिर रहती है।"
+            }
+          },
+          {
+            "key": "B",
+            "text": {
+              "en": "Velocity remains constant.",
+              "hi": "वेग स्थिर रहता है।"
+            }
+          },
+          {
+            "key": "C",
+            "text": {
+              "en": "Momentum remains constant.",
+              "hi": "संवेग स्थिर रहता है।"
+            }
+          },
+          {
+            "key": "D",
+            "text": {
+              "en": "Acceleration due to gravity remains constant.",
+              "hi": "गुरुत्वीय त्वरण स्थिर रहता है।"
+            }
+          }
+        ],
+        "answer": "D",
+        "explanation": {
+          "en": "Near Earth's surface without air resistance, a freely falling object experiences a constant acceleration due to gravity (g ≈ 9.8 m/s²). Correct option: D.",
+          "hi": "वायु प्रतिरोध न होने पर पृथ्वी की सतह के निकट मुक्त पतन में वस्तु का गुरुत्वीय त्वरण (g) स्थिर रहता है। सही विकल्प: D।"
+        }
+      },
+      {
+        "id": "question-15",
+        "label": "Q15",
+        "text": {
+          "en": "Which statement accurately describes how energy transforms during the free fall of an object under gravity?",
+          "hi": "गुरुत्वाकर्षण के अधीन किसी वस्तु के मुक्त पतन के दौरान ऊर्जा के रूपांतरण का सटीक वर्णन कौन-सा कथन करता है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "text": {
+              "en": "Potential energy is converted into heat energy during the fall.",
+              "hi": "गिरने के दौरान स्थितिज ऊर्जा ऊष्मा ऊर्जा में परिवर्तित होती है।"
+            }
+          },
+          {
+            "key": "B",
+            "text": {
+              "en": "Both potential and kinetic energies remain constant.",
+              "hi": "स्थितिज और गतिज ऊर्जा दोनों स्थिर रहती हैं।"
+            }
+          },
+          {
+            "key": "C",
+            "text": {
+              "en": "Potential energy decreases while kinetic energy increases, maintaining constant total mechanical energy.",
+              "hi": "स्थितिज ऊर्जा घटती है जबकि गतिज ऊर्जा बढ़ती है, जिससे कुल यांत्रिक ऊर्जा स्थिर बनी रहती है।"
+            }
+          },
+          {
+            "key": "D",
+            "text": {
+              "en": "Potential energy and kinetic energy both decrease.",
+              "hi": "स्थितिज ऊर्जा और गतिज ऊर्जा दोनों घटती हैं।"
+            }
+          }
+        ],
+        "answer": "C",
+        "explanation": {
+          "en": "During free fall, gravitational potential energy converts into kinetic energy while total mechanical energy (PE + KE) remains conserved. Correct option: C.",
+          "hi": "मुक्त पतन के दौरान स्थितिज ऊर्जा घटकर गतिज ऊर्जा में बदलती है, जबकि कुल यांत्रिक ऊर्जा स्थिर रहती है। सही विकल्प: C।"
+        }
+      },
+      {
+        "id": "question-16",
+        "label": "Q16",
+        "text": {
+          "en": "If a body at rest is dropped from a certain height and takes 4 seconds to reach the ground, what is the approximate height from which it was dropped? (Take g = 10 m/s²)",
+          "hi": "यदि विराम अवस्था में स्थित किसी पिंड को एक निश्चित ऊँचाई से गिराया जाता है और उसे जमीन तक पहुँचने में 4 सेकंड लगते हैं, तो वह अनुमानित ऊँचाई क्या है जहाँ से उसे गिराया गया था? (g = 10 m/s² लें)"
+        },
+        "options": [
+          {
+            "key": "A",
+            "text": {
+              "en": "100 meters",
+              "hi": "100 मीटर"
+            }
+          },
+          {
+            "key": "B",
+            "text": {
+              "en": "80 meters",
+              "hi": "80 मीटर"
+            }
+          },
+          {
+            "key": "C",
+            "text": {
+              "en": "160 meters",
+              "hi": "160 मीटर"
+            }
+          },
+          {
+            "key": "D",
+            "text": {
+              "en": "40 meters",
+              "hi": "40 मीटर"
+            }
+          }
+        ],
+        "answer": "B",
+        "explanation": {
+          "en": "Using h = ut + ½gt²: h = 0 + ½ × 10 × 4² = 5 × 16 = 80 meters. Correct option: B (80 meters).",
+          "hi": "h = ut + ½gt² से: h = 0 + ½ × 10 × 4² = 80 मीटर। सही विकल्प: B (80 मीटर)।"
+        }
+      },
+      {
+        "id": "question-17",
+        "label": "Q17",
+        "text": {
+          "en": "A ball initially at rest is dropped from a height and takes 5 seconds to reach the ground. What is the average speed during its fall? (g = 10 m/s²)",
+          "hi": "प्रारंभ में विराम अवस्था में स्थित एक गेंद को एक ऊँचाई से गिराया जाता है और उसे जमीन तक पहुँचने में 5 सेकंड लगते हैं। इसके पतन के दौरान औसत चाल क्या है? (g = 10 m/s²)"
+        },
+        "options": [
+          {
+            "key": "A",
+            "text": {
+              "en": "50 m/s",
+              "hi": "50 m/s"
+            }
+          },
+          {
+            "key": "B",
+            "text": {
+              "en": "10 m/s",
+              "hi": "10 m/s"
+            }
+          },
+          {
+            "key": "C",
+            "text": {
+              "en": "20 m/s",
+              "hi": "20 m/s"
+            }
+          },
+          {
+            "key": "D",
+            "text": {
+              "en": "25 m/s",
+              "hi": "25 m/s"
+            }
+          }
+        ],
+        "answer": "D",
+        "explanation": {
+          "en": "Final velocity v = u + gt = 0 + 10 × 5 = 50 m/s. Average speed = (u + v) / 2 = (0 + 50) / 2 = 25 m/s. Correct option: D (25 m/s).",
+          "hi": "अंतिम वेग v = u + gt = 0 + 10 × 5 = 50 m/s। औसत चाल = (u + v) / 2 = 25 m/s। सही विकल्प: D (25 m/s)।"
+        }
+      },
+      {
+        "id": "question-18",
+        "label": "Q18",
+        "text": {
+          "en": "A cricket ball of mass 0.15 kg is thrown horizontally at 30 m/s from the top of a building. What is the ball's kinetic energy as it leaves the hand?",
+          "hi": "0.15 kg द्रव्यमान की एक क्रिकेट गेंद को इमारत की छत से 30 m/s की चाल से क्षैतिज रूप से फेंका जाता है। हाथ से छूटते समय गेंद की गतिज ऊर्जा क्या है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "text": {
+              "en": "90 J",
+              "hi": "90 J"
+            }
+          },
+          {
+            "key": "B",
+            "text": {
+              "en": "67.5 J",
+              "hi": "67.5 J"
+            }
+          },
+          {
+            "key": "C",
+            "text": {
+              "en": "45.5 J",
+              "hi": "45.5 J"
+            }
+          },
+          {
+            "key": "D",
+            "text": {
+              "en": "135 J",
+              "hi": "135 J"
+            }
+          }
+        ],
+        "answer": "B",
+        "explanation": {
+          "en": "KE = ½mv² = ½ × 0.15 × 30² = 0.075 × 900 = 67.5 J. Correct option: B (67.5 J).",
+          "hi": "गतिज ऊर्जा KE = ½mv² = ½ × 0.15 × 30² = 67.5 J। सही विकल्प: B (67.5 J)।"
+        }
+      },
+      {
+        "id": "question-19",
+        "label": "Q19",
+        "text": {
+          "en": "A student claims that two cars of equal mass, one moving at 40 km/h and another at 80 km/h, have the same kinetic energy if their engines provide the same power. What is the error in this reasoning?",
+          "hi": "एक छात्र दावा करता है कि समान द्रव्यमान की दो कारों, एक 40 km/h और दूसरी 80 km/h से चल रही है, की गतिज ऊर्जा समान होगी यदि उनके इंजन समान शक्ति प्रदान करते हैं। इस तर्क में क्या त्रुटि है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "text": {
+              "en": "Kinetic energy depends on the square of speed, not just on power supplied.",
+              "hi": "गतिज ऊर्जा चाल के वर्ग पर निर्भर करती है, न कि केवल प्रदान की गई शक्ति पर।"
+            }
+          },
+          {
+            "key": "B",
+            "text": {
+              "en": "The cars have equal energy if the engines are identical.",
+              "hi": "यदि इंजन समान हैं तो कारों की ऊर्जा समान होती है।"
+            }
+          },
+          {
+            "key": "C",
+            "text": {
+              "en": "Both cars have equal kinetic energy since both cover the same distance.",
+              "hi": "दोनों कारों की गतिज ऊर्जा समान है क्योंकि दोनों समान दूरी तय करती हैं।"
+            }
+          },
+          {
+            "key": "D",
+            "text": {
+              "en": "Power supplied determines energy, regardless of speed.",
+              "hi": "चाल की परवाह किए बिना प्रदान की गई शक्ति ऊर्जा निर्धारित करती है।"
+            }
+          }
+        ],
+        "answer": "A",
+        "explanation": {
+          "en": "Kinetic energy is given by KE = ½mv², so it depends on mass and the square of speed; doubling speed quadruples KE regardless of engine power. Correct option: A.",
+          "hi": "गतिज ऊर्जा (KE = ½mv²) चाल के वर्ग पर निर्भर करती है, न कि केवल इंजन की शक्ति पर। सही विकल्प: A।"
+        }
+      },
+      {
+        "id": "question-20",
+        "label": "Q20",
+        "text": {
+          "en": "A ball is placed at the edge of a table and left undisturbed. Which form of energy does the ball primarily possess due to its position, and what can happen if it is pushed off the table?",
+          "hi": "एक गेंद को मेज के किनारे पर रखकर बिना छेड़े छोड़ दिया जाता है। अपनी स्थिति के कारण गेंद में मुख्य रूप से किस प्रकार की ऊर्जा होती है, और यदि उसे मेज से धकेल दिया जाए तो क्या हो सकता है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "text": {
+              "en": "The ball possesses elastic potential energy due to its shape.",
+              "hi": "गेंद में इसके आकार के कारण प्रत्यास्थ स्थितिज ऊर्जा होती है।"
+            }
+          },
+          {
+            "key": "B",
+            "text": {
+              "en": "The ball possesses kinetic energy and will remain at rest unless a force acts on it.",
+              "hi": "गेंद में गतिज ऊर्जा होती है और जब तक कोई बल न लगे यह विराम में रहेगी।"
+            }
+          },
+          {
+            "key": "C",
+            "text": {
+              "en": "The ball possesses chemical energy and will release it when it falls.",
+              "hi": "गेंद में रासायनिक ऊर्जा होती है और गिरने पर वह उसे मुक्त करेगी।"
+            }
+          },
+          {
+            "key": "D",
+            "text": {
+              "en": "The ball possesses potential energy and will convert it to kinetic energy as it falls.",
+              "hi": "गेंद में स्थितिज ऊर्जा होती है और गिरते समय वह इसे गतिज ऊर्जा में परिवर्तित करेगी।"
+            }
+          }
+        ],
+        "answer": "D",
+        "explanation": {
+          "en": "Due to its elevated position on the table, the ball has gravitational potential energy, which converts into kinetic energy as it falls. Correct option: D.",
+          "hi": "ऊँचाई पर स्थित होने के कारण गेंद में गुरुत्वीय स्थितिज ऊर्जा होती है, जो गिरने पर गतिज ऊर्जा में बदल जाती है। सही विकल्प: D।"
+        }
+      },
+      {
+        "id": "question-21",
+        "label": "Q21",
+        "text": {
+          "en": "An object is placed on a shelf 2 m above the ground. If the shelf is raised to 4 m, what happens to the potential energy of the object?",
+          "hi": "एक वस्तु को जमीन से 2 m ऊपर एक शेल्फ पर रखा गया है। यदि शेल्फ को 4 m तक ऊपर उठाया जाए, तो वस्तु की स्थितिज ऊर्जा का क्या होगा?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "text": {
+              "en": "The potential energy remains the same",
+              "hi": "स्थितिज ऊर्जा समान रहती है"
+            }
+          },
+          {
+            "key": "B",
+            "text": {
+              "en": "The potential energy halves",
+              "hi": "स्थितिज ऊर्जा आधी हो जाती है"
+            }
+          },
+          {
+            "key": "C",
+            "text": {
+              "en": "The potential energy doubles",
+              "hi": "स्थितिज ऊर्जा दोगुनी हो जाती है"
+            }
+          },
+          {
+            "key": "D",
+            "text": {
+              "en": "The potential energy triples",
+              "hi": "स्थितिज ऊर्जा तीन गुनी हो जाती है"
+            }
+          }
+        ],
+        "answer": "C",
+        "explanation": {
+          "en": "Gravitational potential energy PE = mgh is directly proportional to height h; doubling height from 2 m to 4 m doubles the potential energy. Correct option: C.",
+          "hi": "स्थितिज ऊर्जा (PE = mgh) ऊँचाई के समानुपाती होती है; ऊँचाई 2 m से 4 m करने पर स्थितिज ऊर्जा दोगुनी हो जाती है। सही विकल्प: C।"
+        }
+      },
+      {
+        "id": "question-22",
+        "label": "Q22",
+        "text": {
+          "en": "What happens to the potential energy of an object if its mass is halved while its height above the ground remains constant?",
+          "hi": "यदि किसी वस्तु का द्रव्यमान आधा कर दिया जाए जबकि जमीन से उसकी ऊँचाई स्थिर रहे, तो उसकी स्थितिज ऊर्जा का क्या होगा?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "text": {
+              "en": "The potential energy is halved",
+              "hi": "स्थितिज ऊर्जा आधी हो जाती है"
+            }
+          },
+          {
+            "key": "B",
+            "text": {
+              "en": "The potential energy is doubled",
+              "hi": "स्थितिज ऊर्जा दोगुनी हो जाती है"
+            }
+          },
+          {
+            "key": "C",
+            "text": {
+              "en": "The potential energy becomes zero",
+              "hi": "स्थितिज ऊर्जा शून्य हो जाती है"
+            }
+          },
+          {
+            "key": "D",
+            "text": {
+              "en": "The potential energy remains unchanged",
+              "hi": "स्थितिज ऊर्जा अपरिवर्तित रहती है"
+            }
+          }
+        ],
+        "answer": "A",
+        "explanation": {
+          "en": "Since PE = mgh is directly proportional to mass m, halving the mass at constant height halves the potential energy. Correct option: A.",
+          "hi": "चूँकि स्थितिज ऊर्जा (PE = mgh) द्रव्यमान के समानुपाती होती है, द्रव्यमान आधा करने पर स्थितिज ऊर्जा भी आधी हो जाती है। सही विकल्प: A।"
+        }
+      },
+      {
+        "id": "question-23",
+        "label": "Q23",
+        "text": {
+          "en": "When a man pushes a wall but the wall does not move, what is the work done by the man on the wall?",
+          "hi": "जब कोई व्यक्ति दीवार को धक्का देता है लेकिन दीवार नहीं हिलती, तो व्यक्ति द्वारा दीवार पर किया गया कार्य क्या है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "text": {
+              "en": "Maximum work is done as the man uses full effort.",
+              "hi": "अधिकतम कार्य किया जाता है क्योंकि व्यक्ति पूरा प्रयास करता है।"
+            }
+          },
+          {
+            "key": "B",
+            "text": {
+              "en": "Zero work is done as there is no displacement of the wall.",
+              "hi": "शून्य कार्य किया जाता है क्योंकि दीवार का कोई विस्थापन नहीं होता।"
+            }
+          },
+          {
+            "key": "C",
+            "text": {
+              "en": "Negative work is done as the wall resists the push.",
+              "hi": "ऋणात्मक कार्य किया जाता है क्योंकि दीवार धक्के का विरोध करती है।"
+            }
+          },
+          {
+            "key": "D",
+            "text": {
+              "en": "Positive work is done as force is applied.",
+              "hi": "धनात्मक कार्य किया जाता है क्योंकि बल लगाया जाता है।"
+            }
+          }
+        ],
+        "answer": "B",
+        "explanation": {
+          "en": "Work done W = F × d; since displacement d = 0, work done is zero. Correct option: B.",
+          "hi": "किया गया कार्य W = F × d; चूँकि विस्थापन शून्य है, इसलिए किया गया कार्य शून्य है। सही विकल्प: B।"
+        }
+      },
+      {
+        "id": "question-24",
+        "label": "Q24",
+        "text": {
+          "en": "A student drags a suitcase on a flat airport floor. If the force applied and the distance moved both double, how does the work done change?",
+          "hi": "एक छात्र हवाई अड्डे के समतल फर्श पर सूटकेस खींचता है। यदि लगाया गया बल और तय की गई दूरी दोनों दोगुनी हो जाएँ, तो किए गए कार्य में क्या परिवर्तन होता है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "text": {
+              "en": "Work done becomes four times greater.",
+              "hi": "किया गया कार्य चार गुना अधिक हो जाता है।"
+            }
+          },
+          {
+            "key": "B",
+            "text": {
+              "en": "Work done halves.",
+              "hi": "किया गया कार्य आधा हो जाता है।"
+            }
+          },
+          {
+            "key": "C",
+            "text": {
+              "en": "Work done doubles.",
+              "hi": "किया गया कार्य दोगुना हो जाता है।"
+            }
+          },
+          {
+            "key": "D",
+            "text": {
+              "en": "Work done remains unchanged.",
+              "hi": "किया गया कार्य अपरिवर्तित रहता है।"
+            }
+          }
+        ],
+        "answer": "A",
+        "explanation": {
+          "en": "Work W = F × d. If both F and d are doubled, W' = (2F)(2d) = 4Fd, i.e., four times greater. Correct option: A.",
+          "hi": "कार्य W = F × d। बल और दूरी दोनों दोगुने करने पर W' = 2F × 2d = 4Fd, अर्थात कार्य चार गुना हो जाता है। सही विकल्प: A।"
+        }
+      },
+      {
+        "id": "question-25",
+        "label": "Q25",
+        "text": {
+          "en": "What happens to the work done if the displacement becomes zero despite a force being applied?",
+          "hi": "यदि बल लगाने के बावजूद विस्थापन शून्य हो जाए, तो किए गए कार्य का क्या होता है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "text": {
+              "en": "The work done increases.",
+              "hi": "किया गया कार्य बढ़ता है।"
+            }
+          },
+          {
+            "key": "B",
+            "text": {
+              "en": "The work done is zero.",
+              "hi": "किया गया कार्य शून्य होता है।"
+            }
+          },
+          {
+            "key": "C",
+            "text": {
+              "en": "The work done remains constant.",
+              "hi": "किया गया कार्य स्थिर रहता है।"
+            }
+          },
+          {
+            "key": "D",
+            "text": {
+              "en": "The work done decreases.",
+              "hi": "किया गया कार्य घटता है।"
+            }
+          }
+        ],
+        "answer": "B",
+        "explanation": {
+          "en": "Work done W = F × d × cosθ; when displacement d = 0, work done is zero. Correct option: B.",
+          "hi": "किया गया कार्य W = F × d × cosθ; विस्थापन शून्य होने पर किया गया कार्य शून्य होता है। सही विकल्प: B।"
+        }
+      },
+      {
+        "id": "question-26",
+        "label": "Q26",
+        "text": {
+          "en": "A sound wave travels from air into water. How does its frequency, speed, and wavelength change as it crosses the boundary?",
+          "hi": "एक ध्वनि तरंग हवा से पानी में प्रवेश करती है। सीमा पार करते समय इसकी आवृत्ति, चाल और तरंगदैर्ध्य में क्या परिवर्तन होता है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "text": {
+              "en": "Its frequency increases, speed remains the same, and wavelength decreases",
+              "hi": "इसकी आवृत्ति बढ़ती है, चाल समान रहती है, और तरंगदैर्ध्य घटती है"
+            }
+          },
+          {
+            "key": "B",
+            "text": {
+              "en": "Its frequency decreases, speed decreases, and wavelength increases",
+              "hi": "इसकी आवृत्ति घटती है, चाल घटती है, और तरंगदैर्ध्य बढ़ती है"
+            }
+          },
+          {
+            "key": "C",
+            "text": {
+              "en": "Its frequency remains constant, speed decreases, and wavelength decreases",
+              "hi": "इसकी आवृत्ति स्थिर रहती है, चाल घटती है, और तरंगदैर्ध्य घटती है"
+            }
+          },
+          {
+            "key": "D",
+            "text": {
+              "en": "Its frequency remains constant, speed increases, and wavelength increases",
+              "hi": "इसकी आवृत्ति स्थिर रहती है, चाल बढ़ती है, और तरंगदैर्ध्य बढ़ती है"
+            }
+          }
+        ],
+        "answer": "D",
+        "explanation": {
+          "en": "Frequency depends only on the source and remains constant; sound travels faster in water than in air, and since v = fλ, wavelength also increases. Correct option: D.",
+          "hi": "आवृत्ति स्रोत पर निर्भर करती है इसलिए स्थिर रहती है; पानी में ध्वनि की चाल हवा से अधिक होती है, अतः v = fλ के कारण तरंगदैर्ध्य भी बढ़ जाती है। सही विकल्प: D।"
+        }
+      },
+      {
+        "id": "question-27",
+        "label": "Q27",
+        "text": {
+          "en": "Which type of spherical mirror has its reflecting surface curved inwards, facing towards the centre of the sphere?",
+          "hi": "किस प्रकार के गोलीय दर्पण की परावर्तक सतह अंदर की ओर, गोले के केंद्र की ओर मुड़ी होती है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "text": {
+              "en": "Plane mirror",
+              "hi": "समतल दर्पण"
+            }
+          },
+          {
+            "key": "B",
+            "text": {
+              "en": "Convex mirror",
+              "hi": "उत्तल दर्पण"
+            }
+          },
+          {
+            "key": "C",
+            "text": {
+              "en": "Parabolic mirror",
+              "hi": "परवलयिक दर्पण"
+            }
+          },
+          {
+            "key": "D",
+            "text": {
+              "en": "Concave mirror",
+              "hi": "अवतल दर्पण"
+            }
+          }
+        ],
+        "answer": "D",
+        "explanation": {
+          "en": "A concave mirror has its reflecting surface curved inwards towards the center of the sphere. Correct option: D (Concave mirror).",
+          "hi": "अवतल दर्पण की परावर्तक सतह अंदर की ओर गोले के केंद्र की तरफ मुड़ी होती है। सही विकल्प: D (अवतल दर्पण)।"
+        }
+      },
+      {
+        "id": "question-28",
+        "label": "Q28",
+        "text": {
+          "en": "A solar cooker uses a mirror to concentrate sunlight onto a vessel. Which type of mirror is used and what property makes it suitable?",
+          "hi": "सौर कुकर में सूर्य के प्रकाश को बर्तन पर केंद्रित करने के लिए दर्पण का उपयोग किया जाता है। किस प्रकार के दर्पण का उपयोग किया जाता है और कौन-सा गुण इसे उपयुक्त बनाता है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "text": {
+              "en": "A concave mirror because it focuses parallel sunlight to a single point",
+              "hi": "अवतल दर्पण, क्योंकि यह समानांतर सूर्य के प्रकाश को एक बिंदु पर केंद्रित करता है"
+            }
+          },
+          {
+            "key": "B",
+            "text": {
+              "en": "A plane mirror because it reflects light uniformly",
+              "hi": "समतल दर्पण, क्योंकि यह प्रकाश को समान रूप से परावर्तित करता है"
+            }
+          },
+          {
+            "key": "C",
+            "text": {
+              "en": "A convex mirror because it spreads light over a large area",
+              "hi": "उत्तल दर्पण, क्योंकि यह प्रकाश को बड़े क्षेत्र में फैलाता है"
+            }
+          },
+          {
+            "key": "D",
+            "text": {
+              "en": "A convex mirror because it provides a wide field of view",
+              "hi": "उत्तल दर्पण, क्योंकि यह विस्तृत दृष्टि क्षेत्र प्रदान करता है"
+            }
+          }
+        ],
+        "answer": "A",
+        "explanation": {
+          "en": "A concave mirror converges parallel rays of sunlight to its focus, generating high heat for cooking. Correct option: A.",
+          "hi": "अवतल दर्पण सूर्य की समानांतर किरणों को एक बिंदु (फोकस) पर केंद्रित करता है, जिससे उच्च ऊष्मा उत्पन्न होती है। सही विकल्प: A।"
+        }
+      },
+      {
+        "id": "question-29",
+        "label": "Q29",
+        "text": {
+          "en": "A physicist uses a convex lens to focus sunlight onto a piece of paper and notices the smallest, brightest spot forms at a certain distance from the lens. Which property of the lens does this experiment help to determine?",
+          "hi": "एक भौतिक विज्ञानी सूर्य के प्रकाश को कागज के टुकड़े पर केंद्रित करने के लिए उत्तल लेंस का उपयोग करता है और देखता है कि लेंस से एक निश्चित दूरी पर सबसे छोटा, सबसे चमकीला धब्बा बनता है। यह प्रयोग लेंस के किस गुण को निर्धारित करने में मदद करता है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "text": {
+              "en": "The experiment helps to determine the focal length of the lens.",
+              "hi": "यह प्रयोग लेंस की फोकस दूरी निर्धारित करने में मदद करता है।"
+            }
+          },
+          {
+            "key": "B",
+            "text": {
+              "en": "The experiment helps to determine the diameter of the lens.",
+              "hi": "यह प्रयोग लेंस का व्यास निर्धारित करने में मदद करता है।"
+            }
+          },
+          {
+            "key": "C",
+            "text": {
+              "en": "The experiment helps to determine the principal axis of the lens.",
+              "hi": "यह प्रयोग लेंस का मुख्य अक्ष निर्धारित करने में मदद करता है।"
+            }
+          },
+          {
+            "key": "D",
+            "text": {
+              "en": "The experiment helps to determine the optical center of the lens.",
+              "hi": "यह प्रयोग लेंस का प्रकाशिक केंद्र निर्धारित करने में मदद करता है।"
+            }
+          }
+        ],
+        "answer": "A",
+        "explanation": {
+          "en": "Parallel rays from the distant sun converge at the principal focus of a convex lens; the distance from the lens to this sharp spot is its focal length. Correct option: A.",
+          "hi": "सूर्य से आने वाली समानांतर किरणें उत्तल लेंस के मुख्य फोकस पर केंद्रित होती हैं; लेंस से इस बिंदु की दूरी उसकी फोकस दूरी होती है। सही विकल्प: A।"
+        }
+      },
+      {
+        "id": "question-30",
+        "label": "Q30",
+        "text": {
+          "en": "If a convex mirror forms a point-sized image at its focus, where is the object located?",
+          "hi": "यदि एक उत्तल दर्पण अपने फोकस पर बिंदु के आकार का प्रतिबिंब बनाता है, तो वस्तु कहाँ स्थित है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "text": {
+              "en": "Between P and F",
+              "hi": "P और F के बीच"
+            }
+          },
+          {
+            "key": "B",
+            "text": {
+              "en": "At infinity",
+              "hi": "अनंत पर"
+            }
+          },
+          {
+            "key": "C",
+            "text": {
+              "en": "Between F and the pole",
+              "hi": "F और ध्रुव के बीच"
+            }
+          },
+          {
+            "key": "D",
+            "text": {
+              "en": "At the pole",
+              "hi": "ध्रुव पर"
+            }
+          }
+        ],
+        "answer": "B",
+        "explanation": {
+          "en": "When an object is at infinity, a convex mirror forms a virtual, erect, point-sized image at its principal focus. Correct option: B (At infinity).",
+          "hi": "जब वस्तु अनंत पर होती है, तो उत्तल दर्पण अपने फोकस पर बिंदु के आकार का आभासी प्रतिबिंब बनाता है। सही विकल्प: B (अनंत पर)।"
+        }
+      },
+      {
+        "id": "question-31",
+        "label": "Q31",
+        "text": {
+          "en": "How do rays parallel to the principal axis behave after reflection from a convex mirror?",
+          "hi": "उत्तल दर्पण से परावर्तन के बाद मुख्य अक्ष के समानांतर किरणें कैसा व्यवहार करती हैं?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "text": {
+              "en": "They appear to diverge from a point on the principal axis.",
+              "hi": "वे मुख्य अक्ष पर एक बिंदु से अपसरित होती हुई प्रतीत होती हैं।"
+            }
+          },
+          {
+            "key": "B",
+            "text": {
+              "en": "They pass through the centre of curvature.",
+              "hi": "वे वक्रता केंद्र से होकर गुजरती हैं।"
+            }
+          },
+          {
+            "key": "C",
+            "text": {
+              "en": "They get reflected back along the same path.",
+              "hi": "वे उसी पथ से वापस परावर्तित हो जाती हैं।"
+            }
+          },
+          {
+            "key": "D",
+            "text": {
+              "en": "They actually converge at the focus.",
+              "hi": "वे वास्तव में फोकस पर अभिसरित होती हैं।"
+            }
+          }
+        ],
+        "answer": "A",
+        "explanation": {
+          "en": "Parallel rays incident on a convex mirror diverge after reflection and appear to come from the principal focus on the principal axis. Correct option: A.",
+          "hi": "उत्तल दर्पण पर आपतित समानांतर किरणें परावर्तन के बाद मुख्य अक्ष पर स्थित फोकस से अपसरित होती हुई प्रतीत होती हैं। सही विकल्प: A।"
+        }
+      },
+      {
+        "id": "question-32",
+        "label": "Q32",
+        "text": {
+          "en": "When an object is placed at infinity in front of a convex mirror, what is the nature of the image formed?",
+          "hi": "जब किसी वस्तु को उत्तल दर्पण के सामने अनंत पर रखा जाता है, तो बनने वाले प्रतिबिंब की प्रकृति क्या होती है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "text": {
+              "en": "Virtual and erect",
+              "hi": "आभासी और सीधा"
+            }
+          },
+          {
+            "key": "B",
+            "text": {
+              "en": "Real and inverted",
+              "hi": "वास्तविक और उल्टा"
+            }
+          },
+          {
+            "key": "C",
+            "text": {
+              "en": "Real and erect",
+              "hi": "वास्तविक और सीधा"
+            }
+          },
+          {
+            "key": "D",
+            "text": {
+              "en": "Virtual and inverted",
+              "hi": "आभासी और उल्टा"
+            }
+          }
+        ],
+        "answer": "A",
+        "explanation": {
+          "en": "A convex mirror always forms a virtual and erect image, including when the object is at infinity. Correct option: A (Virtual and erect).",
+          "hi": "उत्तल दर्पण हमेशा आभासी और सीधा प्रतिबिंब बनाता है। सही विकल्प: A (आभासी और सीधा)।"
+        }
+      },
+      {
+        "id": "question-33",
+        "label": "Q33",
+        "text": {
+          "en": "A bi-convex lens forms a real, inverted image twice as large as the object. Where is the object located relative to the lens?",
+          "hi": "एक द्वि-उत्तल लेंस वस्तु से दोगुने आकार का वास्तविक, उल्टा प्रतिबिंब बनाता है। लेंस के सापेक्ष वस्तु कहाँ स्थित है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "text": {
+              "en": "At twice the focal length from the lens",
+              "hi": "लेंस से दोगुनी फोकस दूरी पर"
+            }
+          },
+          {
+            "key": "B",
+            "text": {
+              "en": "At the focal length from the lens",
+              "hi": "लेंस से फोकस दूरी पर"
+            }
+          },
+          {
+            "key": "C",
+            "text": {
+              "en": "Between one focal length and twice the focal length from the lens",
+              "hi": "लेंस से एक फोकस दूरी और दोगुनी फोकस दूरी के बीच"
+            }
+          },
+          {
+            "key": "D",
+            "text": {
+              "en": "Beyond twice the focal length from the lens",
+              "hi": "लेंस से दोगुनी फोकस दूरी से परे"
+            }
+          }
+        ],
+        "answer": "C",
+        "explanation": {
+          "en": "A convex lens forms a real, inverted, and magnified image when the object is placed between F and 2F. Correct option: C.",
+          "hi": "उत्तल लेंस वास्तविक, उल्टा और आवर्धित प्रतिबिंब तब बनाता है जब वस्तु F और 2F के बीच स्थित हो। सही विकल्प: C।"
+        }
+      },
+      {
+        "id": "question-34",
+        "label": "Q34",
+        "text": {
+          "en": "A student uses a convex lens to project an image of a tree onto a wall. If the image is found to be smaller than the tree, what can be inferred about the tree's position relative to the lens?",
+          "hi": "एक छात्र दीवार पर एक पेड़ का प्रतिबिंब प्रक्षेपित करने के लिए उत्तल लेंस का उपयोग करता है। यदि प्रतिबिंब पेड़ से छोटा पाया जाता है, तो लेंस के सापेक्ष पेड़ की स्थिति के बारे में क्या निष्कर्ष निकाला जा सकता है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "text": {
+              "en": "The tree is placed beyond twice the focal length (beyond 2F) of the lens.",
+              "hi": "पेड़ लेंस की दोगुनी फोकस दूरी से परे (2F से परे) स्थित है।"
+            }
+          },
+          {
+            "key": "B",
+            "text": {
+              "en": "The tree is between the lens and its focal point.",
+              "hi": "पेड़ लेंस और उसके फोकस बिंदु के बीच है।"
+            }
+          },
+          {
+            "key": "C",
+            "text": {
+              "en": "The tree is at the focal point of the lens.",
+              "hi": "पेड़ लेंस के फोकस बिंदु पर है।"
+            }
+          },
+          {
+            "key": "D",
+            "text": {
+              "en": "The tree is at twice the focal length from the lens.",
+              "hi": "पेड़ लेंस से दोगुनी फोकस दूरी पर है।"
+            }
+          }
+        ],
+        "answer": "A",
+        "explanation": {
+          "en": "A convex lens forms a real, inverted, and diminished image when the object is located beyond 2F. Correct option: A.",
+          "hi": "जब वस्तु उत्तल लेंस के 2F से परे होती है, तो वास्तविक, उल्टा और छोटा प्रतिबिंब बनता है। सही विकल्प: A।"
+        }
+      },
+      {
+        "id": "question-35",
+        "label": "Q35",
+        "text": {
+          "en": "What is the sign of the focal length for a convex lens as per the sign convention for spherical lenses?",
+          "hi": "गोलीय लेंसों के लिए चिह्न परिपाटी के अनुसार उत्तल लेंस की फोकस दूरी का चिह्न क्या होता है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "text": {
+              "en": "Negative",
+              "hi": "ऋणात्मक"
+            }
+          },
+          {
+            "key": "B",
+            "text": {
+              "en": "Zero",
+              "hi": "शून्य"
+            }
+          },
+          {
+            "key": "C",
+            "text": {
+              "en": "Variable",
+              "hi": "परिवर्तनीय"
+            }
+          },
+          {
+            "key": "D",
+            "text": {
+              "en": "Positive",
+              "hi": "धनात्मक"
+            }
+          }
+        ],
+        "answer": "D",
+        "explanation": {
+          "en": "By the New Cartesian Sign Convention, the focal length of a convex (converging) lens is always positive. Correct option: D (Positive).",
+          "hi": "नई कार्तीय चिह्न परिपाटी के अनुसार उत्तल लेंस की फोकस दूरी धनात्मक होती है। सही विकल्प: D (धनात्मक)।"
+        }
+      },
+      {
+        "id": "question-36",
+        "label": "Q36",
+        "text": {
+          "en": "A designer wants to create a device that spreads light from a small bulb to illuminate a wide area uniformly. Which lens should be used and why?",
+          "hi": "एक डिजाइनर ऐसा उपकरण बनाना चाहता है जो एक छोटे बल्ब से निकलने वाले प्रकाश को एक विस्तृत क्षेत्र में समान रूप से फैलाए। किस लेंस का उपयोग किया जाना चाहिए और क्यों?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "text": {
+              "en": "A convex lens, because it converges light rays",
+              "hi": "उत्तल लेंस, क्योंकि यह प्रकाश किरणों को अभिसरित करता है"
+            }
+          },
+          {
+            "key": "B",
+            "text": {
+              "en": "A plane glass, because it transmits light without bending",
+              "hi": "समतल काँच, क्योंकि यह प्रकाश को बिना मोड़े पार जाने देता है"
+            }
+          },
+          {
+            "key": "C",
+            "text": {
+              "en": "A prism, because it bends light at an angle",
+              "hi": "प्रिज्म, क्योंकि यह प्रकाश को एक कोण पर मोड़ता है"
+            }
+          },
+          {
+            "key": "D",
+            "text": {
+              "en": "A concave lens, because it diverges light rays outward",
+              "hi": "अवतल लेंस, क्योंकि यह प्रकाश किरणों को बाहर की ओर अपसरित करता है"
+            }
+          }
+        ],
+        "answer": "D",
+        "explanation": {
+          "en": "A concave lens is a diverging lens that spreads incoming light rays outward over a wider area. Correct option: D.",
+          "hi": "अवतल लेंस एक अपसारी लेंस है जो प्रकाश किरणों को बाहर की ओर फैलाता है। सही विकल्प: D।"
+        }
+      },
+      {
+        "id": "question-37",
+        "label": "Q37",
+        "text": {
+          "en": "When an object is placed at the center of curvature (C) of a concave mirror, what is the nature of the image formed?",
+          "hi": "जब किसी वस्तु को अवतल दर्पण के वक्रता केंद्र (C) पर रखा जाता है, तो बनने वाले प्रतिबिंब की प्रकृति क्या होती है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "text": {
+              "en": "Real and inverted",
+              "hi": "वास्तविक और उल्टा"
+            }
+          },
+          {
+            "key": "B",
+            "text": {
+              "en": "Enlarged and inverted",
+              "hi": "आवर्धित और उल्टा"
+            }
+          },
+          {
+            "key": "C",
+            "text": {
+              "en": "Virtual and erect",
+              "hi": "आभासी और सीधा"
+            }
+          },
+          {
+            "key": "D",
+            "text": {
+              "en": "Highly diminished, point-sized",
+              "hi": "अत्यधिक छोटा, बिंदु के आकार का"
+            }
+          }
+        ],
+        "answer": "A",
+        "explanation": {
+          "en": "When an object is placed at the center of curvature (C) of a concave mirror, a real, inverted, and same-sized image is formed at C. Correct option: A.",
+          "hi": "अवतल दर्पण के वक्रता केंद्र (C) पर रखी वस्तु का प्रतिबिंब C पर ही वास्तविक, उल्टा और समान आकार का बनता है। सही विकल्प: A।"
+        }
+      },
+      {
+        "id": "question-38",
+        "label": "Q38",
+        "text": {
+          "en": "If a point is located below the principal axis of a spherical mirror, what sign is assigned to its perpendicular distance according to the sign convention for spherical mirrors?",
+          "hi": "यदि कोई बिंदु गोलीय दर्पण के मुख्य अक्ष के नीचे स्थित है, तो गोलीय दर्पणों के लिए चिह्न परिपाटी के अनुसार उसकी लंबवत दूरी को कौन-सा चिह्न दिया जाता है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "text": {
+              "en": "Positive",
+              "hi": "धनात्मक"
+            }
+          },
+          {
+            "key": "B",
+            "text": {
+              "en": "Negative",
+              "hi": "ऋणात्मक"
+            }
+          },
+          {
+            "key": "C",
+            "text": {
+              "en": "Zero",
+              "hi": "शून्य"
+            }
+          },
+          {
+            "key": "D",
+            "text": {
+              "en": "Depends on mirror type",
+              "hi": "दर्पण के प्रकार पर निर्भर करता है"
+            }
+          }
+        ],
+        "answer": "B",
+        "explanation": {
+          "en": "According to the New Cartesian Sign Convention, distances measured perpendicular to and below the principal axis are taken as negative. Correct option: B (Negative).",
+          "hi": "नई कार्तीय चिह्न परिपाटी के अनुसार मुख्य अक्ष के नीचे की ओर लंबवत मापी गई दूरियाँ ऋणात्मक मानी जाती हैं। सही विकल्प: B (ऋणात्मक)।"
+        }
+      },
+      {
+        "id": "question-39",
+        "label": "Q39",
+        "text": {
+          "en": "When using the sign convention for spherical mirrors, which direction along the principal axis is considered positive?",
+          "hi": "गोलीय दर्पणों के लिए चिह्न परिपाटी का उपयोग करते समय मुख्य अक्ष के अनुदिश किस दिशा को धनात्मक माना जाता है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "text": {
+              "en": "To the right of the origin (along + x-axis)",
+              "hi": "मूल बिंदु के दाईं ओर (+x-अक्ष के अनुदिश)"
+            }
+          },
+          {
+            "key": "B",
+            "text": {
+              "en": "Downwards from the principal axis",
+              "hi": "मुख्य अक्ष से नीचे की ओर"
+            }
+          },
+          {
+            "key": "C",
+            "text": {
+              "en": "To the left of the origin (along - x-axis)",
+              "hi": "मूल बिंदु के बाईं ओर (-x-अक्ष के अनुदिश)"
+            }
+          },
+          {
+            "key": "D",
+            "text": {
+              "en": "Upwards from the principal axis",
+              "hi": "मुख्य अक्ष से ऊपर की ओर"
+            }
+          }
+        ],
+        "answer": "A",
+        "explanation": {
+          "en": "Distances measured to the right of the pole/origin (along the +x-axis, in the direction of incident light) are taken as positive. Correct option: A.",
+          "hi": "ध्रुव (मूल बिंदु) के दाईं ओर (+x-अक्ष के अनुदिश) मापी गई दूरियाँ धनात्मक मानी जाती हैं। सही विकल्प: A।"
+        }
+      },
+      {
+        "id": "question-40",
+        "label": "Q40",
+        "text": {
+          "en": "A dentist uses a mirror to obtain a large image of a patient's tooth. Which mirror should the dentist use and why?",
+          "hi": "एक दंत चिकित्सक रोगी के दाँत का बड़ा प्रतिबिंब प्राप्त करने के लिए दर्पण का उपयोग करता है। दंत चिकित्सक को किस दर्पण का उपयोग करना चाहिए और क्यों?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "text": {
+              "en": "Plane mirror, because it gives a real image",
+              "hi": "समतल दर्पण, क्योंकि यह वास्तविक प्रतिबिंब देता है"
+            }
+          },
+          {
+            "key": "B",
+            "text": {
+              "en": "Spherical mirror, because it gives a virtual image",
+              "hi": "गोलीय दर्पण, क्योंकि यह आभासी प्रतिबिंब देता है"
+            }
+          },
+          {
+            "key": "C",
+            "text": {
+              "en": "Concave mirror, because it gives a magnified image",
+              "hi": "अवतल दर्पण, क्योंकि यह आवर्धित प्रतिबिंब देता है"
+            }
+          },
+          {
+            "key": "D",
+            "text": {
+              "en": "Convex mirror, because it gives a magnified image",
+              "hi": "उत्तल दर्पण, क्योंकि यह आवर्धित प्रतिबिंब देता है"
+            }
+          }
+        ],
+        "answer": "C",
+        "explanation": {
+          "en": "A concave mirror forms a virtual, erect, and magnified image when the object (tooth) is placed within its focal length. Correct option: C.",
+          "hi": "अवतल दर्पण फोकस के भीतर स्थित वस्तु का बड़ा (आवर्धित) और सीधा प्रतिबिंब बनाता है, इसलिए दंत चिकित्सक इसका उपयोग करते हैं। सही विकल्प: C।"
+        }
+      },
+      {
+        "id": "question-41",
+        "label": "Q41",
+        "text": {
+          "en": "When a light ray enters a rectangular glass slab obliquely from air, what happens to its direction at the first interface?",
+          "hi": "जब कोई प्रकाश किरण हवा से तिरछी होकर एक आयताकार काँच के स्लैब में प्रवेश करती है, तो पहले अंतरापृष्ठ पर उसकी दिशा का क्या होता है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "text": {
+              "en": "It bends towards the normal",
+              "hi": "यह अभिलंब की ओर मुड़ जाती है"
+            }
+          },
+          {
+            "key": "B",
+            "text": {
+              "en": "It gets reflected back",
+              "hi": "यह वापस परावर्तित हो जाती है"
+            }
+          },
+          {
+            "key": "C",
+            "text": {
+              "en": "It travels straight",
+              "hi": "यह सीधी चलती है"
+            }
+          },
+          {
+            "key": "D",
+            "text": {
+              "en": "It bends away from the normal",
+              "hi": "यह अभिलंब से दूर मुड़ जाती है"
+            }
+          }
+        ],
+        "answer": "A",
+        "explanation": {
+          "en": "When light travels from a rarer medium (air) to a denser medium (glass), it slows down and bends towards the normal. Correct option: A.",
+          "hi": "जब प्रकाश विरल माध्यम (वायु) से सघन माध्यम (काँच) में प्रवेश करता है, तो वह अभिलंब की ओर मुड़ जाता है। सही विकल्प: A।"
+        }
+      },
+      {
+        "id": "question-42",
+        "label": "Q42",
+        "text": {
+          "en": "If a material has an absolute refractive index of 1.7, what does this imply about the speed of light in that material compared to vacuum?",
+          "hi": "यदि किसी पदार्थ का निरपेक्ष अपवर्तनांक 1.7 है, तो निर्वात की तुलना में उस पदार्थ में प्रकाश की चाल के बारे में इसका क्या अर्थ है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "text": {
+              "en": "Light travels 1.7 times faster in the material than in vacuum.",
+              "hi": "प्रकाश उस पदार्थ में निर्वात की तुलना में 1.7 गुना तेज चलता है।"
+            }
+          },
+          {
+            "key": "B",
+            "text": {
+              "en": "Light travels 1.7 times slower in the material than in vacuum.",
+              "hi": "प्रकाश उस पदार्थ में निर्वात की तुलना में 1.7 गुना धीमा चलता है।"
+            }
+          },
+          {
+            "key": "C",
+            "text": {
+              "en": "The speed difference cannot be determined from this value.",
+              "hi": "इस मान से चाल का अंतर निर्धारित नहीं किया जा सकता।"
+            }
+          },
+          {
+            "key": "D",
+            "text": {
+              "en": "Light travels at the same speed in both.",
+              "hi": "प्रकाश दोनों में समान चाल से चलता है।"
+            }
+          }
+        ],
+        "answer": "B",
+        "explanation": {
+          "en": "Refractive index n = c / v, so v = c / 1.7, meaning light travels 1.7 times slower in the material than in vacuum. Correct option: B.",
+          "hi": "अपवर्तनांक n = c / v होता है, अतः v = c / 1.7, जिसका अर्थ है कि उस पदार्थ में प्रकाश निर्वात की तुलना में 1.7 गुना धीमा चलता है। सही विकल्प: B।"
+        }
+      },
+      {
+        "id": "question-43",
+        "label": "Q43",
+        "text": {
+          "en": "A security mirror in a store is required to provide a wide field of view and always form diminished, upright images regardless of the position of objects. Which type of mirror and principle should be used for its design?",
+          "hi": "एक दुकान में सुरक्षा दर्पण को विस्तृत दृष्टि क्षेत्र प्रदान करना आवश्यक है और वस्तुओं की स्थिति की परवाह किए बिना हमेशा छोटे, सीधे प्रतिबिंब बनाने चाहिए। इसके डिजाइन के लिए किस प्रकार के दर्पण और सिद्धांत का उपयोग किया जाना चाहिए?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "text": {
+              "en": "Concave mirror using the mirror formula for real, inverted images",
+              "hi": "वास्तविक, उल्टे प्रतिबिंबों के लिए दर्पण सूत्र का उपयोग करने वाला अवतल दर्पण"
+            }
+          },
+          {
+            "key": "B",
+            "text": {
+              "en": "Convex mirror using the mirror formula for virtual, diminished images",
+              "hi": "आभासी, छोटे प्रतिबिंबों के लिए दर्पण सूत्र का उपयोग करने वाला उत्तल दर्पण"
+            }
+          },
+          {
+            "key": "C",
+            "text": {
+              "en": "Concave mirror for magnification",
+              "hi": "आवर्धन के लिए अवतल दर्पण"
+            }
+          },
+          {
+            "key": "D",
+            "text": {
+              "en": "Plane mirror for undistorted images",
+              "hi": "अविकृत प्रतिबिंबों के लिए समतल दर्पण"
+            }
+          }
+        ],
+        "answer": "B",
+        "explanation": {
+          "en": "A convex mirror provides a wider field of view and always produces virtual, erect, and diminished images regardless of object distance. Correct option: B.",
+          "hi": "उत्तल दर्पण विस्तृत दृष्टि क्षेत्र देता है और सदैव आभासी, सीधा तथा छोटा प्रतिबिंब बनाता है। सही विकल्प: B।"
+        }
+      },
+      {
+        "id": "question-44",
+        "label": "Q44",
+        "text": {
+          "en": "What does Snell's law of refraction state about the ratio of the sine of the angle of incidence to the sine of the angle of refraction for a given colour and pair of media?",
+          "hi": "स्नेल का अपवर्तन नियम किसी दिए गए रंग और माध्यमों के युग्म के लिए आपतन कोण की ज्या (sine) और अपवर्तन कोण की ज्या के अनुपात के बारे में क्या कहता है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "text": {
+              "en": "It depends on the type of mirror.",
+              "hi": "यह दर्पण के प्रकार पर निर्भर करता है।"
+            }
+          },
+          {
+            "key": "B",
+            "text": {
+              "en": "It changes with the angle of incidence.",
+              "hi": "यह आपतन कोण के साथ बदलता है।"
+            }
+          },
+          {
+            "key": "C",
+            "text": {
+              "en": "It varies with the normal.",
+              "hi": "यह अभिलंब के साथ बदलता है।"
+            }
+          },
+          {
+            "key": "D",
+            "text": {
+              "en": "It remains constant.",
+              "hi": "यह स्थिर रहता है।"
+            }
+          }
+        ],
+        "answer": "D",
+        "explanation": {
+          "en": "Snell's law states that sin(i) / sin(r) = constant (refractive index) for a given colour of light and pair of media. Correct option: D.",
+          "hi": "स्नेल के नियम के अनुसार किसी दिए गए रंग और माध्यमों के युग्म के लिए sin(i) / sin(r) का अनुपात स्थिर रहता है। सही विकल्प: D।"
+        }
+      },
+      {
+        "id": "question-45",
+        "label": "Q45",
+        "text": {
+          "en": "If atmospheric refraction did not occur, which change would be most noticeable during the observation of stars from Earth?",
+          "hi": "यदि वायुमंडलीय अपवर्तन न होता, तो पृथ्वी से तारों के प्रेक्षण के दौरान कौन-सा परिवर्तन सबसे अधिक स्पष्ट होता?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "text": {
+              "en": "Stars would disappear from the night sky.",
+              "hi": "तारे रात के आकाश से गायब हो जाते।"
+            }
+          },
+          {
+            "key": "B",
+            "text": {
+              "en": "Stars would not twinkle; their light would remain steady.",
+              "hi": "तारे टिमटिमाते नहीं; उनका प्रकाश स्थिर रहता।"
+            }
+          },
+          {
+            "key": "C",
+            "text": {
+              "en": "Stars would change color rapidly.",
+              "hi": "तारे तेजी से रंग बदलते।"
+            }
+          },
+          {
+            "key": "D",
+            "text": {
+              "en": "Planets would twinkle like stars.",
+              "hi": "ग्रह तारों की तरह टिमटिमाते।"
+            }
+          }
+        ],
+        "answer": "B",
+        "explanation": {
+          "en": "Twinkling of stars is caused by continuous atmospheric refraction of starlight; without it, stars would appear steady. Correct option: B.",
+          "hi": "तारों का टिमटिमाना वायुमंडलीय अपवर्तन के कारण होता है; इसके बिना तारों का प्रकाश स्थिर दिखाई देता। सही विकल्प: B।"
+        }
+      },
+      {
+        "id": "question-46",
+        "label": "Q46",
+        "text": {
+          "en": "A scientist wants to demonstrate that dispersion depends on wavelength. She shines monochromatic red light through a prism. What does she observe and why?",
+          "hi": "एक वैज्ञानिक यह दर्शाना चाहती है कि वर्ण विक्षेपण तरंगदैर्ध्य पर निर्भर करता है। वह एकवर्णी लाल प्रकाश को प्रिज्म से गुजारती है। वह क्या देखती है और क्यों?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "text": {
+              "en": "Only a single red ray emerges; no spectrum forms because there is only one wavelength",
+              "hi": "केवल एक एकल लाल किरण बाहर निकलती है; कोई स्पेक्ट्रम नहीं बनता क्योंकि इसमें केवल एक तरंगदैर्ध्य है"
+            }
+          },
+          {
+            "key": "B",
+            "text": {
+              "en": "Red light is absorbed, so nothing emerges",
+              "hi": "लाल प्रकाश अवशोषित हो जाता है, इसलिए कुछ भी बाहर नहीं निकलता"
+            }
+          },
+          {
+            "key": "C",
+            "text": {
+              "en": "A full spectrum appears, showing all colors",
+              "hi": "सभी रंगों को दर्शाता हुआ एक पूर्ण स्पेक्ट्रम दिखाई देता है"
+            }
+          },
+          {
+            "key": "D",
+            "text": {
+              "en": "Multiple red rays emerge, each at a different angle",
+              "hi": "अनेक लाल किरणें अलग-अलग कोणों पर बाहर निकलती हैं"
+            }
+          }
+        ],
+        "answer": "A",
+        "explanation": {
+          "en": "Dispersion requires multiple wavelengths refracting by different amounts; monochromatic red light has a single wavelength, so it only bends without splitting into a spectrum. Correct option: A.",
+          "hi": "वर्ण विक्षेपण के लिए विभिन्न तरंगदैर्ध्य की आवश्यकता होती है; एकवर्णी लाल प्रकाश में केवल एक तरंगदैर्ध्य होने के कारण कोई स्पेक्ट्रम नहीं बनता। सही विकल्प: A।"
+        }
+      },
+      {
+        "id": "question-47",
+        "label": "Q47",
+        "text": {
+          "en": "A young child is diagnosed with both myopia and hypermetropia in different eyes. What is the most appropriate corrective approach?",
+          "hi": "एक छोटे बच्चे की अलग-अलग आँखों में निकट दृष्टि दोष (मायोपिया) और दूर दृष्टि दोष (हाइपरमेट्रोपिया) दोनों का निदान किया गया है। सबसे उपयुक्त सुधारात्मक उपाय क्या है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "text": {
+              "en": "Using cylindrical lenses in both eyes",
+              "hi": "दोनों आँखों में बेलनाकार लेंस का उपयोग करना"
+            }
+          },
+          {
+            "key": "B",
+            "text": {
+              "en": "Providing identical convex lenses for both eyes",
+              "hi": "दोनों आँखों के लिए समान उत्तल लेंस प्रदान करना"
+            }
+          },
+          {
+            "key": "C",
+            "text": {
+              "en": "Providing glasses with different lenses for each eye (concave for one, convex for the other)",
+              "hi": "प्रत्येक आँख के लिए अलग-अलग लेंस वाला चश्मा प्रदान करना (एक के लिए अवतल, दूसरी के लिए उत्तल)"
+            }
+          },
+          {
+            "key": "D",
+            "text": {
+              "en": "Using bifocal lenses in both eyes",
+              "hi": "दोनों आँखों में द्विफोकसी (बायफोकल) लेंस का उपयोग करना"
+            }
+          }
+        ],
+        "answer": "C",
+        "explanation": {
+          "en": "Myopia is corrected with a concave lens and hypermetropia with a convex lens; when present in different eyes, each eye needs its respective lens. Correct option: C.",
+          "hi": "निकट दृष्टि दोष के लिए अवतल लेंस और दूर दृष्टि दोष के लिए उत्तल लेंस का उपयोग होता है; अलग-अलग आँखों में होने पर प्रत्येक आँख के लिए उपयुक्त अलग लेंस दिया जाता है। सही विकल्प: C।"
+        }
+      },
+      {
+        "id": "question-48",
+        "label": "Q48",
+        "text": {
+          "en": "A person with both myopia and hypermetropia is most likely to use which type of lens?",
+          "hi": "निकट दृष्टि दोष (मायोपिया) और दूर दृष्टि दोष (हाइपरमेट्रोपिया) दोनों से पीड़ित व्यक्ति के किस प्रकार के लेंस का उपयोग करने की सबसे अधिक संभावना है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "text": {
+              "en": "Concave lens",
+              "hi": "अवतल लेंस"
+            }
+          },
+          {
+            "key": "B",
+            "text": {
+              "en": "Convex lens",
+              "hi": "उत्तल लेंस"
+            }
+          },
+          {
+            "key": "C",
+            "text": {
+              "en": "Bi-focal lens",
+              "hi": "द्विफोकसी (बाय-फोकल) लेंस"
+            }
+          },
+          {
+            "key": "D",
+            "text": {
+              "en": "Cylindrical lens",
+              "hi": "बेलनाकार लेंस"
+            }
+          }
+        ],
+        "answer": "C",
+        "explanation": {
+          "en": "A bi-focal lens contains both a concave portion (for distant vision) and a convex portion (for near vision). Correct option: C (Bi-focal lens).",
+          "hi": "द्विफोकसी लेंस में दूर की दृष्टि के लिए अवतल और निकट की दृष्टि के लिए उत्तल दोनों भाग होते हैं। सही विकल्प: C (द्विफोकसी लेंस)।"
+        }
+      },
+      {
+        "id": "question-49",
+        "label": "Q49",
+        "text": {
+          "en": "If the current in a wire is 2 amperes, how much charge flows through a cross-section in 5 seconds?",
+          "hi": "यदि किसी तार में धारा 2 एम्पियर है, तो 5 सेकंड में अनुप्रस्थ काट से कितना आवेश प्रवाहित होगा?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "text": {
+              "en": "2.5 coulombs",
+              "hi": "2.5 कूलॉम"
+            }
+          },
+          {
+            "key": "B",
+            "text": {
+              "en": "10 coulombs",
+              "hi": "10 कूलॉम"
+            }
+          },
+          {
+            "key": "C",
+            "text": {
+              "en": "7 coulombs",
+              "hi": "7 कूलॉम"
+            }
+          },
+          {
+            "key": "D",
+            "text": {
+              "en": "0.4 coulombs",
+              "hi": "0.4 कूलॉम"
+            }
+          }
+        ],
+        "answer": "B",
+        "explanation": {
+          "en": "Charge Q = I × t = 2 A × 5 s = 10 coulombs. Correct option: B (10 coulombs).",
+          "hi": "आवेश Q = I × t = 2 A × 5 s = 10 कूलॉम। सही विकल्प: B (10 कूलॉम)।"
+        }
+      },
+      {
+        "id": "question-50",
+        "label": "Q50",
+        "text": {
+          "en": "A technician needs to connect a new appliance in a domestic circuit to ensure it receives full voltage and can be operated independently. What should the technician do?",
+          "hi": "एक तकनीशियन को घरेलू परिपथ में एक नया उपकरण जोड़ना है ताकि उसे पूर्ण वोल्टेज मिले और उसे स्वतंत्र रूप से चलाया जा सके। तकनीशियन को क्या करना चाहिए?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "text": {
+              "en": "Connect the appliance only to the neutral wire",
+              "hi": "उपकरण को केवल उदासीन (न्यूट्रल) तार से जोड़ें"
+            }
+          },
+          {
+            "key": "B",
+            "text": {
+              "en": "Connect the appliance in series with existing appliances",
+              "hi": "उपकरण को मौजूदा उपकरणों के साथ श्रेणीक्रम में जोड़ें"
+            }
+          },
+          {
+            "key": "C",
+            "text": {
+              "en": "Connect the appliance only to the earth wire",
+              "hi": "उपकरण को केवल भूसंपर्क (अर्थ) तार से जोड़ें"
+            }
+          },
+          {
+            "key": "D",
+            "text": {
+              "en": "Connect the appliance in parallel with existing appliances",
+              "hi": "उपकरण को मौजूदा उपकरणों के साथ समानांतर क्रम में जोड़ें"
+            }
+          }
+        ],
+        "answer": "D",
+        "explanation": {
+          "en": "Connecting appliances in parallel ensures each receives the full supply voltage and can be switched on/off independently. Correct option: D.",
+          "hi": "उपकरणों को समानांतर क्रम में जोड़ने से प्रत्येक उपकरण को पूर्ण वोल्टेज मिलता है और उन्हें स्वतंत्र रूप से संचालित किया जा सकता है। सही विकल्प: D।"
+        }
+      },
+      {
+        "id": "question-51",
+        "label": "Q51",
+        "text": {
+          "en": "What role does the earth wire play in the safety of domestic appliances with metallic bodies?",
+          "hi": "धातु के आवरण वाले घरेलू उपकरणों की सुरक्षा में भूसंपर्क (अर्थ) तार की क्या भूमिका होती है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "text": {
+              "en": "It increases the appliance's voltage",
+              "hi": "यह उपकरण का वोल्टेज बढ़ाता है"
+            }
+          },
+          {
+            "key": "B",
+            "text": {
+              "en": "It provides a low-resistance path for leakage current",
+              "hi": "यह क्षरण (लीकेज) धारा के लिए कम-प्रतिरोध का मार्ग प्रदान करता है"
+            }
+          },
+          {
+            "key": "C",
+            "text": {
+              "en": "It controls the current flow",
+              "hi": "यह धारा के प्रवाह को नियंत्रित करता है"
+            }
+          },
+          {
+            "key": "D",
+            "text": {
+              "en": "It prevents the fuse from melting",
+              "hi": "यह फ्यूज को पिघलने से रोकता है"
+            }
+          }
+        ],
+        "answer": "B",
+        "explanation": {
+          "en": "The earth wire provides a low-resistance conducting path to the ground for any leakage current, preventing electric shock. Correct option: B.",
+          "hi": "अर्थ तार क्षरण (लीकेज) धारा को पृथ्वी तक पहुँचाने के लिए कम-प्रतिरोध का मार्ग प्रदान करता है, जिससे विद्युत झटके से सुरक्षा मिलती है। सही विकल्प: B।"
+        }
+      },
+      {
+        "id": "question-52",
+        "label": "Q52",
+        "text": {
+          "en": "Why does a torch bulb glow only when the switch is turned on?",
+          "hi": "टॉर्च का बल्ब केवल तभी क्यों जलता है जब स्विच चालू (ऑन) किया जाता है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "text": {
+              "en": "Because the battery is charged",
+              "hi": "क्योंकि बैटरी चार्ज होती है"
+            }
+          },
+          {
+            "key": "B",
+            "text": {
+              "en": "Because the switch completes the circuit, allowing current to flow",
+              "hi": "क्योंकि स्विच परिपथ को पूरा करता है, जिससे धारा प्रवाहित हो पाती है"
+            }
+          },
+          {
+            "key": "C",
+            "text": {
+              "en": "Because the bulb is in series with the cell",
+              "hi": "क्योंकि बल्ब सेल के साथ श्रेणीक्रम में होता है"
+            }
+          },
+          {
+            "key": "D",
+            "text": {
+              "en": "Because the bulb is functional",
+              "hi": "क्योंकि बल्ब कार्यशील होता है"
+            }
+          }
+        ],
+        "answer": "B",
+        "explanation": {
+          "en": "Turning on the switch closes the conducting loop, completing the electric circuit so current can flow through the bulb. Correct option: B.",
+          "hi": "स्विच चालू करने पर विद्युत परिपथ पूरा हो जाता है, जिससे बल्ब में धारा प्रवाहित होती है। सही विकल्प: B।"
+        }
+      },
+      {
+        "id": "question-53",
+        "label": "Q53",
+        "text": {
+          "en": "What is the reason why electrons move in a conducting wire when connected to a battery, but not when the wire is left untouched?",
+          "hi": "क्या कारण है कि चालक तार को बैटरी से जोड़ने पर इलेक्ट्रॉन गति करने लगते हैं, लेकिन तार को बिना छुए छोड़ देने पर नहीं?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "text": {
+              "en": "Wire is made of copper",
+              "hi": "तार ताँबे का बना होता है"
+            }
+          },
+          {
+            "key": "B",
+            "text": {
+              "en": "Electrons have intrinsic energy for movement",
+              "hi": "इलेक्ट्रॉनों में गति के लिए आंतरिक ऊर्जा होती है"
+            }
+          },
+          {
+            "key": "C",
+            "text": {
+              "en": "Gravity acts on electrons in the wire",
+              "hi": "तार में इलेक्ट्रॉनों पर गुरुत्वाकर्षण कार्य करता है"
+            }
+          },
+          {
+            "key": "D",
+            "text": {
+              "en": "A battery creates a potential difference that sets electrons in motion",
+              "hi": "बैटरी एक विभवांतर उत्पन्न करती है जो इलेक्ट्रॉनों को गति प्रदान करता है"
+            }
+          }
+        ],
+        "answer": "D",
+        "explanation": {
+          "en": "A battery sets up a potential difference across the ends of the conductor, driving free electrons to drift and produce electric current. Correct option: D.",
+          "hi": "बैटरी तार के सिरों पर विभवांतर उत्पन्न करती है, जिससे इलेक्ट्रॉन गति करने लगते हैं और विद्युत धारा प्रवाहित होती है। सही विकल्प: D।"
+        }
+      },
+      {
+        "id": "question-54",
+        "label": "Q54",
+        "text": {
+          "en": "A device operates at 2 amperes current and 220 volts potential difference for 5 hours. How much electrical energy does it consume, expressed in kilowatt hours (kWh)?",
+          "hi": "एक उपकरण 5 घंटे तक 2 एम्पियर धारा और 220 वोल्ट विभवांतर पर कार्य करता है। यह किलोवाट-घंटा (kWh) में कितनी विद्युत ऊर्जा की खपत करता है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "text": {
+              "en": "0.22 kWh",
+              "hi": "0.22 kWh"
+            }
+          },
+          {
+            "key": "B",
+            "text": {
+              "en": "2.2 kWh",
+              "hi": "2.2 kWh"
+            }
+          },
+          {
+            "key": "C",
+            "text": {
+              "en": "5 kWh",
+              "hi": "5 kWh"
+            }
+          },
+          {
+            "key": "D",
+            "text": {
+              "en": "1.1 kWh",
+              "hi": "1.1 kWh"
+            }
+          }
+        ],
+        "answer": "B",
+        "explanation": {
+          "en": "Power P = V × I = 220 × 2 = 440 W = 0.44 kW. Energy E = P × t = 0.44 kW × 5 h = 2.2 kWh. Correct option: B (2.2 kWh).",
+          "hi": "शक्ति P = V × I = 220 × 2 = 440 W = 0.44 kW। ऊर्जा E = P × t = 0.44 × 5 = 2.2 kWh। सही विकल्प: B (2.2 kWh)।"
+        }
+      },
+      {
+        "id": "question-55",
+        "label": "Q55",
+        "text": {
+          "en": "An electric refrigerator has a power rating of 500 W and is used for 6 hours each day. If the cost of electrical energy is ₹4.00 per kilowatt-hour, what will be the total cost of operating the refrigerator for 30 days?",
+          "hi": "एक विद्युत रेफ्रिजरेटर की शक्ति रेटिंग 500 W है और इसका उपयोग प्रतिदिन 6 घंटे किया जाता है। यदि विद्युत ऊर्जा की लागत ₹4.00 प्रति किलोवाट-घंटा है, तो 30 दिनों तक रेफ्रिजरेटर चलाने की कुल लागत क्या होगी?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "text": {
+              "en": "₹180",
+              "hi": "₹180"
+            }
+          },
+          {
+            "key": "B",
+            "text": {
+              "en": "₹360",
+              "hi": "₹360"
+            }
+          },
+          {
+            "key": "C",
+            "text": {
+              "en": "₹300",
+              "hi": "₹300"
+            }
+          },
+          {
+            "key": "D",
+            "text": {
+              "en": "₹240",
+              "hi": "₹240"
+            }
+          }
+        ],
+        "answer": "B",
+        "explanation": {
+          "en": "Total energy = 0.5 kW × 6 h/day × 30 days = 90 kWh. Total cost = 90 × ₹4.00 = ₹360. Correct option: B (₹360).",
+          "hi": "कुल ऊर्जा = 0.5 kW × 6 घंटे/दिन × 30 दिन = 90 kWh। कुल लागत = 90 × ₹4.00 = ₹360। सही विकल्प: B (₹360)।"
+        }
+      },
+      {
+        "id": "question-56",
+        "label": "Q56",
+        "text": {
+          "en": "A room heater and an electric bulb both convert electrical energy to heat, but why does only the bulb emit significant visible light?",
+          "hi": "रूम हीटर और विद्युत बल्ब दोनों विद्युत ऊर्जा को ऊष्मा में परिवर्तित करते हैं, लेकिन केवल बल्ब ही पर्याप्त दृश्य प्रकाश क्यों उत्सर्जित करता है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "text": {
+              "en": "The heater is made of a different material",
+              "hi": "हीटर अलग सामग्री से बना होता है"
+            }
+          },
+          {
+            "key": "B",
+            "text": {
+              "en": "The bulb's filament reaches a higher temperature, emitting visible light",
+              "hi": "बल्ब का तंतु (फिलामेंट) अधिक उच्च तापमान तक पहुँचता है, जिससे दृश्य प्रकाश उत्सर्जित होता है"
+            }
+          },
+          {
+            "key": "C",
+            "text": {
+              "en": "The heater uses magnetic effect instead of heating effect",
+              "hi": "हीटर तापीय प्रभाव के बजाय चुंबकीय प्रभाव का उपयोग करता है"
+            }
+          },
+          {
+            "key": "D",
+            "text": {
+              "en": "The circuit design is different",
+              "hi": "परिपथ की बनावट अलग होती है"
+            }
+          }
+        ],
+        "answer": "B",
+        "explanation": {
+          "en": "The tungsten filament in an incandescent bulb reaches a very high temperature (around 2500–3000 K), causing it to glow brightly and emit visible light. Correct option: B.",
+          "hi": "बल्ब का तंतु बहुत उच्च तापमान पर गर्म हो जाता है, जिसके कारण वह दृश्य प्रकाश उत्सर्जित करता है। सही विकल्प: B।"
+        }
+      },
+      {
+        "id": "question-57",
+        "label": "Q57",
+        "text": {
+          "en": "If an ammeter reading increases when a thicker wire replaces a thinner one of the same material and length, what is the most likely reason?",
+          "hi": "यदि समान पदार्थ और लंबाई के पतले तार के स्थान पर मोटा तार लगाने पर एमीटर का पाठ्यांक बढ़ जाता है, तो इसका सबसे संभावित कारण क्या है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "text": {
+              "en": "The wire's resistivity increased",
+              "hi": "तार की प्रतिरोधकता बढ़ गई"
+            }
+          },
+          {
+            "key": "B",
+            "text": {
+              "en": "The wire's length is shorter",
+              "hi": "तार की लंबाई कम है"
+            }
+          },
+          {
+            "key": "C",
+            "text": {
+              "en": "The resistance of the thicker wire is lower, allowing more current",
+              "hi": "मोटे तार का प्रतिरोध कम होता है, जिससे अधिक धारा प्रवाहित होती है"
+            }
+          },
+          {
+            "key": "D",
+            "text": {
+              "en": "The voltage across the wire decreased",
+              "hi": "तार के सिरों पर वोल्टेज घट गया"
+            }
+          }
+        ],
+        "answer": "C",
+        "explanation": {
+          "en": "Resistance is inversely proportional to cross-sectional area (R = ρl/A); a thicker wire has lower resistance, allowing more current to flow. Correct option: C.",
+          "hi": "प्रतिरोध अनुप्रस्थ काट के क्षेत्रफल के व्युत्क्रमानुपाती (R = ρl/A) होता है; मोटे तार का प्रतिरोध कम होने से अधिक धारा प्रवाहित होती है। सही विकल्प: C।"
+        }
+      },
+      {
+        "id": "question-58",
+        "label": "Q58",
+        "text": {
+          "en": "In a parallel combination of three resistors, which statement correctly describes the total current in the circuit?",
+          "hi": "तीन प्रतिरोधकों के समानांतर संयोजन में, परिपथ में कुल धारा का सही वर्णन कौन-सा कथन करता है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "text": {
+              "en": "It is the average of the currents through each resistor",
+              "hi": "यह प्रत्येक प्रतिरोधक से बहने वाली धाराओं का औसत होती है"
+            }
+          },
+          {
+            "key": "B",
+            "text": {
+              "en": "It is equal to the current through the resistor with the lowest resistance",
+              "hi": "यह सबसे कम प्रतिरोध वाले प्रतिरोधक से बहने वाली धारा के बराबर होती है"
+            }
+          },
+          {
+            "key": "C",
+            "text": {
+              "en": "It is equal to the sum of the currents through each resistor",
+              "hi": "यह प्रत्येक प्रतिरोधक से बहने वाली धाराओं के योग के बराबर होती है"
+            }
+          },
+          {
+            "key": "D",
+            "text": {
+              "en": "It is the same as the current through each resistor",
+              "hi": "यह प्रत्येक प्रतिरोधक से बहने वाली धारा के समान होती है"
+            }
+          }
+        ],
+        "answer": "C",
+        "explanation": {
+          "en": "In a parallel circuit, the total current divides among the branches and equals the sum of the individual branch currents (I = I₁ + I₂ + I₃). Correct option: C.",
+          "hi": "समानांतर संयोजन में कुल धारा प्रत्येक प्रतिरोधक से बहने वाली धाराओं के योग (I = I₁ + I₂ + I₃) के बराबर होती है। सही विकल्प: C।"
+        }
+      },
+      {
+        "id": "question-59",
+        "label": "Q59",
+        "text": {
+          "en": "A wire of a given material has length l and cross-sectional area A , and its resistance is 9 Ω. Another wire of the same material has length l/3 and cross-sectional area 3A. What will be the resistance of the second wire?",
+          "hi": "किसी दिए गए पदार्थ के तार की लंबाई l और अनुप्रस्थ काट का क्षेत्रफल A है, तथा इसका प्रतिरोध 9 Ω है। उसी पदार्थ के दूसरे तार की लंबाई l/3 और अनुप्रस्थ काट का क्षेत्रफल 3A है। दूसरे तार का प्रतिरोध क्या होगा?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "text": {
+              "en": "1 Ω",
+              "hi": "1 Ω"
+            }
+          },
+          {
+            "key": "B",
+            "text": {
+              "en": "2 Ω",
+              "hi": "2 Ω"
+            }
+          },
+          {
+            "key": "C",
+            "text": {
+              "en": "6 Ω",
+              "hi": "6 Ω"
+            }
+          },
+          {
+            "key": "D",
+            "text": {
+              "en": "0.5 Ω",
+              "hi": "0.5 Ω"
+            }
+          }
+        ],
+        "answer": "A",
+        "explanation": {
+          "en": "R₁ = ρl/A = 9 Ω. R₂ = ρ(l/3)/(3A) = (1/9)(ρl/A) = 9/9 = 1 Ω. Correct option: A (1 Ω).",
+          "hi": "R₁ = ρl/A = 9 Ω। R₂ = ρ(l/3)/(3A) = (1/9) × 9 = 1 Ω। सही विकल्प: A (1 Ω)।"
+        }
+      },
+      {
+        "id": "question-60",
+        "label": "Q60",
+        "text": {
+          "en": "Which rule helps to determine the direction of force acting on a current-carrying conductor in a magnetic field?",
+          "hi": "कौन-सा नियम चुंबकीय क्षेत्र में धारावाही चालक पर लगने वाले बल की दिशा निर्धारित करने में मदद करता है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "text": {
+              "en": "Ampere's rule",
+              "hi": "एम्पियर का नियम"
+            }
+          },
+          {
+            "key": "B",
+            "text": {
+              "en": "Fleming's left-hand rule",
+              "hi": "फ्लेमिंग का वाम-हस्त नियम"
+            }
+          },
+          {
+            "key": "C",
+            "text": {
+              "en": "Faraday's law",
+              "hi": "फैराडे का नियम"
+            }
+          },
+          {
+            "key": "D",
+            "text": {
+              "en": "Right-hand rule",
+              "hi": "दक्षिण-हस्त नियम"
+            }
+          }
+        ],
+        "answer": "B",
+        "explanation": {
+          "en": "Fleming's left-hand rule gives the direction of force on a current-carrying conductor placed in a magnetic field. Correct option: B.",
+          "hi": "फ्लेमिंग का वाम-हस्त नियम चुंबकीय क्षेत्र में रखे धारावाही चालक पर लगने वाले बल की दिशा बताता है। सही विकल्प: B।"
+        }
+      },
+      {
+        "id": "question-61",
+        "label": "Q61",
+        "text": {
+          "en": "A student observes that a compass needle deflects when brought near a current-carrying wire. Using your understanding of magnetic fields, explain why this happens.",
+          "hi": "एक छात्र देखता है कि धारावाही तार के पास लाने पर दिक्सूचक (कम्पास) की सुई विक्षेपित हो जाती है। चुंबकीय क्षेत्रों की अपनी समझ का उपयोग करते हुए बताइए कि ऐसा क्यों होता है।"
+        },
+        "options": [
+          {
+            "key": "A",
+            "text": {
+              "en": "The wire produces an electric force that acts on the compass needle.",
+              "hi": "तार एक विद्युत बल उत्पन्न करता है जो कम्पास की सुई पर कार्य करता है।"
+            }
+          },
+          {
+            "key": "B",
+            "text": {
+              "en": "A current-carrying wire creates a magnetic field that exerts a force on the compass needle.",
+              "hi": "धारावाही तार एक चुंबकीय क्षेत्र उत्पन्न करता है जो कम्पास की सुई पर बल लगाता है।"
+            }
+          },
+          {
+            "key": "C",
+            "text": {
+              "en": "The wire heats up, causing air currents to move the needle.",
+              "hi": "तार गर्म हो जाता है, जिससे वायु धाराएँ सुई को हिलाती हैं।"
+            }
+          },
+          {
+            "key": "D",
+            "text": {
+              "en": "The wire causes a gravitational effect moving the needle.",
+              "hi": "तार गुरुत्वाकर्षण प्रभाव उत्पन्न करता है जिससे सुई हिलती है।"
+            }
+          }
+        ],
+        "answer": "B",
+        "explanation": {
+          "en": "An electric current through a conductor produces a magnetic field around it (Oersted's experiment), which exerts a magnetic force on the compass needle. Correct option: B.",
+          "hi": "धारावाही तार अपने चारों ओर चुंबकीय क्षेत्र उत्पन्न करता है, जो कम्पास की सुई पर बल लगाकर उसे विक्षेपित करता है। सही विकल्प: B।"
+        }
+      },
+      {
+        "id": "question-62",
+        "label": "Q62",
+        "text": {
+          "en": "Which material can be magnetised using the strong magnetic field inside a solenoid?",
+          "hi": "परिनालिका (सोलनॉइड) के अंदर प्रबल चुंबकीय क्षेत्र का उपयोग करके किस पदार्थ को चुंबकित किया जा सकता है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "text": {
+              "en": "Soft iron",
+              "hi": "नरम लोहा"
+            }
+          },
+          {
+            "key": "B",
+            "text": {
+              "en": "Plastic",
+              "hi": "प्लास्टिक"
+            }
+          },
+          {
+            "key": "C",
+            "text": {
+              "en": "Copper",
+              "hi": "ताँबा"
+            }
+          },
+          {
+            "key": "D",
+            "text": {
+              "en": "Aluminum",
+              "hi": "एल्युमिनियम"
+            }
+          }
+        ],
+        "answer": "A",
+        "explanation": {
+          "en": "Soft iron is a ferromagnetic material that can be strongly magnetised inside a current-carrying solenoid to make an electromagnet. Correct option: A (Soft iron).",
+          "hi": "नरम लोहा एक लौहचुंबकीय पदार्थ है जिसे परिनालिका के भीतर रखकर प्रबल विद्युत चुंबक बनाया जाता है। सही विकल्प: A (नरम लोहा)।"
+        }
+      },
+      {
+        "id": "question-63",
+        "label": "Q63",
+        "text": {
+          "en": "How does the magnetic field strength at the center of a circular loop change if the current through the loop is doubled?",
+          "hi": "यदि किसी वृत्ताकार लूप में प्रवाहित धारा को दोगुना कर दिया जाए, तो लूप के केंद्र पर चुंबकीय क्षेत्र की प्रबलता में क्या परिवर्तन होता है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "text": {
+              "en": "It becomes half as large",
+              "hi": "यह आधी हो जाती है"
+            }
+          },
+          {
+            "key": "B",
+            "text": {
+              "en": "It becomes four times as large",
+              "hi": "यह चार गुनी हो जाती है"
+            }
+          },
+          {
+            "key": "C",
+            "text": {
+              "en": "It becomes twice as large",
+              "hi": "यह दोगुनी हो जाती है"
+            }
+          },
+          {
+            "key": "D",
+            "text": {
+              "en": "It remains unchanged",
+              "hi": "यह अपरिवर्तित रहती है"
+            }
+          }
+        ],
+        "answer": "C",
+        "explanation": {
+          "en": "Magnetic field at the center of a circular loop is directly proportional to the current (B ∝ I), so doubling I doubles B. Correct option: C.",
+          "hi": "वृत्ताकार लूप के केंद्र पर चुंबकीय क्षेत्र धारा के समानुपाती (B ∝ I) होता है, अतः धारा दोगुनी करने पर चुंबकीय क्षेत्र दोगुना हो जाता है। सही विकल्प: C।"
+        }
+      },
+      {
+        "id": "question-64",
+        "label": "Q64",
+        "text": {
+          "en": "Which of the following arrangements produces a nearly uniform magnetic field in the central region of a circular current-carrying system under steady conditions?",
+          "hi": "निम्नलिखित में से कौन-सी व्यवस्था स्थिर परिस्थितियों में एक वृत्ताकार धारावाही प्रणाली के केंद्रीय क्षेत्र में लगभग एकसमान चुंबकीय क्षेत्र उत्पन्न करती है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "text": {
+              "en": "Arranging loops in random orientations",
+              "hi": "लूपों को अनियमित अभिविन्यास में व्यवस्थित करना"
+            }
+          },
+          {
+            "key": "B",
+            "text": {
+              "en": "Allowing current to vary with time in a single loop",
+              "hi": "एकल लूप में समय के साथ धारा को बदलने देना"
+            }
+          },
+          {
+            "key": "C",
+            "text": {
+              "en": "Using multiple closely wound turns of identical radius with constant current",
+              "hi": "स्थिर धारा के साथ समान त्रिज्या के कई पास-पास लिपटे फेरों का उपयोग करना"
+            }
+          },
+          {
+            "key": "D",
+            "text": {
+              "en": "Using loops of varying radii",
+              "hi": "विभिन्न त्रिज्याओं के लूपों का उपयोग करना"
+            }
+          }
+        ],
+        "answer": "C",
+        "explanation": {
+          "en": "A solenoid—consisting of multiple closely wound circular turns of identical radius carrying steady current—produces a nearly uniform magnetic field inside its central region. Correct option: C.",
+          "hi": "स्थिर धारा के साथ समान त्रिज्या के कई पास-पास लिपटे फेरों (परिनालिका) के केंद्रीय भाग में लगभग एकसमान चुंबकीय क्षेत्र उत्पन्न होता है। सही विकल्प: C।"
+        }
+      },
+      {
+        "id": "question-65",
+        "label": "Q65",
+        "text": {
+          "en": "Why do wet clothes dry faster when spread out?",
+          "hi": "गीले कपड़े फैलाने पर जल्दी क्यों सूख जाते हैं?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "text": {
+              "en": "Clothes become hotter",
+              "hi": "कपड़े अधिक गर्म हो जाते हैं"
+            }
+          },
+          {
+            "key": "B",
+            "text": {
+              "en": "Water boils off",
+              "hi": "पानी उबलकर उड़ जाता है"
+            }
+          },
+          {
+            "key": "C",
+            "text": {
+              "en": "Water escapes faster due to sunlight",
+              "hi": "सूर्य के प्रकाश के कारण पानी तेजी से निकलता है"
+            }
+          },
+          {
+            "key": "D",
+            "text": {
+              "en": "Surface area is increased",
+              "hi": "पृष्ठीय क्षेत्रफल बढ़ जाता है"
+            }
+          }
+        ],
+        "answer": "D",
+        "explanation": {
+          "en": "Evaporation is a surface phenomenon; spreading out clothes increases the surface area, which increases the rate of evaporation. Correct option: D.",
+          "hi": "वाष्पीकरण एक सतही प्रक्रिया है; कपड़े फैलाने से पृष्ठीय क्षेत्रफल बढ़ जाता है, जिससे वाष्पीकरण की दर बढ़ जाती है। सही विकल्प: D।"
+        }
+      },
+      {
+        "id": "question-66",
+        "label": "Q66",
+        "text": {
+          "en": "Why do gases exert pressure on the walls of the container?",
+          "hi": "गैसें पात्र की दीवारों पर दाब क्यों डालती हैं?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "text": {
+              "en": "Gas particles possess very low kinetic energy",
+              "hi": "गैस के कणों में बहुत कम गतिज ऊर्जा होती है"
+            }
+          },
+          {
+            "key": "B",
+            "text": {
+              "en": "Gas particles stay fixed inside the container",
+              "hi": "गैस के कण पात्र के अंदर स्थिर रहते हैं"
+            }
+          },
+          {
+            "key": "C",
+            "text": {
+              "en": "Gas particles move randomly and strike the walls",
+              "hi": "गैस के कण अनियमित रूप से गति करते हैं और दीवारों से टकराते हैं"
+            }
+          },
+          {
+            "key": "D",
+            "text": {
+              "en": "Gas particles attract the container walls strongly",
+              "hi": "गैस के कण पात्र की दीवारों को प्रबलता से आकर्षित करते हैं"
+            }
+          }
+        ],
+        "answer": "C",
+        "explanation": {
+          "en": "Gas pressure arises from the continuous random motion and collisions of gas particles against the walls of the container. Correct option: C.",
+          "hi": "गैस के कण अनियमित रूप से गति करते हैं और पात्र की दीवारों से टकराते हैं, जिससे दाब उत्पन्न होता है। सही विकल्प: C।"
+        }
+      },
+      {
+        "id": "question-67",
+        "label": "Q67",
+        "text": {
+          "en": "Which measurable quantity remains the same when a liquid is transferred between containers?",
+          "hi": "जब किसी द्रव को एक पात्र से दूसरे पात्र में स्थानांतरित किया जाता है तो कौन-सी मापने योग्य राशि समान रहती है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "text": {
+              "en": "Shape of the liquid remains unchanged",
+              "hi": "द्रव का आकार अपरिवर्तित रहता है"
+            }
+          },
+          {
+            "key": "B",
+            "text": {
+              "en": "Volume of the liquid remains unchanged",
+              "hi": "द्रव का आयतन अपरिवर्तित रहता है"
+            }
+          },
+          {
+            "key": "C",
+            "text": {
+              "en": "Density of the liquid always increases",
+              "hi": "द्रव का घनत्व हमेशा बढ़ता है"
+            }
+          },
+          {
+            "key": "D",
+            "text": {
+              "en": "Mass of the liquid becomes zero",
+              "hi": "द्रव का द्रव्यमान शून्य हो जाता है"
+            }
+          }
+        ],
+        "answer": "B",
+        "explanation": {
+          "en": "Liquids take the shape of their container, but their volume (and mass) remains unchanged when poured into another container. Correct option: B.",
+          "hi": "द्रव पात्र का आकार ग्रहण कर लेते हैं, परंतु उनका आयतन अपरिवर्तित रहता है। सही विकल्प: B।"
+        }
+      },
+      {
+        "id": "question-68",
+        "label": "Q68",
+        "text": {
+          "en": "Why does the temperature remain constant during melting of ice even on heating?",
+          "hi": "गर्म करने पर भी बर्फ के पिघलने के दौरान तापमान स्थिर क्यों रहता है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "text": {
+              "en": "Heat energy escapes from ice into the surroundings",
+              "hi": "ऊष्मा ऊर्जा बर्फ से परिवेश में निकल जाती है"
+            }
+          },
+          {
+            "key": "B",
+            "text": {
+              "en": "Heat energy converts directly into work",
+              "hi": "ऊष्मा ऊर्जा सीधे कार्य में परिवर्तित हो जाती है"
+            }
+          },
+          {
+            "key": "C",
+            "text": {
+              "en": "Heat energy is used to overcome particle attraction",
+              "hi": "ऊष्मा ऊर्जा कणों के बीच आकर्षण को पार करने में उपयोग होती है"
+            }
+          },
+          {
+            "key": "D",
+            "text": {
+              "en": "Heat energy increases kinetic energy instantly",
+              "hi": "ऊष्मा ऊर्जा तुरंत गतिज ऊर्जा को बढ़ाती है"
+            }
+          }
+        ],
+        "answer": "C",
+        "explanation": {
+          "en": "During melting, the supplied heat (latent heat of fusion) is used to overcome the intermolecular forces of attraction between particles rather than raising temperature. Correct option: C.",
+          "hi": "बर्फ पिघलते समय दी गई ऊष्मा (गलन की गुप्त ऊष्मा) कणों के बीच आकर्षण बल को तोड़ने में खर्च होती है, इसलिए तापमान स्थिर रहता है। सही विकल्प: C।"
+        }
+      }
+    ],
+    "answers": {
+      "1": "C",
+      "2": "C",
+      "3": "A",
+      "4": "B"
+    },
+    "flags": {}
+  }
+}
