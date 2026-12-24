@@ -1,0 +1,400 @@
+{
+  "exam": "rrb-je",
+  "stage": "cbt-2",
+  "subject": {
+    "id": "computer",
+    "en": "Computer",
+    "hi": ""
+  },
+  "topics": [
+    {
+      "id": "software",
+      "name": {
+        "en": "Software",
+        "hi": "सॉफ्टवेयर"
+      },
+      "questions": [
+        {
+          "id": "question-1",
+          "label": "Q1",
+          "title": {
+            "en": "If cell A1 = 10 and B1 = 20, what will =A1+B1 return?",
+            "hi": "यदि सेल A1 = 10 और B1 = 20 है, तो =A1+B1 क्या परिणाम देगा?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "1020",
+              "hi": "1020"
+            },
+            {
+              "key": "B",
+              "en": "200",
+              "hi": "200"
+            },
+            {
+              "key": "C",
+              "en": "30",
+              "hi": "30"
+            },
+            {
+              "key": "D",
+              "en": "Error",
+              "hi": "त्रुटि (Error)"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "In Excel, =A1+B1 adds the numeric values in A1 (10) and B1 (20), returning 30.",
+            "hi": "एक्सेल में, =A1+B1 सेल A1 (10) और B1 (20) के संख्यात्मक मानों को जोड़ता है, जिससे 30 प्राप्त होता है।"
+          }
+        },
+        {
+          "id": "question-2",
+          "label": "Q2",
+          "title": {
+            "en": "Which function returns the smallest value?",
+            "hi": "कौन सा फ़ंक्शन सबसे छोटा मान लौटाता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "AVERAGE",
+              "hi": "AVERAGE"
+            },
+            {
+              "key": "B",
+              "en": "MIN()",
+              "hi": "MIN()"
+            },
+            {
+              "key": "C",
+              "en": "MAX()",
+              "hi": "MAX()"
+            },
+            {
+              "key": "D",
+              "en": "COUNT()",
+              "hi": "COUNT()"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "The MIN() function returns the smallest numeric value in a given range or set of arguments.",
+            "hi": "MIN() फ़ंक्शन किसी दी गई सीमा या तर्कों के सेट में सबसे छोटा संख्यात्मक मान लौटाता है।"
+          }
+        },
+        {
+          "id": "question-3",
+          "label": "Q3",
+          "title": {
+            "en": "What file extension is used to save an MS PowerPoint 2021 presentation?",
+            "hi": "MS PowerPoint 2021 प्रेजेंटेशन को सहेजने के लिए किस फ़ाइल एक्सटेंशन का उपयोग किया जाता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": ".pdf",
+              "hi": ".pdf"
+            },
+            {
+              "key": "B",
+              "en": ".xlsx",
+              "hi": ".xlsx"
+            },
+            {
+              "key": "C",
+              "en": ".pptx",
+              "hi": ".pptx"
+            },
+            {
+              "key": "D",
+              "en": ".docx",
+              "hi": ".docx"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Modern MS PowerPoint presentations (including PowerPoint 2021) use the .pptx file extension.",
+            "hi": "आधुनिक MS PowerPoint प्रेजेंटेशन (PowerPoint 2021 सहित) .pptx फ़ाइल एक्सटेंशन का उपयोग करते हैं।"
+          }
+        },
+        {
+          "id": "question-4",
+          "label": "Q4",
+          "title": {
+            "en": "Which Quick Style type is applied only to selected words or individual characters within a paragraph in MS Word 2010?",
+            "hi": "MS Word 2010 में किसी पैराग्राफ के भीतर केवल चयनित शब्दों या व्यक्तिगत अक्षरों पर कौन सा क्विक स्टाइल प्रकार लागू किया जाता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Character styles",
+              "hi": "कैरेक्टर स्टाइल्स (Character styles)"
+            },
+            {
+              "key": "B",
+              "en": "Paragraph styles",
+              "hi": "पैराग्राफ स्टाइल्स (Paragraph styles)"
+            },
+            {
+              "key": "C",
+              "en": "Linked styles",
+              "hi": "लिंक्ड स्टाइल्स (Linked styles)"
+            },
+            {
+              "key": "D",
+              "en": "Page styles",
+              "hi": "पेज स्टाइल्स (Page styles)"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Character styles apply formatting attributes (like font, color, bold) only to selected text/characters rather than the whole paragraph.",
+            "hi": "कैरेक्टर स्टाइल्स पूरे पैराग्राफ के बजाय केवल चयनित शब्दों या अक्षरों पर फ़ॉर्मेटिंग लागू करते हैं।"
+          }
+        },
+        {
+          "id": "question-5",
+          "label": "Q5",
+          "title": {
+            "en": "You want to automatically advance slides with narration and animations during a presentation. Which MS PowerPoint feature should you use to achieve this?",
+            "hi": "आप प्रेजेंटेशन के दौरान नरेशन और एनिमेशन के साथ स्लाइड्स को स्वचालित रूप से आगे बढ़ाना चाहते हैं। इसे प्राप्त करने के लिए आपको किस MS PowerPoint फ़ीचर का उपयोग करना चाहिए?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Action Buttons",
+              "hi": "एक्शन बटन"
+            },
+            {
+              "key": "B",
+              "en": "Presenter View",
+              "hi": "प्रेजेंटर व्यू"
+            },
+            {
+              "key": "C",
+              "en": "Slide Sorter",
+              "hi": "स्लाइड सॉर्टर"
+            },
+            {
+              "key": "D",
+              "en": "Rehearse Timings",
+              "hi": "रिहर्स टाइमिंग्स (Rehearse Timings)"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Rehearse Timings records the time spent on each slide so the presentation can advance automatically with narration and animations.",
+            "hi": "रिहर्स टाइमिंग्स प्रत्येक स्लाइड पर बिताए गए समय को रिकॉर्ड करता है ताकि प्रेजेंटेशन नरेशन और एनिमेशन के साथ स्वचालित रूप से आगे बढ़ सके।"
+          }
+        },
+        {
+          "id": "question-6",
+          "label": "Q6",
+          "title": {
+            "en": "How can we locate a file with a known extension but an unknown name in a large directory?",
+            "hi": "एक बड़ी डायरेक्टरी में ज्ञात एक्सटेंशन लेकिन अज्ञात नाम वाली फ़ाइल को हम कैसे ढूँढ सकते हैं?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Using the dir command",
+              "hi": "dir कमांड का उपयोग करके"
+            },
+            {
+              "key": "B",
+              "en": "Using the Search box in File Explorer with *.ext",
+              "hi": "File Explorer के Search बॉक्स में *.ext का उपयोग करके"
+            },
+            {
+              "key": "C",
+              "en": "Checking the Recycle Bin",
+              "hi": "रीसायकल बिन की जाँच करके"
+            },
+            {
+              "key": "D",
+              "en": "Through File Explorer",
+              "hi": "File Explorer के माध्यम से"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Using the wildcard pattern *.ext in File Explorer's Search box locates all files with that specific extension.",
+            "hi": "File Explorer के Search बॉक्स में वाइल्डकार्ड पैटर्न *.ext का उपयोग करने से उस विशिष्ट एक्सटेंशन वाली सभी फ़ाइलें मिल जाती हैं।"
+          }
+        },
+        {
+          "id": "question-7",
+          "label": "Q7",
+          "title": {
+            "en": "Which of the following options must be DISABLED before manually setting the date and time in Windows?",
+            "hi": "Windows में दिनांक और समय को मैन्युअल रूप से सेट करने से पहले निम्नलिखित में से किस विकल्प को बंद (DISABLE) किया जाना चाहिए?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Set time zone globally",
+              "hi": "Set time zone globally"
+            },
+            {
+              "key": "B",
+              "en": "Night Light",
+              "hi": "Night Light"
+            },
+            {
+              "key": "C",
+              "en": "Enable multiple clocks",
+              "hi": "Enable multiple clocks"
+            },
+            {
+              "key": "D",
+              "en": "Set time automatically",
+              "hi": "Set time automatically (स्वचालित रूप से समय सेट करें)"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "You must turn off 'Set time automatically' in Windows Date & Time settings before manually changing the date and time.",
+            "hi": "दिनांक और समय को मैन्युअल रूप से बदलने से पहले Windows सेटिंग्स में 'Set time automatically' को बंद करना आवश्यक है।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "networking-internet-upload-002",
+      "name": {
+        "en": "Networking & Internet",
+        "hi": "नेटवर्किंग और इंटरनेट"
+      },
+      "questions": [
+        {
+          "id": "question-8",
+          "label": "Q8",
+          "title": {
+            "en": "Which type of computer virus attaches itself to executable files and gets activated when the file is run?",
+            "hi": "किस प्रकार का कंप्यूटर वायरस निष्पादन योग्य (executable) फ़ाइलों से जुड़ जाता है और फ़ाइल चलाने पर सक्रिय हो जाता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Macro Virus",
+              "hi": "मैक्रो वायरस"
+            },
+            {
+              "key": "B",
+              "en": "Worm",
+              "hi": "वॉर्म"
+            },
+            {
+              "key": "C",
+              "en": "Boot Sector Virus",
+              "hi": "बूट सेक्टर वायरस"
+            },
+            {
+              "key": "D",
+              "en": "File Infector Virus",
+              "hi": "फ़ाइल इन्फेक्टर वायरस"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "A file infector virus attaches itself to executable program files (.exe, .com, etc.) and executes when the infected file is opened.",
+            "hi": "फ़ाइल इन्फेक्टर वायरस निष्पादन योग्य प्रोग्राम फ़ाइलों से जुड़ जाता है और संक्रमित फ़ाइल खुलने पर सक्रिय हो जाता है।"
+          }
+        },
+        {
+          "id": "question-9",
+          "label": "Q9",
+          "title": {
+            "en": "Which of the following statements is true about the Outbox?",
+            "hi": "आउटबॉक्स (Outbox) के बारे में निम्नलिखित में से कौन सा कथन सत्य है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "It contains emails that are currently being drafted.",
+              "hi": "इसमें वे ईमेल होते हैं जो वर्तमान में ड्राफ्ट किए जा रहे हैं।"
+            },
+            {
+              "key": "B",
+              "en": "It temporarily stores emails that are queued for sending.",
+              "hi": "यह उन ईमेल को अस्थायी रूप से संग्रहीत करता है जो भेजने के लिए कतार में हैं।"
+            },
+            {
+              "key": "C",
+              "en": "It holds emails that have been successfully sent",
+              "hi": "इसमें वे ईमेल होते हैं जो सफलतापूर्वक भेजे जा चुके हैं।"
+            },
+            {
+              "key": "D",
+              "en": "It is used to receive incoming emails.",
+              "hi": "इसका उपयोग आने वाले ईमेल प्राप्त करने के लिए किया जाता है।"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "The Outbox temporarily holds emails that have been composed and sent by the user until they are successfully transmitted to the mail server.",
+            "hi": "आउटबॉक्स उन ईमेल को अस्थायी रूप से रखता है जो भेजने के लिए तैयार हैं और मेल सर्वर पर भेजे जाने के लिए कतार में हैं।"
+          }
+        },
+        {
+          "id": "question-10",
+          "label": "Q10",
+          "title": {
+            "en": "Which of the following is/are the primary reasons to fall in the trap of Email fraud or phishing?\nA) Paying attention to lucrative offers.\nB) Not checking on links or attachments from unknown senders\nC) Providing official information via email\nD) Paying attention to the company logo sent in the email",
+            "hi": "ईमेल धोखाधड़ी या फ़िशिंग के जाल में फंसने के मुख्य कारण निम्नलिखित में से कौन से हैं?\nA) आकर्षक ऑफ़र पर ध्यान देना।\nB) अज्ञात प्रेषकों से आए लिंक या अटैचमेंट की जाँच न करना।\nC) ईमेल के माध्यम से आधिकारिक जानकारी प्रदान करना।\nD) ईमेल में भेजे गए कंपनी के लोगो पर ध्यान देना।"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "A, B Only",
+              "hi": "केवल A, B"
+            },
+            {
+              "key": "B",
+              "en": "A only",
+              "hi": "केवल A"
+            },
+            {
+              "key": "C",
+              "en": "A, B, C Only",
+              "hi": "केवल A, B, C"
+            },
+            {
+              "key": "D",
+              "en": "A, B, D Only",
+              "hi": "केवल A, B, D"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Falling for lucrative offers (A), failing to verify unknown links/attachments (B), and sharing official/sensitive information via email (C) are primary phishing risks.",
+            "hi": "आकर्षक ऑफ़र में आना (A), अज्ञात लिंक/अटैचमेंट की जाँच न करना (B), और ईमेल द्वारा आधिकारिक जानकारी देना (C) फ़िशिंग के मुख्य कारण हैं।"
+          }
+        }
+      ]
+    }
+  ],
+  "year": 2025
+}
