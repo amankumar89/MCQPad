@@ -1335,6 +1335,86 @@
           },
           "year": 2018
         }
+      },
+      "physics": {
+        "heat-and-pressure": {
+          "path": "rrb-je/cbt-1/physics/001-physics.json",
+          "topicName": {
+            "en": "Heat and Pressure",
+            "hi": "ऊष्मा और दाब"
+          },
+          "subjectName": {
+            "id": "physics",
+            "en": "Physics",
+            "hi": ""
+          },
+          "year": 2018
+        },
+        "electricity-and-magnetism": {
+          "path": "rrb-je/cbt-1/physics/001-physics.json",
+          "topicName": {
+            "en": "Electricity and Magnetism",
+            "hi": "विद्युत और चुंबकत्व"
+          },
+          "subjectName": {
+            "id": "physics",
+            "en": "Physics",
+            "hi": ""
+          },
+          "year": 2018
+        },
+        "gravitation-and-mechanics": {
+          "path": "rrb-je/cbt-1/physics/001-physics.json",
+          "topicName": {
+            "en": "Gravitation and Mechanics",
+            "hi": "गुरुत्वाकर्षण और यांत्रिकी"
+          },
+          "subjectName": {
+            "id": "physics",
+            "en": "Physics",
+            "hi": ""
+          },
+          "year": 2018
+        },
+        "sound-and-waves": {
+          "path": "rrb-je/cbt-1/physics/001-physics.json",
+          "topicName": {
+            "en": "Sound and Waves",
+            "hi": "ध्वनि और तरंगें"
+          },
+          "subjectName": {
+            "id": "physics",
+            "en": "Physics",
+            "hi": ""
+          },
+          "year": 2018
+        },
+        "light-and-optics": {
+          "path": "rrb-je/cbt-1/physics/001-physics.json",
+          "topicName": {
+            "en": "Light and Optics",
+            "hi": "प्रकाश और प्रकाशिकी"
+          },
+          "subjectName": {
+            "id": "physics",
+            "en": "Physics",
+            "hi": ""
+          },
+          "year": 2018
+        },
+        "sources-of-energy": {
+          "path": "rrb-je/cbt-1/physics/001-physics.json",
+          "topicName": {
+            "en": "Sources of Energy",
+            "hi": "ऊर्जा के स्रोत"
+          },
+          "subjectName": {
+            "id": "physics",
+            "en": "Physics",
+            "hi": ""
+          },
+          "year": 2018
+        }
       }
     }
   }
