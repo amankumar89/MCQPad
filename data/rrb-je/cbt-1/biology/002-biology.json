@@ -1,0 +1,2509 @@
+{
+  "exam": "rrb-je",
+  "stage": "cbt-1",
+  "subject": {
+    "id": "biology",
+    "en": "Biology",
+    "hi": ""
+  },
+  "topics": [
+    {
+      "id": "how-do-organisms-reproduce",
+      "name": {
+        "en": "How do Organisms Reproduce?",
+        "hi": "जीव जनन कैसे करते हैं?"
+      },
+      "questions": [
+        {
+          "id": "question-1",
+          "label": "Q1",
+          "title": {
+            "en": "Which of the following statements about AIDS is FALSE?",
+            "hi": "एड्स (AIDS) के बारे में निम्नलिखित में से कौन-सा कथन असत्य (FALSE) है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "AIDS affects the immune system of the body.",
+              "hi": "एड्स शरीर की प्रतिरक्षा प्रणाली को प्रभावित करता है।"
+            },
+            {
+              "key": "B",
+              "en": "AIDS is caused by the HIV virus.",
+              "hi": "एड्स HIV वायरस के कारण होता है।"
+            },
+            {
+              "key": "C",
+              "en": "AIDS can be prevented by practising safe sex.",
+              "hi": "सुरक्षित यौन संबंध अपनाकर एड्स से बचा जा सकता है।"
+            },
+            {
+              "key": "D",
+              "en": "AIDS can be transmitted through mosquito bites.",
+              "hi": "एड्स मच्छर के काटने से फैल सकता है।"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "HIV/AIDS is NOT transmitted through mosquito bites; it spreads via unprotected sexual contact, infected blood, shared needles, or from mother to child.",
+            "hi": "HIV/एड्स मच्छर के काटने से नहीं फैलता है; यह असुरक्षित यौन संपर्क, संक्रमित रक्त, साझा सुई या माँ से शिशु में फैलता है।"
+          }
+        },
+        {
+          "id": "question-2",
+          "label": "Q2",
+          "title": {
+            "en": "Which of the following is true about asexual reproduction?",
+            "hi": "अलैंगिक जनन के बारे में निम्नलिखित में से कौन-सा कथन सत्य है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "It results in offspring genetically identical to the parent.",
+              "hi": "इससे जनक के आनुवंशिक रूप से समान संतान उत्पन्न होती है।"
+            },
+            {
+              "key": "B",
+              "en": "It requires fertilisation.",
+              "hi": "इसके लिए निषेचन की आवश्यकता होती है।"
+            },
+            {
+              "key": "C",
+              "en": "It involves two parent organisms.",
+              "hi": "इसमें दो जनक जीव शामिल होते हैं।"
+            },
+            {
+              "key": "D",
+              "en": "It requires complex reproductive organs.",
+              "hi": "इसके लिए जटिल जनन अंगों की आवश्यकता होती है।"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Asexual reproduction involves a single parent without gamete fusion, producing genetically identical offspring (clones).",
+            "hi": "अलैंगिक जनन में एक ही जनक भाग लेता है और युग्मक संलयन के बिना आनुवंशिक रूप से समान संतान (क्लोन) उत्पन्न होती है।"
+          }
+        },
+        {
+          "id": "question-3",
+          "label": "Q3",
+          "title": {
+            "en": "Which of the following modes of asexual reproduction is used by unicellular organisms exclusively?",
+            "hi": "अलैंगिक जनन की निम्नलिखित में से कौन-सी विधि विशेष रूप से एककोशिकीय जीवों द्वारा उपयोग की जाती है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Fragmentation",
+              "hi": "खंडन"
+            },
+            {
+              "key": "B",
+              "en": "Regeneration",
+              "hi": "पुनरुद्भवन"
+            },
+            {
+              "key": "C",
+              "en": "Sporulation",
+              "hi": "बीजाणु निर्माण"
+            },
+            {
+              "key": "D",
+              "en": "Binary fission",
+              "hi": "द्विखंडन"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Binary fission (splitting of a single cell into two daughter cells) is the mode of asexual reproduction exclusive to unicellular organisms like Amoeba and bacteria.",
+            "hi": "द्विखंडन (एक कोशिका का दो संतति कोशिकाओं में विभाजन) विशेष रूप से अमीबा और जीवाणु जैसे एककोशिकीय जीवों में होता है।"
+          }
+        },
+        {
+          "id": "question-4",
+          "label": "Q4",
+          "title": {
+            "en": "In Amoeba, the splitting during fission can occur _______.",
+            "hi": "अमीबा में, विखंडन के दौरान विभाजन _______ हो सकता है।"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "only along a fixed plane",
+              "hi": "केवल एक निश्चित तल के अनुदिश"
+            },
+            {
+              "key": "B",
+              "en": "in a definite orientation related to a structure",
+              "hi": "किसी संरचना से संबंधित एक निश्चित अभिविन्यास में"
+            },
+            {
+              "key": "C",
+              "en": "only in one specific plane",
+              "hi": "केवल एक विशिष्ट तल में"
+            },
+            {
+              "key": "D",
+              "en": "in any plane",
+              "hi": "किसी भी तल में"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Because Amoeba has an irregular, changing body shape, cell division during binary fission can occur in any plane.",
+            "hi": "अमीबा का आकार अनियमित होने के कारण द्विखंडन के दौरान कोशिका विभाजन किसी भी तल में हो सकता है।"
+          }
+        },
+        {
+          "id": "question-5",
+          "label": "Q5",
+          "title": {
+            "en": "Why is asexual reproduction advantageous for single-celled organisms?",
+            "hi": "एककोशिकीय जीवों के लिए अलैंगिक जनन लाभदायक क्यों है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "It allows rapid reproduction in favourable conditions.",
+              "hi": "यह अनुकूल परिस्थितियों में तेजी से जनन की अनुमति देता है।"
+            },
+            {
+              "key": "B",
+              "en": "It prevents overcrowding.",
+              "hi": "यह भीड़भाड़ को रोकता है।"
+            },
+            {
+              "key": "C",
+              "en": "It requires a mate.",
+              "hi": "इसके लिए एक साथी की आवश्यकता होती है।"
+            },
+            {
+              "key": "D",
+              "en": "It increases genetic variability.",
+              "hi": "यह आनुवंशिक विविधता को बढ़ाता है।"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Asexual reproduction requires only one parent and enables rapid population growth under favourable environmental conditions.",
+            "hi": "अलैंगिक जनन में केवल एक जनक की आवश्यकता होती है और यह अनुकूल परिस्थितियों में तीव्र प्रजनन की अनुमति देता है।"
+          }
+        },
+        {
+          "id": "question-6",
+          "label": "Q6",
+          "title": {
+            "en": "Which of the following is NOT true about fragmentation?",
+            "hi": "खंडन (fragmentation) के बारे में निम्नलिखित में से कौन-सा कथन सत्य नहीं है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "It involves breaking of the organism into parts.",
+              "hi": "इसमें जीव का टुकड़ों में टूटना शामिल है।"
+            },
+            {
+              "key": "B",
+              "en": "It is a form of sexual reproduction.",
+              "hi": "यह लैंगिक जनन का एक रूप है।"
+            },
+            {
+              "key": "C",
+              "en": "Each fragment can grow into a complete individual.",
+              "hi": "प्रत्येक टुकड़ा एक पूर्ण जीव में विकसित हो सकता है।"
+            },
+            {
+              "key": "D",
+              "en": "It requires the organism to be multicellular.",
+              "hi": "इसके लिए जीव का बहुकोशिकीय होना आवश्यक है।"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Fragmentation (e.g., in Spirogyra) is a mode of asexual reproduction, not sexual reproduction.",
+            "hi": "खंडन (जैसे स्पाइरोगाइरा में) अलैंगिक जनन की एक विधि है, लैंगिक जनन नहीं।"
+          }
+        },
+        {
+          "id": "question-7",
+          "label": "Q7",
+          "title": {
+            "en": "Which of the following is a method of reproduction in plants, where only a single parent is involved?",
+            "hi": "पौधों में जनन की निम्नलिखित में से कौन-सी विधि है, जिसमें केवल एक ही जनक शामिल होता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Pollination",
+              "hi": "परागण"
+            },
+            {
+              "key": "B",
+              "en": "Fertilisation",
+              "hi": "निषेचन"
+            },
+            {
+              "key": "C",
+              "en": "Sexual reproduction",
+              "hi": "लैंगिक जनन"
+            },
+            {
+              "key": "D",
+              "en": "Asexual reproduction",
+              "hi": "अलैंगिक जनन"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Asexual reproduction involves only a single parent without fusion of male and female gametes.",
+            "hi": "अलैंगिक जनन में नर और मादा युग्मकों के संलयन के बिना केवल एक ही जनक भाग लेता है।"
+          }
+        },
+        {
+          "id": "question-8",
+          "label": "Q8",
+          "title": {
+            "en": "Which process ensures half the amount of DNA in reproductive cells as compared to non-reproductive cells?",
+            "hi": "कौन-सी प्रक्रिया गैर-जनन कोशिकाओं की तुलना में जनन कोशिकाओं में DNA की आधी मात्रा सुनिश्चित करती है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Meiosis",
+              "hi": "अर्धसूत्री विभाजन (मियोसिस)"
+            },
+            {
+              "key": "B",
+              "en": "Cytokinesis",
+              "hi": "कोशिकाद्रव्य विभाजन (साइटोकाइनेसिस)"
+            },
+            {
+              "key": "C",
+              "en": "Amitosis",
+              "hi": "असूत्री विभाजन (एमिटोसिस)"
+            },
+            {
+              "key": "D",
+              "en": "Mitosis",
+              "hi": "समसूत्री विभाजन (माइटोसिस)"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Meiosis (reduction division) halves the chromosome number and DNA content in gametes so that fertilisation restores the normal diploid number.",
+            "hi": "अर्धसूत्री विभाजन (मियोसिस) युग्मकों में गुणसूत्रों और DNA की मात्रा को आधा कर देता है ताकि निषेचन पर सामान्य संख्या बहाल हो सके।"
+          }
+        },
+        {
+          "id": "question-9",
+          "label": "Q9",
+          "title": {
+            "en": "How do hormonal contraceptives prevent pregnancy?",
+            "hi": "हार्मोनल गर्भनिरोधक गर्भावस्था को कैसे रोकते हैं?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "By creating a physical barrier",
+              "hi": "एक भौतिक अवरोध बनाकर"
+            },
+            {
+              "key": "B",
+              "en": "By increasing sperm production",
+              "hi": "शुक्राणु उत्पादन बढ़ाकर"
+            },
+            {
+              "key": "C",
+              "en": "By blocking the fallopian tubes",
+              "hi": "फैलोपियन ट्यूब को अवरुद्ध करके"
+            },
+            {
+              "key": "D",
+              "en": "By changing the hormonal balance to prevent egg release",
+              "hi": "अंडाणु के मोचन को रोकने के लिए हार्मोनल संतुलन बदलकर"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Oral/hormonal pills alter the body's hormonal balance so that eggs are not released (ovulation is prevented) and fertilisation cannot occur.",
+            "hi": "हार्मोनल गोलियाँ शरीर के हार्मोनल संतुलन को बदल देती हैं जिससे अंडाणु का मोचन (अंडोत्सर्ग) नहीं होता और निषेचन रुक जाता है।"
+          }
+        },
+        {
+          "id": "question-10",
+          "label": "Q10",
+          "title": {
+            "en": "In surgical procedures for contraception in males, sperm transfer gets prevented if which of the following is blocked?",
+            "hi": "पुरुषों में गर्भनिरोधन की शल्य प्रक्रियाओं में, निम्नलिखित में से किसे अवरुद्ध करने पर शुक्राणु स्थानांतरण रुक जाता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Testes",
+              "hi": "वृषण"
+            },
+            {
+              "key": "B",
+              "en": "Fallopian tubes",
+              "hi": "फैलोपियन ट्यूब"
+            },
+            {
+              "key": "C",
+              "en": "Vas deferens",
+              "hi": "शुक्रवाहिका (वास डिफेरेंस)"
+            },
+            {
+              "key": "D",
+              "en": "Ovary",
+              "hi": "अंडाशय"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "In vasectomy (male surgical contraception), the vas deferens is cut/blocked to prevent sperm from being transported.",
+            "hi": "पुरुष नसबंदी (वेसेक्टॉमी) में शुक्रवाहिका (vas deferens) को अवरुद्ध कर दिया जाता है जिससे शुक्राणु का स्थानांतरण रुक जाता है।"
+          }
+        },
+        {
+          "id": "question-11",
+          "label": "Q11",
+          "title": {
+            "en": "Which of the following diseases can be prevented by using a mechanical barrier contraceptive method?",
+            "hi": "यांत्रिक अवरोध गर्भनिरोधक विधि का उपयोग करके निम्नलिखित में से किस रोग को रोका जा सकता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "AIDS",
+              "hi": "एड्स (AIDS)"
+            },
+            {
+              "key": "B",
+              "en": "Typhoid",
+              "hi": "टाइफाइड"
+            },
+            {
+              "key": "C",
+              "en": "TB",
+              "hi": "टीबी (क्षय रोग)"
+            },
+            {
+              "key": "D",
+              "en": "Malaria",
+              "hi": "मलेरिया"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Mechanical barriers such as condoms help prevent the sexual transmission of STDs like HIV-AIDS.",
+            "hi": "कंडोम जैसे यांत्रिक अवरोध HIV-AIDS जैसे यौन संचारित रोगों (STD) के संचरण को रोकने में मदद करते हैं।"
+          }
+        },
+        {
+          "id": "question-12",
+          "label": "Q12",
+          "title": {
+            "en": "Besides being a barrier method of contraception, condoms also serve which of the following purposes?",
+            "hi": "गर्भनिरोधन की अवरोध विधि होने के अलावा, कंडोम निम्नलिखित में से किस उद्देश्य की पूर्ति भी करते हैं?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Prevent transmission of STDs such as gonorrhoea",
+              "hi": "गोनोरिया जैसे यौन संचारित रोगों (STD) के संचरण को रोकना"
+            },
+            {
+              "key": "B",
+              "en": "Decrease sexual desire",
+              "hi": "यौन इच्छा को कम करना"
+            },
+            {
+              "key": "C",
+              "en": "Prevent diseases that spread through skin-to-skin contact",
+              "hi": "त्वचा से त्वचा के संपर्क से फैलने वाले रोगों को रोकना"
+            },
+            {
+              "key": "D",
+              "en": "Help in transmission of STDs such as gonorrhoea",
+              "hi": "गोनोरिया जैसे STD के संचरण में मदद करना"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Condoms act as a physical barrier that prevents both unwanted pregnancy and the transmission of STDs such as gonorrhoea, syphilis, and HIV.",
+            "hi": "कंडोम अनचाहे गर्भ के साथ-साथ गोनोरिया, सिफलिस और HIV जैसे यौन संचारित रोगों के संचरण को भी रोकते हैं।"
+          }
+        },
+        {
+          "id": "question-13",
+          "label": "Q13",
+          "title": {
+            "en": "What is the purpose of using devices like Copper-T in family planning?",
+            "hi": "परिवार नियोजन में कॉपर-टी (Copper-T) जैसे उपकरणों के उपयोग का उद्देश्य क्या है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "To alter hormonal levels in women",
+              "hi": "महिलाओं में हार्मोनल स्तर को बदलना"
+            },
+            {
+              "key": "B",
+              "en": "To block sperm transfer in males",
+              "hi": "पुरुषों में शुक्राणु स्थानांतरण को रोकना"
+            },
+            {
+              "key": "C",
+              "en": "To prevent fertilised eggs from implanting in the uterus",
+              "hi": "निषेचित अंडों को गर्भाशय में आरोपित होने से रोकना"
+            },
+            {
+              "key": "D",
+              "en": "To act as a physical barrier to sperm",
+              "hi": "शुक्राणु के लिए भौतिक अवरोध के रूप में कार्य करना"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Copper-T is an intrauterine contraceptive device (IUCD) placed in the uterus to prevent pregnancy/implantation of a fertilised egg.",
+            "hi": "कॉपर-टी एक अंतर्गर्भाशयी उपकरण (IUCD) है जिसे गर्भाशय में निषेचित अंडे के आरोपण (गर्भावस्था) को रोकने के लिए लगाया जाता है।"
+          }
+        },
+        {
+          "id": "question-14",
+          "label": "Q14",
+          "title": {
+            "en": "Which of the following bacterial infections is considered a sexually transmitted disease (STD)?",
+            "hi": "निम्नलिखित में से किस जीवाणु संक्रमण को यौन संचारित रोग (STD) माना जाता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Typhoid",
+              "hi": "टाइफाइड"
+            },
+            {
+              "key": "B",
+              "en": "Tuberculosis",
+              "hi": "क्षय रोग (तपेदिक)"
+            },
+            {
+              "key": "C",
+              "en": "Pneumonia",
+              "hi": "निमोनिया"
+            },
+            {
+              "key": "D",
+              "en": "Gonorrhoea",
+              "hi": "गोनोरिया"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Gonorrhoea (caused by Neisseria gonorrhoeae) and syphilis are bacterial sexually transmitted diseases.",
+            "hi": "गोनोरिया (जीवाणु जनित) और सिफलिस यौन संचारित रोग (STD) हैं।"
+          }
+        },
+        {
+          "id": "question-15",
+          "label": "Q15",
+          "title": {
+            "en": "Which of the following helps a developing embryo to expel waste products in case of humans?",
+            "hi": "मनुष्यों में विकसित हो रहे भ्रूण से अपशिष्ट उत्पादों को बाहर निकालने में निम्नलिखित में से कौन मदद करता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Oviduct",
+              "hi": "अंडवाहिनी"
+            },
+            {
+              "key": "B",
+              "en": "Placenta",
+              "hi": "अपरा (प्लेसेंटा)"
+            },
+            {
+              "key": "C",
+              "en": "Ovary",
+              "hi": "अंडाशय"
+            },
+            {
+              "key": "D",
+              "en": "Cervix",
+              "hi": "गर्भाशय ग्रीवा"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "The placenta is a special disc-like tissue embedded in the uterine wall that transfers nutrients and oxygen to the embryo and removes its waste products into the mother's blood.",
+            "hi": "अपरा (प्लेसेंटा) भ्रूण को पोषक तत्व व ऑक्सीजन प्रदान करता है और भ्रूण के अपशिष्ट पदार्थों को माँ के रक्त में स्थानांतरित करके बाहर निकालता है।"
+          }
+        },
+        {
+          "id": "question-16",
+          "label": "Q16",
+          "title": {
+            "en": "Why might surgical family planning methods be risky if not done correctly?",
+            "hi": "यदि सही तरीके से न की जाएँ, तो परिवार नियोजन की शल्य विधियाँ जोखिम भरी क्यों हो सकती हैं?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "They can increase fertility.",
+              "hi": "वे प्रजनन क्षमता बढ़ा सकती हैं।"
+            },
+            {
+              "key": "B",
+              "en": "They may cause hormonal side effects.",
+              "hi": "वे हार्मोनल दुष्प्रभाव पैदा कर सकती हैं।"
+            },
+            {
+              "key": "C",
+              "en": "They might prevent ovulation.",
+              "hi": "वे अंडोत्सर्ग को रोक सकती हैं।"
+            },
+            {
+              "key": "D",
+              "en": "They can lead to infections or complications.",
+              "hi": "वे संक्रमण या जटिलताओं का कारण बन सकती हैं।"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "As noted in NCERT, surgical methods are safe in the long run, but surgery itself can cause infections and other problems if not performed properly.",
+            "hi": "यदि शल्य प्रक्रिया ठीक से न की जाए, तो इससे संक्रमण या अन्य शल्य जटिलताएँ उत्पन्न हो सकती हैं।"
+          }
+        },
+        {
+          "id": "question-17",
+          "label": "Q17",
+          "title": {
+            "en": "In which process multicellular organisms break into smaller pieces upon maturation?",
+            "hi": "किस प्रक्रिया में बहुकोशिकीय जीव परिपक्व होने पर छोटे टुकड़ों में टूट जाते हैं?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Sporulation",
+              "hi": "बीजाणु निर्माण"
+            },
+            {
+              "key": "B",
+              "en": "Fission",
+              "hi": "विखंडन"
+            },
+            {
+              "key": "C",
+              "en": "Regeneration",
+              "hi": "पुनरुद्भवन"
+            },
+            {
+              "key": "D",
+              "en": "Fragmentation",
+              "hi": "खंडन"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "In fragmentation (e.g., Spirogyra), a multicellular organism simply breaks up into smaller pieces upon maturation, and each piece grows into a new individual.",
+            "hi": "खंडन (जैसे स्पाइरोगाइरा) में बहुकोशिकीय जीव परिपक्व होने पर छोटे टुकड़ों में टूट जाता है और प्रत्येक टुकड़ा नए जीव में विकसित होता है।"
+          }
+        },
+        {
+          "id": "question-18",
+          "label": "Q18",
+          "title": {
+            "en": "Which of the following is a primary reason why all multi-cellular organisms do not reproduce by fragmentation?",
+            "hi": "निम्नलिखित में से कौन-सा एक प्राथमिक कारण है कि सभी बहुकोशिकीय जीव खंडन द्वारा जनन नहीं करते हैं?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Their cells are loosely organised.",
+              "hi": "उनकी कोशिकाएँ ढीले ढंग से व्यवस्थित होती हैं।"
+            },
+            {
+              "key": "B",
+              "en": "They have a random arrangement of cells.",
+              "hi": "उनमें कोशिकाओं की यादृच्छिक व्यवस्था होती है।"
+            },
+            {
+              "key": "C",
+              "en": "They are unicellular.",
+              "hi": "वे एककोशिकीय होते हैं।"
+            },
+            {
+              "key": "D",
+              "en": "They have specialised cells organised into tissues and organs.",
+              "hi": "उनमें ऊतकों और अंगों में व्यवस्थित विशिष्ट कोशिकाएँ होती हैं।"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Complex multicellular organisms have specialised cells organised into tissues and organs at specific positions, so simple cell-by-cell division or fragmentation is impractical.",
+            "hi": "जटिल बहुकोशिकीय जीवों में विशिष्ट कोशिकाएँ ऊतकों और अंगों में व्यवस्थित होती हैं, इसलिए उनमें सरल खंडन द्वारा जनन संभव नहीं है।"
+          }
+        },
+        {
+          "id": "question-19",
+          "label": "Q19",
+          "title": {
+            "en": "What develops into fruit after fertilisation?",
+            "hi": "निषेचन के बाद फल में क्या विकसित होता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Anther",
+              "hi": "परागकोश"
+            },
+            {
+              "key": "B",
+              "en": "Style",
+              "hi": "वर्तिका"
+            },
+            {
+              "key": "C",
+              "en": "Ovary",
+              "hi": "अंडाशय"
+            },
+            {
+              "key": "D",
+              "en": "Stigma",
+              "hi": "वर्तिकाग्र"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "After fertilisation in flowering plants, the ovary grows rapidly and ripens to form a fruit, while ovules develop into seeds.",
+            "hi": "पुष्पीय पौधों में निषेचन के बाद अंडाशय (ovary) तेजी से बढ़कर फल में विकसित होता है, जबकि बीजांड बीज बनते हैं।"
+          }
+        },
+        {
+          "id": "question-20",
+          "label": "Q20",
+          "title": {
+            "en": "The special reproductive structures in fungi like Rhizopus, which germinate to form new individuals, are called:",
+            "hi": "राइजोपस जैसे कवकों में विशेष जनन संरचनाएँ, जो अंकुरित होकर नए जीव बनाती हैं, कहलाती हैं:"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Pollens",
+              "hi": "परागकण"
+            },
+            {
+              "key": "B",
+              "en": "Spores",
+              "hi": "बीजाणु (स्पोर्स)"
+            },
+            {
+              "key": "C",
+              "en": "Anthers",
+              "hi": "परागकोश"
+            },
+            {
+              "key": "D",
+              "en": "Gemmules",
+              "hi": "जेम्यूल्स"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Rhizopus reproduces asexually via thick-walled spores produced inside sporangia, which germinate into new individuals under moist conditions.",
+            "hi": "राइजोपस में बीजाणुधानी (sporangia) के भीतर बनने वाले बीजाणु (spores) नमी मिलने पर अंकुरित होकर नए जीव बनाते हैं।"
+          }
+        },
+        {
+          "id": "question-21",
+          "label": "Q21",
+          "title": {
+            "en": "In the process of vegetative propagation, which part of the plant is used in grafting?",
+            "hi": "कायिक प्रवर्धन की प्रक्रिया में, कलम बांधने (ग्राफ्टिंग) में पौधे के किस भाग का उपयोग किया जाता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Leaf",
+              "hi": "पत्ती"
+            },
+            {
+              "key": "B",
+              "en": "Stem",
+              "hi": "तना"
+            },
+            {
+              "key": "C",
+              "en": "Root",
+              "hi": "जड़"
+            },
+            {
+              "key": "D",
+              "en": "Seed",
+              "hi": "बीज"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "In grafting, the stem (scion) of one desired plant is joined onto the rooted stem (stock) of another plant.",
+            "hi": "ग्राफ्टिंग (कलम बांधना) में एक पौधे के तने (कलम/सायन) को दूसरे पौधे के जड़ युक्त तने (स्टॉक) से जोड़ा जाता है।"
+          }
+        },
+        {
+          "id": "question-22",
+          "label": "Q22",
+          "title": {
+            "en": "What are the number of chromosomes in a human male germ cell?",
+            "hi": "मानव नर जनन कोशिका (शुक्राणु) में गुणसूत्रों की संख्या कितनी होती है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "23 Chromosomes",
+              "hi": "23 गुणसूत्र"
+            },
+            {
+              "key": "B",
+              "en": "46 Chromosomes",
+              "hi": "46 गुणसूत्र"
+            },
+            {
+              "key": "C",
+              "en": "46 pairs of Chromosomes",
+              "hi": "46 जोड़ी गुणसूत्र"
+            },
+            {
+              "key": "D",
+              "en": "23 pairs of Chromosomes",
+              "hi": "23 जोड़ी गुणसूत्र"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Human germ cells (sperm and egg) are haploid and contain 23 single chromosomes (half of the 46 chromosomes in somatic cells).",
+            "hi": "मानव जनन कोशिकाएँ (शुक्राणु और अंडाणु) अगुणित होती हैं और उनमें 23 गुणसूत्र होते हैं।"
+          }
+        },
+        {
+          "id": "question-23",
+          "label": "Q23",
+          "title": {
+            "en": "Nita is pregnant, but loves to eat junk food. Her doctor advised her to eat salads and fruits. The reason for this advice is:",
+            "hi": "नीता गर्भवती है, लेकिन उसे जंक फूड खाना पसंद है। उसके डॉक्टर ने उसे सलाद और फल खाने की सलाह दी। इस सलाह का कारण है:"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "junk food is tasty, but leads to obesity",
+              "hi": "जंक फूड स्वादिष्ट होता है, लेकिन मोटापा बढ़ाता है"
+            },
+            {
+              "key": "B",
+              "en": "the mother's blood has no role in the growth of a baby",
+              "hi": "शिशु की वृद्धि में माँ के रक्त की कोई भूमिका नहीं होती"
+            },
+            {
+              "key": "C",
+              "en": "junk food is costly in comparison to salad and fruits",
+              "hi": "सलाद और फलों की तुलना में जंक फूड महंगा होता है"
+            },
+            {
+              "key": "D",
+              "en": "the nutrients in the mother's blood nourishes the growing baby",
+              "hi": "माँ के रक्त में मौजूद पोषक तत्व बढ़ते हुए शिशु को पोषण देते हैं"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "The developing embryo receives glucose, vitamins, minerals, and other nutrients directly from the mother's blood through the placenta.",
+            "hi": "विकसित हो रहे भ्रूण को अपरा (प्लेसेंटा) के माध्यम से माँ के रक्त में मौजूद पोषक तत्वों से पोषण मिलता है।"
+          }
+        },
+        {
+          "id": "question-24",
+          "label": "Q24",
+          "title": {
+            "en": "Which of the following is true regarding the bud development process in Hydra?",
+            "hi": "हाइड्रा में मुकुल (bud) विकास प्रक्रिया के संबंध में निम्नलिखित में से कौन-सा कथन सत्य है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Formation of spore",
+              "hi": "बीजाणु का निर्माण"
+            },
+            {
+              "key": "B",
+              "en": "Splitting of cytoplasm",
+              "hi": "कोशिकाद्रव्य का विभाजन"
+            },
+            {
+              "key": "C",
+              "en": "Cell divisions at one site",
+              "hi": "एक ही स्थान पर बार-बार कोशिका विभाजन"
+            },
+            {
+              "key": "D",
+              "en": "Splitting of nucleus",
+              "hi": "केंद्रक का विभाजन"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "In Hydra, a bud develops as an outgrowth due to repeated cell division at one specific site.",
+            "hi": "हाइड्रा में एक ही विशिष्ट स्थान पर बार-बार कोशिका विभाजन के कारण एक उभार (मुकुल) विकसित होता है।"
+          }
+        },
+        {
+          "id": "question-25",
+          "label": "Q25",
+          "title": {
+            "en": "What are regenerative cells used by Hydra for?",
+            "hi": "हाइड्रा द्वारा पुनरुद्भवन कोशिकाओं (regenerative cells) का उपयोग किस लिए किया जाता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Hydra uses regenerative cells for reproduction by fragmentation.",
+              "hi": "हाइड्रा खंडन द्वारा जनन के लिए पुनरुद्भवन कोशिकाओं का उपयोग करता है।"
+            },
+            {
+              "key": "B",
+              "en": "Hydra uses regenerative cells for reproduction by sexual reproduction.",
+              "hi": "हाइड्रा लैंगिक जनन के लिए पुनरुद्भवन कोशिकाओं का उपयोग करता है।"
+            },
+            {
+              "key": "C",
+              "en": "Hydra uses regenerative cells for reproduction by spore formation.",
+              "hi": "हाइड्रा बीजाणु निर्माण द्वारा जनन के लिए पुनरुद्भवन कोशिकाओं का उपयोग करता है।"
+            },
+            {
+              "key": "D",
+              "en": "Hydra uses regenerative cells for reproduction by budding.",
+              "hi": "हाइड्रा मुकुलन द्वारा जनन के लिए पुनरुद्भवन कोशिकाओं का उपयोग करता है।"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "As stated in NCERT Class 10, organisms such as Hydra use regenerative cells for reproduction in the process of budding.",
+            "hi": "NCERT के अनुसार, हाइड्रा जैसे जीव मुकुलन (budding) की प्रक्रिया में जनन के लिए पुनरुद्भवन कोशिकाओं का उपयोग करते हैं।"
+          }
+        },
+        {
+          "id": "question-26",
+          "label": "Q26",
+          "title": {
+            "en": "Leishmania reproduces by:",
+            "hi": "लीशमैनिया (Leishmania) किस प्रकार जनन करता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "binary fission in two equal halves",
+              "hi": "दो बराबर भागों में द्विखंडन"
+            },
+            {
+              "key": "B",
+              "en": "binary fission in only vertical planes",
+              "hi": "केवल ऊर्ध्वाधर तलों में द्विखंडन"
+            },
+            {
+              "key": "C",
+              "en": "binary fission in any plane",
+              "hi": "किसी भी तल में द्विखंडन"
+            },
+            {
+              "key": "D",
+              "en": "binary fission in a definite plane",
+              "hi": "एक निश्चित तल में द्विखंडन"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Leishmania has a whip-like structure at one end of the cell, so binary fission occurs in a definite orientation (plane) relative to that structure.",
+            "hi": "लीशमैनिया की कोशिका के एक सिरे पर कोड़े जैसी संरचना होती है, इसलिए इसमें द्विखंडन एक निश्चित तल में होता है।"
+          }
+        },
+        {
+          "id": "question-27",
+          "label": "Q27",
+          "title": {
+            "en": "Which of the following is called a motile germ cell?",
+            "hi": "निम्नलिखित में से किसे गतिशील जनन कोशिका कहा जाता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Female gamete",
+              "hi": "मादा युग्मक"
+            },
+            {
+              "key": "B",
+              "en": "Male gamete",
+              "hi": "नर युग्मक"
+            },
+            {
+              "key": "C",
+              "en": "Embryo",
+              "hi": "भ्रूण"
+            },
+            {
+              "key": "D",
+              "en": "Zygote",
+              "hi": "युग्मनज (जाइगोट)"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "By convention in NCERT, the smaller, motile germ cell is called the male gamete, while the larger germ cell storing food is the female gamete.",
+            "hi": "छोटी तथा गतिशील जनन कोशिका को नर युग्मक (male gamete) कहा जाता है, जबकि भोजन संचित करने वाली बड़ी कोशिका मादा युग्मक होती है।"
+          }
+        },
+        {
+          "id": "question-28",
+          "label": "Q28",
+          "title": {
+            "en": "What is the role of the ovary in the process of fertilisation in plants?",
+            "hi": "पौधों में निषेचन की प्रक्रिया में अंडाशय (ovary) की क्या भूमिका है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "To produce pollen",
+              "hi": "परागकण उत्पन्न करना"
+            },
+            {
+              "key": "B",
+              "en": "To produce the egg cell",
+              "hi": "अंड कोशिका उत्पन्न करना"
+            },
+            {
+              "key": "C",
+              "en": "To store the male gametes",
+              "hi": "नर युग्मकों को संचित करना"
+            },
+            {
+              "key": "D",
+              "en": "To provide nutrients to the pollen grains",
+              "hi": "परागकणों को पोषक तत्व प्रदान करना"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "The swollen bottom part of the pistil is the ovary, which contains ovules; each ovule contains an egg cell (female gamete).",
+            "hi": "स्त्रीकेसर का फूला हुआ निचला भाग अंडाशय है जिसमें बीजांड होते हैं, और प्रत्येक बीजांड में अंड कोशिका उत्पन्न होती है।"
+          }
+        },
+        {
+          "id": "question-29",
+          "label": "Q29",
+          "title": {
+            "en": "What is the process of fusion of the male and female gametes called in plants?",
+            "hi": "पौधों में नर और मादा युग्मकों के संलयन की प्रक्रिया को क्या कहा जाता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Fertilisation",
+              "hi": "निषेचन"
+            },
+            {
+              "key": "B",
+              "en": "Propagation",
+              "hi": "प्रवर्धन"
+            },
+            {
+              "key": "C",
+              "en": "Germination",
+              "hi": "अंकुरण"
+            },
+            {
+              "key": "D",
+              "en": "Pollination",
+              "hi": "परागण"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "The fusion of male and female gametes to form a zygote is called fertilisation.",
+            "hi": "नर और मादा युग्मकों के संलयन से युग्मनज बनने की प्रक्रिया को निषेचन (fertilisation) कहते हैं।"
+          }
+        },
+        {
+          "id": "question-30",
+          "label": "Q30",
+          "title": {
+            "en": "Which of the following is the female germ cell in plants?",
+            "hi": "पौधों में मादा जनन कोशिका निम्नलिखित में से कौन-सी है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Cells outside the ovule",
+              "hi": "बीजांड के बाहर की कोशिकाएँ"
+            },
+            {
+              "key": "B",
+              "en": "Cell opposite to egg cell in an ovule",
+              "hi": "बीजांड में अंड कोशिका के विपरीत कोशिका"
+            },
+            {
+              "key": "C",
+              "en": "Cells in the centre of ovule",
+              "hi": "बीजांड के केंद्र में कोशिकाएँ"
+            },
+            {
+              "key": "D",
+              "en": "Egg cell",
+              "hi": "अंड कोशिका (Egg cell)"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "In flowering plants, the egg cell located inside the ovule is the female germ cell.",
+            "hi": "पुष्पीय पौधों में बीजांड के भीतर स्थित अंड कोशिका (Egg cell) मादा जनन कोशिका होती है।"
+          }
+        },
+        {
+          "id": "question-31",
+          "label": "Q31",
+          "title": {
+            "en": "What is the final product of sexual reproduction in plants?",
+            "hi": "पौधों में लैंगिक जनन का अंतिम उत्पाद क्या होता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Flowers",
+              "hi": "फूल"
+            },
+            {
+              "key": "B",
+              "en": "Seeds",
+              "hi": "बीज"
+            },
+            {
+              "key": "C",
+              "en": "Fruits",
+              "hi": "फल"
+            },
+            {
+              "key": "D",
+              "en": "Leaves",
+              "hi": "पत्तियाँ"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Sexual reproduction in flowering plants culminates in the formation of seeds (containing the embryo for the next generation).",
+            "hi": "पौधों में लैंगिक जनन का अंतिम उत्पाद बीज (seeds) होता है, जिसमें भावी पौधे का भ्रूण सुरक्षित रहता है।"
+          }
+        },
+        {
+          "id": "question-32",
+          "label": "Q32",
+          "title": {
+            "en": "A tube like structure grows down from the pollen grain to the style and reaches the ovule. This pollen tube is responsible for:",
+            "hi": "परागकण से एक नलिका जैसी संरचना वर्तिका से होते हुए बीजांड तक पहुँचती है। यह पराग नलिका किसके लिए उत्तरदायी होती है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "carrying the male germ cell to the female germ cell in the ovary",
+              "hi": "नर जनन कोशिका को अंडाशय में मादा जनन कोशिका तक ले जाने के लिए"
+            },
+            {
+              "key": "B",
+              "en": "carrying oxygen to the female germ cell in the ovary",
+              "hi": "अंडाशय में मादा जनन कोशिका तक ऑक्सीजन ले जाने के लिए"
+            },
+            {
+              "key": "C",
+              "en": "carrying nutrition to the female germ cell in the ovary",
+              "hi": "अंडाशय में मादा जनन कोशिका तक पोषण ले जाने के लिए"
+            },
+            {
+              "key": "D",
+              "en": "carrying carbon dioxide to the female germ cell in the ovary",
+              "hi": "अंडाशय में मादा जनन कोशिका तक कार्बन डाइऑक्साइड ले जाने के लिए"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "After pollination, the pollen tube grows through the style to transport the male germ cell to the female germ cell inside the ovule/ovary.",
+            "hi": "परागण के बाद पराग नलिका वर्तिका से होकर नर जनन कोशिका को अंडाशय में स्थित मादा जनन कोशिका तक पहुँचाती है।"
+          }
+        },
+        {
+          "id": "question-33",
+          "label": "Q33",
+          "title": {
+            "en": "Pollen grains are transferred to which part of pistil?",
+            "hi": "परागकण स्त्रीकेसर के किस भाग में स्थानांतरित होते हैं?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Style",
+              "hi": "वर्तिका"
+            },
+            {
+              "key": "B",
+              "en": "Ovule",
+              "hi": "बीजांड"
+            },
+            {
+              "key": "C",
+              "en": "Stigma",
+              "hi": "वर्तिकाग्र (स्टिग्मा)"
+            },
+            {
+              "key": "D",
+              "en": "Ovary",
+              "hi": "अंडाशय"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "During pollination, pollen grains are transferred from the anther to the sticky stigma of the pistil.",
+            "hi": "परागण के दौरान परागकण परागकोश से स्त्रीकेसर के वर्तिकाग्र (stigma) पर स्थानांतरित होते हैं।"
+          }
+        },
+        {
+          "id": "question-34",
+          "label": "Q34",
+          "title": {
+            "en": "Which of the following is NOT a method of pollination?",
+            "hi": "निम्नलिखित में से कौन परागण की एक विधि नहीं है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Water pollination",
+              "hi": "जल परागण"
+            },
+            {
+              "key": "B",
+              "en": "Self-pollination",
+              "hi": "स्व-परागण"
+            },
+            {
+              "key": "C",
+              "en": "Wind pollination",
+              "hi": "वायु परागण"
+            },
+            {
+              "key": "D",
+              "en": "Asexual pollination",
+              "hi": "अलैंगिक परागण"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Pollination is part of sexual reproduction in plants; there is no such method as 'asexual pollination'.",
+            "hi": "परागण पौधों में लैंगिक जनन का भाग है; 'अलैंगिक परागण' जैसी कोई विधि नहीं होती।"
+          }
+        },
+        {
+          "id": "question-35",
+          "label": "Q35",
+          "title": {
+            "en": "Rose flower pollen has reached Sunflower stigma through pollination. The pollen will be rejected by the stigma because:",
+            "hi": "गुलाब के फूल का परागकण परागण द्वारा सूरजमुखी के वर्तिकाग्र पर पहुँच गया है। वर्तिकाग्र द्वारा परागकण को अस्वीकार कर दिया जाएगा क्योंकि:"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "pollen was of rose flower",
+              "hi": "परागकण गुलाब के फूल का था"
+            },
+            {
+              "key": "B",
+              "en": "pollen has nothing to do with stigma",
+              "hi": "परागकण का वर्तिकाग्र से कोई संबंध नहीं है"
+            },
+            {
+              "key": "C",
+              "en": "pollen was not of sunflower",
+              "hi": "परागकण सूरजमुखी का नहीं था"
+            },
+            {
+              "key": "D",
+              "en": "stigma has nothing to do with pollen",
+              "hi": "वर्तिकाग्र का परागकण से कोई संबंध नहीं है"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "The stigma recognizes compatible pollen of the same species; since the pollen was not of sunflower, it is rejected.",
+            "hi": "वर्तिकाग्र केवल अपनी ही प्रजाति के संगत परागकण को स्वीकार करता है; चूंकि परागकण सूरजमुखी का नहीं था, इसलिए उसे अस्वीकार कर दिया जाता है।"
+          }
+        },
+        {
+          "id": "question-36",
+          "label": "Q36",
+          "title": {
+            "en": "Which of the following is an example of regeneration in plants?",
+            "hi": "पौधों में पुनरुद्भवन (regeneration) का उदाहरण निम्नलिखित में से कौन-सा है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Binary fission in bacteria",
+              "hi": "जीवाणु में द्विखंडन"
+            },
+            {
+              "key": "B",
+              "en": "Reproduction in humans",
+              "hi": "मनुष्यों में जनन"
+            },
+            {
+              "key": "C",
+              "en": "Growth of a new plant from a cutting",
+              "hi": "कलम (cutting) से नए पौधे का उगना"
+            },
+            {
+              "key": "D",
+              "en": "Budding in hydra",
+              "hi": "हाइड्रा में मुकुलन"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Growing a complete new plant from a stem/leaf cutting demonstrates regenerative vegetative propagation in plants.",
+            "hi": "कलम (cutting) से पूर्ण नए पौधे का विकसित होना पौधों में पुनरुद्भवन / कायिक प्रवर्धन का उदाहरण है।"
+          }
+        },
+        {
+          "id": "question-37",
+          "label": "Q37",
+          "title": {
+            "en": "Which among the following organisms reproduce by regeneration method?",
+            "hi": "निम्नलिखित में से कौन-सा जीव पुनरुद्भवन (regeneration) विधि द्वारा जनन करता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Bryophyllum",
+              "hi": "ब्रायोफिलम"
+            },
+            {
+              "key": "B",
+              "en": "Rhizopus",
+              "hi": "राइजोपस"
+            },
+            {
+              "key": "C",
+              "en": "Yeast",
+              "hi": "यीस्ट"
+            },
+            {
+              "key": "D",
+              "en": "Planaria",
+              "hi": "प्लेनेरिया"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Planaria can be cut into several pieces and each piece regenerates into a complete organism using specialised regenerative cells.",
+            "hi": "प्लेनेरिया को कई टुकड़ों में काटने पर प्रत्येक टुकड़ा विशिष्ट पुनरुद्भवन कोशिकाओं की सहायता से पूर्ण जीव में विकसित हो जाता है।"
+          }
+        },
+        {
+          "id": "question-38",
+          "label": "Q38",
+          "title": {
+            "en": "Contraception is one of the main goals of which health care programme?",
+            "hi": "गर्भनिरोधन किस स्वास्थ्य देखभाल कार्यक्रम के मुख्य लक्ष्यों में से एक है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Indradhanush Immunisation Programme",
+              "hi": "इंद्रधनुष टीकाकरण कार्यक्रम"
+            },
+            {
+              "key": "B",
+              "en": "Reproductive Health Programme",
+              "hi": "प्रजनन स्वास्थ्य कार्यक्रम"
+            },
+            {
+              "key": "C",
+              "en": "Pulse Polio Programme",
+              "hi": "पल्स पोलियो कार्यक्रम"
+            },
+            {
+              "key": "D",
+              "en": "Mental Health Programme",
+              "hi": "मानसिक स्वास्थ्य कार्यक्रम"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Contraception and family planning are core components of the Reproductive Health Programme.",
+            "hi": "गर्भनिरोधन और परिवार नियोजन, प्रजनन स्वास्थ्य कार्यक्रम (Reproductive Health Programme) के मुख्य लक्ष्य हैं।"
+          }
+        },
+        {
+          "id": "question-39",
+          "label": "Q39",
+          "title": {
+            "en": "What does Family Planning aim at?",
+            "hi": "परिवार नियोजन (Family Planning) का उद्देश्य क्या है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Population growth",
+              "hi": "जनसंख्या वृद्धि"
+            },
+            {
+              "key": "B",
+              "en": "Preventing all pregnancies by recommending abortion",
+              "hi": "गर्भपात की सिफारिश करके सभी गर्भधारण को रोकना"
+            },
+            {
+              "key": "C",
+              "en": "Population control",
+              "hi": "जनसंख्या नियंत्रण"
+            },
+            {
+              "key": "D",
+              "en": "Increasing pollution",
+              "hi": "प्रदूषण बढ़ाना"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Family planning promotes safe contraception and spacing of births to achieve population control and maternal/child health.",
+            "hi": "परिवार नियोजन का मुख्य उद्देश्य जनसंख्या नियंत्रण तथा मातृ एवं शिशु स्वास्थ्य को सुनिश्चित करना है।"
+          }
+        },
+        {
+          "id": "question-40",
+          "label": "Q40",
+          "title": {
+            "en": "What is the thread-like structure in Rhizopus?",
+            "hi": "राइजोपस में धागे जैसी संरचना क्या होती है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Blobs",
+              "hi": "ब्लॉब्स"
+            },
+            {
+              "key": "B",
+              "en": "Sporangia",
+              "hi": "बीजाणुधानी (स्पोरैंजिया)"
+            },
+            {
+              "key": "C",
+              "en": "Spores",
+              "hi": "बीजाणु"
+            },
+            {
+              "key": "D",
+              "en": "Hyphae",
+              "hi": "कवकतंतु (हाइफी)"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "The thread-like non-reproductive structures that develop on bread in Rhizopus are called hyphae.",
+            "hi": "राइजोपस में ब्रेड पर विकसित होने वाली धागे जैसी संरचनाओं को कवकतंतु (hyphae) कहा जाता है।"
+          }
+        },
+        {
+          "id": "question-41",
+          "label": "Q41",
+          "title": {
+            "en": "Which of the following is NOT an agent of dispersal of seeds?",
+            "hi": "निम्नलिखित में से कौन बीजों के प्रकीर्णन (dispersal) का कारक नहीं है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Sunlight",
+              "hi": "सूर्य का प्रकाश"
+            },
+            {
+              "key": "B",
+              "en": "Animal",
+              "hi": "जानवर"
+            },
+            {
+              "key": "C",
+              "en": "Wind",
+              "hi": "वायु"
+            },
+            {
+              "key": "D",
+              "en": "Water",
+              "hi": "जल"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Seeds are dispersed by wind, water, animals, and explosive mechanisms, not by sunlight.",
+            "hi": "बीजों का प्रकीर्णन वायु, जल और जानवरों द्वारा होता है, सूर्य के प्रकाश द्वारा नहीं।"
+          }
+        },
+        {
+          "id": "question-42",
+          "label": "Q42",
+          "title": {
+            "en": "Seeds that are dispersed by animals often:",
+            "hi": "जानवरों द्वारा प्रकीर्णित होने वाले बीजों में प्रायः होते हैं:"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "have hooks or edible flesh",
+              "hi": "हुक (काँटे) या खाने योग्य गूदा"
+            },
+            {
+              "key": "B",
+              "en": "have wings or parachutes",
+              "hi": "पंख या पैराशूट"
+            },
+            {
+              "key": "C",
+              "en": "can float easily in water",
+              "hi": "पानी में आसानी से तैरने की क्षमता"
+            },
+            {
+              "key": "D",
+              "en": "are very small and light weight",
+              "hi": "बहुत छोटे और हल्के वजन वाले"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Animal-dispersed seeds either cling to fur/feathers using hooks/spines or are encased in edible fleshy fruits eaten by animals.",
+            "hi": "जानवरों द्वारा प्रकीर्णित बीजों में फर से चिपकने के लिए हुक/काँटे होते हैं या वे खाने योग्य गूदेदार फलों के भीतर होते हैं।"
+          }
+        },
+        {
+          "id": "question-43",
+          "label": "Q43",
+          "title": {
+            "en": "Self pollination is possible only in:",
+            "hi": "स्व-परागण (Self pollination) केवल किसमें संभव है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "bisexual flowers with both stamens and pistil maturing at the different time",
+              "hi": "द्विलिंगी पुष्प जिनमें पुंकेसर और स्त्रीकेसर अलग-अलग समय पर परिपक्व होते हैं"
+            },
+            {
+              "key": "B",
+              "en": "unisexual flowers with pistil maturing first",
+              "hi": "एकलिंगी पुष्प जिनमें स्त्रीकेसर पहले परिपक्व होता है"
+            },
+            {
+              "key": "C",
+              "en": "bisexual flowers with both stamens and pistil maturing at the same time",
+              "hi": "द्विलिंगी पुष्प जिनमें पुंकेसर और स्त्रीकेसर एक ही समय पर परिपक्व होते हैं"
+            },
+            {
+              "key": "D",
+              "en": "unisexual flowers with stamen maturing first",
+              "hi": "एकलिंगी पुष्प जिनमें पुंकेसर पहले परिपक्व होता है"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Self-pollination requires both male (stamens) and female (pistil) organs in the same bisexual flower maturing simultaneously.",
+            "hi": "स्व-परागण के लिए द्विलिंगी पुष्प में पुंकेसर और स्त्रीकेसर दोनों का एक ही समय पर परिपक्व होना आवश्यक है।"
+          }
+        },
+        {
+          "id": "question-44",
+          "label": "Q44",
+          "title": {
+            "en": "Which of the following is a viral infection that can be transmitted through sexual contact?",
+            "hi": "निम्नलिखित में से कौन-सा एक विषाणुजनित (वायरल) संक्रमण है जो यौन संपर्क के माध्यम से फैल सकता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "HIV-AIDS",
+              "hi": "HIV-AIDS"
+            },
+            {
+              "key": "B",
+              "en": "Tuberculosis",
+              "hi": "क्षय रोग"
+            },
+            {
+              "key": "C",
+              "en": "Gonorrhoea",
+              "hi": "गोनोरिया"
+            },
+            {
+              "key": "D",
+              "en": "Syphilis",
+              "hi": "सिफलिस"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "HIV-AIDS (and warts) are viral STDs, whereas gonorrhoea and syphilis are bacterial STDs.",
+            "hi": "HIV-AIDS एक विषाणुजनित यौन संचारित रोग है, जबकि गोनोरिया और सिफलिस जीवाणुजनित रोग हैं।"
+          }
+        },
+        {
+          "id": "question-45",
+          "label": "Q45",
+          "title": {
+            "en": "In plants, spore formation is a mode of reproduction that involves the production of spores. Which of the following statements about spore formation is true?",
+            "hi": "पौधों में बीजाणु निर्माण जनन की एक विधि है जिसमें बीजाणुओं का उत्पादन होता है। बीजाणु निर्माण के बारे में निम्नलिखित में से कौन-सा कथन सत्य है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Spores are formed through sexual reproduction in plants.",
+              "hi": "पौधों में बीजाणु लैंगिक जनन के माध्यम से बनते हैं।"
+            },
+            {
+              "key": "B",
+              "en": "Spores are produced by non-flowering plants like ferns and mosses, and they grow into new plants.",
+              "hi": "बीजाणु फर्न और मॉस जैसे अपुष्पीय पौधों द्वारा उत्पन्न होते हैं और नए पौधों में विकसित होते हैं।"
+            },
+            {
+              "key": "C",
+              "en": "Spores are a form of vegetative propagation in angiosperms only.",
+              "hi": "बीजाणु केवल आवृतबीजी पौधों में कायिक प्रवर्धन का एक रूप हैं।"
+            },
+            {
+              "key": "D",
+              "en": "Spores are produced by flowers, and they grow into seeds.",
+              "hi": "बीजाणु फूलों द्वारा उत्पन्न होते हैं और बीजों में विकसित होते हैं।"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Non-flowering plants such as ferns and mosses reproduce asexually via spores that germinate into new plants.",
+            "hi": "फर्न और मॉस जैसे अपुष्पीय पौधे बीजाणु उत्पन्न करते हैं जो अनुकूल परिस्थितियों में नए पौधों में विकसित होते हैं।"
+          }
+        },
+        {
+          "id": "question-46",
+          "label": "Q46",
+          "title": {
+            "en": "What is the role of the stigma in the process of fertilisation?",
+            "hi": "निषेचन की प्रक्रिया में वर्तिकाग्र (stigma) की क्या भूमिका होती है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Developing into a seed",
+              "hi": "बीज में विकसित होना"
+            },
+            {
+              "key": "B",
+              "en": "Fusing with the egg cell",
+              "hi": "अंड कोशिका के साथ संलयित होना"
+            },
+            {
+              "key": "C",
+              "en": "Serving as the site where pollen lands",
+              "hi": "उस स्थान के रूप में कार्य करना जहाँ परागकण आकर गिरते हैं"
+            },
+            {
+              "key": "D",
+              "en": "Producing pollen",
+              "hi": "परागकण उत्पन्न करना"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "The stigma is the sticky terminal part of the pistil that receives pollen grains during pollination.",
+            "hi": "वर्तिकाग्र स्त्रीकेसर का चिपचिपा ऊपरी भाग है जहाँ परागण के दौरान परागकण आकर गिरते हैं।"
+          }
+        },
+        {
+          "id": "question-47",
+          "label": "Q47",
+          "title": {
+            "en": "Which part of the Bryophyllum plant develops new plants via vegetative propagation?",
+            "hi": "ब्रायोफिलम (Bryophyllum) पौधे का कौन-सा भाग कायिक प्रवर्धन के माध्यम से नए पौधे विकसित करता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Roots",
+              "hi": "जड़ें"
+            },
+            {
+              "key": "B",
+              "en": "Flowers",
+              "hi": "फूल"
+            },
+            {
+              "key": "C",
+              "en": "Leaves",
+              "hi": "पत्तियाँ"
+            },
+            {
+              "key": "D",
+              "en": "Stems",
+              "hi": "तने"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Buds produced in the notches along the leaf margin of Bryophyllum fall on the soil and develop into new plants.",
+            "hi": "ब्रायोफिलम की पत्तियों के किनारों की खाँचों में बनी कलिकाएँ मिट्टी में गिरकर नए पौधों में विकसित होती हैं।"
+          }
+        },
+        {
+          "id": "question-48",
+          "label": "Q48",
+          "title": {
+            "en": "A gardener wants to grow potato plants. He had put a potato with buds (eyes) in the soil. He succeeded to get a new potato plant because:",
+            "hi": "एक माली आलू के पौधे उगाना चाहता है। उसने मिट्टी में कलिकाओं (आँखों) वाला आलू डाला। उसे नया आलू का पौधा मिल गया क्योंकि:"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "there was no animal to eat the potato buds",
+              "hi": "आलू की कलियों को खाने के लिए कोई जानवर नहीं था"
+            },
+            {
+              "key": "B",
+              "en": "vegetative propagation is by buds (eyes)",
+              "hi": "कायिक प्रवर्धन कलिकाओं (आँखों) द्वारा होता है"
+            },
+            {
+              "key": "C",
+              "en": "potatoes can be grown by root cuttings",
+              "hi": "आलू को जड़ की कलमों से उगाया जा सकता है"
+            },
+            {
+              "key": "D",
+              "en": "there are no other plant species in that area",
+              "hi": "उस क्षेत्र में कोई अन्य पौधे की प्रजाति नहीं है"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Potato tubers have buds (eyes) on their modified stems that sprout to form new plants via vegetative propagation.",
+            "hi": "आलू के कंद पर स्थित कलिकाएँ (आँखें) कायिक प्रवर्धन द्वारा अंकुरित होकर नए पौधे बनाती हैं।"
+          }
+        },
+        {
+          "id": "question-49",
+          "label": "Q49",
+          "title": {
+            "en": "Which of the following plants propagates through runners?",
+            "hi": "निम्नलिखित में से कौन-सा पौधा उपरिभूस्तारी (runners) के माध्यम से प्रवर्धन करता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Jasmine",
+              "hi": "चमेली"
+            },
+            {
+              "key": "B",
+              "en": "Strawberry",
+              "hi": "स्ट्रॉबेरी"
+            },
+            {
+              "key": "C",
+              "en": "Rose",
+              "hi": "गुलाब"
+            },
+            {
+              "key": "D",
+              "en": "Potato",
+              "hi": "आलू"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Strawberry propagates vegetatively through horizontal above-ground stems called runners (stolons).",
+            "hi": "स्ट्रॉबेरी जमीन की सतह पर फैलने वाले तनों, जिन्हें रनर (runners) कहते हैं, द्वारा कायिक प्रवर्धन करता है।"
+          }
+        },
+        {
+          "id": "question-50",
+          "label": "Q50",
+          "title": {
+            "en": "A rose plant with white flowers was planted in soil by stem cutting without any grafting. The new plant produced similar white flowers. What does it indicate?",
+            "hi": "सफेद फूलों वाले गुलाब के पौधे को बिना किसी ग्राफ्टिंग के तने की कलम से मिट्टी में लगाया गया। नए पौधे में वैसे ही सफेद फूल आए। यह क्या दर्शाता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "White flowers look good so gardeners plant such roses.",
+              "hi": "सफेद फूल अच्छे लगते हैं इसलिए माली ऐसे गुलाब लगाते हैं।"
+            },
+            {
+              "key": "B",
+              "en": "Stem cutting is a type of asexual reproduction, so there was no variation.",
+              "hi": "तने की कलम अलैंगिक जनन का एक प्रकार है, इसलिए इसमें कोई विविधता नहीं थी।"
+            },
+            {
+              "key": "C",
+              "en": "White flowers are the only type of variety available in rose.",
+              "hi": "गुलाब में केवल सफेद फूलों की किस्म ही उपलब्ध है।"
+            },
+            {
+              "key": "D",
+              "en": "Stem cutting is a type of sexual reproduction, so there was no variation.",
+              "hi": "तने की कलम लैंगिक जनन का एक प्रकार है, इसलिए इसमें कोई विविधता नहीं थी।"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Vegetative propagation via stem cutting is asexual reproduction, producing genetically identical clones with no genetic variation.",
+            "hi": "तने की कलम द्वारा कायिक प्रवर्धन अलैंगिक जनन है, जिससे बिना किसी आनुवंशिक विविधता के जनक के समान पौधा बनता है।"
+          }
+        },
+        {
+          "id": "question-51",
+          "label": "Q51",
+          "title": {
+            "en": "Yeast reproduces through which asexual mode of reproduction?",
+            "hi": "यीस्ट अलैंगिक जनन की किस विधि द्वारा जनन करता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Fusion",
+              "hi": "संलयन"
+            },
+            {
+              "key": "B",
+              "en": "Vegetative propagation",
+              "hi": "कायिक प्रवर्धन"
+            },
+            {
+              "key": "C",
+              "en": "Fission",
+              "hi": "विखंडन"
+            },
+            {
+              "key": "D",
+              "en": "Budding",
+              "hi": "मुकुलन (बडिंग)"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Yeast is a unicellular fungus that reproduces asexually by budding.",
+            "hi": "यीस्ट एक एककोशिकीय कवक है जो मुकुलन (budding) द्वारा अलैंगिक जनन करता है।"
+          }
+        },
+        {
+          "id": "question-52",
+          "label": "Q52",
+          "title": {
+            "en": "After fertilisation, the zygote divides multiple times to form which structure within the ovule?",
+            "hi": "निषेचन के बाद, युग्मनज (जाइगोट) कई बार विभाजित होकर बीजांड के भीतर कौन-सी संरचना बनाता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Fruit",
+              "hi": "फल"
+            },
+            {
+              "key": "B",
+              "en": "Seed",
+              "hi": "बीज"
+            },
+            {
+              "key": "C",
+              "en": "Style",
+              "hi": "वर्तिका"
+            },
+            {
+              "key": "D",
+              "en": "Embryo",
+              "hi": "भ्रूण (एम्ब्रियो)"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "After fertilisation, the zygote undergoes repeated mitotic divisions to develop into an embryo within the ovule.",
+            "hi": "निषेचन के बाद युग्मनज अनेक बार विभाजित होकर बीजांड के भीतर भ्रूण (embryo) का निर्माण करता है।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "heredity-and-evolution",
+      "name": {
+        "en": "Heredity and Evolution",
+        "hi": "आनुवंशिकता एवं जैव विकास"
+      },
+      "questions": [
+        {
+          "id": "question-53",
+          "label": "Q53",
+          "title": {
+            "en": "What are the two versions of a gene controlling a trait called?",
+            "hi": "किसी लक्षण को नियंत्रित करने वाले जीन के दो रूपों को क्या कहा जाता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Chromosomes",
+              "hi": "गुणसूत्र"
+            },
+            {
+              "key": "B",
+              "en": "Proteins",
+              "hi": "प्रोटीन"
+            },
+            {
+              "key": "C",
+              "en": "Alleles",
+              "hi": "युग्मविकल्पी (एलील्स)"
+            },
+            {
+              "key": "D",
+              "en": "Mutations",
+              "hi": "उत्परिवर्तन"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Alternative forms or versions of a gene that control contrasting expressions of a trait are called alleles.",
+            "hi": "किसी लक्षण को नियंत्रित करने वाले जीन के वैकल्पिक रूपों को युग्मविकल्पी (alleles) कहा जाता है।"
+          }
+        },
+        {
+          "id": "question-54",
+          "label": "Q54",
+          "title": {
+            "en": "The first fundamental factor for evolution is:",
+            "hi": "जैव विकास के लिए पहला मूलभूत कारक है:"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "genetic variation",
+              "hi": "आनुवंशिक विविधता"
+            },
+            {
+              "key": "B",
+              "en": "healthy offsprings",
+              "hi": "स्वस्थ संतान"
+            },
+            {
+              "key": "C",
+              "en": "competition among individuals",
+              "hi": "जीवों के बीच प्रतिस्पर्धा"
+            },
+            {
+              "key": "D",
+              "en": "cell division for growth",
+              "hi": "वृद्धि के लिए कोशिका विभाजन"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Genetic variation provides the raw material on which natural selection acts, making it the first fundamental factor for evolution.",
+            "hi": "आनुवंशिक विविधता जैव विकास का आधारभूत कारक है जिस पर प्राकृतिक चयन कार्य करता है।"
+          }
+        },
+        {
+          "id": "question-55",
+          "label": "Q55",
+          "title": {
+            "en": "Why is variation in plants important for their survival and evolution?",
+            "hi": "पौधों में विविधता उनके अस्तित्व और विकास के लिए क्यों महत्वपूर्ण है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "It ensures that all plants produce identical offspring.",
+              "hi": "यह सुनिश्चित करता है कि सभी पौधे एक समान संतान उत्पन्न करें।"
+            },
+            {
+              "key": "B",
+              "en": "It allows plants to adapt to changing environmental conditions.",
+              "hi": "यह पौधों को बदलती पर्यावरणीय परिस्थितियों के अनुकूल ढलने की अनुमति देता है।"
+            },
+            {
+              "key": "C",
+              "en": "It reduces competition among plants.",
+              "hi": "यह पौधों के बीच प्रतिस्पर्धा को कम करता है।"
+            },
+            {
+              "key": "D",
+              "en": "It helps plants to grow taller and stronger.",
+              "hi": "यह पौधों को लंबा और मजबूत बढ़ने में मदद करता है।"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Variations increase the chances that some individuals in a population can survive and adapt when environmental conditions change.",
+            "hi": "विविधताएँ बदलती पर्यावरणीय परिस्थितियों में पौधों को अनुकूलन करने और जीवित रहने में सक्षम बनाती हैं।"
+          }
+        },
+        {
+          "id": "question-56",
+          "label": "Q56",
+          "title": {
+            "en": "What are the units of inheritance, which Mendel referred to as 'factors,' now called?",
+            "hi": "वंशागति की वे इकाइयाँ, जिन्हें मेंडल ने 'कारक' (factors) कहा था, अब क्या कहलाती हैं?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Genes",
+              "hi": "जीन"
+            },
+            {
+              "key": "B",
+              "en": "Traits",
+              "hi": "लक्षण"
+            },
+            {
+              "key": "C",
+              "en": "Chromosomes",
+              "hi": "गुणसूत्र"
+            },
+            {
+              "key": "D",
+              "en": "DNA",
+              "hi": "DNA"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Mendel's 'factors'—the discrete units of heredity passed from parents to offspring—are now known as genes.",
+            "hi": "मेंडल द्वारा वर्णित वंशागति के 'कारकों' को अब जीन (genes) कहा जाता है।"
+          }
+        },
+        {
+          "id": "question-57",
+          "label": "Q57",
+          "title": {
+            "en": "According to Mendel, which trait appeared in F1 progeny on crossing tall pea plants with short pea plants?",
+            "hi": "मेंडल के अनुसार, लंबे मटर के पौधों का बौने (छोटे) मटर के पौधों के साथ संकरण करने पर F1 पीढ़ी में कौन-सा लक्षण प्रकट हुआ?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Medium",
+              "hi": "मध्यम"
+            },
+            {
+              "key": "B",
+              "en": "Tall",
+              "hi": "लंबा (Tall)"
+            },
+            {
+              "key": "C",
+              "en": "Short",
+              "hi": "छोटा"
+            },
+            {
+              "key": "D",
+              "en": "Dwarf",
+              "hi": "बौना"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Because tallness (T) is dominant over shortness (t), all F1 progeny (Tt) in Mendel's monohybrid cross were tall.",
+            "hi": "लंबापन (T) बौनेपन (t) पर प्रभावी होता है, इसलिए मेंडल के संकरण में F1 पीढ़ी के सभी पौधे लंबे (Tall) थे।"
+          }
+        },
+        {
+          "id": "question-58",
+          "label": "Q58",
+          "title": {
+            "en": "The knowledge of which two subjects played key role in formulating laws of Inheritance?",
+            "hi": "वंशागति के नियमों को तैयार करने में किन दो विषयों के ज्ञान ने प्रमुख भूमिका निभाई?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Geography and Philosophy",
+              "hi": "भूगोल और दर्शनशास्त्र"
+            },
+            {
+              "key": "B",
+              "en": "Maths and Science",
+              "hi": "गणित और विज्ञान"
+            },
+            {
+              "key": "C",
+              "en": "Philosophy and Science",
+              "hi": "दर्शनशास्त्र और विज्ञान"
+            },
+            {
+              "key": "D",
+              "en": "Maths and History",
+              "hi": "गणित और इतिहास"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Mendel combined his knowledge of science and mathematics (statistical analysis of trait ratios) to formulate the laws of inheritance.",
+            "hi": "मेंडल ने विज्ञान और गणित (सांख्यिकीय विश्लेषण) के अपने ज्ञान को मिलाकर वंशागति के नियम प्रतिपादित किए।"
+          }
+        },
+        {
+          "id": "question-59",
+          "label": "Q59",
+          "title": {
+            "en": "Which scientist(s) established the laws of Inheritance?",
+            "hi": "वंशागति के नियमों की स्थापना किस वैज्ञानिक ने की थी?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Thomas Hunt Morgan",
+              "hi": "थॉमस हंट मॉर्गन"
+            },
+            {
+              "key": "B",
+              "en": "Charles Darwin",
+              "hi": "चार्ल्स डार्विन"
+            },
+            {
+              "key": "C",
+              "en": "Gregor Johann Mendel",
+              "hi": "ग्रेगर जॉन मेंडल"
+            },
+            {
+              "key": "D",
+              "en": "Watson and Crick",
+              "hi": "वाटसन और क्रिक"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Gregor Johann Mendel established the fundamental laws of inheritance through his experiments on pea plants.",
+            "hi": "ग्रेगर जॉन मेंडल ने मटर के पौधों पर प्रयोग करके वंशागति के नियमों की स्थापना की।"
+          }
+        },
+        {
+          "id": "question-60",
+          "label": "Q60",
+          "title": {
+            "en": "Mendel had selected garden pea for certain favourable reasons. Which of the following is NOT a reason for his choice required for his experiments?",
+            "hi": "मेंडल ने कुछ अनुकूल कारणों से उद्यान मटर का चयन किया था। निम्नलिखित में से कौन-सा उनके प्रयोगों के लिए चयन का कारण नहीं है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "They have easily observable traits.",
+              "hi": "उनमें आसानी से देखे जाने वाले लक्षण होते हैं।"
+            },
+            {
+              "key": "B",
+              "en": "They can be self-pollinated and cross-pollinated.",
+              "hi": "उनमें स्व-परागण और पर-परागण दोनों किए जा सकते हैं।"
+            },
+            {
+              "key": "C",
+              "en": "They have a long generation time.",
+              "hi": "उनका पीढ़ी काल लंबा होता है।"
+            },
+            {
+              "key": "D",
+              "en": "They produce many offsprings.",
+              "hi": "वे कई संतानें उत्पन्न करते हैं।"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Garden peas have a SHORT life cycle/generation time (not a long one), allowing Mendel to study multiple generations quickly.",
+            "hi": "उद्यान मटर का जीवन चक्र (पीढ़ी काल) छोटा होता है, लंबा नहीं; इसलिए विकल्प C सही उत्तर है।"
+          }
+        },
+        {
+          "id": "question-61",
+          "label": "Q61",
+          "title": {
+            "en": "Mendel studied traits such as flower colour and seed shape in pea plants. These traits are called as:",
+            "hi": "मेंडल ने मटर के पौधों में फूलों के रंग और बीज के आकार जैसे लक्षणों का अध्ययन किया। इन लक्षणों को कहा जाता है:"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "progeny units",
+              "hi": "संतति इकाइयाँ"
+            },
+            {
+              "key": "B",
+              "en": "dominant characteristics",
+              "hi": "प्रभावी लक्षण"
+            },
+            {
+              "key": "C",
+              "en": "visible characters",
+              "hi": "दृश्य लक्षण (visible characters)"
+            },
+            {
+              "key": "D",
+              "en": "genetic codes",
+              "hi": "आनुवंशिक कोड"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "NCERT explicitly refers to contrasting traits like tall/short, round/wrinkled seeds, and flower colour as 'visible characters'.",
+            "hi": "फूलों का रंग, बीज का आकार आदि बाह्य रूप से दिखाई देने वाले लक्षणों को दृश्य लक्षण (visible characters) कहा जाता है।"
+          }
+        },
+        {
+          "id": "question-62",
+          "label": "Q62",
+          "title": {
+            "en": "Suppose a gardener wants to plant pea which should be of the dwarf varieties. What do you suggest for the choice of the parent plant seeds by the gardener?",
+            "hi": "मान लीजिए एक माली बौनी किस्म की मटर लगाना चाहता है। आप माली को जनक पौधे के बीजों के चयन के लिए क्या सुझाव देंगे?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Any kind of seed can be used.",
+              "hi": "किसी भी प्रकार के बीज का उपयोग किया जा सकता है।"
+            },
+            {
+              "key": "B",
+              "en": "All seeds should be of mixed varieties.",
+              "hi": "सभी बीज मिश्रित किस्मों के होने चाहिए।"
+            },
+            {
+              "key": "C",
+              "en": "All seeds should be of tall varieties.",
+              "hi": "सभी बीज लंबी किस्मों के होने चाहिए।"
+            },
+            {
+              "key": "D",
+              "en": "All seeds should be of dwarf varieties.",
+              "hi": "सभी बीज बौनी किस्मों के होने चाहिए।"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Dwarfness is a recessive trait (tt), so to ensure all offspring are dwarf, all parent seeds must be of dwarf varieties (tt × tt → tt).",
+            "hi": "बौनापन एक अप्रभावी लक्षण (tt) है, इसलिए सभी पौधे बौने प्राप्त करने के लिए सभी जनक बीज बौनी किस्मों के होने चाहिए।"
+          }
+        },
+        {
+          "id": "question-63",
+          "label": "Q63",
+          "title": {
+            "en": "If a child inherits an Y chromosome from the father, what will be the sex of the child?",
+            "hi": "यदि किसी बच्चे को पिता से Y गुणसूत्र विरासत में मिलता है, तो बच्चे का लिंग क्या होगा?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Hermaphrodite",
+              "hi": "उभयलिंगी"
+            },
+            {
+              "key": "B",
+              "en": "Male",
+              "hi": "पुरुष (लड़का)"
+            },
+            {
+              "key": "C",
+              "en": "Cannot be determined",
+              "hi": "निर्धारित नहीं किया जा सकता"
+            },
+            {
+              "key": "D",
+              "en": "Female",
+              "hi": "महिला (लड़की)"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "The mother always contributes an X chromosome; inheriting a Y chromosome from the father results in an XY genotype (male).",
+            "hi": "माता से सदैव X गुणसूत्र मिलता है; पिता से Y गुणसूत्र मिलने पर XY संयोजन बनता है, जिससे बच्चा पुरुष (लड़का) होता है।"
+          }
+        },
+        {
+          "id": "question-64",
+          "label": "Q64",
+          "title": {
+            "en": "What determines the sex of a child in humans?",
+            "hi": "मनुष्यों में बच्चे का लिंग किसके द्वारा निर्धारित होता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "The fate of the embryo",
+              "hi": "भ्रूण के भाग्य द्वारा"
+            },
+            {
+              "key": "B",
+              "en": "The temperature at which fertilised eggs are placed",
+              "hi": "उस तापमान द्वारा जिस पर निषेचित अंडे रखे जाते हैं"
+            },
+            {
+              "key": "C",
+              "en": "Environmental cues",
+              "hi": "पर्यावरणीय संकेतों द्वारा"
+            },
+            {
+              "key": "D",
+              "en": "Genetic constitution",
+              "hi": "आनुवंशिक संरचना (Genetic constitution)"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "In humans, sex is genetically determined by the combination of sex chromosomes (XX for female, XY for male).",
+            "hi": "मनुष्यों में लिंग निर्धारण आनुवंशिक संरचना (लिंग गुणसूत्रों XX या XY) द्वारा होता है।"
+          }
+        },
+        {
+          "id": "question-65",
+          "label": "Q65",
+          "title": {
+            "en": "What unique feature do the sex chromosomes in humans have compared to other chromosomes?",
+            "hi": "अन्य गुणसूत्रों की तुलना में मनुष्यों में लिंग गुणसूत्रों की क्या अनूठी विशेषता होती है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "They are not always a perfect pair in males.",
+              "hi": "वे पुरुषों में सदैव पूर्ण युग्म नहीं होते हैं।"
+            },
+            {
+              "key": "B",
+              "en": "They are always perfectly paired.",
+              "hi": "वे सदैव पूर्ण रूप से युग्मित होते हैं।"
+            },
+            {
+              "key": "C",
+              "en": "They are the largest chromosomes in the body.",
+              "hi": "वे शरीर के सबसे बड़े गुणसूत्र होते हैं।"
+            },
+            {
+              "key": "D",
+              "en": "They are identical in males and females.",
+              "hi": "वे पुरुषों और महिलाओं में समान होते हैं।"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "In human males, the sex chromosomes form a mismatched pair (a normal-sized X and a shorter Y chromosome), unlike females (XX) and autosomes.",
+            "hi": "पुरुषों में लिंग गुणसूत्र (X और छोटा Y) पूर्ण युग्म नहीं होते हैं, जबकि महिलाओं में (XX) पूर्ण युग्म होता है।"
+          }
+        },
+        {
+          "id": "question-66",
+          "label": "Q66",
+          "title": {
+            "en": "The genetic constitution of a child getting an X bearing sperm from the father will be:",
+            "hi": "पिता से X गुणसूत्र वाला शुक्राणु प्राप्त करने वाले बच्चे की आनुवंशिक संरचना होगी:"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "44+XY",
+              "hi": "44+XY"
+            },
+            {
+              "key": "B",
+              "en": "46+XY",
+              "hi": "46+XY"
+            },
+            {
+              "key": "C",
+              "en": "44+XX",
+              "hi": "44+XX"
+            },
+            {
+              "key": "D",
+              "en": "46+XX",
+              "hi": "46+XX"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Humans have 44 autosomes + 2 sex chromosomes = 46 total. Receiving an X from both mother and father gives 44 + XX.",
+            "hi": "मनुष्यों में 44 अलिंग गुणसूत्र + 2 लिंग गुणसूत्र = 46 होते हैं। माता और पिता दोनों से X मिलने पर संरचना 44+XX होगी।"
+          }
+        },
+        {
+          "id": "question-67",
+          "label": "Q67",
+          "title": {
+            "en": "Which of the following factors is primarily responsible for survival of species?",
+            "hi": "प्रजातियों के अस्तित्व के लिए निम्नलिखित में से कौन-सा कारक मुख्य रूप से उत्तरदायी है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Niche",
+              "hi": "निकेत (नीश)"
+            },
+            {
+              "key": "B",
+              "en": "Temperature",
+              "hi": "तापमान"
+            },
+            {
+              "key": "C",
+              "en": "Mutation",
+              "hi": "उत्परिवर्तन"
+            },
+            {
+              "key": "D",
+              "en": "Variations",
+              "hi": "विविधताएँ (Variations)"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Variations within a population enable at least some individuals to survive adverse environmental changes, ensuring the survival of the species.",
+            "hi": "जनसंख्या में मौजूद विविधताएँ प्रतिकूल पर्यावरणीय परिवर्तनों में कुछ जीवों के जीवित रहने को सुनिश्चित करती हैं, जिससे प्रजाति का अस्तित्व बना रहता है।"
+          }
+        }
+      ]
+    }
+  ],
+  "year": 2024
+}
