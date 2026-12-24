@@ -267,6 +267,58 @@
             "hi": ""
           },
           "year": 2024
+        },
+        "national-defence": {
+          "path": "rrb-je/cbt-2/current-affairs/002-current-affairs.json",
+          "topicName": {
+            "en": "National & Defence",
+            "hi": "राष्ट्रीय और रक्षा"
+          },
+          "subjectName": {
+            "id": "current-affairs",
+            "en": "Current Affairs",
+            "hi": ""
+          },
+          "year": 2025
+        },
+        "science-tech": {
+          "path": "rrb-je/cbt-2/current-affairs/002-current-affairs.json",
+          "topicName": {
+            "en": "Science & Tech",
+            "hi": "विज्ञान और प्रौद्योगिकी"
+          },
+          "subjectName": {
+            "id": "current-affairs",
+            "en": "Current Affairs",
+            "hi": ""
+          },
+          "year": 2025
+        },
+        "sports": {
+          "path": "rrb-je/cbt-2/current-affairs/002-current-affairs.json",
+          "topicName": {
+            "en": "Sports",
+            "hi": "खेल"
+          },
+          "subjectName": {
+            "id": "current-affairs",
+            "en": "Current Affairs",
+            "hi": ""
+          },
+          "year": 2025
+        },
+        "important-days-themes": {
+          "path": "rrb-je/cbt-2/current-affairs/002-current-affairs.json",
+          "topicName": {
+            "en": "Important Days & Themes",
+            "hi": "महत्वपूर्ण दिवस और थीम"
+          },
+          "subjectName": {
+            "id": "current-affairs",
+            "en": "Current Affairs",
+            "hi": ""
+          },
+          "year": 2025
         }
       },
       "electronics": {
