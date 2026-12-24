@@ -451,6 +451,136 @@
             "hi": ""
           },
           "year": 2024
+        },
+        "electronic-components-and-materials-upload-002": {
+          "path": "rrb-je/cbt-2/electronics/002-electronics.json",
+          "topicName": {
+            "en": "Electronic Components and Materials",
+            "hi": "इलेक्ट्रॉनिक घटक और सामग्री"
+          },
+          "subjectName": {
+            "id": "electronics",
+            "en": "Electronics",
+            "hi": ""
+          },
+          "year": 2025
+        },
+        "electronic-devices-and-circuits-upload-002": {
+          "path": "rrb-je/cbt-2/electronics/002-electronics.json",
+          "topicName": {
+            "en": "Electronic Devices and Circuits",
+            "hi": "इलेक्ट्रॉनिक उपकरण और परिपथ"
+          },
+          "subjectName": {
+            "id": "electronics",
+            "en": "Electronics",
+            "hi": ""
+          },
+          "year": 2025
+        },
+        "digital-electronics-upload-002": {
+          "path": "rrb-je/cbt-2/electronics/002-electronics.json",
+          "topicName": {
+            "en": "Digital Electronics",
+            "hi": "डिजिटल इलेक्ट्रॉनिक्स"
+          },
+          "subjectName": {
+            "id": "electronics",
+            "en": "Electronics",
+            "hi": ""
+          },
+          "year": 2025
+        },
+        "linear-integrated-circuit-upload-002": {
+          "path": "rrb-je/cbt-2/electronics/002-electronics.json",
+          "topicName": {
+            "en": "Linear Integrated Circuit",
+            "hi": "रैखिक एकीकृत परिपथ"
+          },
+          "subjectName": {
+            "id": "electronics",
+            "en": "Electronics",
+            "hi": ""
+          },
+          "year": 2025
+        },
+        "microprocessor-and-microcontroller-upload-002": {
+          "path": "rrb-je/cbt-2/electronics/002-electronics.json",
+          "topicName": {
+            "en": "Microprocessor and Microcontroller",
+            "hi": "माइक्रोप्रोसेसर और माइक्रोकंट्रोलर"
+          },
+          "subjectName": {
+            "id": "electronics",
+            "en": "Electronics",
+            "hi": ""
+          },
+          "year": 2025
+        },
+        "electronic-measurements-upload-002": {
+          "path": "rrb-je/cbt-2/electronics/002-electronics.json",
+          "topicName": {
+            "en": "Electronic Measurements",
+            "hi": "इलेक्ट्रॉनिक मापन"
+          },
+          "subjectName": {
+            "id": "electronics",
+            "en": "Electronics",
+            "hi": ""
+          },
+          "year": 2025
+        },
+        "communication-engineering-upload-002": {
+          "path": "rrb-je/cbt-2/electronics/002-electronics.json",
+          "topicName": {
+            "en": "Communication Engineering",
+            "hi": "संचार अभियांत्रिकी"
+          },
+          "subjectName": {
+            "id": "electronics",
+            "en": "Electronics",
+            "hi": ""
+          },
+          "year": 2025
+        },
+        "data-communication-and-network-upload-002": {
+          "path": "rrb-je/cbt-2/electronics/002-electronics.json",
+          "topicName": {
+            "en": "Data Communication and Network",
+            "hi": "डेटा संचार और नेटवर्क"
+          },
+          "subjectName": {
+            "id": "electronics",
+            "en": "Electronics",
+            "hi": ""
+          },
+          "year": 2025
+        },
+        "computer-programming-upload-002": {
+          "path": "rrb-je/cbt-2/electronics/002-electronics.json",
+          "topicName": {
+            "en": "Computer Programming",
+            "hi": "कंप्यूटर प्रोग्रामिंग"
+          },
+          "subjectName": {
+            "id": "electronics",
+            "en": "Electronics",
+            "hi": ""
+          },
+          "year": 2025
+        },
+        "basic-electrical-engineering-upload-002": {
+          "path": "rrb-je/cbt-2/electronics/002-electronics.json",
+          "topicName": {
+            "en": "Basic Electrical Engineering",
+            "hi": "मूल विद्युत अभियांत्रिकी"
+          },
+          "subjectName": {
+            "id": "electronics",
+            "en": "Electronics",
+            "hi": ""
+          },
+          "year": 2025
         }
       },
       "environment": {
