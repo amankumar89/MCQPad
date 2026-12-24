@@ -1268,6 +1268,73 @@
           },
           "year": 2018
         }
+      },
+      "chemistry": {
+        "carbon-and-its-compounds": {
+          "path": "rrb-je/cbt-1/chemistry/001-chemistry.json",
+          "topicName": {
+            "en": "Carbon and its Compounds",
+            "hi": "कार्बन और उसके यौगिक"
+          },
+          "subjectName": {
+            "id": "chemistry",
+            "en": "Chemistry",
+            "hi": ""
+          },
+          "year": 2018
+        },
+        "atoms-molecules-and-structure": {
+          "path": "rrb-je/cbt-1/chemistry/001-chemistry.json",
+          "topicName": {
+            "en": "Atoms, Molecules and Structure",
+            "hi": "परमाणु, अणु और संरचना"
+          },
+          "subjectName": {
+            "id": "chemistry",
+            "en": "Chemistry",
+            "hi": ""
+          },
+          "year": 2018
+        },
+        "metals-non-metals-and-alloys": {
+          "path": "rrb-je/cbt-1/chemistry/001-chemistry.json",
+          "topicName": {
+            "en": "Metals, Non-Metals and Alloys",
+            "hi": "धातु, अधातु और मिश्रधातु"
+          },
+          "subjectName": {
+            "id": "chemistry",
+            "en": "Chemistry",
+            "hi": ""
+          },
+          "year": 2018
+        },
+        "periodic-classification-of-elements": {
+          "path": "rrb-je/cbt-1/chemistry/001-chemistry.json",
+          "topicName": {
+            "en": "Periodic Classification of Elements",
+            "hi": "तत्वों का आवर्त वर्गीकरण"
+          },
+          "subjectName": {
+            "id": "chemistry",
+            "en": "Chemistry",
+            "hi": ""
+          },
+          "year": 2018
+        },
+        "acids-bases-and-salts": {
+          "path": "rrb-je/cbt-1/chemistry/001-chemistry.json",
+          "topicName": {
+            "en": "Acids, Bases and Salts",
+            "hi": "अम्ल, क्षारक और लवण"
+          },
+          "subjectName": {
+            "id": "chemistry",
+            "en": "Chemistry",
+            "hi": ""
+          },
+          "year": 2018
+        }
       }
     }
   }
