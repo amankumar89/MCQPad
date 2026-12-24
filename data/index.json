@@ -951,6 +951,84 @@
             "hi": ""
           },
           "year": 2024
+        },
+        "history": {
+          "path": "rrb-je/cbt-2/static-gk/002-static-gk.json",
+          "topicName": {
+            "en": "History",
+            "hi": "इतिहास"
+          },
+          "subjectName": {
+            "id": "static-gk",
+            "en": "Static GK",
+            "hi": ""
+          },
+          "year": 2025
+        },
+        "geography": {
+          "path": "rrb-je/cbt-2/static-gk/002-static-gk.json",
+          "topicName": {
+            "en": "Geography",
+            "hi": "भूगोल"
+          },
+          "subjectName": {
+            "id": "static-gk",
+            "en": "Static GK",
+            "hi": ""
+          },
+          "year": 2025
+        },
+        "polity-constitution": {
+          "path": "rrb-je/cbt-2/static-gk/002-static-gk.json",
+          "topicName": {
+            "en": "Polity/Constitution",
+            "hi": "राजव्यवस्था और संविधान"
+          },
+          "subjectName": {
+            "id": "static-gk",
+            "en": "Static GK",
+            "hi": ""
+          },
+          "year": 2025
+        },
+        "landmarks": {
+          "path": "rrb-je/cbt-2/static-gk/002-static-gk.json",
+          "topicName": {
+            "en": "Landmarks",
+            "hi": "प्रमुख स्थल और विरासत"
+          },
+          "subjectName": {
+            "id": "static-gk",
+            "en": "Static GK",
+            "hi": ""
+          },
+          "year": 2025
+        },
+        "government-schemes": {
+          "path": "rrb-je/cbt-2/static-gk/002-static-gk.json",
+          "topicName": {
+            "en": "Government Schemes",
+            "hi": "सरकारी योजनाएँ"
+          },
+          "subjectName": {
+            "id": "static-gk",
+            "en": "Static GK",
+            "hi": ""
+          },
+          "year": 2025
+        },
+        "important-days-dates": {
+          "path": "rrb-je/cbt-2/static-gk/002-static-gk.json",
+          "topicName": {
+            "en": "Important Days & Dates",
+            "hi": "महत्वपूर्ण दिवस और तिथियाँ"
+          },
+          "subjectName": {
+            "id": "static-gk",
+            "en": "Static GK",
+            "hi": ""
+          },
+          "year": 2025
         }
       }
     }
