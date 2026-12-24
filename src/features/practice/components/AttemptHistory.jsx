@@ -36,7 +36,7 @@ export function AttemptHistory({
             {attempts.map(({ id }) => (
               <li className="attempt-history-entry" key={id}>
                 <div>
-                  <strong>Saved practice</strong>
+                  <strong>Saved attempt</strong>
                   <span><CalendarClock size={15}/>{attemptDate(id)}</span>
                 </div>
                 <button className="secondary" disabled={!!opening} onClick={() => onOpen(id)}>

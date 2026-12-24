@@ -11,23 +11,33 @@ import { readBankAttempt, BANK_SESSION } from "./session.js";
 import { Library } from "./components/Library.jsx";
 import { Quiz, QuizResults, QuizSetup } from "./components/QuizFlow.jsx";
 import { listBanks, loadBank as requestBank, userMessage } from "./services/banksApi.js";
+import { attemptError, createBankAttempt } from "../practice/services/attemptsApi.js";
 
-export function BankMode({ onBack, onResumeChange, initialTarget = null }) {
+export function BankMode({ onBack, onResumeChange, initialTarget = null, initialSavedAttempt = null }) {
   const [savedAttempt] = useState(readBankAttempt);
   const [banks, setBanks] = useState([]);
   const [exams, setExams] = useState(EXAM_PRESETS);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState("");
   const [active, setActive] = useState(() => savedAttempt?.active || null);
-  const [language, setLanguage] = useState(() => savedAttempt?.language || "English");
+  const [language, setLanguage] = useState(() =>
+    initialSavedAttempt?.language || savedAttempt?.language || "English",
+  );
   const [order, setOrder] = useState(() => savedAttempt?.order || "Sequential");
-  const [stage, setStage] = useState(() => savedAttempt ? "quiz" : "library");
-  const [quiz, setQuiz] = useState(() => savedAttempt?.quiz || null);
+  const [stage, setStage] = useState(() =>
+    initialSavedAttempt ? "results" : savedAttempt ? "quiz" : "library",
+  );
+  const [quiz, setQuiz] = useState(() => initialSavedAttempt?.quiz || savedAttempt?.quiz || null);
   const [position, setPosition] = useState(() => savedAttempt?.position || 1);
   const [timerMinutes, setTimerMinutes] = useState(0);
   const [attemptTimer, setAttemptTimer] = useState(() => savedAttempt?.timer || null);
   const [persistenceError, setPersistenceError] = useState("");
+  const [historyStatus, setHistoryStatus] = useState(
+    () => initialSavedAttempt ? "saved" : "",
+  );
+  const [historyError, setHistoryError] = useState("");
   const handledTarget = useRef(null);
+  const historySaveStarted = useRef(false);
 
   async function refresh() {
     setLoading(true);
@@ -107,6 +117,9 @@ export function BankMode({ onBack, onResumeChange, initialTarget = null }) {
   }
 
   function startQuiz(questions, questionOrder, minutes) {
+    historySaveStarted.current = false;
+    setHistoryStatus("");
+    setHistoryError("");
     setQuiz({
       questions: orderQuestions(questions, questionOrder),
       answers: {},
@@ -125,10 +138,30 @@ export function BankMode({ onBack, onResumeChange, initialTarget = null }) {
     refresh();
   }
 
+  const saveHistoryAttempt = useCallback(async () => {
+    if (!active || !quiz || historySaveStarted.current) return;
+    historySaveStarted.current = true;
+    setHistoryStatus("saving");
+    setHistoryError("");
+    try {
+      await createBankAttempt({
+        title: active.name || "Question Bank",
+        language,
+        quiz,
+      });
+      setHistoryStatus("saved");
+    } catch (reason) {
+      historySaveStarted.current = false;
+      setHistoryStatus("error");
+      setHistoryError(attemptError(reason, "We couldn't save this quiz to Attempt History."));
+    }
+  }, [active, language, quiz]);
+
   const submitQuiz = useCallback(() => {
     setAttemptTimer(null);
     setStage("results");
-  }, []);
+    void saveHistoryAttempt();
+  }, [saveHistoryAttempt]);
 
   useEffect(() => {
     try {
@@ -199,11 +232,18 @@ export function BankMode({ onBack, onResumeChange, initialTarget = null }) {
       {stage === "results" && quiz && (
         <QuizResults
           quiz={quiz}
-          language={language}
+          language={initialSavedAttempt?.language || language}
+          historyStatus={historyStatus}
+          historyError={historyError}
+          onSaveHistory={saveHistoryAttempt}
           onHome={onBack}
           onNewQuiz={() => {
-            setStage("setup");
             setQuiz(null);
+            if (initialSavedAttempt) {
+              setActive(null);
+              setHistoryStatus("");
+              setStage("library");
+            } else setStage("setup");
           }}
         />
       )}

@@ -222,7 +222,9 @@ export function Quiz({
   );
 }
 
-export function QuizResults({ quiz, onNewQuiz, onHome, language }) {
+export function QuizResults({
+  quiz, onNewQuiz, onHome, language, historyStatus, historyError, onSaveHistory,
+}) {
   const result = useMemo(
     () => summarizeAttempt(quiz.questions, quiz.answers, quiz.flags),
     [quiz],
@@ -249,10 +251,20 @@ export function QuizResults({ quiz, onNewQuiz, onHome, language }) {
         <h1>Quiz results</h1>
         <div className="flex items-center gap-2">
           <button className="link" onClick={onHome}>Home</button>
-          <button className="primary" onClick={onNewQuiz}><RotateCcw size={16} />New quiz</button>
+          <button className="primary" disabled={historyStatus === "saving"} onClick={onNewQuiz}>
+            <RotateCcw size={16} />New quiz
+          </button>
         </div>
       </div>
       <section className="glass bank-result">
+        {historyStatus === "saving" && <p role="status">Saving to Attempt History…</p>}
+        {historyStatus === "saved" && <p role="status">Saved to Attempt History.</p>}
+        {historyStatus === "error" && (
+          <div className="error" role="alert">
+            <p>{historyError}</p>
+            <button className="secondary" type="button" onClick={onSaveHistory}>Retry saving to Attempt History</button>
+          </div>
+        )}
         <div className="bank-score">
           <div><span>Final score</span><strong>{format(result.score)} <small>/ {format(result.total)}</small></strong></div>
           <div><span>Percentage</span><b>{format(result.percentage)}%</b></div>

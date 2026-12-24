@@ -30,6 +30,14 @@ export async function createAttempt(sheet) {
   }));
 }
 
+export async function createBankAttempt(bankAttempt) {
+  return readResponse(await fetch(API, {
+    method: "POST",
+    headers: { "content-type": "application/json" },
+    body: JSON.stringify({ bankAttempt }),
+  }));
+}
+
 export async function updateAttempt(id, sheet) {
   return readResponse(await fetch(`${API}?id=${encodeURIComponent(id)}`, {
     method: "PUT",

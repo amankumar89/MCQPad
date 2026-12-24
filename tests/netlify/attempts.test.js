@@ -50,6 +50,26 @@ const sheet = {
   key: "",
 };
 
+const bankAttempt = {
+  title: "Chemistry",
+  language: "English",
+  quiz: {
+    questions: [{
+      id: "q1",
+      label: "Q1",
+      text: { en: "What is water?", hi: "" },
+      options: [
+        { key: "A", text: { en: "H2O", hi: "" } },
+        { key: "B", text: { en: "CO2", hi: "" } },
+      ],
+      answer: "A",
+      explanation: { en: "Water is H2O.", hi: "" },
+    }],
+    answers: { 1: "A" },
+    flags: {},
+  },
+};
+
 test("saves attempt snapshots to a unique GitHub file", async (t) => {
   let written;
   configureAttemptFunction(t, async (url, options = {}) => {
@@ -66,6 +86,36 @@ test("saves attempt snapshots to a unique GitHub file", async (t) => {
   assert.deepEqual(JSON.parse(decodeContent(written.content)), sheet);
   assert.equal(written.branch, "main");
   assert.equal(written.sha, undefined);
+});
+
+test("saves and loads a validated question-bank attempt", async (t) => {
+  let written;
+  let savedId;
+  configureAttemptFunction(t, async (url, options = {}) => {
+    const path = new URL(url).pathname;
+    if (options.method === "PUT") {
+      written = JSON.parse(options.body);
+      savedId = decodeURIComponent(path.split("/").at(-1).replace(/\.json$/, ""));
+      return githubResponse({ content: written.content, sha: "bank-sha" }, 201);
+    }
+    if (path.endsWith(`/${savedId}.json`))
+      return githubResponse({ content: written.content, sha: "bank-sha" });
+    assert.fail(`Unexpected GitHub request: ${url}`);
+  });
+
+  const createResponse = await requestAttempt("", "POST", { bankAttempt });
+  const created = await createResponse.json();
+  assert.equal(createResponse.status, 201);
+  assert.deepEqual(JSON.parse(decodeContent(written.content)), {
+    ...bankAttempt,
+    type: "bank",
+  });
+
+  const loadResponse = await requestAttempt(`?action=load&id=${created.id}`);
+  const loaded = await loadResponse.json();
+  assert.equal(loadResponse.status, 200);
+  assert.equal(loaded.id, created.id);
+  assert.deepEqual(loaded.bankAttempt, { ...bankAttempt, type: "bank" });
 });
 
 test("lists saved attempts and loads a validated snapshot", async (t) => {
@@ -148,6 +198,10 @@ test("rejects invalid attempt data and malformed IDs before GitHub access", asyn
   configureAttemptFunction(t, async () => assert.fail("GitHub should not be called"));
   const invalidAttempt = await requestAttempt("", "POST", { sheet: { page: "invalid" } });
   assert.equal(invalidAttempt.status, 400);
+  const invalidBankAttempt = await requestAttempt("", "POST", {
+    bankAttempt: { ...bankAttempt, quiz: { ...bankAttempt.quiz, answers: { 2: "A" } } },
+  });
+  assert.equal(invalidBankAttempt.status, 400);
   const invalidId = await requestAttempt("?action=load&id=../secrets");
   assert.equal(invalidId.status, 400);
 });

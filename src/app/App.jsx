@@ -146,6 +146,7 @@ function App() {
   const [pendingMode,setPendingMode] = useState(null)
   const [historyReturnMode,setHistoryReturnMode] = useState('practice')
   const [bankResume,setBankResume] = useState(()=>bankResumeInfo(readBankAttempt()))
+  const [savedBankAttempt,setSavedBankAttempt] = useState(null)
   const [resumeMode,setResumeMode] = useState(
     initialSession.sheet && initialSession.sheet.page !== 'results' ? 'practice' : null
   )
@@ -209,6 +210,12 @@ function App() {
     setHistoryError('')
     try {
       const data = await loadAttempt(id)
+      if (data.bankAttempt) {
+        setSavedBankAttempt(data.bankAttempt)
+        setResumeMode(null)
+        setMode('bank')
+        return
+      }
       setSheet({...data.sheet,githubAttemptId:data.id})
       setMode('practice')
     } catch (reason) {
@@ -273,6 +280,7 @@ function App() {
     resumeMode === 'practice' ? omrResume || bankResume : bankResume || omrResume
   const goHome = () => {
     setBankTarget(null)
+    setSavedBankAttempt(null)
     switchMode('home')
   }
   const openHistory = () => {
@@ -304,7 +312,8 @@ function App() {
       setMode('bank')
     }}/>}
     {mode==='bank' && <div>
-      <BankMode onBack={goHome} onResumeChange={onBankResumeChange} initialTarget={bankTarget}/>
+      <BankMode onBack={goHome} onResumeChange={onBankResumeChange} initialTarget={bankTarget}
+        initialSavedAttempt={savedBankAttempt}/>
     </div>}
     {mode==='history' ?
       <AttemptHistory attempts={attempts} loading={historyLoading} error={historyError}
