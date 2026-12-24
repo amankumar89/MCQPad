@@ -15,6 +15,21 @@
           },
           "year": 2024
         }
+      },
+      "chemistry": {
+        "chemistry": {
+          "path": "rrb-je/cbt-2/chemistry/001-chemistry.json",
+          "topicName": {
+            "en": "Chemistry",
+            "hi": "रसायन विज्ञान"
+          },
+          "subjectName": {
+            "id": "chemistry",
+            "en": "Chemistry",
+            "hi": ""
+          },
+          "year": 2024
+        }
       }
     }
   }
