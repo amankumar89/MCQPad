@@ -1,0 +1,381 @@
+{
+  "exam": "rrb-je",
+  "stage": "cbt-1",
+  "subject": {
+    "id": "biology",
+    "en": "Biology",
+    "hi": ""
+  },
+  "topics": [
+    {
+      "id": "human-body-and-physiology",
+      "name": {
+        "en": "Human Body and Physiology",
+        "hi": "मानव शरीर और कार्यिकी"
+      },
+      "questions": [
+        {
+          "id": "question-1",
+          "label": "Q1",
+          "title": {
+            "en": "Which of these substances is present in tobacco?",
+            "hi": "तम्बाकू में इनमें से कौन सा पदार्थ पाया जाता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Nicotine",
+              "hi": "निकोटीन"
+            },
+            {
+              "key": "B",
+              "en": "Caffeine",
+              "hi": "कैफीन"
+            },
+            {
+              "key": "C",
+              "en": "Morphine",
+              "hi": "मॉर्फिन"
+            },
+            {
+              "key": "D",
+              "en": "Hashish",
+              "hi": "हशीश"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Tobacco contains the addictive alkaloid nicotine.",
+            "hi": "तम्बाकू में निकोटीन नामक नशीला एल्कलॉइड पाया जाता है।"
+          }
+        },
+        {
+          "id": "question-2",
+          "label": "Q2",
+          "title": {
+            "en": "The substance that is usually lost by the body during dehydration is-",
+            "hi": "निर्जलीकरण (dehydration) के दौरान शरीर द्वारा सामान्यतः खोया जाने वाला पदार्थ है-"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Calcium Phosphate",
+              "hi": "कैल्शियम फॉस्फेट"
+            },
+            {
+              "key": "B",
+              "en": "Potassium chloride",
+              "hi": "पोटैशियम क्लोराइड"
+            },
+            {
+              "key": "C",
+              "en": "Sodium chloride",
+              "hi": "सोडियम क्लोराइड"
+            },
+            {
+              "key": "D",
+              "en": "Sugar",
+              "hi": "शर्करा"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "During dehydration, along with water, the body loses essential electrolytes, primarily sodium chloride (salt).",
+            "hi": "निर्जलीकरण के दौरान पानी के साथ-साथ शरीर आवश्यक इलेक्ट्रोलाइट्स, मुख्य रूप से सोडियम क्लोराइड (नमक) खो देता है।"
+          }
+        },
+        {
+          "id": "question-3",
+          "label": "Q3",
+          "title": {
+            "en": "Which of these is NOT a joint?",
+            "hi": "इनमें से कौन सा एक जोड़ (joint) नहीं है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Elbow",
+              "hi": "कोहनी"
+            },
+            {
+              "key": "B",
+              "en": "Knee",
+              "hi": "घुटना"
+            },
+            {
+              "key": "C",
+              "en": "Ankle",
+              "hi": "टखना"
+            },
+            {
+              "key": "D",
+              "en": "Neck",
+              "hi": "गर्दन"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Elbow, knee, and ankle are specific limb joints, whereas neck refers to a body region containing cervical vertebrae.",
+            "hi": "कोहनी, घुटना और टखना अंगों के विशिष्ट जोड़ हैं, जबकि गर्दन शरीर का एक क्षेत्र है जिसमें ग्रीवा कशेरुक होते हैं।"
+          }
+        },
+        {
+          "id": "question-4",
+          "label": "Q4",
+          "title": {
+            "en": "Blood circulates from arteries to veins through microscopic vessels known as-",
+            "hi": "धमनियों से शिराओं तक रक्त जिन सूक्ष्म वाहिकाओं से होकर प्रवाहित होता है, उन्हें क्या कहा जाता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Calories",
+              "hi": "कैलोरी"
+            },
+            {
+              "key": "B",
+              "en": "Capillaries",
+              "hi": "केशिकाएं"
+            },
+            {
+              "key": "C",
+              "en": "Cells",
+              "hi": "कोशिकाएं"
+            },
+            {
+              "key": "D",
+              "en": "Corpuscles",
+              "hi": "कणिकाएं"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Capillaries are tiny, thin-walled blood vessels connecting arteries and veins for the exchange of gases and nutrients.",
+            "hi": "केशिकाएं अत्यंत महीन रक्त वाहिकाएं हैं जो गैसों और पोषक तत्वों के आदान-प्रदान के लिए धमनियों और शिराओं को जोड़ती हैं।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "nutrition-and-vitamins",
+      "name": {
+        "en": "Nutrition and Vitamins",
+        "hi": "पोषण और विटामिन"
+      },
+      "questions": [
+        {
+          "id": "question-5",
+          "label": "Q5",
+          "title": {
+            "en": "How is food energy measured?",
+            "hi": "भोजन की ऊर्जा कैसे मापी जाती है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Kilowatt",
+              "hi": "किलोवाट"
+            },
+            {
+              "key": "B",
+              "en": "Calories",
+              "hi": "कैलोरी"
+            },
+            {
+              "key": "C",
+              "en": "Metre",
+              "hi": "मीटर"
+            },
+            {
+              "key": "D",
+              "en": "Kilogram",
+              "hi": "किलोग्राम"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Food energy is commonly measured in calories (or kilocalories/joules).",
+            "hi": "भोजन की ऊर्जा सामान्यतः कैलोरी (या किलोकैलोरी/जूल) में मापी जाती है।"
+          }
+        },
+        {
+          "id": "question-6",
+          "label": "Q6",
+          "title": {
+            "en": "_____ is the richest source of Vitamin-C.",
+            "hi": "_____ विटामिन-C का सबसे समृद्ध स्रोत है।"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Lemon",
+              "hi": "नींबू"
+            },
+            {
+              "key": "B",
+              "en": "Red meat",
+              "hi": "लाल मांस"
+            },
+            {
+              "key": "C",
+              "en": "Pulses",
+              "hi": "दालें"
+            },
+            {
+              "key": "D",
+              "en": "Milk",
+              "hi": "दूध"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Citrus fruits like lemon are rich sources of Vitamin C (ascorbic acid).",
+            "hi": "नींबू जैसे खट्टे फल विटामिन C (एस्कॉर्बिक अम्ल) के समृद्ध स्रोत होते हैं।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "classification-and-organisms",
+      "name": {
+        "en": "Classification and Organisms",
+        "hi": "वर्गीकरण और जीव"
+      },
+      "questions": [
+        {
+          "id": "question-7",
+          "label": "Q7",
+          "title": {
+            "en": "The scientific name of modern man is-",
+            "hi": "आधुनिक मानव का वैज्ञानिक नाम है-"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Homo habillis",
+              "hi": "होमो हैबिलिस"
+            },
+            {
+              "key": "B",
+              "en": "Homo erectus",
+              "hi": "होमो इरेक्टस"
+            },
+            {
+              "key": "C",
+              "en": "Homo neanderthalensis",
+              "hi": "होमो निएंडरथेलेंसिस"
+            },
+            {
+              "key": "D",
+              "en": "Homo sapiens",
+              "hi": "होमो सेपियन्स"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "The scientific (binomial) name of modern humans is Homo sapiens.",
+            "hi": "आधुनिक मानव का वैज्ञानिक (द्विनाम) नाम होमो सेपियन्स है।"
+          }
+        },
+        {
+          "id": "question-8",
+          "label": "Q8",
+          "title": {
+            "en": "Which of the following creatures does NOT usually lay eggs in its own nest?",
+            "hi": "निम्नलिखित में से कौन सा जीव सामान्यतः अपने घोंसले में अंडे नहीं देता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Pigeon",
+              "hi": "कबूतर"
+            },
+            {
+              "key": "B",
+              "en": "Parrot",
+              "hi": "तोता"
+            },
+            {
+              "key": "C",
+              "en": "Cuckoo",
+              "hi": "कोयल"
+            },
+            {
+              "key": "D",
+              "en": "Sparrow",
+              "hi": "गौरैया"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "The cuckoo (koel) is a brood parasite that lays its eggs in the nests of other birds like crows.",
+            "hi": "कोयल अपने अंडे स्वयं घोंसला बनाकर नहीं देती, बल्कि कौवे जैसे अन्य पक्षियों के घोंसलों में देती है।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "diseases-and-discoveries",
+      "name": {
+        "en": "Diseases and Discoveries",
+        "hi": "रोग और खोजें"
+      },
+      "questions": [
+        {
+          "id": "question-9",
+          "label": "Q9",
+          "title": {
+            "en": "Who discovered that mosquitoes spread malaria?",
+            "hi": "किसने खोजा कि मच्छर मलेरिया फैलाते हैं?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Homi Bhabha",
+              "hi": "होमी भाभा"
+            },
+            {
+              "key": "B",
+              "en": "Sir Ronald Ross",
+              "hi": "सर रोनाल्ड रॉस"
+            },
+            {
+              "key": "C",
+              "en": "Michael S Brown",
+              "hi": "माइकल एस ब्राउन"
+            },
+            {
+              "key": "D",
+              "en": "Sir Issac Newton",
+              "hi": "सर आइजैक न्यूटन"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Sir Ronald Ross discovered in 1897 that the Anopheles mosquito transmits the malaria parasite.",
+            "hi": "सर रोनाल्ड रॉस ने 1897 में खोज की थी कि एनोफिलीज मच्छर मलेरिया परजीवी का संचरण करता है।"
+          }
+        }
+      ]
+    }
+  ],
+  "year": 2018
+}
