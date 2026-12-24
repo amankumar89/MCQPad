@@ -1,0 +1,2591 @@
+{
+  "exam": "rrb-je",
+  "stage": "cbt-1",
+  "subject": {
+    "id": "chemistry",
+    "en": "Chemistry",
+    "hi": ""
+  },
+  "topics": [
+    {
+      "id": "matter-in-our-surroundings",
+      "name": {
+        "en": "Matter in Our Surroundings",
+        "hi": "हमारे आस-पास के पदार्थ"
+      },
+      "questions": [
+        {
+          "id": "question-1",
+          "label": "Q1",
+          "title": {
+            "en": "Which of the following will diffuse slowest in air?",
+            "hi": "निम्नलिखित में से कौन हवा में सबसे धीमी गति से विसरित (डिफ्यूज) होगा?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Oxygen",
+              "hi": "ऑक्सीजन"
+            },
+            {
+              "key": "B",
+              "en": "Ammonia",
+              "hi": "अमोनिया"
+            },
+            {
+              "key": "C",
+              "en": "Hydrogen",
+              "hi": "हाइड्रोजन"
+            },
+            {
+              "key": "D",
+              "en": "Chlorine",
+              "hi": "क्लोरीन"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "By Graham's law of diffusion, rate of diffusion is inversely proportional to √M. Chlorine (Cl₂, M ≈ 71 u) has the highest molar mass among O₂ (32), NH₃ (17), and H₂ (2), so it diffuses slowest. Correct option: D.",
+            "hi": "ग्राहम के विसरण नियम के अनुसार विसरण की दर आणविक द्रव्यमान के वर्गमूल के व्युत्क्रमानुपाती होती है; क्लोरीन (Cl₂, 71 u) सबसे भारी होने के कारण सबसे धीमे विसरित होती है। सही विकल्प: D।"
+          }
+        },
+        {
+          "id": "question-2",
+          "label": "Q2",
+          "title": {
+            "en": "Why does our palm feel cold when acetone or petrol is poured on it?",
+            "hi": "जब हमारी हथेली पर एसीटोन या पेट्रोल डाला जाता है तो हमें ठंडक क्यों महसूस होती है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "The liquid increases moisture on skin surface",
+              "hi": "द्रव त्वचा की सतह पर नमी बढ़ाता है"
+            },
+            {
+              "key": "B",
+              "en": "The liquid absorbs heat from the skin to evaporate",
+              "hi": "द्रव वाष्पित होने के लिए त्वचा से ऊष्मा अवशोषित करता है"
+            },
+            {
+              "key": "C",
+              "en": "The liquid blocks heat flow from surroundings",
+              "hi": "द्रव परिवेश से ऊष्मा के प्रवाह को रोकता है"
+            },
+            {
+              "key": "D",
+              "en": "The liquid reacts chemically with our skin surface",
+              "hi": "द्रव हमारी त्वचा की सतह के साथ रासायनिक अभिक्रिया करता है"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Volatile liquids like acetone or petrol absorb latent heat of vaporisation from the palm to evaporate, causing a cooling sensation. Correct option: B.",
+            "hi": "एसीटोन या पेट्रोल वाष्पित होने के लिए हथेली से ऊष्मा अवशोषित करते हैं, जिससे ठंडक महसूस होती है। सही विकल्प: B।"
+          }
+        },
+        {
+          "id": "question-3",
+          "label": "Q3",
+          "title": {
+            "en": "Which of the following best supports the concept that matter is made-up of particles?",
+            "hi": "निम्नलिखित में से कौन इस अवधारणा का सबसे अच्छा समर्थन करता है कि पदार्थ कणों से बना है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Ice melts to form water",
+              "hi": "बर्फ पिघलकर जल बनाती है"
+            },
+            {
+              "key": "B",
+              "en": "Water boils at 100°C",
+              "hi": "जल 100°C पर उबलता है"
+            },
+            {
+              "key": "C",
+              "en": "A drop of ink spreads uniformly in water",
+              "hi": "स्याही की एक बूँद जल में समान रूप से फैल जाती है"
+            },
+            {
+              "key": "D",
+              "en": "Metals conduct electricity",
+              "hi": "धातुएँ विद्युत का चालन करती हैं"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "The uniform spreading (diffusion) of a drop of ink in water demonstrates that matter consists of tiny moving particles with spaces between them. Correct option: C.",
+            "hi": "जल में स्याही की बूँद का समान रूप से फैलना (विसरण) सिद्ध करता है कि पदार्थ सूक्ष्म गतिशील कणों से बना है। सही विकल्प: C।"
+          }
+        },
+        {
+          "id": "question-4",
+          "label": "Q4",
+          "title": {
+            "en": "What conclusion can be drawn from the experiment in which potassium permanganate solution remains coloured even after repeated dilution?",
+            "hi": "उस प्रयोग से क्या निष्कर्ष निकाला जा सकता है जिसमें बार-बार तनुकरण के बाद भी पोटैशियम परमैंगनेट का विलयन रंगीन बना रहता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Particles of matter are visible to naked eye",
+              "hi": "पदार्थ के कण नग्न आँखों से दिखाई देते हैं"
+            },
+            {
+              "key": "B",
+              "en": "Particles of matter are fixed and stationary",
+              "hi": "पदार्थ के कण स्थिर और अचल होते हैं"
+            },
+            {
+              "key": "C",
+              "en": "Particles of matter are extremely small in size",
+              "hi": "पदार्थ के कण आकार में अत्यंत छोटे होते हैं"
+            },
+            {
+              "key": "D",
+              "en": "Particles of matter occupy no space at all",
+              "hi": "पदार्थ के कण कोई स्थान नहीं घेरते"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "A few crystals of KMnO₄ colour a huge volume of water even after repeated dilution, proving that particles of matter are extremely small. Correct option: C.",
+            "hi": "बार-बार तनुकरण के बाद भी रंग बने रहना दर्शाता है कि पदार्थ के कण आकार में अत्यंत सूक्ष्म होते हैं। सही विकल्प: C।"
+          }
+        },
+        {
+          "id": "question-5",
+          "label": "Q5",
+          "title": {
+            "en": "Why are solids described as rigid in nature?",
+            "hi": "ठोसों को प्रकृति में कठोर (दृढ़) क्यों कहा जाता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Their particles move freely with weak mutual attraction",
+              "hi": "उनके कण कमजोर पारस्परिक आकर्षण के साथ स्वतंत्र रूप से घूमते हैं"
+            },
+            {
+              "key": "B",
+              "en": "Their particles slide easily under applied external force",
+              "hi": "बाहरी बल लगाने पर उनके कण आसानी से फिसल जाते हैं"
+            },
+            {
+              "key": "C",
+              "en": "Their particles are closely packed with strong attraction",
+              "hi": "उनके कण प्रबल आकर्षण के साथ कसकर पैक होते हैं"
+            },
+            {
+              "key": "D",
+              "en": "Their particles possess very low mass and volume",
+              "hi": "उनके कणों का द्रव्यमान और आयतन बहुत कम होता है"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Solids have tightly packed particles held in fixed positions by strong intermolecular forces of attraction, giving them rigidity and definite shape. Correct option: C.",
+            "hi": "ठोसों के कण प्रबल अंतराआणविक आकर्षण बल से पास-पास बँधे रहते हैं, जिससे वे कठोर और दृढ़ होते हैं। सही विकल्प: C।"
+          }
+        },
+        {
+          "id": "question-6",
+          "label": "Q6",
+          "title": {
+            "en": "Which property correctly distinguishes liquids from solids?",
+            "hi": "कौन-सा गुण द्रवों को ठोसों से सही ढंग से अलग करता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Liquids cannot diffuse into other substances",
+              "hi": "द्रव अन्य पदार्थों में विसरित नहीं हो सकते"
+            },
+            {
+              "key": "B",
+              "en": "Liquids have fixed shape but no fixed volume",
+              "hi": "द्रवों का आकार निश्चित होता है लेकिन आयतन निश्चित नहीं होता"
+            },
+            {
+              "key": "C",
+              "en": "Liquids have fixed volume but no fixed shape",
+              "hi": "द्रवों का आयतन निश्चित होता है लेकिन आकार निश्चित नहीं होता"
+            },
+            {
+              "key": "D",
+              "en": "Liquids are completely incompressible in nature",
+              "hi": "द्रव प्रकृति में पूरी तरह से असंपीड्य होते हैं"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Unlike solids (which have fixed shape and volume), liquids have a fixed volume but no fixed shape—they take the shape of their container. Correct option: C.",
+            "hi": "द्रवों का आयतन निश्चित होता है, परंतु आकार निश्चित नहीं होता—वे पात्र का आकार ग्रहण कर लेते हैं। सही विकल्प: C।"
+          }
+        },
+        {
+          "id": "question-7",
+          "label": "Q7",
+          "title": {
+            "en": "Which of the following is usually 'stored under high pressure'?",
+            "hi": "निम्नलिखित में से किसे सामान्यतः 'उच्च दाब में संग्रहित' किया जाता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "N2",
+              "hi": "N2"
+            },
+            {
+              "key": "B",
+              "en": "Solid CO2",
+              "hi": "ठोस CO2"
+            },
+            {
+              "key": "C",
+              "en": "H2",
+              "hi": "H2"
+            },
+            {
+              "key": "D",
+              "en": "NaCl",
+              "hi": "NaCl"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Verified via Testbook & NCERT Class 9: Solid CO₂ (dry ice) is stored under high pressure; if pressure is reduced to 1 atm, it sublimes directly into gas. (PDF key erroneously marked D: NaCl). Correct option: B (Solid CO2).",
+            "hi": "Testbook और NCERT कक्षा 9 के अनुसार, ठोस CO₂ (शुष्क बर्फ) को उच्च दाब पर संग्रहित किया जाता है; दाब कम करने पर यह सीधे गैस में बदल जाती है। (PDF में त्रुटिवश D दिया था)। सही विकल्प: B (ठोस CO2)।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "is-matter-around-us-pure",
+      "name": {
+        "en": "Is Matter Around Us Pure",
+        "hi": "क्या हमारे आस-पास के पदार्थ शुद्ध हैं"
+      },
+      "questions": [
+        {
+          "id": "question-8",
+          "label": "Q8",
+          "title": {
+            "en": "Which statement correctly describes a heterogeneous mixture?",
+            "hi": "कौन-सा कथन विषमांगी मिश्रण का सही वर्णन करता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Its composition remains fixed and constant always",
+              "hi": "इसकी संरचना हमेशा निश्चित और स्थिर रहती है"
+            },
+            {
+              "key": "B",
+              "en": "Its components cannot be separated by physical methods",
+              "hi": "इसके घटकों को भौतिक विधियों से अलग नहीं किया जा सकता"
+            },
+            {
+              "key": "C",
+              "en": "Its composition is not uniform throughout the mixture",
+              "hi": "इसकी संरचना पूरे मिश्रण में एकसमान नहीं होती"
+            },
+            {
+              "key": "D",
+              "en": "Its particles are uniformly distributed at particle level",
+              "hi": "इसके कण कण-स्तर पर समान रूप से वितरित होते हैं"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "A heterogeneous mixture has a non-uniform composition with visibly distinct phases or parts throughout the mixture. Correct option: C.",
+            "hi": "विषमांगी मिश्रण की संरचना पूरे मिश्रण में एकसमान नहीं होती। सही विकल्प: C।"
+          }
+        },
+        {
+          "id": "question-9",
+          "label": "Q9",
+          "title": {
+            "en": "Which of the following everyday examples represents a homogeneous mixture?",
+            "hi": "निम्नलिखित में से दैनिक जीवन का कौन-सा उदाहरण समांगी मिश्रण को दर्शाता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Salt completely dissolved in water",
+              "hi": "जल में पूरी तरह घुला हुआ नमक"
+            },
+            {
+              "key": "B",
+              "en": "Chalk powder stirred in water",
+              "hi": "जल में मिलाया गया चॉक पाउडर"
+            },
+            {
+              "key": "C",
+              "en": "Sand mixed uniformly with iron filings",
+              "hi": "लोहे के बुरादे के साथ समान रूप से मिली रेत"
+            },
+            {
+              "key": "D",
+              "en": "Oil mixed thoroughly with water",
+              "hi": "जल के साथ अच्छी तरह मिलाया गया तेल"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Salt completely dissolved in water forms a true solution with uniform composition throughout, making it a homogeneous mixture. Correct option: A.",
+            "hi": "जल में पूरी तरह घुला हुआ नमक एक वास्तविक विलयन है जिसकी संरचना सर्वत्र समान होती है, अतः यह समांगी मिश्रण है। सही विकल्प: A।"
+          }
+        },
+        {
+          "id": "question-10",
+          "label": "Q10",
+          "title": {
+            "en": "What is the mass by mass percentage of salt in a solution prepared by dissolving 10 g of salt in 90 g of water?",
+            "hi": "90 g जल में 10 g नमक घोलकर तैयार किए गए विलयन में नमक का द्रव्यमान-प्रतिशत क्या है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "90%",
+              "hi": "90%"
+            },
+            {
+              "key": "B",
+              "en": "1%",
+              "hi": "1%"
+            },
+            {
+              "key": "C",
+              "en": "10%",
+              "hi": "10%"
+            },
+            {
+              "key": "D",
+              "en": "100%",
+              "hi": "100%"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Total mass of solution = 10 g + 90 g = 100 g. Mass % = (10 / 100) × 100 = 10%. Correct option: C (10%).",
+            "hi": "विलयन का कुल द्रव्यमान = 10 + 90 = 100 g। द्रव्यमान प्रतिशत = (10 / 100) × 100 = 10%। सही विकल्प: C (10%)।"
+          }
+        },
+        {
+          "id": "question-11",
+          "label": "Q11",
+          "title": {
+            "en": "Which of the following everyday mixtures is best classified as a suspension?",
+            "hi": "निम्नलिखित में से किस दैनिक मिश्रण को निलंबन (सस्पेंशन) के रूप में सबसे अच्छे से वर्गीकृत किया जाता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Chalk powder mixed with water",
+              "hi": "जल के साथ मिलाया गया चॉक पाउडर"
+            },
+            {
+              "key": "B",
+              "en": "Copper sulphate dissolved in water",
+              "hi": "जल में घुला हुआ कॉपर सल्फेट"
+            },
+            {
+              "key": "C",
+              "en": "Salt solution prepared in water",
+              "hi": "जल में तैयार नमक का घोल"
+            },
+            {
+              "key": "D",
+              "en": "Sugar completely dissolved in water",
+              "hi": "जल में पूरी तरह घुली हुई चीनी"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Chalk powder in water is a heterogeneous mixture whose insoluble particles remain visible and settle down on standing, making it a suspension. Correct option: A.",
+            "hi": "जल में चॉक पाउडर एक विषमांगी मिश्रण है जिसके अघुलनशील कण नीचे बैठ जाते हैं, अतः यह निलंबन है। सही विकल्प: A।"
+          }
+        },
+        {
+          "id": "question-12",
+          "label": "Q12",
+          "title": {
+            "en": "Which property explains why the path of light is not visible when a beam passes through a true solution?",
+            "hi": "कौन-सा गुण बताता है कि वास्तविक विलयन से प्रकाश की किरण गुजरने पर प्रकाश का मार्ग दिखाई क्यों नहीं देता?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Particles are smaller than one nanometre",
+              "hi": "कण एक नैनोमीटर से छोटे होते हैं"
+            },
+            {
+              "key": "B",
+              "en": "Particles are heavier than solvent molecules",
+              "hi": "कण विलायक अणुओं से भारी होते हैं"
+            },
+            {
+              "key": "C",
+              "en": "Particles can be removed by filtration",
+              "hi": "कणों को निस्पंदन द्वारा हटाया जा सकता है"
+            },
+            {
+              "key": "D",
+              "en": "Particles settle down on standing still",
+              "hi": "स्थिर रखने पर कण नीचे बैठ जाते हैं"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Particles in a true solution are smaller than 1 nm in diameter, so they are too small to scatter a beam of light (no Tyndall effect). Correct option: A.",
+            "hi": "वास्तविक विलयन के कण 1 नैनोमीटर से छोटे होते हैं, इसलिए वे प्रकाश किरण का प्रकीर्णन (टिंडल प्रभाव) नहीं कर पाते। सही विकल्प: A।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "atoms-molecules-and-structure-of-the-atom",
+      "name": {
+        "en": "Atoms, Molecules and Structure of the Atom",
+        "hi": "परमाणु, अणु और परमाणु की संरचना"
+      },
+      "questions": [
+        {
+          "id": "question-13",
+          "label": "Q13",
+          "title": {
+            "en": "Atomic masses of elements are compared with a standard reference. Carbon-12 was chosen as the standard for the atomic mass unit mainly because:",
+            "hi": "तत्वों के परमाणु द्रव्यमानों की तुलना एक मानक संदर्भ से की जाती है। परमाणु द्रव्यमान इकाई के लिए मानक के रूप में कार्बन-12 को मुख्य रूप से इसलिए चुना गया क्योंकि:"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Carbon is present in very large amounts in nature",
+              "hi": "कार्बन प्रकृति में बहुत बड़ी मात्रा में मौजूद है"
+            },
+            {
+              "key": "B",
+              "en": "Carbon-12 gives atomic masses close to whole numbers",
+              "hi": "कार्बन-12 पूर्ण संख्याओं के निकट परमाणु द्रव्यमान देता है"
+            },
+            {
+              "key": "C",
+              "en": "Carbon shows very little chemical reactivity with elements",
+              "hi": "कार्बन तत्वों के साथ बहुत कम रासायनिक अभिक्रियाशीलता दिखाता है"
+            },
+            {
+              "key": "D",
+              "en": "Carbon is able to form a large number of compounds",
+              "hi": "कार्बन बड़ी संख्या में यौगिक बनाने में सक्षम है"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Using 1/12th the mass of a Carbon-12 atom as the atomic mass unit yields relative atomic masses of most elements very close to whole numbers. Correct option: B.",
+            "hi": "कार्बन-12 के परमाणु द्रव्यमान के 1/12वें भाग को मानक मानने पर अधिकांश तत्वों के परमाणु द्रव्यमान पूर्ण संख्याओं के निकट प्राप्त होते हैं। सही विकल्प: B।"
+          }
+        },
+        {
+          "id": "question-14",
+          "label": "Q14",
+          "title": {
+            "en": "Which statement correctly describes the atomic number of an element?",
+            "hi": "निम्नलिखित में से कौन-सा कथन किसी तत्व की परमाणु संख्या का सही वर्णन करता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Total number of nucleons in the atom",
+              "hi": "परमाणु में न्यूक्लियॉनों की कुल संख्या"
+            },
+            {
+              "key": "B",
+              "en": "Total mass of all subatomic particles",
+              "hi": "सभी उपपरमाण्विक कणों का कुल द्रव्यमान"
+            },
+            {
+              "key": "C",
+              "en": "Number of protons present in the nucleus",
+              "hi": "नाभिक में उपस्थित प्रोटॉनों की संख्या"
+            },
+            {
+              "key": "D",
+              "en": "Number of neutrons present in the nucleus",
+              "hi": "नाभिक में उपस्थित न्यूट्रॉनों की संख्या"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "The atomic number (Z) of an element is defined as the number of protons present in the nucleus of its atom. Correct option: C.",
+            "hi": "किसी तत्व की परमाणु संख्या (Z) उसके परमाणु के नाभिक में उपस्थित प्रोटॉनों की संख्या के बराबर होती है। सही विकल्प: C।"
+          }
+        },
+        {
+          "id": "question-15",
+          "label": "Q15",
+          "title": {
+            "en": "If an atom loses two electrons, which of the following changes will occur?",
+            "hi": "यदि कोई परमाणु दो इलेक्ट्रॉन खो देता है, तो निम्नलिखित में से कौन-सा परिवर्तन होगा?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "The atomic number will increase by 2.",
+              "hi": "परमाणु संख्या 2 से बढ़ जाएगी।"
+            },
+            {
+              "key": "B",
+              "en": "The neutron number will decrease by 2.",
+              "hi": "न्यूट्रॉन की संख्या 2 से घट जाएगी।"
+            },
+            {
+              "key": "C",
+              "en": "The atomic number will decrease by 2.",
+              "hi": "परमाणु संख्या 2 से घट जाएगी।"
+            },
+            {
+              "key": "D",
+              "en": "The atom will become a cation with +2 charge.",
+              "hi": "परमाणु +2 आवेश वाला धनायन (कैटायन) बन जाएगा।"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Losing two negatively charged electrons leaves two excess protons, turning the neutral atom into a cation with a +2 charge. Correct option: D.",
+            "hi": "दो इलेक्ट्रॉन खोने पर परमाणु पर दो अतिरिक्त धनावेश आ जाते हैं और वह +2 आवेश वाला धनायन बन जाता है। सही विकल्प: D।"
+          }
+        },
+        {
+          "id": "question-16",
+          "label": "Q16",
+          "title": {
+            "en": "Which element exists as a monoatomic molecule?",
+            "hi": "कौन-सा तत्व एकपरमाणुक अणु के रूप में मौजूद होता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Chlorine",
+              "hi": "क्लोरीन"
+            },
+            {
+              "key": "B",
+              "en": "Oxygen",
+              "hi": "ऑक्सीजन"
+            },
+            {
+              "key": "C",
+              "en": "Argon",
+              "hi": "आर्गन"
+            },
+            {
+              "key": "D",
+              "en": "Nitrogen",
+              "hi": "नाइट्रोजन"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Argon (Ar) is a noble gas with a complete valence shell, so it exists as monoatomic molecules; Cl₂, O₂, and N₂ are diatomic. Correct option: C (Argon).",
+            "hi": "आर्गन (Ar) एक उत्कृष्ट गैस है जो एकपरमाणुक अणु के रूप में पाई जाती है, जबकि Cl₂, O₂ और N₂ द्विपरमाणुक हैं। सही विकल्प: C (आर्गन)।"
+          }
+        },
+        {
+          "id": "question-17",
+          "label": "Q17",
+          "title": {
+            "en": "Why are brackets used in the formula Ca(OH)₂?",
+            "hi": "सूत्र Ca(OH)₂ में कोष्ठक (ब्रैकेट) का उपयोग क्यों किया जाता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "To show ionic nature",
+              "hi": "आयनिक प्रकृति दर्शाने के लिए"
+            },
+            {
+              "key": "B",
+              "en": "To balance oxygen atoms",
+              "hi": "ऑक्सीजन परमाणुओं को संतुलित करने के लिए"
+            },
+            {
+              "key": "C",
+              "en": "To indicate two hydroxide groups",
+              "hi": "दो हाइड्रॉक्साइड समूहों को इंगित करने के लिए"
+            },
+            {
+              "key": "D",
+              "en": "To represent molecular bonding",
+              "hi": "आणविक आबंधन दर्शाने के लिए"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Brackets around the polyatomic hydroxide ion (OH⁻) with subscript 2 indicate that two hydroxide groups are bonded to one calcium ion. Correct option: C.",
+            "hi": "Ca(OH)₂ में कोष्ठक का उपयोग यह दर्शाने के लिए किया जाता है कि एक कैल्शियम परमाणु के साथ दो हाइड्रॉक्साइड (OH) समूह जुड़े हैं। सही विकल्प: C।"
+          }
+        },
+        {
+          "id": "question-18",
+          "label": "Q18",
+          "title": {
+            "en": "Refer to the two statements given below and choose the CORRECT option. Statement A: While writing the chemical formula of a compound, the total positive and negative charges must balance each other. Statement B: Balancing valencies ensures that the compound formed is electrically neutral.",
+            "hi": "नीचे दिए गए दो कथनों को पढ़ें और सही विकल्प चुनें। कथन A: किसी यौगिक का रासायनिक सूत्र लिखते समय कुल धनात्मक और ऋणात्मक आवेशों को एक-दूसरे को संतुलित करना चाहिए। कथन B: संयोजकताओं को संतुलित करने से यह सुनिश्चित होता है कि बना हुआ यौगिक विद्युत रूप से उदासीन है।"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Both statements A and B are incorrect.",
+              "hi": "कथन A और B दोनों गलत हैं।"
+            },
+            {
+              "key": "B",
+              "en": "Statement A is correct but B is incorrect.",
+              "hi": "कथन A सही है लेकिन B गलत है।"
+            },
+            {
+              "key": "C",
+              "en": "Both statements A and B are correct.",
+              "hi": "कथन A और B दोनों सही हैं।"
+            },
+            {
+              "key": "D",
+              "en": "Statement A is incorrect but B is correct.",
+              "hi": "कथन A गलत है लेकिन B सही है।"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "In writing a chemical formula, positive and negative charges (valencies) must balance so that the resulting compound is electrically neutral. Both statements A and B are correct. Correct option: C.",
+            "hi": "रासायनिक सूत्र लिखते समय कुल धनात्मक और ऋणात्मक आवेश संतुलित होने चाहिए ताकि यौगिक विद्युत रूप से उदासीन रहे। अतः कथन A और B दोनों सही हैं। सही विकल्प: C।"
+          }
+        },
+        {
+          "id": "question-19",
+          "label": "Q19",
+          "title": {
+            "en": "Which observation supports the law of constant proportions for water?",
+            "hi": "कौन-सा प्रेक्षण जल के लिए स्थिर अनुपात के नियम का समर्थन करता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Water exists in three states",
+              "hi": "जल तीन अवस्थाओं में मौजूद होता है"
+            },
+            {
+              "key": "B",
+              "en": "Water boils at fixed temperature",
+              "hi": "जल निश्चित तापमान पर उबलता है"
+            },
+            {
+              "key": "C",
+              "en": "Hydrogen and oxygen ratio is fixed",
+              "hi": "हाइड्रोजन और ऑक्सीजन का अनुपात निश्चित होता है"
+            },
+            {
+              "key": "D",
+              "en": "Water conducts electricity weakly",
+              "hi": "जल बिजली का दुर्बल संचालन करता है"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "The law of constant proportions states that a chemical compound always contains the same elements combined in a fixed proportion by mass (1:8 for H:O in water). Correct option: C.",
+            "hi": "स्थिर अनुपात के नियम के अनुसार, जल के किसी भी स्रोत में हाइड्रोजन और ऑक्सीजन का द्रव्यमान अनुपात सदैव निश्चित (1:8) होता है। सही विकल्प: C।"
+          }
+        },
+        {
+          "id": "question-20",
+          "label": "Q20",
+          "title": {
+            "en": "Which of the following compounds has a formula unit mass of 100 u?",
+            "hi": "निम्नलिखित में से किस यौगिक का सूत्र इकाई द्रव्यमान 100 u है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "CaCO3",
+              "hi": "CaCO3"
+            },
+            {
+              "key": "B",
+              "en": "CaCl2",
+              "hi": "CaCl2"
+            },
+            {
+              "key": "C",
+              "en": "Na2CO3",
+              "hi": "Na2CO3"
+            },
+            {
+              "key": "D",
+              "en": "MgO",
+              "hi": "MgO"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Formula unit mass of CaCO₃ = 40 + 12 + (3 × 16) = 100 u. (CaCl₂ = 111 u, Na₂CO₃ = 106 u, MgO = 40 u). Correct option: A (CaCO3).",
+            "hi": "CaCO₃ का सूत्र इकाई द्रव्यमान = 40 + 12 + (3 × 16) = 100 u होता है। सही विकल्प: A (CaCO3)।"
+          }
+        },
+        {
+          "id": "question-21",
+          "label": "Q21",
+          "title": {
+            "en": "Which statement correctly describes an ion?",
+            "hi": "कौन-सा कथन आयन का सही वर्णन करता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "A charged atom or group of atoms",
+              "hi": "एक आवेशित परमाणु या परमाणुओं का समूह"
+            },
+            {
+              "key": "B",
+              "en": "A compound formed by covalent bonds",
+              "hi": "सहसंयोजक आबंधों द्वारा बना यौगिक"
+            },
+            {
+              "key": "C",
+              "en": "A neutral atom formed by chemical bonding",
+              "hi": "रासायनिक आबंधन द्वारा बना उदासीन परमाणु"
+            },
+            {
+              "key": "D",
+              "en": "A molecule containing similar atoms only",
+              "hi": "केवल समान परमाणुओं वाला अणु"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "An ion is a positively or negatively charged atom (monoatomic ion) or group of atoms (polyatomic ion). Correct option: A.",
+            "hi": "आयन एक धनावेशित या ऋणावेशित परमाणु अथवा परमाणुओं का समूह होता है। सही विकल्प: A।"
+          }
+        },
+        {
+          "id": "question-22",
+          "label": "Q22",
+          "title": {
+            "en": "According to the law of constant proportions, the compound in which hydrogen and oxygen are present in a fixed mass ratio of 1:8 is:",
+            "hi": "स्थिर अनुपात के नियम के अनुसार, वह यौगिक जिसमें हाइड्रोजन और ऑक्सीजन 1:8 के निश्चित द्रव्यमान अनुपात में मौजूद होते हैं, वह है:"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Hydrogen peroxide",
+              "hi": "हाइड्रोजन पेरोक्साइड"
+            },
+            {
+              "key": "B",
+              "en": "Ammonia",
+              "hi": "अमोनिया"
+            },
+            {
+              "key": "C",
+              "en": "Methane",
+              "hi": "मीथेन"
+            },
+            {
+              "key": "D",
+              "en": "Water",
+              "hi": "जल"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "In water (H₂O), the mass ratio of hydrogen to oxygen is 2 : 16 = 1 : 8. Correct option: D (Water).",
+            "hi": "जल (H₂O) में हाइड्रोजन और ऑक्सीजन का द्रव्यमान अनुपात 2 : 16 = 1 : 8 होता है। सही विकल्प: D (जल)।"
+          }
+        },
+        {
+          "id": "question-23",
+          "label": "Q23",
+          "title": {
+            "en": "When two aqueous solutions react inside a sealed flask and form products, what happens to the total mass of the system?",
+            "hi": "जब दो जलीय विलयन एक सीलबंद फ्लास्क के अंदर अभिक्रिया करते हैं और उत्पाद बनाते हैं, तो प्रणाली के कुल द्रव्यमान का क्या होता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "It decreases due to precipitation",
+              "hi": "अवक्षेपण के कारण यह घटता है"
+            },
+            {
+              "key": "B",
+              "en": "It remains unchanged throughout",
+              "hi": "यह पूरे समय अपरिवर्तित रहता है"
+            },
+            {
+              "key": "C",
+              "en": "It fluctuates during reaction",
+              "hi": "अभिक्रिया के दौरान इसमें उतार-चढ़ाव होता है"
+            },
+            {
+              "key": "D",
+              "en": "It increases due to gas formation",
+              "hi": "गैस बनने के कारण यह बढ़ता है"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "By the Law of Conservation of Mass, in a closed/sealed system the total mass of reactants equals the total mass of products, remaining unchanged throughout. Correct option: B.",
+            "hi": "द्रव्यमान संरक्षण के नियम के अनुसार बंद फ्लास्क में अभिक्रिया के दौरान कुल द्रव्यमान सदैव अपरिवर्तित रहता है। सही विकल्प: B।"
+          }
+        },
+        {
+          "id": "question-24",
+          "label": "Q24",
+          "title": {
+            "en": "Which substance has a molecular mass of 44 u?",
+            "hi": "किस पदार्थ का आणविक द्रव्यमान 44 u है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Carbon monoxide",
+              "hi": "कार्बन मोनोऑक्साइड"
+            },
+            {
+              "key": "B",
+              "en": "Ammonia",
+              "hi": "अमोनिया"
+            },
+            {
+              "key": "C",
+              "en": "Methane",
+              "hi": "मीथेन"
+            },
+            {
+              "key": "D",
+              "en": "Carbon dioxide",
+              "hi": "कार्बन डाइऑक्साइड"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Molecular mass of CO₂ = 12 + (2 × 16) = 44 u. (CO = 28 u, NH₃ = 17 u, CH₄ = 16 u). Correct option: D (Carbon dioxide).",
+            "hi": "कार्बन डाइऑक्साइड (CO₂) का आणविक द्रव्यमान = 12 + (2 × 16) = 44 u होता है। सही विकल्प: D (कार्बन डाइऑक्साइड)।"
+          }
+        },
+        {
+          "id": "question-25",
+          "label": "Q25",
+          "title": {
+            "en": "Which calculation correctly gives the molecular mass of nitric acid (HNO₃)?",
+            "hi": "कौन-सी गणना नाइट्रिक अम्ल (HNO₃) का आणविक द्रव्यमान सही ढंग से देती है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "1 + 14 + 3",
+              "hi": "1 + 14 + 3"
+            },
+            {
+              "key": "B",
+              "en": "1 + 14 + 16",
+              "hi": "1 + 14 + 16"
+            },
+            {
+              "key": "C",
+              "en": "2 + 14 + 48",
+              "hi": "2 + 14 + 48"
+            },
+            {
+              "key": "D",
+              "en": "1 + 14 + 48",
+              "hi": "1 + 14 + 48"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Atomic masses: H = 1, N = 14, O = 16. For HNO₃: 1 + 14 + (3 × 16) = 1 + 14 + 48 = 63 u. Correct option: D.",
+            "hi": "HNO₃ का आणविक द्रव्यमान = H(1) + N(14) + 3×O(48) = 1 + 14 + 48 = 63 u। सही विकल्प: D।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "chemical-reactions-and-equations-upload-003",
+      "name": {
+        "en": "Chemical Reactions and Equations",
+        "hi": "रासायनिक अभिक्रियाएँ एवं समीकरण"
+      },
+      "questions": [
+        {
+          "id": "question-26",
+          "label": "Q26",
+          "title": {
+            "en": "A bright metal turns dull over time due to oxidation. What is this process called?",
+            "hi": "ऑक्सीकरण के कारण समय के साथ एक चमकदार धातु धुँधली पड़ जाती है। इस प्रक्रिया को क्या कहा जाता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Sublimation",
+              "hi": "ऊर्ध्वपातन"
+            },
+            {
+              "key": "B",
+              "en": "Corrosion",
+              "hi": "संक्षारण"
+            },
+            {
+              "key": "C",
+              "en": "Filtration",
+              "hi": "निस्पंदन"
+            },
+            {
+              "key": "D",
+              "en": "Evaporation",
+              "hi": "वाष्पीकरण"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Corrosion is the gradual deterioration or tarnishing of metals due to oxidation/reaction with moisture and air. Correct option: B (Corrosion).",
+            "hi": "वायु और नमी के संपर्क में ऑक्सीकरण के कारण धातु की सतह के धुँधले या नष्ट होने की प्रक्रिया को संक्षारण (Corrosion) कहते हैं। सही विकल्प: B।"
+          }
+        },
+        {
+          "id": "question-27",
+          "label": "Q27",
+          "title": {
+            "en": "Why is nitrogen gas used to prevent oxidation in bags containing foods such as chips?",
+            "hi": "चिप्स जैसे खाद्य पदार्थों वाले पैकेट में ऑक्सीकरण को रोकने के लिए नाइट्रोजन गैस का उपयोग क्यों किया जाता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Nitrogen gas inhibits oxidation by replacing oxygen.",
+              "hi": "नाइट्रोजन गैस ऑक्सीजन को प्रतिस्थापित करके ऑक्सीकरण को रोकती है।"
+            },
+            {
+              "key": "B",
+              "en": "Nitrogen gas makes chips crispier.",
+              "hi": "नाइट्रोजन गैस चिप्स को अधिक कुरकुरा बनाती है।"
+            },
+            {
+              "key": "C",
+              "en": "Nitrogen gas accelerates oxidation.",
+              "hi": "नाइट्रोजन गैस ऑक्सीकरण को तेज करती है।"
+            },
+            {
+              "key": "D",
+              "en": "Nitrogen gas enhances the taste of the food.",
+              "hi": "नाइट्रोजन गैस भोजन का स्वाद बढ़ाती है।"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Flushing chips bags with unreactive nitrogen gas displaces oxygen, preventing oxidation and rancidity of oils/fats. Correct option: A.",
+            "hi": "अक्रिय नाइट्रोजन गैस पैकेट से ऑक्सीजन को बाहर निकाल देती है, जिससे वसा का ऑक्सीकरण और विकृतगंधिता रुक जाती है। सही विकल्प: A।"
+          }
+        },
+        {
+          "id": "question-28",
+          "label": "Q28",
+          "title": {
+            "en": "Why are bulbs filled with nitrogen and argon gases instead of air?",
+            "hi": "बल्बों में हवा के बजाय नाइट्रोजन और आर्गन गैसें क्यों भरी जाती हैं?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "To reduce electricity consumption",
+              "hi": "बिजली की खपत कम करने के लिए"
+            },
+            {
+              "key": "B",
+              "en": "To increase brightness",
+              "hi": "चमक बढ़ाने के लिए"
+            },
+            {
+              "key": "C",
+              "en": "To make the bulb heavier",
+              "hi": "बल्ब को भारी बनाने के लिए"
+            },
+            {
+              "key": "D",
+              "en": "To prolong the life of the filament",
+              "hi": "तंतु (फिलामेंट) का जीवनकाल बढ़ाने के लिए"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Chemically inactive gases like nitrogen and argon prevent oxidation and evaporation of the hot tungsten filament, prolonging bulb life. Correct option: D.",
+            "hi": "नाइट्रोजन और आर्गन जैसी अक्रिय गैसें गर्म टंगस्टन तंतु के ऑक्सीकरण को रोकती हैं और उसका जीवनकाल बढ़ाती हैं। सही विकल्प: D।"
+          }
+        },
+        {
+          "id": "question-29",
+          "label": "Q29",
+          "title": {
+            "en": "Magnesium ribbon burns with:",
+            "hi": "मैग्नीशियम रिबन किसके साथ जलता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "No visible flame",
+              "hi": "कोई दृश्य ज्वाला नहीं"
+            },
+            {
+              "key": "B",
+              "en": "A yellow luminous flame",
+              "hi": "पीली दीप्त ज्वाला"
+            },
+            {
+              "key": "C",
+              "en": "A bright white flame",
+              "hi": "चमकदार सफेद ज्वाला"
+            },
+            {
+              "key": "D",
+              "en": "A blue non-luminous flame",
+              "hi": "नीली अदीप्त ज्वाला"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Magnesium ribbon burns in air with a dazzling bright white flame to form white magnesium oxide (MgO) powder. Correct option: C.",
+            "hi": "मैग्नीशियम रिबन हवा में चमकदार सफेद ज्वाला के साथ जलकर मैग्नीशियम ऑक्साइड बनाता है। सही विकल्प: C।"
+          }
+        },
+        {
+          "id": "question-30",
+          "label": "Q30",
+          "title": {
+            "en": "A student adds lead (II) nitrate (Pb(NO3)2) to an unknown solution. A yellow precipitate forms. What could the unknown solution be?",
+            "hi": "एक छात्र एक अज्ञात विलयन में लेड (II) नाइट्रेट (Pb(NO3)2) मिलाता है। एक पीला अवक्षेप बनता है। अज्ञात विलयन क्या हो सकता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Copper sulphate (CuSO4)",
+              "hi": "कॉपर सल्फेट (CuSO4)"
+            },
+            {
+              "key": "B",
+              "en": "Barium sulphate (BaSO4)",
+              "hi": "बेरियम सल्फेट (BaSO4)"
+            },
+            {
+              "key": "C",
+              "en": "Sodium chloride (NaCl)",
+              "hi": "सोडियम क्लोराइड (NaCl)"
+            },
+            {
+              "key": "D",
+              "en": "Potassium iodide (KI)",
+              "hi": "पोटैशियम आयोडाइड (KI)"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Pb(NO₃)₂ reacts with KI in a double displacement reaction to form a bright yellow precipitate of lead(II) iodide (PbI₂). Correct option: D (Potassium iodide (KI)).",
+            "hi": "Pb(NO₃)₂ पोटैशियम आयोडाइड (KI) से अभिक्रिया करके लेड आयोडाइड (PbI₂) का पीला अवक्षेप बनाता है। सही विकल्प: D।"
+          }
+        },
+        {
+          "id": "question-31",
+          "label": "Q31",
+          "title": {
+            "en": "Which method helps prevent rancidity?",
+            "hi": "कौन-सी विधि विकृतगंधिता (रैंसिडिटी) को रोकने में मदद करती है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Exposing food to sunlight",
+              "hi": "भोजन को सूर्य के प्रकाश में रखना"
+            },
+            {
+              "key": "B",
+              "en": "Storing food in airtight containers",
+              "hi": "भोजन को वायुरोधी पात्रों में संग्रहित करना"
+            },
+            {
+              "key": "C",
+              "en": "Adding excess water",
+              "hi": "अतिरिक्त जल मिलाना"
+            },
+            {
+              "key": "D",
+              "en": "Heating food continuously",
+              "hi": "भोजन को लगातार गर्म करना"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Storing food in airtight containers slows down oxidation of fats and oils by limiting contact with atmospheric oxygen. Correct option: B.",
+            "hi": "भोजन को वायुरोधी पात्रों में रखने से ऑक्सीजन का संपर्क कम होता है, जिससे वसा का ऑक्सीकरण (विकृतगंधिता) रुकता है। सही विकल्प: B।"
+          }
+        },
+        {
+          "id": "question-32",
+          "label": "Q32",
+          "title": {
+            "en": "In a redox reaction, what is the role of a 'reducing agent'?",
+            "hi": "रेडॉक्स अभिक्रिया में 'अपचायक' (रिड्यूसिंग एजेंट) की क्या भूमिका होती है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "It is a substance that only participates in decomposition reactions.",
+              "hi": "यह एक ऐसा पदार्थ है जो केवल अपघटन अभिक्रियाओं में भाग लेता है।"
+            },
+            {
+              "key": "B",
+              "en": "It is a substance that causes reduction and itself gets oxidized.",
+              "hi": "यह एक ऐसा पदार्थ है जो अपचयन करता है और स्वयं ऑक्सीकृत हो जाता है।"
+            },
+            {
+              "key": "C",
+              "en": "It is an agent that helps other substances to be oxidized.",
+              "hi": "यह एक ऐसा कारक है जो अन्य पदार्थों को ऑक्सीकृत होने में मदद करता है।"
+            },
+            {
+              "key": "D",
+              "en": "It is a catalyst that speeds up the reaction.",
+              "hi": "यह एक उत्प्रेरक है जो अभिक्रिया को तेज करता है।"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "A reducing agent donates electrons (or hydrogen) to reduce another substance and gets oxidised itself in the process. Correct option: B.",
+            "hi": "अपचायक वह पदार्थ है जो दूसरे पदार्थ का अपचयन करता है और स्वयं ऑक्सीकृत हो जाता है। सही विकल्प: B।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "acids-bases-and-salts-upload-003",
+      "name": {
+        "en": "Acids, Bases and Salts",
+        "hi": "अम्ल, क्षारक एवं लवण"
+      },
+      "questions": [
+        {
+          "id": "question-33",
+          "label": "Q33",
+          "title": {
+            "en": "Baking soda (NaHCO3) is commonly used in cooking. Which of the following statements about it is correct?",
+            "hi": "बेकिंग सोडा (NaHCO3) का उपयोग आमतौर पर खाना पकाने में किया जाता है। इसके बारे में निम्नलिखित में से कौन-सा कथन सही है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "It is acidic in nature and has pH < 7.",
+              "hi": "यह अम्लीय प्रकृति का है और इसका pH < 7 होता है।"
+            },
+            {
+              "key": "B",
+              "en": "It does not react with water or acids.",
+              "hi": "यह जल या अम्लों के साथ अभिक्रिया नहीं करता।"
+            },
+            {
+              "key": "C",
+              "en": "It is a strong base that turns red litmus blue.",
+              "hi": "यह एक प्रबल क्षार है जो लाल लिटमस को नीला कर देता है।"
+            },
+            {
+              "key": "D",
+              "en": "It reacts with acids to release carbon dioxide gas.",
+              "hi": "यह अम्लों के साथ अभिक्रिया करके कार्बन डाइऑक्साइड गैस मुक्त करता है।"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Baking soda (NaHCO₃) is a mild non-corrosive base that reacts with acids (like tartaric acid in baking powder) to release CO₂ gas, making cakes soft and spongy. Correct option: D.",
+            "hi": "बेकिंग सोडा (NaHCO₃) अम्लों के साथ अभिक्रिया करके कार्बन डाइऑक्साइड (CO₂) गैस मुक्त करता है। सही विकल्प: D।"
+          }
+        },
+        {
+          "id": "question-34",
+          "label": "Q34",
+          "title": {
+            "en": "Sodium hydroxide (NaOH) contains __________ as its anion.",
+            "hi": "सोडियम हाइड्रॉक्साइड (NaOH) में ऋणायन के रूप में __________ होता है।"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Na+",
+              "hi": "Na+"
+            },
+            {
+              "key": "B",
+              "en": "NO₃⁻",
+              "hi": "NO₃⁻"
+            },
+            {
+              "key": "C",
+              "en": "H+",
+              "hi": "H+"
+            },
+            {
+              "key": "D",
+              "en": "OH-",
+              "hi": "OH-"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Sodium hydroxide (NaOH) dissociates into Na⁺ (cation) and OH⁻ (hydroxide anion). Correct option: D (OH-).",
+            "hi": "सोडियम हाइड्रॉक्साइड (NaOH) में Na⁺ धनायन और OH⁻ (हाइड्रॉक्साइड) ऋणायन होता है। सही विकल्प: D (OH-)।"
+          }
+        },
+        {
+          "id": "question-35",
+          "label": "Q35",
+          "title": {
+            "en": "Bleaching powder is commonly used:",
+            "hi": "विरंजक चूर्ण (ब्लीचिंग पाउडर) का उपयोग सामान्यतः किया जाता है:"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "As a fuel",
+              "hi": "ईंधन के रूप में"
+            },
+            {
+              "key": "B",
+              "en": "To disinfect water",
+              "hi": "जल को रोगाणुमुक्त करने के लिए"
+            },
+            {
+              "key": "C",
+              "en": "To make soap",
+              "hi": "साबुन बनाने के लिए"
+            },
+            {
+              "key": "D",
+              "en": "As a sweetener",
+              "hi": "मिठास के रूप में"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Bleaching powder (CaOCl₂) is widely used as a disinfectant to kill germs and purify drinking water. Correct option: B (To disinfect water).",
+            "hi": "विरंजक चूर्ण (CaOCl₂) का उपयोग पीने के पानी को रोगाणुमुक्त (कीटाणुरहित) करने के लिए किया जाता है। सही विकल्प: B।"
+          }
+        },
+        {
+          "id": "question-36",
+          "label": "Q36",
+          "title": {
+            "en": "Identify the CORRECT statement about the chlor-alkali process:",
+            "hi": "क्लोर-क्षार प्रक्रिया के बारे में सही कथन की पहचान कीजिए:"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Hydrogen gas is formed at the cathode and chlorine gas at the anode.",
+              "hi": "कैथोड पर हाइड्रोजन गैस और एनोड पर क्लोरीन गैस बनती है।"
+            },
+            {
+              "key": "B",
+              "en": "Sodium hydroxide is generated near the anode during electrolysis.",
+              "hi": "विद्युत अपघटन के दौरान एनोड के पास सोडियम हाइड्रॉक्साइड उत्पन्न होता है।"
+            },
+            {
+              "key": "C",
+              "en": "It is used for the preparation of Na2CO3 solution by electrolysis of brine.",
+              "hi": "इसका उपयोग ब्राइन के विद्युत अपघटन द्वारा Na2CO3 विलयन तैयार करने के लिए किया जाता है।"
+            },
+            {
+              "key": "D",
+              "en": "NaOH is formed at the anode and chlorine gas at the cathode.",
+              "hi": "एनोड पर NaOH और कैथोड पर क्लोरीन गैस बनती है।"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "During the electrolysis of brine (chlor-alkali process), Cl₂ gas is released at the anode, H₂ gas at the cathode, and NaOH solution forms near the cathode. Correct option: A.",
+            "hi": "क्लोर-क्षार प्रक्रिया में ब्राइन के विद्युत अपघटन से कैथोड पर हाइड्रोजन गैस, एनोड पर क्लोरीन गैस और कैथोड के पास NaOH बनता है। सही विकल्प: A।"
+          }
+        },
+        {
+          "id": "question-37",
+          "label": "Q37",
+          "title": {
+            "en": "When dilute hydrochloric acid reacts with calcium carbonate, the gas evolved is passed through limewater. On passing the gas in excess, the milkiness disappears due to the formation of:",
+            "hi": "जब तनु हाइड्रोक्लोरिक अम्ल कैल्शियम कार्बोनेट के साथ अभिक्रिया करता है, तो निकलने वाली गैस को चूने के पानी से गुजारा जाता है। गैस को अधिक मात्रा में गुजारने पर दूधियापन किसके बनने के कारण गायब हो जाता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Calcium carbonate",
+              "hi": "कैल्शियम कार्बोनेट"
+            },
+            {
+              "key": "B",
+              "en": "Calcium oxide",
+              "hi": "कैल्शियम ऑक्साइड"
+            },
+            {
+              "key": "C",
+              "en": "Calcium hydroxide",
+              "hi": "कैल्शियम हाइड्रॉक्साइड"
+            },
+            {
+              "key": "D",
+              "en": "Calcium hydrogen carbonate",
+              "hi": "कैल्शियम हाइड्रोजन कार्बोनेट"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Excess CO₂ reacts with insoluble CaCO₃ and water to form water-soluble calcium hydrogen carbonate, Ca(HCO₃)₂, clearing the milkiness. Correct option: D.",
+            "hi": "अधिक CO₂ प्रवाहित करने पर अघुलनशील CaCO₃ जल में घुलनशील कैल्शियम हाइड्रोजन कार्बोनेट Ca(HCO₃)₂ में बदल जाता है, जिससे दूधियापन गायब हो जाता है। सही विकल्प: D।"
+          }
+        },
+        {
+          "id": "question-38",
+          "label": "Q38",
+          "title": {
+            "en": "Which pair of olfactory indicators loses its smell in a basic solution?",
+            "hi": "गंधीय सूचकों (ओलफैक्टरी इंडिकेटर्स) का कौन-सा युग्म क्षारीय विलयन में अपनी गंध खो देता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Onion and blue litmus",
+              "hi": "प्याज और नीला लिटमस"
+            },
+            {
+              "key": "B",
+              "en": "Vanilla essence and clove oil",
+              "hi": "वनीला एसेंस और लौंग का तेल"
+            },
+            {
+              "key": "C",
+              "en": "Turmeric and onion",
+              "hi": "हल्दी और प्याज"
+            },
+            {
+              "key": "D",
+              "en": "Phenolphthalein and onion",
+              "hi": "फिनोलफ्थेलिन और प्याज"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Vanilla essence, clove oil, and onion are olfactory indicators whose characteristic smell vanishes in a basic solution. Correct option: B.",
+            "hi": "वनीला एसेंस और लौंग का तेल गंधीय सूचक हैं जिनकी गंध क्षारीय विलयन में नष्ट हो जाती है। सही विकल्प: B।"
+          }
+        },
+        {
+          "id": "question-39",
+          "label": "Q39",
+          "title": {
+            "en": "Which of the following statements about Plaster of Paris (POP) is CORRECT?",
+            "hi": "प्लास्टर ऑफ पेरिस (POP) के बारे में निम्नलिखित में से कौन-सा कथन सही है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "POP is CaSO4·½H₂O and sets slowly without water",
+              "hi": "POP, CaSO4·½H₂O है और जल के बिना धीरे-धीरे जमता है"
+            },
+            {
+              "key": "B",
+              "en": "POP is CaSO4·2H2O and sets quickly on mixing with water",
+              "hi": "POP, CaSO4·2H2O है और जल में मिलाने पर जल्दी जमता है"
+            },
+            {
+              "key": "C",
+              "en": "POP is CaSO4·½H₂O and hardens by reacting with water",
+              "hi": "POP, CaSO4·½H₂O है और जल के साथ अभिक्रिया करके कठोर हो जाता है"
+            },
+            {
+              "key": "D",
+              "en": "POP is CaSO4·2H2O and is mainly used as a fertilizer",
+              "hi": "POP, CaSO4·2H2O है और मुख्य रूप से उर्वरक के रूप में उपयोग होता है"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Plaster of Paris is calcium sulphate hemihydrate (CaSO₄·½H₂O), which reacts with water to form hard solid gypsum (CaSO₄·2H₂O). Correct option: C.",
+            "hi": "प्लास्टर ऑफ पेरिस (CaSO₄·½H₂O) जल के साथ अभिक्रिया करके कठोर जिप्सम (CaSO₄·2H₂O) बन जाता है। सही विकल्प: C।"
+          }
+        },
+        {
+          "id": "question-40",
+          "label": "Q40",
+          "title": {
+            "en": "Which of the following statements about washing soda is CORRECT?",
+            "hi": "धोने के सोडे (वाशिंग सोडा) के बारे में निम्नलिखित में से कौन-सा कथन सही है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Washing soda is chemically sodium carbonate decahydrate (Na2CO3·10H2O)",
+              "hi": "धोने का सोडा रासायनिक रूप से सोडियम कार्बोनेट डेकाहाइड्रेट (Na2CO3·10H2O) है"
+            },
+            {
+              "key": "B",
+              "en": "It is obtained by heating sodium bicarbonate to 100°C",
+              "hi": "यह सोडियम बाइकार्बोनेट को 100°C पर गर्म करके प्राप्त होता है"
+            },
+            {
+              "key": "C",
+              "en": "Washing soda is acidic in nature",
+              "hi": "धोने का सोडा अम्लीय प्रकृति का होता है"
+            },
+            {
+              "key": "D",
+              "en": "It does not remove permanent hardness of water",
+              "hi": "यह जल की स्थायी कठोरता को दूर नहीं करता"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Washing soda is chemically sodium carbonate decahydrate (Na₂CO₃·10H₂O); it is basic and removes permanent hardness of water. Correct option: A.",
+            "hi": "धोने का सोडा रासायनिक रूप से सोडियम कार्बोनेट डेकाहाइड्रेट (Na₂CO₃·10H₂O) है। सही विकल्प: A।"
+          }
+        },
+        {
+          "id": "question-41",
+          "label": "Q41",
+          "title": {
+            "en": "Washing soda is commonly used to:",
+            "hi": "धोने के सोडे का उपयोग सामान्यतः किया जाता है:"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Neutralise acids in human blood",
+              "hi": "मानव रक्त में अम्लों को उदासीन करने के लिए"
+            },
+            {
+              "key": "B",
+              "en": "Remove grease and soften water",
+              "hi": "ग्रीस हटाने और जल को मृदु बनाने के लिए"
+            },
+            {
+              "key": "C",
+              "en": "Increase acidity in baked foods",
+              "hi": "पके हुए खाद्य पदार्थों में अम्लता बढ़ाने के लिए"
+            },
+            {
+              "key": "D",
+              "en": "Preserve meat for long periods",
+              "hi": "लंबे समय तक मांस को संरक्षित रखने के लिए"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Washing soda (Na₂CO₃·10H₂O) is used as a domestic cleaning agent to remove grease/dirt and to soften hard water. Correct option: B.",
+            "hi": "धोने के सोडे का उपयोग ग्रीस/मैल हटाने और कठोर जल को मृदु बनाने के लिए किया जाता है। सही विकल्प: B।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "metals-and-non-metals-upload-003",
+      "name": {
+        "en": "Metals and Non-metals",
+        "hi": "धातु एवं अधातु"
+      },
+      "questions": [
+        {
+          "id": "question-42",
+          "label": "Q42",
+          "title": {
+            "en": "An electric iron uses a heating element made of an alloy instead of pure metal. Which property of alloys justifies this choice?",
+            "hi": "विद्युत इस्त्री (आयरन) में शुद्ध धातु के बजाय मिश्रधातु से बने तापन अवयव का उपयोग किया जाता है। मिश्रधातुओं का कौन-सा गुण इस चयन को उचित ठहराता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Alloys are better conductors",
+              "hi": "मिश्रधातुएँ बेहतर चालक होती हैं"
+            },
+            {
+              "key": "B",
+              "en": "Alloys have lower resistivity",
+              "hi": "मिश्रधातुओं की प्रतिरोधकता कम होती है"
+            },
+            {
+              "key": "C",
+              "en": "Alloys have higher resistivity and do not oxidise readily at high temperatures",
+              "hi": "मिश्रधातुओं की प्रतिरोधकता अधिक होती है और वे उच्च तापमान पर आसानी से ऑक्सीकृत नहीं होती हैं"
+            },
+            {
+              "key": "D",
+              "en": "Alloys are cheaper",
+              "hi": "मिश्रधातुएँ सस्ती होती हैं"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Alloys like nichrome have higher electrical resistivity than pure metals and do not oxidise (burn) readily at high temperatures. Correct option: C.",
+            "hi": "नाइक्रोम जैसी मिश्रधातुओं की प्रतिरोधकता शुद्ध धातुओं से अधिक होती है और वे उच्च तापमान पर आसानी से ऑक्सीकृत नहीं होती हैं। सही विकल्प: C।"
+          }
+        },
+        {
+          "id": "question-43",
+          "label": "Q43",
+          "title": {
+            "en": "Iron nails are coated with zinc to prevent rusting. Even if the zinc layer is scratched, rusting does not occur because —",
+            "hi": "जंग लगने से बचाने के लिए लोहे की कीलों पर जिंक की परत चढ़ाई जाती है। यदि जिंक की परत खरोंच भी जाए, तो भी जंग नहीं लगती क्योंकि —"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Zinc forms a hard oxide layer.",
+              "hi": "जिंक एक कठोर ऑक्साइड परत बनाता है।"
+            },
+            {
+              "key": "B",
+              "en": "Zinc acts as a sacrificial anode and corrodes instead of iron.",
+              "hi": "जिंक एक बलिदानी एनोड (सैक्रिफिशियल एनोड) के रूप में कार्य करता है और लोहे के बजाय स्वयं संक्षारित होता है।"
+            },
+            {
+              "key": "C",
+              "en": "Zinc reacts with moisture to form a protective film",
+              "hi": "जिंक नमी के साथ अभिक्रिया करके सुरक्षात्मक फिल्म बनाता है"
+            },
+            {
+              "key": "D",
+              "en": "Iron becomes stainless in the presence of zinc.",
+              "hi": "जिंक की उपस्थिति में लोहा स्टेनलेस बन जाता है।"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Zinc is more reactive than iron, so even if scratched, it acts as a sacrificial anode and oxidises preferentially, protecting iron from rusting. Correct option: B.",
+            "hi": "जिंक लोहे से अधिक अभिक्रियाशील होने के कारण बलिदानी एनोड की तरह कार्य करता है और लोहे के स्थान पर स्वयं संक्षारित होकर लोहे को जंग से बचाता है। सही विकल्प: B।"
+          }
+        },
+        {
+          "id": "question-44",
+          "label": "Q44",
+          "title": {
+            "en": "What happens to insoluble impurities during electrolytic refining?",
+            "hi": "विद्युत अपघटनी परिष्करण के दौरान अघुलनशील अशुद्धियों का क्या होता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "They evaporate",
+              "hi": "वे वाष्पित हो जाती हैं"
+            },
+            {
+              "key": "B",
+              "en": "They settle as anode mud",
+              "hi": "वे एनोड पंक (मड) के रूप में नीचे बैठ जाती हैं"
+            },
+            {
+              "key": "C",
+              "en": "They deposit on cathode",
+              "hi": "वे कैथोड पर जमा हो जाती हैं"
+            },
+            {
+              "key": "D",
+              "en": "They dissolve completely",
+              "hi": "वे पूरी तरह घुल जाती हैं"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "During electrolytic refining of metals, insoluble impurities settle down at the bottom of the anode as anode mud. Correct option: B.",
+            "hi": "विद्युत अपघटनी परिष्करण में अघुलनशील अशुद्धियाँ एनोड के नीचे एनोड पंक (anode mud) के रूप में जमा हो जाती हैं। सही विकल्प: B।"
+          }
+        },
+        {
+          "id": "question-45",
+          "label": "Q45",
+          "title": {
+            "en": "Which process is used to convert zinc carbonate ore into zinc oxide before reduction?",
+            "hi": "अपचयन से पहले जिंक कार्बोनेट अयस्क को जिंक ऑक्साइड में बदलने के लिए किस प्रक्रिया का उपयोग किया जाता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Heating with aluminium powder",
+              "hi": "एल्युमिनियम पाउडर के साथ गर्म करना"
+            },
+            {
+              "key": "B",
+              "en": "Heating strongly in limited air",
+              "hi": "सीमित वायु में तीव्रता से गर्म करना"
+            },
+            {
+              "key": "C",
+              "en": "Heating strongly in excess air",
+              "hi": "अधिक वायु में तीव्रता से गर्म करना"
+            },
+            {
+              "key": "D",
+              "en": "Heating with carbon powder",
+              "hi": "कार्बन पाउडर के साथ गर्म करना"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Carbonate ores like ZnCO₃ are converted to oxides by calcination—heating strongly in limited air (ZnCO₃ → ZnO + CO₂). Correct option: B.",
+            "hi": "कार्बोनेट अयस्कों (जैसे ZnCO₃) को ऑक्साइड में बदलने के लिए निस्तापन (सीमित वायु में तीव्रता से गर्म करना) किया जाता है। सही विकल्प: B।"
+          }
+        },
+        {
+          "id": "question-46",
+          "label": "Q46",
+          "title": {
+            "en": "Why is mercury obtained from cinnabar ore through two heating steps instead of direct reduction?",
+            "hi": "सिनेबार अयस्क से पारा सीधे अपचयन के बजाय दो तापन चरणों के माध्यम से क्यों प्राप्त किया जाता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Mercury metal reacts with oxygen on heating",
+              "hi": "पारा धातु गर्म करने पर ऑक्सीजन के साथ अभिक्रिया करती है"
+            },
+            {
+              "key": "B",
+              "en": "Mercury oxide forms only in absence of air",
+              "hi": "मरकरी ऑक्साइड केवल वायु की अनुपस्थिति में बनता है"
+            },
+            {
+              "key": "C",
+              "en": "Mercury sulphide must first change into oxide",
+              "hi": "मरकरी सल्फाइड को पहले ऑक्साइड में बदलना पड़ता है"
+            },
+            {
+              "key": "D",
+              "en": "Mercury sulphide melts before decomposition",
+              "hi": "मरकरी सल्फाइड अपघटन से पहले पिघल जाता है"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Cinnabar (HgS) is first roasted in air to convert mercury sulphide into mercuric oxide (HgO), which then decomposes on further heating to yield liquid mercury (Hg). Correct option: C.",
+            "hi": "सिनेबार (HgS) को पहले वायु में भूनकर मरकरी ऑक्साइड (HgO) में बदला जाता है, जो आगे गर्म करने पर अपघटित होकर पारा देता है। सही विकल्प: C।"
+          }
+        },
+        {
+          "id": "question-47",
+          "label": "Q47",
+          "title": {
+            "en": "When magnesium reacts with oxygen to form magnesium oxide, which of the following statements is NOT correct?",
+            "hi": "जब मैग्नीशियम ऑक्सीजन के साथ अभिक्रिया करके मैग्नीशियम ऑक्साइड बनाता है, तो निम्नलिखित में से कौन-सा कथन सही नहीं है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "The compound formed contains ionic bonds.",
+              "hi": "बने हुए यौगिक में आयनिक आबंध होते हैं।"
+            },
+            {
+              "key": "B",
+              "en": "Oxygen gains electrons to form O2- ions.",
+              "hi": "ऑक्सीजन इलेक्ट्रॉन ग्रहण करके O2- आयन बनाता है।"
+            },
+            {
+              "key": "C",
+              "en": "Magnesium loses electrons to form Mg3+ ions.",
+              "hi": "मैग्नीशियम इलेक्ट्रॉन खोकर Mg3+ आयन बनाता है।"
+            },
+            {
+              "key": "D",
+              "en": "Magnesium loses electrons to form Mg2+ ions.",
+              "hi": "मैग्नीशियम इलेक्ट्रॉन खोकर Mg2+ आयन बनाता है।"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Magnesium has 2 valence electrons (2, 8, 2), so it loses 2 electrons to form Mg²⁺ ions, NOT Mg³⁺ ions. Correct option: C.",
+            "hi": "मैग्नीशियम की संयोजकता 2 है, इसलिए वह दो इलेक्ट्रॉन खोकर Mg²⁺ आयन बनाता है, न कि Mg³⁺ आयन। सही विकल्प: C।"
+          }
+        },
+        {
+          "id": "question-48",
+          "label": "Q48",
+          "title": {
+            "en": "Why are sulphide ores usually converted into oxides before the extraction of metals?",
+            "hi": "धातुओं के निष्कर्षण से पहले सल्फाइड अयस्कों को सामान्यतः ऑक्साइड में क्यों परिवर्तित किया जाता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Sulphide ores contain more gangue materials",
+              "hi": "सल्फाइड अयस्कों में अधिक गैंग पदार्थ होते हैं"
+            },
+            {
+              "key": "B",
+              "en": "Metal oxides are easier to reduce than sulphides",
+              "hi": "धातु ऑक्साइडों का अपचयन सल्फाइडों की तुलना में आसान होता है"
+            },
+            {
+              "key": "C",
+              "en": "Metal sulphides react faster with carbon",
+              "hi": "धातु सल्फाइड कार्बन के साथ तेजी से अभिक्रिया करते हैं"
+            },
+            {
+              "key": "D",
+              "en": "Sulphide ores are unstable at room temperature",
+              "hi": "सल्फाइड अयस्क कमरे के तापमान पर अस्थिर होते हैं"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "It is much easier to obtain a metal from its oxide by reduction (e.g., with carbon) than directly from its sulphide or carbonate. Correct option: B.",
+            "hi": "धातु सल्फाइडों की तुलना में धातु ऑक्साइडों से अपचयन द्वारा धातु प्राप्त करना अधिक आसान होता है। सही विकल्प: B।"
+          }
+        },
+        {
+          "id": "question-49",
+          "label": "Q49",
+          "title": {
+            "en": "Why are metals such as sodium and calcium extracted by electrolytic reduction instead of heating with carbon?",
+            "hi": "सोडियम और कैल्शियम जैसी धातुओं को कार्बन के साथ गर्म करने के बजाय विद्युत अपघटनी अपचयन द्वारा क्यों निष्कर्षित किया जाता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "They exist only as molten chlorides in nature",
+              "hi": "वे प्रकृति में केवल गलित क्लोराइड के रूप में मौजूद होते हैं"
+            },
+            {
+              "key": "B",
+              "en": "They have greater affinity for oxygen than carbon",
+              "hi": "उनमें कार्बन की तुलना में ऑक्सीजन के प्रति अधिक बंधुता होती है"
+            },
+            {
+              "key": "C",
+              "en": "They decompose when heated with carbon",
+              "hi": "कार्बन के साथ गर्म करने पर वे अपघटित हो जाते हैं"
+            },
+            {
+              "key": "D",
+              "en": "They form unstable oxides at high temperature",
+              "hi": "वे उच्च तापमान पर अस्थिर ऑक्साइड बनाते हैं"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Highly reactive metals like Na and Ca have a greater affinity for oxygen than carbon does, so carbon cannot reduce their oxides; hence electrolytic reduction of molten chlorides is used. Correct option: B.",
+            "hi": "सोडियम और कैल्शियम जैसी अत्यधिक अभिक्रियाशील धातुओं की ऑक्सीजन के प्रति बंधुता कार्बन से अधिक होती है, इसलिए इनका निष्कर्षण विद्युत अपघटनी अपचयन से किया जाता है। सही विकल्प: B।"
+          }
+        },
+        {
+          "id": "question-50",
+          "label": "Q50",
+          "title": {
+            "en": "Which metal releases the most heat when reacting with excess hydrochloric acid?",
+            "hi": "अधिक हाइड्रोक्लोरिक अम्ल के साथ अभिक्रिया करने पर कौन-सी धातु सबसे अधिक ऊष्मा मुक्त करती है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Nickel",
+              "hi": "निकेल"
+            },
+            {
+              "key": "B",
+              "en": "Magnesium",
+              "hi": "मैग्नीशियम"
+            },
+            {
+              "key": "C",
+              "en": "Iron",
+              "hi": "लोहा"
+            },
+            {
+              "key": "D",
+              "en": "Zinc",
+              "hi": "जिंक"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Magnesium is the highest in the reactivity series among Mg, Zn, Fe, and Ni, so its reaction with HCl is the most vigorous and most exothermic. Correct option: B (Magnesium).",
+            "hi": "अभिक्रियाशीलता श्रेणी में मैग्नीशियम (Mg) जिंक, लोहा और निकेल से ऊपर है, इसलिए HCl के साथ इसकी अभिक्रिया सर्वाधिक ऊष्माक्षेपी होती है। सही विकल्प: B (मैग्नीशियम)।"
+          }
+        },
+        {
+          "id": "question-51",
+          "label": "Q51",
+          "title": {
+            "en": "Which metal listed below shows the strongest reaction when added to dilute hydrochloric acid?",
+            "hi": "नीचे सूचीबद्ध किस धातु को तनु हाइड्रोक्लोरिक अम्ल में मिलाने पर सबसे प्रबल अभिक्रिया दिखाई देती है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Copper",
+              "hi": "ताँबा"
+            },
+            {
+              "key": "B",
+              "en": "Iron",
+              "hi": "लोहा"
+            },
+            {
+              "key": "C",
+              "en": "Zinc",
+              "hi": "जिंक"
+            },
+            {
+              "key": "D",
+              "en": "Magnesium",
+              "hi": "मैग्नीशियम"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Reactivity order with dilute HCl is Mg > Zn > Fe > Cu (Cu does not react). Thus magnesium reacts most vigorously. Correct option: D (Magnesium).",
+            "hi": "तनु HCl के साथ अभिक्रियाशीलता का क्रम Mg > Zn > Fe > Cu है, अतः मैग्नीशियम सबसे प्रबल अभिक्रिया दर्शाता है। सही विकल्प: D (मैग्नीशियम)।"
+          }
+        },
+        {
+          "id": "question-52",
+          "label": "Q52",
+          "title": {
+            "en": "Which of the following metals is NOT refined by electrolytic refining?",
+            "hi": "निम्नलिखित में से किस धातु का परिष्करण विद्युत अपघटनी परिष्करण द्वारा नहीं किया जाता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "sodium",
+              "hi": "सोडियम"
+            },
+            {
+              "key": "B",
+              "en": "copper",
+              "hi": "ताँबा"
+            },
+            {
+              "key": "C",
+              "en": "zinc",
+              "hi": "जिंक"
+            },
+            {
+              "key": "D",
+              "en": "tin",
+              "hi": "टिन"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Copper, zinc, and tin are refined by aqueous electrolytic refining, whereas sodium is highly reactive with water and is extracted directly in pure form by electrolysis of molten NaCl (Downs process). Correct option: A (sodium).",
+            "hi": "ताँबा, जिंक और टिन का विद्युत अपघटनी परिष्करण किया जाता है, जबकि सोडियम अत्यधिक अभिक्रियाशील होने के कारण जलीय विद्युत अपघटनी परिष्करण से शुद्ध नहीं किया जाता। सही विकल्प: A (सोडियम)।"
+          }
+        },
+        {
+          "id": "question-53",
+          "label": "Q53",
+          "title": {
+            "en": "Equal pieces of zinc and copper are added separately to dilute sulphuric acid. Which observation is CORRECT?",
+            "hi": "जिंक और ताँबे के समान टुकड़ों को तनु सल्फ्यूरिक अम्ल में अलग-अलग डाला जाता है। कौन-सा प्रेक्षण सही है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Neither metal evolves hydrogen gas",
+              "hi": "कोई भी धातु हाइड्रोजन गैस नहीं निकालती"
+            },
+            {
+              "key": "B",
+              "en": "Only zinc evolves hydrogen gas",
+              "hi": "केवल जिंक हाइड्रोजन गैस निकालता है"
+            },
+            {
+              "key": "C",
+              "en": "Both metals evolve hydrogen gas",
+              "hi": "दोनों धातुएँ हाइड्रोजन गैस निकालती हैं"
+            },
+            {
+              "key": "D",
+              "en": "Only copper evolves hydrogen gas",
+              "hi": "केवल ताँबा हाइड्रोजन गैस निकालता है"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Zinc is above hydrogen in the reactivity series and displaces H₂ from dilute H₂SO₄, whereas copper is below hydrogen and does not react. Correct option: B.",
+            "hi": "जिंक सक्रियता श्रेणी में हाइड्रोजन से ऊपर है और H₂ गैस मुक्त करता है, जबकि ताँबा हाइड्रोजन से नीचे होने के कारण अभिक्रिया नहीं करता। सही विकल्प: B।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "carbon-and-its-compounds-upload-003",
+      "name": {
+        "en": "Carbon and Its Compounds",
+        "hi": "कार्बन एवं उसके यौगिक"
+      },
+      "questions": [
+        {
+          "id": "question-54",
+          "label": "Q54",
+          "title": {
+            "en": "In graphite, a carbon atom is attached with:",
+            "hi": "ग्रेफाइट में, एक कार्बन परमाणु जुड़ा होता है:"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Four other carbon atoms",
+              "hi": "चार अन्य कार्बन परमाणुओं से"
+            },
+            {
+              "key": "B",
+              "en": "Two other carbon atoms",
+              "hi": "दो अन्य कार्बन परमाणुओं से"
+            },
+            {
+              "key": "C",
+              "en": "One other carbon atom",
+              "hi": "एक अन्य कार्बन परमाणु से"
+            },
+            {
+              "key": "D",
+              "en": "Three other carbon atoms",
+              "hi": "तीन अन्य कार्बन परमाणुओं से"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "In graphite, each carbon atom is covalently bonded to three other carbon atoms in the same plane forming hexagonal layers. Correct option: D.",
+            "hi": "ग्रेफाइट में प्रत्येक कार्बन परमाणु उसी तल में तीन अन्य कार्बन परमाणुओं से जुड़ा होता है। सही विकल्प: D।"
+          }
+        },
+        {
+          "id": "question-55",
+          "label": "Q55",
+          "title": {
+            "en": "Which statement best explains why unsaturated carbon compounds are generally more reactive than saturated carbon compounds?",
+            "hi": "कौन-सा कथन सबसे अच्छी तरह समझाता है कि असंतृप्त कार्बन यौगिक सामान्यतः संतृप्त कार्बन यौगिकों की तुलना में अधिक अभिक्रियाशील क्यों होते हैं?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Unsaturated compounds form only straight carbon chains",
+              "hi": "असंतृप्त यौगिक केवल सीधी कार्बन शृंखलाएँ बनाते हैं"
+            },
+            {
+              "key": "B",
+              "en": "Unsaturated compounds contain only single bonds between carbon atoms",
+              "hi": "असंतृप्त यौगिकों में कार्बन परमाणुओं के बीच केवल एकल आबंध होते हैं"
+            },
+            {
+              "key": "C",
+              "en": "Unsaturated compounds have fewer hydrogen atoms attached to carbon",
+              "hi": "असंतृप्त यौगिकों में कार्बन से जुड़े हाइड्रोजन परमाणु कम होते हैं"
+            },
+            {
+              "key": "D",
+              "en": "Unsaturated compounds have double or triple bonds between carbon atoms",
+              "hi": "असंतृप्त यौगिकों में कार्बन परमाणुओं के बीच द्वि-आबंध या त्रि-आबंध होते हैं"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Unsaturated hydrocarbons contain double or triple bonds (pi bonds) between carbon atoms, which are more reactive and readily undergo addition reactions. Correct option: D.",
+            "hi": "असंतृप्त कार्बन यौगिकों में कार्बन परमाणुओं के बीच द्वि-आबंध या त्रि-आबंध होते हैं, जिसके कारण वे अधिक अभिक्रियाशील होते हैं। सही विकल्प: D।"
+          }
+        },
+        {
+          "id": "question-56",
+          "label": "Q56",
+          "title": {
+            "en": "Coal is primarily formed from:",
+            "hi": "कोयला मुख्य रूप से किससे बनता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Lava flows from volcanoes",
+              "hi": "ज्वालामुखियों से निकलने वाले लावा प्रवाह से"
+            },
+            {
+              "key": "B",
+              "en": "Mineral deposits in the Earth",
+              "hi": "पृथ्वी में खनिज निक्षेपों से"
+            },
+            {
+              "key": "C",
+              "en": "Layers of dead plants compressed over millions of years",
+              "hi": "लाखों वर्षों में संपीड़ित मृत पौधों की परतों से"
+            },
+            {
+              "key": "D",
+              "en": "Remains of animals preserved in rocks",
+              "hi": "चट्टानों में संरक्षित जंतुओं के अवशेषों से"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Coal is a fossil fuel formed from the remains of dead plants buried and compressed under high heat and pressure over millions of years. Correct option: C.",
+            "hi": "कोयला लाखों वर्षों तक उच्च दाब और ताप के नीचे दबे मृत पौधों की परतों से बनता है। सही विकल्प: C।"
+          }
+        },
+        {
+          "id": "question-57",
+          "label": "Q57",
+          "title": {
+            "en": "When methane (CH4) burns completely in the presence of sufficient oxygen, which products are formed?",
+            "hi": "जब मीथेन (CH4) पर्याप्त ऑक्सीजन की उपस्थिति में पूर्ण रूप से जलती है, तो कौन-से उत्पाद बनते हैं?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Carbon monoxide and water",
+              "hi": "कार्बन मोनोऑक्साइड और जल"
+            },
+            {
+              "key": "B",
+              "en": "Carbon dioxide and carbon",
+              "hi": "कार्बन डाइऑक्साइड और कार्बन"
+            },
+            {
+              "key": "C",
+              "en": "Carbon and hydrogen",
+              "hi": "कार्बन और हाइड्रोजन"
+            },
+            {
+              "key": "D",
+              "en": "Carbon dioxide and water",
+              "hi": "कार्बन डाइऑक्साइड और जल"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Complete combustion of methane yields carbon dioxide and water: CH₄ + 2O₂ → CO₂ + 2H₂O. Correct option: D.",
+            "hi": "पर्याप्त ऑक्सीजन में मीथेन के पूर्ण दहन से कार्बन डाइऑक्साइड और जल (CH₄ + 2O₂ → CO₂ + 2H₂O) बनते हैं। सही विकल्प: D।"
+          }
+        },
+        {
+          "id": "question-58",
+          "label": "Q58",
+          "title": {
+            "en": "Compare the products of complete and incomplete combustion of methane:",
+            "hi": "मीथेन के पूर्ण और अपूर्ण दहन के उत्पादों की तुलना कीजिए:"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Complete → CO₂ + H₂O; Incomplete → CO + H₂O",
+              "hi": "पूर्ण → CO₂ + H₂O; अपूर्ण → CO + H₂O"
+            },
+            {
+              "key": "B",
+              "en": "Complete → CO + H₂O; Incomplete → C + H₂O",
+              "hi": "पूर्ण → CO + H₂O; अपूर्ण → C + H₂O"
+            },
+            {
+              "key": "C",
+              "en": "Complete → CO + H₂O; Incomplete → CO₂ + H₂O",
+              "hi": "पूर्ण → CO + H₂O; अपूर्ण → CO₂ + H₂O"
+            },
+            {
+              "key": "D",
+              "en": "Complete → CO₂ only; Incomplete → H₂O only",
+              "hi": "पूर्ण → केवल CO₂; अपूर्ण → केवल H₂O"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Complete combustion of methane produces CO₂ and H₂O, whereas incomplete combustion in limited oxygen produces CO and H₂O. Correct option: A.",
+            "hi": "मीथेन के पूर्ण दहन से CO₂ + H₂O और अपूर्ण दहन से CO + H₂O बनता है। सही विकल्प: A।"
+          }
+        },
+        {
+          "id": "question-59",
+          "label": "Q59",
+          "title": {
+            "en": "A cyclic compound that contains only single bonds is classified as:",
+            "hi": "एक चक्रीय यौगिक जिसमें केवल एकल आबंध होते हैं, उसे किस रूप में वर्गीकृत किया जाता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Aromatic",
+              "hi": "एरोमैटिक"
+            },
+            {
+              "key": "B",
+              "en": "Aliphatic",
+              "hi": "एलिफैटिक"
+            },
+            {
+              "key": "C",
+              "en": "Saturated",
+              "hi": "संतृप्त"
+            },
+            {
+              "key": "D",
+              "en": "Unsaturated",
+              "hi": "असंतृप्त"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Hydrocarbons (including cyclic ones like cyclohexane) containing only carbon–carbon single bonds are classified as saturated compounds. Correct option: C (Saturated).",
+            "hi": "केवल एकल आबंध वाले चक्रीय यौगिक (जैसे साइक्लोहेक्सेन) संतृप्त यौगिक कहलाते हैं। सही विकल्प: C (संतृप्त)।"
+          }
+        },
+        {
+          "id": "question-60",
+          "label": "Q60",
+          "title": {
+            "en": "Which of the following does NOT describe a property of ethanol (C₂H₅OH)?",
+            "hi": "निम्नलिखित में से कौन-सा एथेनॉल (C₂H₅OH) के गुण का वर्णन नहीं करता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "It turns blue litmus paper red.",
+              "hi": "यह नीले लिटमस पेपर को लाल कर देता है।"
+            },
+            {
+              "key": "B",
+              "en": "It is a clear, colourless liquid with a pleasant smell.",
+              "hi": "यह एक स्वच्छ, रंगहीन द्रव है जिसमें सुहावनी गंध होती है।"
+            },
+            {
+              "key": "C",
+              "en": "It is soluble in water in all proportions.",
+              "hi": "यह सभी अनुपातों में जल में घुलनशील है।"
+            },
+            {
+              "key": "D",
+              "en": "It reacts with sodium to release hydrogen gas.",
+              "hi": "यह सोडियम के साथ अभिक्रिया करके हाइड्रोजन गैस मुक्त करता है।"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Ethanol is neutral to litmus paper and does NOT turn blue litmus red (unlike carboxylic acids). Correct option: A.",
+            "hi": "एथेनॉल लिटमस के प्रति उदासीन होता है और नीले लिटमस पेपर को लाल नहीं करता। सही विकल्प: A।"
+          }
+        },
+        {
+          "id": "question-61",
+          "label": "Q61",
+          "title": {
+            "en": "Why is alcohol considered a cleaner fuel than petrol?",
+            "hi": "अल्कोहल को पेट्रोल की तुलना में स्वच्छ ईंधन क्यों माना जाता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "It burns without oxygen",
+              "hi": "यह बिना ऑक्सीजन के जलता है"
+            },
+            {
+              "key": "B",
+              "en": "It produces less smoke",
+              "hi": "यह कम धुआँ उत्पन्न करता है"
+            },
+            {
+              "key": "C",
+              "en": "It burns at low temperature",
+              "hi": "यह कम तापमान पर जलता है"
+            },
+            {
+              "key": "D",
+              "en": "It gives higher energy",
+              "hi": "यह अधिक ऊर्जा देता है"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Alcohol (ethanol) undergoes more complete combustion due to its oxygen content, giving only CO₂ and H₂O with much less smoke and soot than petrol. Correct option: B.",
+            "hi": "अल्कोहल का दहन अधिक पूर्ण होता है और यह पेट्रोल की तुलना में बहुत कम धुआँ और कालिख उत्पन्न करता है। सही विकल्प: B।"
+          }
+        },
+        {
+          "id": "question-62",
+          "label": "Q62",
+          "title": {
+            "en": "Which of the following is the correct relationship between the number of carbon and hydrogen atoms in alkenes?",
+            "hi": "एल्कीन में कार्बन और हाइड्रोजन परमाणुओं की संख्या के बीच निम्नलिखित में से कौन-सा सही संबंध है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "CnH2n",
+              "hi": "CnH2n"
+            },
+            {
+              "key": "B",
+              "en": "CnH2n-2",
+              "hi": "CnH2n-2"
+            },
+            {
+              "key": "C",
+              "en": "CnH2n+4",
+              "hi": "CnH2n+4"
+            },
+            {
+              "key": "D",
+              "en": "CnH2n+2",
+              "hi": "CnH2n+2"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "The general formula of alkenes (hydrocarbons with one C=C double bond) is CₙH₂ₙ. Correct option: A (CnH2n).",
+            "hi": "एल्कीन का सामान्य सूत्र CₙH₂ₙ होता है। सही विकल्प: A (CnH2n)।"
+          }
+        },
+        {
+          "id": "question-63",
+          "label": "Q63",
+          "title": {
+            "en": "Which change will promote micelle formation in a detergent solution?",
+            "hi": "अपमार्जक (डिटर्जेंट) विलयन में मिसेल निर्माण को कौन-सा परिवर्तन बढ़ावा देगा?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Increasing detergent concentration above Critical Micelle Concentration (CMC)",
+              "hi": "अपमार्जक की सांद्रता को क्रांतिक मिसेल सांद्रता (CMC) से ऊपर बढ़ाना"
+            },
+            {
+              "key": "B",
+              "en": "Decreasing detergent concentration below Critical Micelle Concentration (CMC)",
+              "hi": "अपमार्जक की सांद्रता को क्रांतिक मिसेल सांद्रता (CMC) से नीचे घटाना"
+            },
+            {
+              "key": "C",
+              "en": "Adding more water to dilute the solution",
+              "hi": "विलयन को तनु करने के लिए अधिक पानी मिलाना"
+            },
+            {
+              "key": "D",
+              "en": "Lowering the temperature below Kraft point",
+              "hi": "तापमान को क्राफ्ट बिंदु से नीचे कम करना"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Micelles form only above a specific concentration called the Critical Micelle Concentration (CMC) and above the Kraft temperature. Correct option: A.",
+            "hi": "मिसेल का निर्माण तभी होता है जब अपमार्जक की सांद्रता क्रांतिक मिसेल सांद्रता (CMC) से अधिक हो। सही विकल्प: A।"
+          }
+        },
+        {
+          "id": "question-64",
+          "label": "Q64",
+          "title": {
+            "en": "A micelle has its hydrophobic ends directed:",
+            "hi": "एक मिसेल के जलविरागी (हाइड्रोफोबिक) सिरे किस ओर उन्मुख होते हैं?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Towards the center away from water",
+              "hi": "जल से दूर केंद्र की ओर"
+            },
+            {
+              "key": "B",
+              "en": "Towards water molecules directly",
+              "hi": "सीधे जल के अणुओं की ओर"
+            },
+            {
+              "key": "C",
+              "en": "Outside forming hydrogen bonds",
+              "hi": "हाइड्रोजन आबंध बनाते हुए बाहर की ओर"
+            },
+            {
+              "key": "D",
+              "en": "Randomly in all possible directions",
+              "hi": "सभी संभावित दिशाओं में अनियमित रूप से"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "In a micelle in water, the hydrophobic (water-repelling) hydrocarbon tails point inward towards the center (away from water), trapping oil/grease. Correct option: A.",
+            "hi": "मिसेल में जलविरागी हाइड्रोकार्बन पूँछ जल से दूर केंद्र की ओर उन्मुख होती है। सही विकल्प: A।"
+          }
+        },
+        {
+          "id": "question-65",
+          "label": "Q65",
+          "title": {
+            "en": "In a micelle, which part faces outward toward water?",
+            "hi": "एक मिसेल में कौन-सा भाग बाहर की ओर जल की तरफ होता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Grease molecule",
+              "hi": "ग्रीस अणु"
+            },
+            {
+              "key": "B",
+              "en": "Ionic head",
+              "hi": "आयनिक शीर्ष"
+            },
+            {
+              "key": "C",
+              "en": "Non-polar end",
+              "hi": "अध्रुवीय सिरा"
+            },
+            {
+              "key": "D",
+              "en": "Hydrocarbon tail",
+              "hi": "हाइड्रोकार्बन पूँछ"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "The hydrophilic ionic head of soap/detergent molecules faces outward towards water, while the hydrophobic tail points inward. Correct option: B (Ionic head).",
+            "hi": "मिसेल का जलरागी आयनिक शीर्ष बाहर की ओर जल के संपर्क में रहता है। सही विकल्प: B (आयनिक शीर्ष)।"
+          }
+        },
+        {
+          "id": "question-66",
+          "label": "Q66",
+          "title": {
+            "en": "Which of the following statements is TRUE for all saturated hydrocarbons?",
+            "hi": "सभी संतृप्त हाइड्रोकार्बनों के लिए निम्नलिखित में से कौन-सा कथन सत्य है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "They readily undergo addition reactions.",
+              "hi": "वे आसानी से संकलन अभिक्रियाएँ करते हैं।"
+            },
+            {
+              "key": "B",
+              "en": "They contain at least one double bond.",
+              "hi": "उनमें कम से कम एक द्वि-आबंध होता है।"
+            },
+            {
+              "key": "C",
+              "en": "They show substitution reactions rather than addition reactions.",
+              "hi": "वे संकलन अभिक्रियाओं के बजाय प्रतिस्थापन अभिक्रियाएँ दर्शाते हैं।"
+            },
+            {
+              "key": "D",
+              "en": "They are generally very reactive due to triple bonds.",
+              "hi": "वे त्रि-आबंधों के कारण सामान्यतः बहुत अभिक्रियाशील होते हैं।"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Saturated hydrocarbons (alkanes) have only single bonds, so they cannot undergo addition reactions and instead undergo substitution reactions (e.g., chlorination in sunlight). Correct option: C.",
+            "hi": "संतृप्त हाइड्रोकार्बनों में केवल एकल आबंध होते हैं, अतः वे संकलन अभिक्रियाओं के बजाय प्रतिस्थापन अभिक्रियाएँ दर्शाते हैं। सही विकल्प: C।"
+          }
+        },
+        {
+          "id": "question-67",
+          "label": "Q67",
+          "title": {
+            "en": "Methane reacts with chlorine in the presence of sunlight to form chloromethane and hydrogen chloride. Which of the following statements is CORRECT? Statement I: Only one chlorine atom can substitute at a time. Statement II: The reaction is an example of a substitution reaction. Statement III: Multiple substitution can occur if the reaction continues.",
+            "hi": "मीथेन सूर्य के प्रकाश की उपस्थिति में क्लोरीन के साथ अभिक्रिया करके क्लोरोमीथेन और हाइड्रोजन क्लोराइड बनाती है। निम्नलिखित में से कौन-सा कथन सही है? कथन I: एक समय में केवल एक क्लोरीन परमाणु प्रतिस्थापित हो सकता है। कथन II: यह अभिक्रिया प्रतिस्थापन अभिक्रिया का एक उदाहरण है। कथन III: यदि अभिक्रिया जारी रहती है तो बहु-प्रतिस्थापन हो सकता है।"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "I, II and III are true",
+              "hi": "I, II और III सत्य हैं"
+            },
+            {
+              "key": "B",
+              "en": "Only II and III are true",
+              "hi": "केवल II और III सत्य हैं"
+            },
+            {
+              "key": "C",
+              "en": "Only I and II are true",
+              "hi": "केवल I और II सत्य हैं"
+            },
+            {
+              "key": "D",
+              "en": "Only I and III are true",
+              "hi": "केवल I और III सत्य हैं"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Verified via Testbook & official RRB JE key: Chlorination of methane is a free-radical substitution reaction where one H atom is replaced at a time, and continued reaction yields CH₂Cl₂, CHCl₃, and CCl₄. All three statements I, II, and III are true. Correct option: A.",
+            "hi": "मीथेन का क्लोरीनीकरण प्रतिस्थापन अभिक्रिया है जिसमें एक चरण में एक हाइड्रोजन परमाणु प्रतिस्थापित होता है और अभिक्रिया जारी रहने पर बहु-प्रतिस्थापन होता है। अतः कथन I, II और III सभी सत्य हैं। सही विकल्प: A।"
+          }
+        },
+        {
+          "id": "question-68",
+          "label": "Q68",
+          "title": {
+            "en": "Consider the reaction: CH₃CH₂OH + Alkaline KMnO₄ —(Heat)→ CH₃COOH. Which of the following statements is/are correct? (A) The reaction represents the oxidation of a primary alcohol to a carboxylic acid. (B) Alkaline KMnO₄ acts as an oxidising agent. (C) Alkaline KMnO₄ acts as a reducing agent.",
+            "hi": "अभिक्रिया पर विचार कीजिए: CH₃CH₂OH + क्षारीय KMnO₄ —(ऊष्मा)→ CH₃COOH। निम्नलिखित में से कौन-सा/से कथन सही है/हैं? (A) यह अभिक्रिया प्राथमिक अल्कोहल के कार्बोक्सिलिक अम्ल में ऑक्सीकरण को दर्शाती है। (B) क्षारीय KMnO₄ ऑक्सीकारक के रूप में कार्य करता है। (C) क्षारीय KMnO₄ अपचायक के रूप में कार्य करता है।"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "A, B and C",
+              "hi": "A, B और C"
+            },
+            {
+              "key": "B",
+              "en": "Only A and B",
+              "hi": "केवल A और B"
+            },
+            {
+              "key": "C",
+              "en": "Only A and C",
+              "hi": "केवल A और C"
+            },
+            {
+              "key": "D",
+              "en": "Only B",
+              "hi": "केवल B"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Ethanol (a primary alcohol) is oxidised to ethanoic acid (a carboxylic acid) by alkaline KMnO₄, which acts as an oxidising agent. Thus only A and B are correct. Correct option: B.",
+            "hi": "एथेनॉल (प्राथमिक अल्कोहल) क्षारीय KMnO₄ (ऑक्सीकारक) की उपस्थिति में गर्म करने पर एथेनॉइक अम्ल (कार्बोक्सिलिक अम्ल) में ऑक्सीकृत होता है। अतः केवल A और B सही हैं। सही विकल्प: B।"
+          }
+        }
+      ]
+    }
+  ],
+  "year": 2025
+}
