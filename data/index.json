@@ -1293,6 +1293,71 @@
             "hi": ""
           },
           "year": 2024
+        },
+        "the-fundamental-unit-of-life-cell-biology": {
+          "path": "rrb-je/cbt-1/biology/003-biology.json",
+          "topicName": {
+            "en": "The Fundamental Unit of Life (Cell Biology)",
+            "hi": "जीवन की मौलिक इकाई (कोशिका विज्ञान)"
+          },
+          "subjectName": {
+            "id": "biology",
+            "en": "Biology",
+            "hi": ""
+          },
+          "year": 2025
+        },
+        "tissues": {
+          "path": "rrb-je/cbt-1/biology/003-biology.json",
+          "topicName": {
+            "en": "Tissues",
+            "hi": "ऊतक"
+          },
+          "subjectName": {
+            "id": "biology",
+            "en": "Biology",
+            "hi": ""
+          },
+          "year": 2025
+        },
+        "life-processes": {
+          "path": "rrb-je/cbt-1/biology/003-biology.json",
+          "topicName": {
+            "en": "Life Processes",
+            "hi": "जैव प्रक्रम"
+          },
+          "subjectName": {
+            "id": "biology",
+            "en": "Biology",
+            "hi": ""
+          },
+          "year": 2025
+        },
+        "human-anatomy-health-and-diseases": {
+          "path": "rrb-je/cbt-1/biology/003-biology.json",
+          "topicName": {
+            "en": "Human Anatomy, Health and Diseases",
+            "hi": "मानव शरीर रचना, स्वास्थ्य एवं रोग"
+          },
+          "subjectName": {
+            "id": "biology",
+            "en": "Biology",
+            "hi": ""
+          },
+          "year": 2025
+        },
+        "improvement-in-food-resources": {
+          "path": "rrb-je/cbt-1/biology/003-biology.json",
+          "topicName": {
+            "en": "Improvement in Food Resources",
+            "hi": "खाद्य संसाधनों में सुधार"
+          },
+          "subjectName": {
+            "id": "biology",
+            "en": "Biology",
+            "hi": ""
+          },
+          "year": 2025
         }
       },
       "chemistry": {
