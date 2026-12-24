@@ -1,0 +1,325 @@
+{
+  "exam": "rrb-je",
+  "stage": "cbt-2",
+  "subject": {
+    "id": "physics",
+    "en": "Physics",
+    "hi": ""
+  },
+  "topics": [
+    {
+      "id": "electricity-magnetism",
+      "name": {
+        "en": "Electricity & Magnetism",
+        "hi": "विद्युत और चुंबकत्व"
+      },
+      "questions": [
+        {
+          "id": "question-1",
+          "label": "Q1",
+          "title": {
+            "en": "A factory plans to install a powerful electromagnet for lifting metal scraps. To maximize the magnetic field strength around the coil, which of the following combinations would be most effective?",
+            "hi": "एक फैक्ट्री धातु के कबाड़ को उठाने के लिए एक शक्तिशाली विद्युत चुंबक (इलेक्ट्रोमैग्नेट) लगाने की योजना बना रही है। कुंडली के चारों ओर चुंबकीय क्षेत्र की प्रबलता को अधिकतम करने के लिए, निम्नलिखित में से कौन सा संयोजन सबसे प्रभावी होगा?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Using a copper core, increasing coil turns, and lowering current",
+              "hi": "तांबे के कोर का उपयोग करना, कुंडली के फेरों को बढ़ाना और धारा को कम करना"
+            },
+            {
+              "key": "B",
+              "en": "Using an air core, decreasing coil turns, and keeping current constant",
+              "hi": "वायु कोर का उपयोग करना, कुंडली के फेरों को कम करना और धारा को स्थिर रखना"
+            },
+            {
+              "key": "C",
+              "en": "Using a steel core, decreasing coil turns, and lowering current",
+              "hi": "स्टील कोर का उपयोग करना, कुंडली के फेरों को कम करना और धारा को कम करना"
+            },
+            {
+              "key": "D",
+              "en": "Using a soft iron core, increasing coil turns, and increasing current through the coil",
+              "hi": "नरम लोहे (सॉफ्ट आयरन) के कोर का उपयोग करना, कुंडली के फेरों को बढ़ाना और कुंडली में धारा बढ़ाना"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "A soft iron core has high permeability, and increasing both the number of turns and the current directly increases the magnetic field strength of an electromagnet.",
+            "hi": "नरम लोहे के कोर की पारगम्यता अधिक होती है, और फेरों की संख्या तथा धारा दोनों को बढ़ाने से विद्युत चुंबक के चुंबकीय क्षेत्र की प्रबलता सीधे बढ़ जाती है।"
+          }
+        },
+        {
+          "id": "question-2",
+          "label": "Q2",
+          "title": {
+            "en": "Which of the following statements best describes the behavior of magnetic field lines around a straight current-carrying conductor?",
+            "hi": "निम्नलिखित में से कौन सा कथन एक सीधे धारावाही चालक के चारों ओर चुंबकीय क्षेत्र रेखाओं के व्यवहार का सबसे अच्छा वर्णन करता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "They radiate straight outward from the wire.",
+              "hi": "वे तार से सीधे बाहर की ओर निकलती हैं।"
+            },
+            {
+              "key": "B",
+              "en": "They change direction randomly along the wire.",
+              "hi": "वे तार के साथ यादृच्छिक रूप से दिशा बदलती हैं।"
+            },
+            {
+              "key": "C",
+              "en": "They are parallel straight lines along the wire.",
+              "hi": "वे तार के अनुदिश समानांतर सीधी रेखाएँ होती हैं।"
+            },
+            {
+              "key": "D",
+              "en": "They form concentric circles centered on the conductor.",
+              "hi": "वे चालक पर केंद्रित संकेंद्री वृत्त बनाती हैं।"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Magnetic field lines around a straight current-carrying wire form concentric circles centered on the conductor, as determined by the right-hand thumb rule.",
+            "hi": "दाएं हाथ के अंगूठे के नियम के अनुसार, एक सीधे धारावाही तार के चारों ओर चुंबकीय क्षेत्र रेखाएँ चालक पर केंद्रित संकेंद्री वृत्त बनाती हैं।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "optics-human-eye",
+      "name": {
+        "en": "Optics & Human Eye",
+        "hi": "प्रकाशिकी और मानव नेत्र"
+      },
+      "questions": [
+        {
+          "id": "question-3",
+          "label": "Q3",
+          "title": {
+            "en": "Which of the following statements best describes how the power of accommodation enables the human eye to focus on both near and distant objects?",
+            "hi": "निम्नलिखित में से कौन सा कथन सबसे अच्छी तरह वर्णन करता है कि समंजन क्षमता (पावर ऑफ अकोमोडेशन) मानव आँख को निकट और दूर की दोनों वस्तुओं पर ध्यान केंद्रित करने में कैसे सक्षम बनाती है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "The cornea provides all the focusing power required for clear vision",
+              "hi": "कॉर्निया स्पष्ट दृष्टि के लिए आवश्यक सभी फ़ोकसिंग शक्ति प्रदान करता है"
+            },
+            {
+              "key": "B",
+              "en": "The eye lens changes its focal length by altering its shape through ciliary muscle action",
+              "hi": "नेत्र लेंस पक्ष्माभी (सिलिअरी) मांसपेशियों की क्रिया के माध्यम से अपना आकार बदलकर अपनी फोकस दूरी बदलता है"
+            },
+            {
+              "key": "C",
+              "en": "The retina moves forward and backward to adjust the focus",
+              "hi": "फोकस को समायोजित करने के लिए रेटिना आगे और पीछे चलता है"
+            },
+            {
+              "key": "D",
+              "en": "The iris controls the amount of light entering and helps to focus",
+              "hi": "आईरिस प्रवेश करने वाले प्रकाश की मात्रा को नियंत्रित करता है और फोकस करने में मदद करता है"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Ciliary muscles contract or relax to change the curvature and focal length of the crystalline eye lens, enabling clear vision at varying distances.",
+            "hi": "पक्ष्माभी (सिलिअरी) मांसपेशियाँ सिकुड़कर या फैलकर नेत्र लेंस की वक्रता और फोकस दूरी को बदलती हैं, जिससे विभिन्न दूरियों पर स्पष्ट दृष्टि संभव होती है।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "force-laws-of-motion",
+      "name": {
+        "en": "Force & Laws of Motion",
+        "hi": "बल और गति के नियम"
+      },
+      "questions": [
+        {
+          "id": "question-4",
+          "label": "Q4",
+          "title": {
+            "en": "A student pushes a heavy box that is already moving across a rough floor. If the force applied by the student is exactly equal to the frictional force opposing the motion, what will happen to the box?",
+            "hi": "एक छात्र एक भारी बॉक्स को धकेलता है जो पहले से ही खुरदुरे फर्श पर चल रहा है। यदि छात्र द्वारा लगाया गया बल गति का विरोध करने वाले घर्षण बल के बिल्कुल बराबर है, तो बॉक्स का क्या होगा?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "The box will move at increasing speed",
+              "hi": "बॉक्स बढ़ती गति से चलेगा"
+            },
+            {
+              "key": "B",
+              "en": "The box will gradually come to rest",
+              "hi": "बॉक्स धीरे-धीरे रुक जाएगा"
+            },
+            {
+              "key": "C",
+              "en": "The box will accelerate forward",
+              "hi": "बॉक्स आगे की ओर त्वरित होगा"
+            },
+            {
+              "key": "D",
+              "en": "The box will move at a constant speed",
+              "hi": "बॉक्स एक स्थिर गति से चलेगा"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "When the applied force equals the kinetic friction, the net force is zero. By Newton's first law, the moving box continues at a constant velocity.",
+            "hi": "जब लगाया गया बल गतिक घर्षण बल के बराबर होता है, तो कुल (नेट) बल शून्य हो जाता है। न्यूटन के प्रथम नियम के अनुसार, गतिमान बॉक्स स्थिर वेग से चलता रहेगा।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "work-energy-power-simple-machines",
+      "name": {
+        "en": "Work, Energy, Power & Simple Machines",
+        "hi": "कार्य, ऊर्जा, शक्ति और सरल मशीनें"
+      },
+      "questions": [
+        {
+          "id": "question-5",
+          "label": "Q5",
+          "title": {
+            "en": "A construction worker needs to lift a heavy metal beam using a lever but has a limited length of plank. Which adjustment would allow the worker to lift the beam with the least effort if the position of the fulcrum can be changed but the plank length remains constant?",
+            "hi": "एक निर्माण श्रमिक को लीवर का उपयोग करके एक भारी धातु के बीम को उठाना है लेकिन उसके पास तख्ते (प्लैंक) की लंबाई सीमित है। यदि आलंब (फुलक्रम) की स्थिति बदली जा सकती है लेकिन तख्ते की लंबाई स्थिर रहती है, तो किस समायोजन से श्रमिक कम से कम प्रयास में बीम को उठा सकेगा?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Place the fulcrum at the center of the plank",
+              "hi": "आलंब को तख्ते के केंद्र में रखें"
+            },
+            {
+              "key": "B",
+              "en": "Keep the fulcrum fixed at any point",
+              "hi": "आलंब को किसी भी बिंदु पर स्थिर रखें"
+            },
+            {
+              "key": "C",
+              "en": "Move the fulcrum closer to the worker",
+              "hi": "आलंब को श्रमिक के करीब ले जाएं"
+            },
+            {
+              "key": "D",
+              "en": "Move the fulcrum closer to the beam",
+              "hi": "आलंब को बीम के करीब ले जाएं"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Moving the fulcrum closer to the load (beam) decreases the load arm and increases the effort arm, thereby increasing mechanical advantage and reducing the required effort.",
+            "hi": "आलंब (फुलक्रम) को भार (बीम) के करीब ले जाने से भार भुजा घटती है और प्रयास भुजा बढ़ती है, जिससे यांत्रिक लाभ बढ़ता है और कम प्रयास की आवश्यकता होती है।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "motion",
+      "name": {
+        "en": "Motion",
+        "hi": "गति"
+      },
+      "questions": [
+        {
+          "id": "question-6",
+          "label": "Q6",
+          "title": {
+            "en": "Which of the following best describes the velocity-time graph for an object moving with uniform velocity?",
+            "hi": "निम्नलिखित में से कौन एकसमान वेग से गतिमान वस्तु के लिए वेग-समय ग्राफ का सबसे अच्छा वर्णन करता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "A straight line sloping upwards from the time axis",
+              "hi": "समय अक्ष से ऊपर की ओर झुकी हुई एक सीधी रेखा"
+            },
+            {
+              "key": "B",
+              "en": "A curved line above the time axis",
+              "hi": "समय अक्ष के ऊपर एक वक्र रेखा"
+            },
+            {
+              "key": "C",
+              "en": "A straight horizontal line parallel to the time axis",
+              "hi": "समय अक्ष के समानांतर एक सीधी क्षैतिज रेखा"
+            },
+            {
+              "key": "D",
+              "en": "A line starting from the origin and sloping upwards",
+              "hi": "मूल बिंदु से शुरू होकर ऊपर की ओर झुकी हुई एक रेखा"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "For uniform velocity, the velocity remains constant over time, so the velocity-time graph is a straight horizontal line parallel to the time axis.",
+            "hi": "एकसमान वेग के लिए, समय के साथ वेग स्थिर रहता है, इसलिए वेग-समय ग्राफ समय अक्ष के समानांतर एक सीधी क्षैतिज रेखा होती है।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sound",
+      "name": {
+        "en": "Sound",
+        "hi": "ध्वनि"
+      },
+      "questions": [
+        {
+          "id": "question-7",
+          "label": "Q7",
+          "title": {
+            "en": "Which of the following best describes how sound travels through air?",
+            "hi": "निम्नलिखित में से कौन सा कथन सबसे अच्छी तरह वर्णन करता है कि ध्वनि हवा में कैसे यात्रा करती है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "The air particles vibrate up and down perpendicular to the direction of the wave",
+              "hi": "हवा के कण तरंग की दिशा के लंबवत ऊपर-नीचे कंपन करते हैं"
+            },
+            {
+              "key": "B",
+              "en": "The air particles vibrate back and forth parallel to the direction of the wave",
+              "hi": "हवा के कण तरंग की दिशा के समानांतर आगे-पीछे कंपन करते हैं"
+            },
+            {
+              "key": "C",
+              "en": "The air particles remain stationary while the wave moves through",
+              "hi": "तरंग के गुजरने के दौरान हवा के कण स्थिर रहते हैं"
+            },
+            {
+              "key": "D",
+              "en": "The air particles move in circular paths as the wave passes",
+              "hi": "तरंग के गुजरने पर हवा के कण वृत्ताकार पथों में घूमते हैं"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Sound waves in air are longitudinal waves, meaning air particles vibrate back and forth parallel to the direction of wave propagation.",
+            "hi": "हवा में ध्वनि तरंगें अनुदैर्ध्य तरंगें होती हैं, जिसका अर्थ है कि हवा के कण तरंग संचरण की दिशा के समानांतर आगे-पीछे कंपन करते हैं।"
+          }
+        }
+      ]
+    }
+  ],
+  "year": 2025
+}
