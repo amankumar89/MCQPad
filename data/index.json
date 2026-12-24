@@ -164,6 +164,138 @@
           },
           "year": 2024
         }
+      },
+      "electronics": {
+        "electronic-components-and-materials": {
+          "path": "rrb-je/cbt-2/electronics/001-electronics.json",
+          "topicName": {
+            "en": "Electronic Components and Materials",
+            "hi": "इलेक्ट्रॉनिक घटक और सामग्री"
+          },
+          "subjectName": {
+            "id": "electronics",
+            "en": "Electronics",
+            "hi": ""
+          },
+          "year": 2024
+        },
+        "electronic-devices-and-circuits": {
+          "path": "rrb-je/cbt-2/electronics/001-electronics.json",
+          "topicName": {
+            "en": "Electronic Devices and Circuits",
+            "hi": "इलेक्ट्रॉनिक उपकरण और परिपथ"
+          },
+          "subjectName": {
+            "id": "electronics",
+            "en": "Electronics",
+            "hi": ""
+          },
+          "year": 2024
+        },
+        "digital-electronics": {
+          "path": "rrb-je/cbt-2/electronics/001-electronics.json",
+          "topicName": {
+            "en": "Digital Electronics",
+            "hi": "डिजिटल इलेक्ट्रॉनिक्स"
+          },
+          "subjectName": {
+            "id": "electronics",
+            "en": "Electronics",
+            "hi": ""
+          },
+          "year": 2024
+        },
+        "linear-integrated-circuit": {
+          "path": "rrb-je/cbt-2/electronics/001-electronics.json",
+          "topicName": {
+            "en": "Linear Integrated Circuit",
+            "hi": "लीनियर इंटीग्रेटेड सर्किट"
+          },
+          "subjectName": {
+            "id": "electronics",
+            "en": "Electronics",
+            "hi": ""
+          },
+          "year": 2024
+        },
+        "microprocessor-and-microcontroller": {
+          "path": "rrb-je/cbt-2/electronics/001-electronics.json",
+          "topicName": {
+            "en": "Microprocessor and Microcontroller",
+            "hi": "माइक्रोप्रोसेसर और माइक्रोकंट्रोलर"
+          },
+          "subjectName": {
+            "id": "electronics",
+            "en": "Electronics",
+            "hi": ""
+          },
+          "year": 2024
+        },
+        "electronic-measurements": {
+          "path": "rrb-je/cbt-2/electronics/001-electronics.json",
+          "topicName": {
+            "en": "Electronic Measurements",
+            "hi": "इलेक्ट्रॉनिक मापन"
+          },
+          "subjectName": {
+            "id": "electronics",
+            "en": "Electronics",
+            "hi": ""
+          },
+          "year": 2024
+        },
+        "communication-engineering": {
+          "path": "rrb-je/cbt-2/electronics/001-electronics.json",
+          "topicName": {
+            "en": "Communication Engineering",
+            "hi": "संचार इंजीनियरिंग"
+          },
+          "subjectName": {
+            "id": "electronics",
+            "en": "Electronics",
+            "hi": ""
+          },
+          "year": 2024
+        },
+        "data-communication-and-network": {
+          "path": "rrb-je/cbt-2/electronics/001-electronics.json",
+          "topicName": {
+            "en": "Data Communication and Network",
+            "hi": "डेटा संचार और नेटवर्क"
+          },
+          "subjectName": {
+            "id": "electronics",
+            "en": "Electronics",
+            "hi": ""
+          },
+          "year": 2024
+        },
+        "computer-programming": {
+          "path": "rrb-je/cbt-2/electronics/001-electronics.json",
+          "topicName": {
+            "en": "Computer Programming",
+            "hi": "कंप्यूटर प्रोग्रामिंग"
+          },
+          "subjectName": {
+            "id": "electronics",
+            "en": "Electronics",
+            "hi": ""
+          },
+          "year": 2024
+        },
+        "basic-electrical-engineering": {
+          "path": "rrb-je/cbt-2/electronics/001-electronics.json",
+          "topicName": {
+            "en": "Basic Electrical Engineering",
+            "hi": "बेसिक इलेक्ट्रिकल इंजीनियरिंग"
+          },
+          "subjectName": {
+            "id": "electronics",
+            "en": "Electronics",
+            "hi": ""
+          },
+          "year": 2024
+        }
       }
     }
   }
