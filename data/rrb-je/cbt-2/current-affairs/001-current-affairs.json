@@ -1,0 +1,492 @@
+{
+  "exam": "rrb-je",
+  "stage": "cbt-2",
+  "subject": {
+    "id": "current-affairs",
+    "en": "Current Affairs",
+    "hi": ""
+  },
+  "topics": [
+    {
+      "id": "economic-current-affairs",
+      "name": {
+        "en": "Economic Current Affairs",
+        "hi": "आर्थिक समसामयिकी"
+      },
+      "questions": [
+        {
+          "id": "question-1",
+          "label": "Q1",
+          "title": {
+            "en": "Which German optical technology firm inaugurated its first Global Capability Centre in Bengaluru in November 2024, with plans to double its workforce within three years?",
+            "hi": "Which German optical technology firm inaugurated its first Global Capability Centre in Bengaluru in November 2024, with plans to double its workforce within three years?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Jenoptik",
+              "hi": "Jenoptik"
+            },
+            {
+              "key": "B",
+              "en": "Carl Zeiss AG",
+              "hi": "Carl Zeiss AG"
+            },
+            {
+              "key": "C",
+              "en": "Schneider Kreuznach",
+              "hi": "Schneider Kreuznach"
+            },
+            {
+              "key": "D",
+              "en": "Leica",
+              "hi": "Leica"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option B (Carl Zeiss AG).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प B (Carl Zeiss AG)।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "science-technology-current-affairs",
+      "name": {
+        "en": "Science & Technology Current Affairs",
+        "hi": "विज्ञान और प्रौद्योगिकी समसामयिकी"
+      },
+      "questions": [
+        {
+          "id": "question-2",
+          "label": "Q2",
+          "title": {
+            "en": "In January 2025, India launched the NVS-02 satellite to strengthen which of the following navigation systems?",
+            "hi": "In January 2025, India launched the NVS-02 satellite to strengthen which of the following navigation systems?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Galileo",
+              "hi": "Galileo"
+            },
+            {
+              "key": "B",
+              "en": "Navigation with Indian Constellation (NavIC)",
+              "hi": "Navigation with Indian Constellation (NavIC)"
+            },
+            {
+              "key": "C",
+              "en": "Global Navigation Satellite System (GLONASS)",
+              "hi": "Global Navigation Satellite System (GLONASS)"
+            },
+            {
+              "key": "D",
+              "en": "Global Positioning System (GPS)",
+              "hi": "Global Positioning System (GPS)"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option B (Navigation with Indian Constellation (NavIC)).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प B (Navigation with Indian Constellation (NavIC))।"
+          }
+        },
+        {
+          "id": "question-3",
+          "label": "Q3",
+          "title": {
+            "en": "In September 2024, which of the following Indian institutions was designated as the Thematic Hub for Quantum Computing under the National Quantum Mission?",
+            "hi": "In September 2024, which of the following Indian institutions was designated as the Thematic Hub for Quantum Computing under the National Quantum Mission?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Indian Institute of Technology Gandhinagar",
+              "hi": "Indian Institute of Technology Gandhinagar"
+            },
+            {
+              "key": "B",
+              "en": "Indian Institute of Technology Madras",
+              "hi": "Indian Institute of Technology Madras"
+            },
+            {
+              "key": "C",
+              "en": "Indian Institute of Science Bengaluru",
+              "hi": "Indian Institute of Science Bengaluru"
+            },
+            {
+              "key": "D",
+              "en": "Indian Institute of Technology Kanpur",
+              "hi": "Indian Institute of Technology Kanpur"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option C (Indian Institute of Science Bengaluru).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प C (Indian Institute of Science Bengaluru)।"
+          }
+        },
+        {
+          "id": "question-4",
+          "label": "Q4",
+          "title": {
+            "en": "Which of the following companies announced plans in February 2025 to construct the world's longest undersea cable, aiming to enhance internet connectivity across five continents, with landingo points in India?",
+            "hi": "Which of the following companies announced plans in February 2025 to construct the world's longest undersea cable, aiming to enhance internet connectivity across five continents, with landingo points in India?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Meta",
+              "hi": "Meta"
+            },
+            {
+              "key": "B",
+              "en": "Google",
+              "hi": "Google"
+            },
+            {
+              "key": "C",
+              "en": "Amazon",
+              "hi": "Amazon"
+            },
+            {
+              "key": "D",
+              "en": "Microsoft",
+              "hi": "Microsoft"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option A (Meta).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प A (Meta)।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sports-current-affairs",
+      "name": {
+        "en": "Sports Current Affairs",
+        "hi": "खेल समसामयिकी"
+      },
+      "questions": [
+        {
+          "id": "question-5",
+          "label": "Q5",
+          "title": {
+            "en": "Who among the following Indian female cricketers won the Best International Cricketer Award (Women) at the BCCI Naman Awards 2025?",
+            "hi": "Who among the following Indian female cricketers won the Best International Cricketer Award (Women) at the BCCI Naman Awards 2025?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Smriti Mandhana",
+              "hi": "Smriti Mandhana"
+            },
+            {
+              "key": "B",
+              "en": "Jhulan Goswami",
+              "hi": "Jhulan Goswami"
+            },
+            {
+              "key": "C",
+              "en": "Harmanpreet Kaur",
+              "hi": "Harmanpreet Kaur"
+            },
+            {
+              "key": "D",
+              "en": "Mithali Raj",
+              "hi": "Mithali Raj"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option A (Smriti Mandhana).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प A (Smriti Mandhana)।"
+          }
+        },
+        {
+          "id": "question-6",
+          "label": "Q6",
+          "title": {
+            "en": "In December 2024, Jasprit Bumrah became the fastest Indian bowler to reach 200 Test wickets during which of the following series/tournament?",
+            "hi": "In December 2024, Jasprit Bumrah became the fastest Indian bowler to reach 200 Test wickets during which of the following series/tournament?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "India vs New Zealand Test Series",
+              "hi": "India vs New Zealand Test Series"
+            },
+            {
+              "key": "B",
+              "en": "Border-Gavaskar Trophy",
+              "hi": "Border-Gavaskar Trophy"
+            },
+            {
+              "key": "C",
+              "en": "Asia Cup",
+              "hi": "Asia Cup"
+            },
+            {
+              "key": "D",
+              "en": "India vs England Test Series",
+              "hi": "India vs England Test Series"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option B (Border-Gavaskar Trophy).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प B (Border-Gavaskar Trophy)।"
+          }
+        },
+        {
+          "id": "question-7",
+          "label": "Q7",
+          "title": {
+            "en": "Which of the following cities hosted the inaugural Kho Kho World Cup in January 2025?",
+            "hi": "Which of the following cities hosted the inaugural Kho Kho World Cup in January 2025?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Mumbai",
+              "hi": "Mumbai"
+            },
+            {
+              "key": "B",
+              "en": "New Delhi",
+              "hi": "New Delhi"
+            },
+            {
+              "key": "C",
+              "en": "Kolkata",
+              "hi": "Kolkata"
+            },
+            {
+              "key": "D",
+              "en": "Chennai",
+              "hi": "Chennai"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option B (New Delhi).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प B (New Delhi)।"
+          }
+        },
+        {
+          "id": "question-8",
+          "label": "Q8",
+          "title": {
+            "en": "Who among the following inaugurated the 38th National Games held in Dehradun in January 2025?",
+            "hi": "Who among the following inaugurated the 38th National Games held in Dehradun in January 2025?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Droupadi Murmu",
+              "hi": "Droupadi Murmu"
+            },
+            {
+              "key": "B",
+              "en": "Pushkar Singh Dhami",
+              "hi": "Pushkar Singh Dhami"
+            },
+            {
+              "key": "C",
+              "en": "Narendra Modi",
+              "hi": "Narendra Modi"
+            },
+            {
+              "key": "D",
+              "en": "Anurag Thakur",
+              "hi": "Anurag Thakur"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option C (Narendra Modi).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प C (Narendra Modi)।"
+          }
+        },
+        {
+          "id": "question-9",
+          "label": "Q9",
+          "title": {
+            "en": "Who among the following won the gold medal in the women's high jump event at the National Games in February 2025?",
+            "hi": "Who among the following won the gold medal in the women's high jump event at the National Games in February 2025?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Abhinaya Shetty",
+              "hi": "Abhinaya Shetty"
+            },
+            {
+              "key": "B",
+              "en": "Swapna Barman",
+              "hi": "Swapna Barman"
+            },
+            {
+              "key": "C",
+              "en": "Pooja Singh",
+              "hi": "Pooja Singh"
+            },
+            {
+              "key": "D",
+              "en": "Vithya Ramraj",
+              "hi": "Vithya Ramraj"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option C (Pooja Singh).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प C (Pooja Singh)।"
+          }
+        },
+        {
+          "id": "question-10",
+          "label": "Q10",
+          "title": {
+            "en": "When were the 38th National Games held in Uttarakhand?",
+            "hi": "When were the 38th National Games held in Uttarakhand?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "January 15 - 30, 2025",
+              "hi": "January 15 - 30, 2025"
+            },
+            {
+              "key": "B",
+              "en": "February 1 - 20, 2025",
+              "hi": "February 1 - 20, 2025"
+            },
+            {
+              "key": "C",
+              "en": "January 28 - February 14, 2025",
+              "hi": "January 28 - February 14, 2025"
+            },
+            {
+              "key": "D",
+              "en": "February 10 - 25, 2c025",
+              "hi": "February 10 - 25, 2c025"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option C (January 28 - February 14, 2025).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प C (January 28 - February 14, 2025)।"
+          }
+        },
+        {
+          "id": "question-11",
+          "label": "Q11",
+          "title": {
+            "en": "In which of the following events did Deepthi Jeevanji set a world record at the 2024 World Para Athletics Championships?",
+            "hi": "In which of the following events did Deepthi Jeevanji set a world record at the 2024 World Para Athletics Championships?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "100 metres T20",
+              "hi": "100 metres T20"
+            },
+            {
+              "key": "B",
+              "en": "400 metres T20",
+              "hi": "400 metres T20"
+            },
+            {
+              "key": "C",
+              "en": "200 metres T20",
+              "hi": "200 metres T20"
+            },
+            {
+              "key": "D",
+              "en": "600 metres T20",
+              "hi": "600 metres T20"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option B (400 metres T20).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प B (400 metres T20)।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "reports-indices",
+      "name": {
+        "en": "Reports & Indices",
+        "hi": "रिपोर्ट और सूचकांक"
+      },
+      "questions": [
+        {
+          "id": "question-12",
+          "label": "Q12",
+          "title": {
+            "en": "What is India's global military ranking in the 2025 Global Firepower (GFP) index?",
+            "hi": "What is India's global military ranking in the 2025 Global Firepower (GFP) index?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "5th",
+              "hi": "5th"
+            },
+            {
+              "key": "B",
+              "en": "3rd",
+              "hi": "3rd"
+            },
+            {
+              "key": "C",
+              "en": "2nd",
+              "hi": "2nd"
+            },
+            {
+              "key": "D",
+              "en": "4th",
+              "hi": "4th"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Official answer key: Option D (4th).",
+            "hi": "आधिकारिक उत्तर कुंजी: विकल्प D (4th)।"
+          }
+        }
+      ]
+    }
+  ],
+  "year": 2024
+}
