@@ -404,6 +404,151 @@
           },
           "year": 2024
         }
+      },
+      "static-gk": {
+        "physical-landmarks-ports-dams-lakes-passes": {
+          "path": "rrb-je/cbt-2/static-gk/001-static-gk.json",
+          "topicName": {
+            "en": "Physical Landmarks (Ports, Dams, Lakes, Passes)",
+            "hi": "भौतिक स्थल (बंदरगाह, बांध, झीलें, दर्रे)"
+          },
+          "subjectName": {
+            "id": "static-gk",
+            "en": "Static GK",
+            "hi": ""
+          },
+          "year": 2024
+        },
+        "ancient-indian-history": {
+          "path": "rrb-je/cbt-2/static-gk/001-static-gk.json",
+          "topicName": {
+            "en": "Ancient Indian History",
+            "hi": "प्राचीन भारतीय इतिहास"
+          },
+          "subjectName": {
+            "id": "static-gk",
+            "en": "Static GK",
+            "hi": ""
+          },
+          "year": 2024
+        },
+        "medieval-indian-history": {
+          "path": "rrb-je/cbt-2/static-gk/001-static-gk.json",
+          "topicName": {
+            "en": "Medieval Indian History",
+            "hi": "मध्यकालीन भारतीय इतिहास"
+          },
+          "subjectName": {
+            "id": "static-gk",
+            "en": "Static GK",
+            "hi": ""
+          },
+          "year": 2024
+        },
+        "modern-indian-history": {
+          "path": "rrb-je/cbt-2/static-gk/001-static-gk.json",
+          "topicName": {
+            "en": "Modern Indian History",
+            "hi": "आधुनिक भारतीय इतिहास"
+          },
+          "subjectName": {
+            "id": "static-gk",
+            "en": "Static GK",
+            "hi": ""
+          },
+          "year": 2024
+        },
+        "indian-geography": {
+          "path": "rrb-je/cbt-2/static-gk/001-static-gk.json",
+          "topicName": {
+            "en": "Indian Geography",
+            "hi": "भारतीय भूगोल"
+          },
+          "subjectName": {
+            "id": "static-gk",
+            "en": "Static GK",
+            "hi": ""
+          },
+          "year": 2024
+        },
+        "physical-geography": {
+          "path": "rrb-je/cbt-2/static-gk/001-static-gk.json",
+          "topicName": {
+            "en": "Physical Geography",
+            "hi": "भौतिक भूगोल"
+          },
+          "subjectName": {
+            "id": "static-gk",
+            "en": "Static GK",
+            "hi": ""
+          },
+          "year": 2024
+        },
+        "constitution-of-india": {
+          "path": "rrb-je/cbt-2/static-gk/001-static-gk.json",
+          "topicName": {
+            "en": "Constitution of India",
+            "hi": "भारत का संविधान"
+          },
+          "subjectName": {
+            "id": "static-gk",
+            "en": "Static GK",
+            "hi": ""
+          },
+          "year": 2024
+        },
+        "governance-administration": {
+          "path": "rrb-je/cbt-2/static-gk/001-static-gk.json",
+          "topicName": {
+            "en": "Governance & Administration",
+            "hi": "शासन और प्रशासन"
+          },
+          "subjectName": {
+            "id": "static-gk",
+            "en": "Static GK",
+            "hi": ""
+          },
+          "year": 2024
+        },
+        "basic-economic-concepts": {
+          "path": "rrb-je/cbt-2/static-gk/001-static-gk.json",
+          "topicName": {
+            "en": "Basic Economic Concepts",
+            "hi": "बुनियादी आर्थिक अवधारणाएं"
+          },
+          "subjectName": {
+            "id": "static-gk",
+            "en": "Static GK",
+            "hi": ""
+          },
+          "year": 2024
+        },
+        "music": {
+          "path": "rrb-je/cbt-2/static-gk/001-static-gk.json",
+          "topicName": {
+            "en": "Music",
+            "hi": "संगीत"
+          },
+          "subjectName": {
+            "id": "static-gk",
+            "en": "Static GK",
+            "hi": ""
+          },
+          "year": 2024
+        },
+        "government-schemes-programs": {
+          "path": "rrb-je/cbt-2/static-gk/001-static-gk.json",
+          "topicName": {
+            "en": "Government Schemes & Programs",
+            "hi": "सरकारी योजनाएं और कार्यक्रम"
+          },
+          "subjectName": {
+            "id": "static-gk",
+            "en": "Static GK",
+            "hi": ""
+          },
+          "year": 2024
+        }
       }
     }
   }
