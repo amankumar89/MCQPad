@@ -296,6 +296,99 @@
           },
           "year": 2024
         }
+      },
+      "environment": {
+        "climate-change-atmosphere": {
+          "path": "rrb-je/cbt-2/environment/001-environment.json",
+          "topicName": {
+            "en": "Climate Change & Atmosphere",
+            "hi": "जलवायु परिवर्तन और वायुमंडल"
+          },
+          "subjectName": {
+            "id": "environment",
+            "en": "Environment",
+            "hi": ""
+          },
+          "year": 2024
+        },
+        "conservation-protected-areas": {
+          "path": "rrb-je/cbt-2/environment/001-environment.json",
+          "topicName": {
+            "en": "Conservation & Protected Areas",
+            "hi": "संरक्षण और संरक्षित क्षेत्र"
+          },
+          "subjectName": {
+            "id": "environment",
+            "en": "Environment",
+            "hi": ""
+          },
+          "year": 2024
+        },
+        "ecosystems-food-chains": {
+          "path": "rrb-je/cbt-2/environment/001-environment.json",
+          "topicName": {
+            "en": "Ecosystems & Food Chains",
+            "hi": "पारिस्थितिकी तंत्र और खाद्य श्रृंखलाएं"
+          },
+          "subjectName": {
+            "id": "environment",
+            "en": "Environment",
+            "hi": ""
+          },
+          "year": 2024
+        },
+        "environmental-laws-bodies": {
+          "path": "rrb-je/cbt-2/environment/001-environment.json",
+          "topicName": {
+            "en": "Environmental Laws & Bodies",
+            "hi": "पर्यावरण कानून और निकाय"
+          },
+          "subjectName": {
+            "id": "environment",
+            "en": "Environment",
+            "hi": ""
+          },
+          "year": 2024
+        },
+        "pollution": {
+          "path": "rrb-je/cbt-2/environment/001-environment.json",
+          "topicName": {
+            "en": "Pollution",
+            "hi": "प्रदूषण"
+          },
+          "subjectName": {
+            "id": "environment",
+            "en": "Environment",
+            "hi": ""
+          },
+          "year": 2024
+        },
+        "renewable-energy": {
+          "path": "rrb-je/cbt-2/environment/001-environment.json",
+          "topicName": {
+            "en": "Renewable Energy",
+            "hi": "नवीकरणीय ऊर्जा"
+          },
+          "subjectName": {
+            "id": "environment",
+            "en": "Environment",
+            "hi": ""
+          },
+          "year": 2024
+        },
+        "sustainable-development": {
+          "path": "rrb-je/cbt-2/environment/001-environment.json",
+          "topicName": {
+            "en": "Sustainable Development",
+            "hi": "सतत विकास"
+          },
+          "subjectName": {
+            "id": "environment",
+            "en": "Environment",
+            "hi": ""
+          },
+          "year": 2024
+        }
       }
     }
   }
