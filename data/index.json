@@ -1267,6 +1267,32 @@
             "hi": ""
           },
           "year": 2018
+        },
+        "how-do-organisms-reproduce": {
+          "path": "rrb-je/cbt-1/biology/002-biology.json",
+          "topicName": {
+            "en": "How do Organisms Reproduce?",
+            "hi": "जीव जनन कैसे करते हैं?"
+          },
+          "subjectName": {
+            "id": "biology",
+            "en": "Biology",
+            "hi": ""
+          },
+          "year": 2024
+        },
+        "heredity-and-evolution": {
+          "path": "rrb-je/cbt-1/biology/002-biology.json",
+          "topicName": {
+            "en": "Heredity and Evolution",
+            "hi": "आनुवंशिकता एवं जैव विकास"
+          },
+          "subjectName": {
+            "id": "biology",
+            "en": "Biology",
+            "hi": ""
+          },
+          "year": 2024
         }
       },
       "chemistry": {
