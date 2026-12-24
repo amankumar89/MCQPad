@@ -1,0 +1,353 @@
+{
+  "exam": "rrb-je",
+  "stage": "cbt-1",
+  "subject": {
+    "id": "chemistry",
+    "en": "Chemistry",
+    "hi": ""
+  },
+  "topics": [
+    {
+      "id": "carbon-and-its-compounds",
+      "name": {
+        "en": "Carbon and its Compounds",
+        "hi": "कार्बन और उसके यौगिक"
+      },
+      "questions": [
+        {
+          "id": "question-1",
+          "label": "Q1",
+          "title": {
+            "en": "A compound has the molecular formula C₂H₆O. The name of the compound is-",
+            "hi": "एक यौगिक का आणविक सूत्र C₂H₆O है। उस यौगिक का नाम है-"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Dimethyl ether",
+              "hi": "डाइमिथाइल ईथर"
+            },
+            {
+              "key": "B",
+              "en": "Both dimethyl ether and ethanol",
+              "hi": "डाइमिथाइल ईथर और इथेनॉल दोनों"
+            },
+            {
+              "key": "C",
+              "en": "Ethanol",
+              "hi": "इथेनॉल"
+            },
+            {
+              "key": "D",
+              "en": "Ethanoic acid",
+              "hi": "एथेनोइक अम्ल"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "C₂H₆O represents two functional isomers: ethanol (CH₃CH₂OH) and dimethyl ether (CH₃OCH₃).",
+            "hi": "C₂H₆O दो क्रियात्मक समावयवियों को दर्शाता है: इथेनॉल (CH₃CH₂OH) और डाइमिथाइल ईथर (CH₃OCH₃)।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "atoms-molecules-and-structure",
+      "name": {
+        "en": "Atoms, Molecules and Structure",
+        "hi": "परमाणु, अणु और संरचना"
+      },
+      "questions": [
+        {
+          "id": "question-2",
+          "label": "Q2",
+          "title": {
+            "en": "How many atoms does a molecule of oxygen contain?",
+            "hi": "ऑक्सीजन के एक अणु में कितने परमाणु होते हैं?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "2",
+              "hi": "2"
+            },
+            {
+              "key": "B",
+              "en": "3",
+              "hi": "3"
+            },
+            {
+              "key": "C",
+              "en": "4",
+              "hi": "4"
+            },
+            {
+              "key": "D",
+              "en": "5",
+              "hi": "5"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Oxygen gas exists as a diatomic molecule (O₂), so each molecule contains 2 oxygen atoms.",
+            "hi": "ऑक्सीजन गैस द्विपरमाणुक अणु (O₂) के रूप में पाई जाती है, इसलिए इसके एक अणु में 2 परमाणु होते हैं।"
+          }
+        },
+        {
+          "id": "question-3",
+          "label": "Q3",
+          "title": {
+            "en": "The electrons present in the _____ of an atom are known as the valence electrons.",
+            "hi": "किसी परमाणु के _____ में उपस्थित इलेक्ट्रॉनों को संयोजी इलेक्ट्रॉन कहा जाता है।"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Penultimate shell",
+              "hi": "उपांत्य कोश"
+            },
+            {
+              "key": "B",
+              "en": "Second shell",
+              "hi": "दूसरा कोश"
+            },
+            {
+              "key": "C",
+              "en": "First shell",
+              "hi": "पहला कोश"
+            },
+            {
+              "key": "D",
+              "en": "Outermost shell",
+              "hi": "सबसे बाहरी कोश"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Valence electrons are the electrons located in the outermost shell (valence shell) of an atom.",
+            "hi": "संयोजी इलेक्ट्रॉन वे इलेक्ट्रॉन होते हैं जो किसी परमाणु के सबसे बाहरी कोश (संयोजकता कोश) में स्थित होते हैं।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "metals-non-metals-and-alloys",
+      "name": {
+        "en": "Metals, Non-Metals and Alloys",
+        "hi": "धातु, अधातु और मिश्रधातु"
+      },
+      "questions": [
+        {
+          "id": "question-4",
+          "label": "Q4",
+          "title": {
+            "en": "Which of the following is the strongest material on earth?",
+            "hi": "निम्नलिखित में से कौन सा पृथ्वी पर सबसे मजबूत पदार्थ है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Carbyne",
+              "hi": "कार्बाइन"
+            },
+            {
+              "key": "B",
+              "en": "Soap stone",
+              "hi": "सोप स्टोन"
+            },
+            {
+              "key": "C",
+              "en": "Aerographene",
+              "hi": "एयरोग्राफीन"
+            },
+            {
+              "key": "D",
+              "en": "Aerographite",
+              "hi": "एयरोग्रेफाइट"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Carbyne (linear acetylenic carbon) is considered the strongest material known on Earth by tensile strength.",
+            "hi": "कार्बाइन (रैखिक एसिटिलीनिक कार्बन) को तन्य शक्ति के आधार पर पृथ्वी पर ज्ञात सबसे मजबूत पदार्थ माना जाता है।"
+          }
+        },
+        {
+          "id": "question-5",
+          "label": "Q5",
+          "title": {
+            "en": "Solder is an alloy of-",
+            "hi": "सोल्डर किसकी मिश्रधातु है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Copper and aluminium",
+              "hi": "तांबा और एल्यूमीनियम"
+            },
+            {
+              "key": "B",
+              "en": "Copper and tin",
+              "hi": "तांबा और टिन"
+            },
+            {
+              "key": "C",
+              "en": "Iron and lead",
+              "hi": "लोहा और सीसा"
+            },
+            {
+              "key": "D",
+              "en": "Lead and tin",
+              "hi": "सीसा और टिन"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Solder is an alloy of lead (Pb) and tin (Sn), widely used for joining electrical wires due to its low melting point.",
+            "hi": "सोल्डर सीसा (Pb) और टिन (Sn) की मिश्रधातु है, जिसका कम गलनांक होने के कारण विद्युत तारों को जोड़ने में उपयोग किया जाता है।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "periodic-classification-of-elements",
+      "name": {
+        "en": "Periodic Classification of Elements",
+        "hi": "तत्वों का आवर्त वर्गीकरण"
+      },
+      "questions": [
+        {
+          "id": "question-6",
+          "label": "Q6",
+          "title": {
+            "en": "Up to which element was the law of octaves found to be applicable?",
+            "hi": "अष्टक का नियम (Law of Octaves) किस तत्व तक लागू पाया गया था?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Oxygen",
+              "hi": "ऑक्सीजन"
+            },
+            {
+              "key": "B",
+              "en": "Potassium",
+              "hi": "पोटैशियम"
+            },
+            {
+              "key": "C",
+              "en": "Cobalt",
+              "hi": "कोबाल्ट"
+            },
+            {
+              "key": "D",
+              "en": "Calcium",
+              "hi": "कैल्शियम"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Newlands' Law of Octaves was found to be applicable only up to calcium (atomic number 20).",
+            "hi": "न्यूलैंड्स का अष्टक नियम केवल कैल्शियम (परमाणु संख्या 20) तक ही लागू पाया गया था।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "acids-bases-and-salts",
+      "name": {
+        "en": "Acids, Bases and Salts",
+        "hi": "अम्ल, क्षारक और लवण"
+      },
+      "questions": [
+        {
+          "id": "question-7",
+          "label": "Q7",
+          "title": {
+            "en": "In universal indicators, a pH of 4 to 5 indicates-",
+            "hi": "सार्वत्रिक सूचक में 4 से 5 का pH क्या दर्शाता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Weak alkalis",
+              "hi": "दुर्बल क्षार"
+            },
+            {
+              "key": "B",
+              "en": "Strong alkalis",
+              "hi": "प्रबल क्षार"
+            },
+            {
+              "key": "C",
+              "en": "Weak acids",
+              "hi": "दुर्बल अम्ल"
+            },
+            {
+              "key": "D",
+              "en": "Strong acids",
+              "hi": "प्रबल अम्ल"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "On the pH scale (0–14), values from 4 to 6 indicate weak acids, while 0 to 3 indicate strong acids.",
+            "hi": "pH स्केल (0-14) पर 4 से 6 के मान दुर्बल अम्ल को दर्शाते हैं, जबकि 0 से 3 प्रबल अम्ल को दर्शाते हैं।"
+          }
+        },
+        {
+          "id": "question-8",
+          "label": "Q8",
+          "title": {
+            "en": "Which of the following types of medicines is used for treating indigestion?",
+            "hi": "अपच (indigestion) के उपचार के लिए निम्नलिखित में से किस प्रकार की औषधि का उपयोग किया जाता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Antibiotic",
+              "hi": "प्रतिजैविक (एंटीबायोटिक)"
+            },
+            {
+              "key": "B",
+              "en": "Antiseptic",
+              "hi": "पूतिरोधी (एंटीसेप्टिक)"
+            },
+            {
+              "key": "C",
+              "en": "Analgesic",
+              "hi": "दर्द निवारक (एनाल्जेसिक)"
+            },
+            {
+              "key": "D",
+              "en": "Antacid",
+              "hi": "प्रतिअम्ल (एंटासिड)"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Antacids are mild bases used to neutralize excess stomach acid and relieve indigestion.",
+            "hi": "एंटासिड (प्रतिअम्ल) हल्के क्षार होते हैं जिनका उपयोग पेट के अतिरिक्त अम्ल को उदासीन करने और अपच से राहत पाने के लिए किया जाता है।"
+          }
+        }
+      ]
+    }
+  ],
+  "year": 2018
+}
