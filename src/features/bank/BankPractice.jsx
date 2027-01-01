@@ -275,10 +275,11 @@ export function BankPractice({
     if (embedded) {
       return (
         <section className="bank-practice-embedded" aria-live="polite">
-          <h2>Question bank</h2>
-          {loading && <Loader label="Opening questions…" />}
-          {error && <p className="error" role="alert">{error}</p>}
-          <button className="secondary" type="button" onClick={onBack}>Back to topics</button>
+          {loading ? (
+            <Loader label="Opening questions…" />
+          ) : error ? (
+            <p className="error" role="alert">{error}</p>
+          ) : null}
         </section>
       );
     }

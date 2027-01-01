@@ -2826,6 +2826,9 @@ td span {
 .bank-practice-embedded {
   width: 100%;
   margin-inline: auto;
+  min-height: 8rem;
+  display: grid;
+  align-content: start;
 }
 .practice-form-row button {
   display: inline-flex;
