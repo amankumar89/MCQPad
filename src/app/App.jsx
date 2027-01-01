@@ -13,10 +13,12 @@ import {BankPractice} from '../features/bank/BankPractice.jsx'
 import {Syllabus} from '../features/syllabus/Syllabus.jsx'
 import {Subjects} from '../features/subjects/Subjects.jsx'
 import {ExamStages} from '../features/stages/ExamStages.jsx'
+import {PracticeCatalog} from '../features/practiceCatalog/PracticeCatalog.jsx'
 
 const modePaths = {
   home: '/',
   practice: '/practice',
+  'practice-catalog': '/practice/catalog',
   history: '/history',
   bank: '/bank',
   'bank-practice': '/bank/practice',
@@ -166,7 +168,8 @@ function App() {
     window.scrollTo(0,0)
     document.title = ({
       home:'Home', practice:page==='setup'?'OMR Sheet':'OMR Sheet',
-      history:'Attempt History', bank:'Upload Question', 'bank-practice':'Practice',
+      history:'Attempt History', bank:'Upload', 'bank-practice':'Practice',
+      'practice-catalog':'Practice',
       subjects:'Subjects', stages:'Exam Stages', syllabus:'Syllabus',
     }[mode])+' · MCQPad'
   },[page,mode])
@@ -250,12 +253,14 @@ function App() {
     <Routes>
       <Route path="/" element={<Home
         onOmrSheet={()=>navigateMode('practice')}
-        onBankPractice={()=>{setSavedBankAttempt(null);navigateMode('bank-practice')}}
+        onPracticeCatalog={()=>navigateMode('practice-catalog')}
         onUploadQuestion={()=>navigateMode('bank')}
         onHistory={()=>{setHistoryReturnMode('home');navigateMode('history')}}
         onSubjects={()=>navigateMode('subjects')}
         onStages={()=>navigateMode('stages')}
         onSyllabus={()=>navigateMode('syllabus')}/>} />
+      <Route path="/practice/catalog" element={<PracticeCatalog onHome={goHome}
+        onStartPractice={()=>{setSavedBankAttempt(null);navigateMode('bank-practice')}}/>} />
       <Route path="/subjects" element={<Subjects onHome={goHome}/>} />
       <Route path="/bank" element={<BankMode onBack={goHome}/>} />
       <Route path="/bank/practice" element={<BankPractice onBack={goHome} initialSavedAttempt={savedBankAttempt}/>} />

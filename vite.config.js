@@ -3,10 +3,12 @@ import react from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
 import banksHandler from './netlify/functions/banks.js'
 import attemptsHandler from './netlify/functions/attempts.js'
+import practiceCatalogHandler from './netlify/functions/practice-catalog.js'
 
 const functionHandlers = {
   banks: banksHandler,
   attempts: attemptsHandler,
+  'practice-catalog': practiceCatalogHandler,
 }
 
 const githubEnvKeys = [

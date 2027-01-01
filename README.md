@@ -4,7 +4,7 @@ MCQPad is a browser-based answer sheet for MCQs from a book, PDF, website or moc
 
 ## Netlify
 
-For a manual deployment, extract the ZIP and open the MCQPad folder. Drag only the **dist** folder onto [Netlify Drop](https://app.netlify.com/drop). It contains the finished website, including index.html, JavaScript, CSS, fonts and the artwork. The original answer-sheet mode works without environment variables or a backend. Question Bank and Attempt History need the Netlify Functions from a Git-based deployment and configured GitHub environment variables; they are not available from a static-only drag-and-drop deployment. Use a browser over HTTP or HTTPS, since opening the build directly from disk can block JavaScript modules.
+For a manual deployment, extract the ZIP and open the MCQPad folder. Drag only the **dist** folder onto [Netlify Drop](https://app.netlify.com/drop). It contains the finished website, including index.html, JavaScript, CSS, fonts and the artwork. The original answer-sheet mode works without environment variables or a backend. Question Bank, Upload subject/topic management, and Attempt History need the Netlify Functions from a Git-based deployment and configured GitHub environment variables; they are not available from a static-only drag-and-drop deployment. Use a browser over HTTP or HTTPS, since opening the build directly from disk can block JavaScript modules.
 
 For a Git-based deployment, put the extracted MCQPad project files at the repository root, including package.json, package-lock.json and netlify.toml. Connect the repository to Netlify. The included configuration uses Node 22, runs `npm run build`, publishes `dist` and deploys functions from `netlify/functions`. Configure these Netlify environment variables for bank storage:
 
@@ -15,7 +15,7 @@ For a Git-based deployment, put the extracted MCQPad project files at the reposi
 | `GITHUB_REPO` | The repository name |
 | `GITHUB_BRANCH` | The branch where banks should be saved |
 
-Keep the token only in Netlify's environment settings; it is never included in client code. Each subject bank is saved as `data/<exam>/<stage>/<subject>/001-<subject>.json` and contains all topics for that subject. Later uploads for the same subject are saved separately as `002-<subject>.json`, `003-<subject>.json`, and so on. Existing unnumbered files remain supported and are left unchanged. Saved-bank summaries come from `data/index.json`, which is updated whenever a bank is uploaded. Keep the index in sync when manually adding, moving, or deleting bank files; the next list request also removes index entries whose files no longer exist. If the index is missing, the first list request or upload rebuilds it from existing data folders. Available exams and stages come from `data/exam-stages.json`, and removing an exam updates that catalog after confirming it has no saved banks. Restore the default exam list from the Question Bank screen. Attempts are saved separately under `data/attempt-history/` only after the user confirms; there is no application-level attempt-count limit.
+Keep the token only in Netlify's environment settings; it is never included in client code. Each subject bank is saved as `data/<exam>/<stage>/<subject>/001-<subject>.json` and contains all topics for that subject. Later uploads for the same subject are saved separately as `002-<subject>.json`, `003-<subject>.json`, and so on. Existing unnumbered files remain supported and are left unchanged. Saved-bank summaries come from `data/index.json`, which is updated whenever a bank is uploaded. Keep the index in sync when manually adding, moving, or deleting bank files; the next list request also removes index entries whose files no longer exist. If the index is missing, the first list request or upload rebuilds it from existing data folders. Available exams and stages come from `data/exam-stages.json`, and removing an exam updates that catalog after confirming it has no saved banks. Restore the default exam list from the Upload screen. Subjects and manually added topics are saved in `data/practice-topics.json`. Attempts are saved separately under `data/attempt-history/` only after the user confirms; there is no application-level attempt-count limit.
 
 ## Question Bank JSON
 
@@ -82,7 +82,11 @@ For a topics-only upload, use this shape after choosing the exam, test/stage and
 }
 ```
 
-## Practice
+## Practice subjects
+
+Practice is a read-only browser for existing subjects and their unique topics. Add subjects and topics manually from the Upload screen; upload question-bank JSON there as well. The subject/topic catalog is saved to `data/practice-topics.json` in the configured GitHub repository. Duplicate topic names within a subject are prevented.
+
+## OMR Sheet practice
 
 1. Choose 10, 20, 30, 50, 100, 150, 200, 250, 300 or a custom count from 1 to 100,000. The initial choice is 100 questions with one mark for a correct answer and no penalty.
 2. Set the marks for a correct answer and the deduction for an incorrect answer. A custom deduction takes a positive amount such as 0.25 or 1/3. Choose zero to turn off negative marking. A skipped question earns zero.

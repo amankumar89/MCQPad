@@ -650,12 +650,57 @@ td span{vertical-align:middle}
 }
 .subjects-card-name{align-self:end;color:var(--text);font-size:.94rem;font-weight:630;line-height:1.3}
 .subjects-card-number{align-self:start;color:var(--hint);font-size:.68rem;font-weight:660;letter-spacing:.06em}
+.practice-catalog-page{max-width:1060px}
+.practice-catalog-heading p{margin-top:.45rem}
+.practice-form-row button{display:inline-flex;align-items:center;gap:.45rem}
+.practice-form-row button{white-space:nowrap;overflow-wrap:normal}
+.practice-add-topic .primary{min-width:6rem;padding-inline:.8rem}
+.practice-catalog-layout{display:grid;grid-template-columns:minmax(220px,.72fr) minmax(0,1.5fr);gap:1rem}
+.practice-subject-panel,.practice-topic-panel{min-width:0;padding:1.35rem;border-radius:18px}
+.practice-subject-panel h2{margin-bottom:.9rem}
+.practice-subject-list{display:grid;gap:.45rem;max-height:430px;overflow:auto}
+.practice-subject-item{display:flex;align-items:center;gap:.25rem;min-width:0}
+.practice-subject-button{
+  display:flex;align-items:center;gap:.6rem;flex:1;min-width:0;padding:.65rem .7rem;
+  border:1px solid transparent;border-radius:11px;background:transparent;text-align:left
+}
+.practice-subject-button svg{color:var(--green)}
+.practice-subject-button span{min-width:0;flex:1}
+.practice-subject-button small{color:var(--hint);font-size:.76rem}
+.practice-subject-button[aria-pressed=true]{border-color:var(--edge);background:var(--light);color:var(--green)}
+.practice-subject-order{display:flex;gap:.2rem}
+.practice-subject-order .icon{min-width:1.9rem;min-height:1.9rem}
+.practice-add-form{margin-top:1.1rem;padding-top:1rem;border-top:1px solid var(--line)}
+.practice-add-form label{display:block;margin-bottom:.4rem;font-size:.86rem;font-weight:620}
+.practice-form-row{display:flex;align-items:center;gap:.5rem}
+.practice-form-row input{min-width:0;padding:.65rem .8rem}
+.practice-topic-heading{display:flex;align-items:center;justify-content:space-between;gap:.6rem;padding-bottom:1rem;border-bottom:1px solid var(--line)}
+.practice-topic-heading h2{margin-top:.12rem}
+.practice-add-topic{margin-top:0;border-top:0}
+.practice-topic-list{display:grid;gap:.45rem;margin:0;padding:0;list-style:none}
+.practice-topic-list li{display:flex;align-items:center;gap:.7rem;min-width:0;padding:.5rem .55rem;border:1px solid var(--line);border-radius:11px;background:var(--white)}
+.practice-topic-number{color:var(--hint);font-size:.72rem;font-weight:660}
+.practice-topic-name{min-width:0;flex:1}
+.practice-topic-order{display:flex;gap:.3rem}
+.practice-topic-order .icon{min-width:2rem;min-height:2rem}
+.practice-topic-empty{padding:1rem 0}
+.practice-catalog-notice{margin:0 0 .7rem;color:var(--green);font-size:.9rem}
+.practice-manager-panel{padding:1.4rem;margin-bottom:1rem}
+.practice-manager-heading{display:flex;align-items:center;justify-content:space-between;gap:1rem;margin-bottom:1rem}
+.practice-manager-heading p{margin-top:.35rem}
+.practice-manager-heading>span{color:var(--hint);font-size:.85rem}
+.practice-subjects-only .practice-subject-list{max-height:560px}
+.practice-subjects-only .practice-subject-button{width:100%;border-color:var(--line);background:var(--white)}
+.practice-subjects-only .practice-topic-list{margin-top:1rem}
+.practice-start-button{margin-top:1rem}
 @media(max-width:767px){
   .home-cards{grid-template-columns:minmax(0,1fr);max-width:540px;margin-top:1.25rem}
   .home-card{min-height:150px;padding:1.2rem}
   .subjects-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:.6rem}
   .subjects-card{grid-template-columns:34px minmax(0,1fr);gap:.15rem .55rem;min-height:76px;padding:.7rem}
   .subjects-card-icon{width:34px;height:34px}
+  .practice-catalog-layout{grid-template-columns:minmax(0,1fr)}
+  .practice-subject-list{grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));max-height:300px}
 }
 @media(max-width:420px){
   .subjects-grid{grid-template-columns:minmax(0,1fr)}
