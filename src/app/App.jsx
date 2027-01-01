@@ -306,7 +306,7 @@ function App() {
     <Routes>
       <Route path="/" element={<Home
         onOmrSheet={()=>navigateMode('practice')}
-        onPracticeCatalog={()=>navigateMode('practice-catalog')}
+        onPracticeCatalog={()=>{setSavedBankAttempt(null);navigateMode('practice-catalog')}}
         onNotes={()=>navigateMode('notes')}
         onUploadQuestion={()=>navigateMode('bank')}
         onHistory={()=>{setHistoryReturnMode('home');navigateMode('history')}}

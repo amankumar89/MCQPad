@@ -540,6 +540,17 @@ export function orderQuestions(questions, order, random = Math.random) {
   return ordered;
 }
 
+export function selectQuestions(questions, count, order, random = Math.random) {
+  const ordered = orderQuestions(questions, order, random);
+  if (count === null || count === undefined || count === "all") return ordered;
+  if (!/^[1-9]\d*$/.test(String(count)))
+    throw new Error("Enter a whole number of questions.");
+  const limit = Number(count);
+  if (limit > ordered.length)
+    throw new Error(`Only ${ordered.length} questions are available.`);
+  return ordered.slice(0, limit);
+}
+
 export function summarizeAttempt(questions, answers, flags) {
   if (!questions.length) throw new Error("Select at least one question to start.");
   const key = questions.map((question) => question.answer);
@@ -559,5 +570,12 @@ export function summarizeAttempt(questions, answers, flags) {
     unattempted: result.skipped,
     markedForReview: rows.filter((row) => row.flagged).length,
   };
+}
+
+export function filterAttemptRows(rows, filter) {
+  if (filter === "All") return rows;
+  if (filter === "Marked for review") return rows.filter((row) => row.flagged);
+  const status = filter === "Unattempted" ? "Skipped" : filter;
+  return rows.filter((row) => row.status === status);
 }
 

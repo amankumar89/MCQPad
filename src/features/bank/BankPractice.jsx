@@ -1,5 +1,8 @@
 import {useCallback, useEffect, useRef, useState} from "react";
-import {Check, ChevronLeft, ChevronRight, Flag, RotateCcw, X} from "lucide-react";
+import {
+  Check, ChevronLeft, ChevronRight, CircleCheck, CircleMinus, CircleX, Flag,
+  ListFilter, RotateCcw, X,
+} from "lucide-react";
 import {format} from "../../shared/scoring.js";
 import {createAttemptTimer} from "../../shared/attemptTimer.js";
 import {TimerDisplay, TimeoutModal, useAttemptTimer} from "../../shared/AttemptTimer.jsx";
@@ -8,8 +11,9 @@ import {
   localizedText,
   combineTopicBanks,
   findMatchingBankSummaries,
+  filterAttemptRows,
   normalizeBank,
-  orderQuestions,
+  selectQuestions,
   summarizeAttempt,
 } from "./model.js";
 import {listBanks, loadBank, userMessage} from "./services/banksApi.js";
@@ -24,6 +28,7 @@ export function BankPractice({
   embedded = false,
   initialLanguage = "English",
   initialOrder = "Sequential",
+  initialQuestionCount = "all",
   activityMode = "quiz",
   timerMinutes = 0,
   onAttemptActiveChange,
@@ -47,6 +52,7 @@ export function BankPractice({
   const [savePrompt, setSavePrompt] = useState(false);
   const [leavePrompt, setLeavePrompt] = useState(false);
   const [finishPrompt, setFinishPrompt] = useState(false);
+  const [reviewFilter, setReviewFilter] = useState("All");
   const autoOpenedSelection = useRef("");
 
   async function refresh() {
@@ -153,8 +159,17 @@ export function BankPractice({
       return;
     }
     setError("");
+    let selected;
+    try {
+      selected = selectQuestions(questions, initialQuestionCount, order);
+    } catch (reason) {
+      setError(reason instanceof Error ? reason.message : "Choose a valid question count.");
+      setPage("setup");
+      return;
+    }
+    setReviewFilter("All");
     setQuiz({
-      questions:orderQuestions(questions, order),
+      questions:selected,
       answers:{},
       flags:{},
       timer:createAttemptTimer(timerMinutes),
@@ -172,7 +187,15 @@ export function BankPractice({
       return;
     }
     setError("");
-    setQuiz({questions:orderQuestions(questions, order), answers:{}, flags:{}, timer:null});
+    let selected;
+    try {
+      selected = selectQuestions(questions, initialQuestionCount, order);
+    } catch (reason) {
+      setError(reason instanceof Error ? reason.message : "Choose a valid question count.");
+      setPage("setup");
+      return;
+    }
+    setQuiz({questions:selected, answers:{}, flags:{}, timer:null});
     setPosition(1);
     setPage("explore");
   }
@@ -454,6 +477,14 @@ export function BankPractice({
   }
 
   const result = quiz ? summarizeAttempt(quiz.questions, quiz.answers, quiz.flags) : null;
+  const reviewRows = result ? filterAttemptRows(result.rows, reviewFilter) : [];
+  const reviewFilters = result ? [
+    ["All", result.count],
+    ["Correct", result.correct],
+    ["Incorrect", result.incorrect],
+    ["Unattempted", result.unattempted],
+    ["Marked for review", result.markedForReview],
+  ] : [];
   return (
     <Page className={pageClass}>
       <TailwindElement as="div" $variant="flexCenterBetweenGap2" className="screen-heading">
@@ -491,15 +522,34 @@ export function BankPractice({
           <span>{result.correct} correct</span><span>{result.incorrect} incorrect</span>
           <span>{result.unattempted} unattempted</span><span>{result.markedForReview} marked for review</span>
         </div>
+        <h2 className="section-title bank-review-title"><ListFilter/>Review questions</h2>
+        <div className="filters bank-review-filters" aria-label="Filter reviewed questions">
+          {reviewFilters.map(([label, count]) => (
+            <button key={label} type="button" aria-pressed={reviewFilter === label}
+              onClick={() => setReviewFilter(label)}>{label} ({count})</button>
+          ))}
+        </div>
         <div className="bank-review-list">
-          {result.rows.map((row)=>(
-            <article className="bank-review-row" key={row.q}>
-              <h3>{row.question.label || `Question ${row.q}`} · {row.status}</h3>
+          {reviewRows.map((row)=>(
+            <article className={`bank-review-row bank-review-row-${row.status.toLowerCase()}${row.flagged ? " bank-review-row-flagged" : ""}`} key={row.q}>
+              <div className="bank-review-heading">
+                <h3>{row.question.label || `Question ${row.q}`}</h3>
+                <span className={`bank-review-status ${row.status === "Correct" ? "green" : row.status === "Incorrect" ? "red" : "muted"}`}>
+                  {row.status === "Correct" ? <CircleCheck size={16}/> :
+                    row.status === "Incorrect" ? <CircleX size={16}/> : <CircleMinus size={16}/>}
+                  {row.status === "Skipped" ? "Unattempted" : row.status}
+                </span>
+                {row.flagged && <span className="bank-review-flag"><Flag size={15} fill="currentColor"/>Marked for review</span>}
+              </div>
               <BankText value={row.question.text} language={language}/>
-              <p>Your answer: {row.answer || "Not answered"} · Correct answer: {row.expected}</p>
+              <p>Your answer: <strong className={row.status === "Correct" ? "green" : row.status === "Incorrect" ? "red" : "muted"}>
+                {row.answer || "Not answered"}
+              </strong></p>
+              {row.status !== "Correct" && <p>Correct answer: <strong className="green">{row.expected}</strong></p>}
               {row.question.explanation && <BankText value={row.question.explanation} language={language}/>}
             </article>
           ))}
+          {!reviewRows.length && <p className="bank-review-empty">No questions match this filter.</p>}
         </div>
       </section>}
       {leavePrompt && <LeaveActivityDialog stay={()=>setLeavePrompt(false)} leave={leaveActivity}/>}

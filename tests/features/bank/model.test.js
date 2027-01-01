@@ -1,6 +1,6 @@
 import {test} from 'node:test'
 import assert from 'node:assert/strict'
-import {combineTopicBanks, findMatchingBankSummaries, normalizeBank, orderQuestions, parseQuestionOnlyJson, summarizeAttempt, localizedText, SUBJECT_PRESETS, MIXED_TOPIC, serializeQuestionTopic, serializeTopicBank, serializeSubjectBank, topicBankPath, omitWithdrawnQuestions} from '../../../src/features/bank/model.js'
+import {combineTopicBanks, filterAttemptRows, findMatchingBankSummaries, normalizeBank, orderQuestions, selectQuestions, parseQuestionOnlyJson, summarizeAttempt, localizedText, SUBJECT_PRESETS, MIXED_TOPIC, serializeQuestionTopic, serializeTopicBank, serializeSubjectBank, topicBankPath, omitWithdrawnQuestions} from '../../../src/features/bank/model.js'
 import {EXAM_PRESETS, EXAM_STAGE_PRESETS} from '../../../shared/questionBankConstants.js'
 
 test('normalizes bilingual bank text, generated IDs, labels, and option keys',()=>{
@@ -279,6 +279,15 @@ test('orders question copies sequentially or with deterministic Fisher-Yates ran
   assert.throws(()=>orderQuestions(questions,'Random',()=>1),RangeError)
 })
 
+test('selects all or a custom count in sequential or random order',()=>{
+  const questions=[{id:'a'},{id:'b'},{id:'c'},{id:'d'}]
+  assert.deepEqual(selectQuestions(questions,'all','Sequential'),questions)
+  assert.deepEqual(selectQuestions(questions,'2','Sequential').map(q=>q.id),['a','b'])
+  assert.deepEqual(selectQuestions(questions,'2','Random',()=>0).map(q=>q.id),['b','c'])
+  assert.throws(()=>selectQuestions(questions,'0','Sequential'),/whole number/)
+  assert.throws(()=>selectQuestions(questions,'5','Sequential'),/Only 4/)
+})
+
 test('summarizes correct, incorrect, unattempted, and marked questions with explanations',()=>{
   const questions=[
     {id:'one',label:'Q1',answer:'A',options:[],explanation:{en:'First explanation',hi:''}},
@@ -297,5 +306,19 @@ test('summarizes correct, incorrect, unattempted, and marked questions with expl
   assert.equal(result.rows[1].status,'Incorrect')
   assert.equal(result.rows[2].status,'Skipped')
   assert.equal(result.rows[2].question.explanation.en,'Third explanation')
+})
+
+test('filters attempt history questions by outcome and review flag',()=>{
+  const rows=[
+    {q:1,status:'Correct',flagged:true},
+    {q:2,status:'Incorrect',flagged:false},
+    {q:3,status:'Skipped',flagged:true},
+    {q:4,status:'Correct',flagged:false}
+  ]
+  assert.deepEqual(filterAttemptRows(rows,'All'),rows)
+  assert.deepEqual(filterAttemptRows(rows,'Correct').map(row=>row.q),[1,4])
+  assert.deepEqual(filterAttemptRows(rows,'Incorrect').map(row=>row.q),[2])
+  assert.deepEqual(filterAttemptRows(rows,'Unattempted').map(row=>row.q),[3])
+  assert.deepEqual(filterAttemptRows(rows,'Marked for review').map(row=>row.q),[1,3])
 })
 

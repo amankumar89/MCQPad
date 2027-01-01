@@ -24,6 +24,9 @@ export function PracticeCatalog({
   const [order, setOrder] = useState("Sequential");
   const [timerMinutes, setTimerMinutes] = useState(0);
   const [timerTried, setTimerTried] = useState(false);
+  const [questionCountMode, setQuestionCountMode] = useState("all");
+  const [customQuestionCount, setCustomQuestionCount] = useState("");
+  const [countTried, setCountTried] = useState(false);
 
   useEffect(() => {
     let active = true;
@@ -50,7 +53,14 @@ export function PracticeCatalog({
   }, [initialSavedAttempt]);
 
   const currentSubject = subjects.find((subject) => subject.name === selectedSubject);
+  const selectedQuestionCount = questionCountMode === "all"
+    ? "all"
+    : customQuestionCount;
   const startQuiz = () => {
+    if (questionCountMode === "custom" && !/^[1-9]\d*$/.test(customQuestionCount)) {
+      setCountTried(true);
+      return;
+    }
     if (!isValidTimerMinutes(timerMinutes)) {
       setTimerTried(true);
       return;
@@ -60,7 +70,22 @@ export function PracticeCatalog({
       mode: "quiz",
       language,
       order,
+      questionCount: selectedQuestionCount,
       timerMinutes,
+    });
+  };
+  const startExplore = () => {
+    if (questionCountMode === "custom" && !/^[1-9]\d*$/.test(customQuestionCount)) {
+      setCountTried(true);
+      return;
+    }
+    setActivePractice({
+      selection: activitySetup,
+      mode: "explore",
+      language,
+      order,
+      questionCount: selectedQuestionCount,
+      timerMinutes: 0,
     });
   };
   if (activePractice) {
@@ -77,6 +102,7 @@ export function PracticeCatalog({
           activityMode={activePractice.mode}
           initialLanguage={activePractice.language}
           initialOrder={activePractice.order}
+          initialQuestionCount={activePractice.questionCount || "all"}
           timerMinutes={activePractice.timerMinutes}
           onAttemptActiveChange={onAttemptActiveChange}
         />
@@ -112,19 +138,35 @@ export function PracticeCatalog({
               </select>
             </div>
           </div>
+          <fieldset className="practice-topic-mode practice-question-count">
+            <legend>How many questions?</legend>
+            <label>
+              <input type="radio" name="practice-question-count" value="all"
+                checked={questionCountMode === "all"}
+                onChange={() => { setQuestionCountMode("all"); setCountTried(false); }}/>
+              All questions
+            </label>
+            <label>
+              <input type="radio" name="practice-question-count" value="custom"
+                checked={questionCountMode === "custom"}
+                onChange={() => setQuestionCountMode("custom")}/>
+              Custom
+            </label>
+            {questionCountMode === "custom" && <div className="bank-setting practice-custom-count">
+              <label htmlFor="catalog-question-count">Question count</label>
+              <input id="catalog-question-count" type="text" inputMode="numeric"
+                value={customQuestionCount} placeholder="Enter a whole number"
+                onChange={(event) => setCustomQuestionCount(event.target.value.trim())}/>
+              {countTried && <p className="error" role="alert">Enter a whole number greater than zero.</p>}
+            </div>}
+          </fieldset>
           <TimerSelector value={timerMinutes} onChange={setTimerMinutes}
             showError={timerTried && !isValidTimerMinutes(timerMinutes)}
             id="catalog-practice-timer"/>
           <p className="bank-hint">Choose Off / No Timer for an untimed quiz.</p>
           <div className="practice-activity-actions">
             <button className="primary" type="button" onClick={startQuiz}>Attempt Quiz</button>
-            <button className="secondary" type="button" onClick={() => setActivePractice({
-              selection: activitySetup,
-              mode: "explore",
-              language,
-              order,
-              timerMinutes: 0,
-            })}>Question Explore</button>
+            <button className="secondary" type="button" onClick={startExplore}>Question Explore</button>
           </div>
         </section>
       </main>
