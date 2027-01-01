@@ -2116,7 +2116,7 @@ td span {
 }
 .bank-upload-file-fields {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 170px), 1fr));
   gap: 0.9rem;
 }
 .bank-upload-file-fields .bank-setting {
@@ -2243,7 +2243,7 @@ td span {
 }
 .bank-upload-bulk-fields {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr));
   gap: 0.9rem;
 }
 .bank-upload-bulk-field {
@@ -2258,6 +2258,10 @@ td span {
 .bank-upload-bulk-field > button {
   width: 100%;
   margin-top: 0.55rem;
+}
+.bank-upload-bulk-fields > button {
+  grid-column: 1 / -1;
+  margin-top: 0.2rem;
 }
 .bank-upload label,
 .bank-setting > label,
@@ -3997,10 +4001,6 @@ dialog {
   .bank-result,
   .bank-summary {
     padding: 1.25rem;
-  }
-  .bank-upload-file-fields,
-  .bank-upload-bulk-fields {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
   .bank-library-grid {
     grid-template-columns: 1fr;

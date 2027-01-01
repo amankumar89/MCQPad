@@ -88,7 +88,7 @@ export function Library() {
   });
   const [uploadError, setUploadError] = useState("");
   const [uploadSuccess, setUploadSuccess] = useState("");
-  const [pastedJson, setPastedJson] = useState("");
+  const [hasPastedJson, setHasPastedJson] = useState(false);
   const [uploadPreview, setUploadPreview] = useState([]);
   const [previewLoading, setPreviewLoading] = useState(false);
   const [previewError, setPreviewError] = useState("");
@@ -97,6 +97,7 @@ export function Library() {
   const [uploadOpen, setUploadOpen] = useState(false);
   const fileReadId = useRef(0);
   const pastedUploadCount = useRef(0);
+  const pastedJsonRef = useRef(null);
   const uploadDialogRef = useRef(null);
 
   useEffect(() => {
@@ -191,11 +192,15 @@ export function Library() {
     setUploadError("");
     setUploadSuccess("");
     try {
+      const pastedJson = pastedJsonRef.current?.value || "";
+      if (!pastedJson.trim())
+        throw new Error("Paste a JSON object with a questions array.");
       const uploadNumber = pastedUploadCount.current + 1;
       const upload = parseQuestionJson(pastedJson, `Pasted JSON ${uploadNumber}`);
       pastedUploadCount.current = uploadNumber;
       setUploads((current) => [...current, upload]);
-      setPastedJson("");
+      pastedJsonRef.current.value = "";
+      setHasPastedJson(false);
     } catch (reason) {
       setUploadError(reason instanceof SyntaxError
         ? "This isn't valid JSON. Check the pasted text and try again."
@@ -320,11 +325,11 @@ export function Library() {
                 void readFiles(files);
               }} />
             <label htmlFor="bank-paste-json">Or paste JSON</label>
-            <textarea id="bank-paste-json" className="bank-paste-json"
-              value={pastedJson} onChange={(event) => setPastedJson(event.target.value)}
+            <textarea id="bank-paste-json" className="bank-paste-json" ref={pastedJsonRef}
+              onChange={(event) => setHasPastedJson(!!event.target.value.trim())}
               placeholder={'{\n  "questions": []\n}'} spellCheck={false} />
             <p className="bank-hint">Add pasted banks one at a time; each appears in the batch below.</p>
-            <button className="secondary bank-full" type="button" disabled={!pastedJson.trim() || saving}
+            <button className="secondary bank-full" type="button" disabled={!hasPastedJson || saving}
               onClick={addPastedJson}>Add pasted JSON</button>
             {catalogLoading && <p className="bank-hint" role="status">Loading subjects…</p>}
             {!!uploads.length && (
