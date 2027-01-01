@@ -143,7 +143,9 @@ body {
   background: color-mix(in srgb, var(--bg) 82%, transparent);
 }
 @keyframes loader-spin {
-  to { transform: rotate(360deg); }
+  to {
+    transform: rotate(360deg);
+  }
 }
 @media (prefers-reduced-motion: reduce) {
   .loader-spinner {
@@ -1930,22 +1932,29 @@ td span {
 
 /* Question bank */
 .bank-page {
-  max-width: 900px;
+  max-width: 1180px;
 }
 .bank-card,
 .bank-settings,
 .bank-question,
 .bank-result,
 .bank-summary {
-  padding: 2rem;
+  padding: 1rem;
+}
+.bank-card {
+  margin-bottom: 1.25rem;
 }
 .bank-heading {
   display: flex;
   align-items: center;
   flex-wrap: wrap;
   gap: 1rem;
-  padding-bottom: 1.4rem;
+  /* padding-bottom: 1.2rem; */
   border-bottom: 1px solid var(--line);
+}
+.bank-heading > div {
+  min-width: 0;
+  flex: 1 1 300px;
 }
 .bank-heading > svg {
   width: 28px;
@@ -1954,6 +1963,14 @@ td span {
 }
 .bank-heading p {
   margin-top: 0.3rem;
+}
+.bank-upload-actions {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 0.6rem;
 }
 .bank-upload-open {
   margin-left: auto;
@@ -2204,6 +2221,28 @@ td span {
 }
 .bank-upload-dialog-heading h2 {
   font-size: 1.25rem;
+}
+.bank-upload-mode-tabs {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.45rem;
+  margin-top: 1rem;
+  padding: 0.35rem;
+  border: 1px solid var(--line);
+  border-radius: 0.7rem;
+  background: var(--light);
+}
+.bank-upload-mode-tabs button {
+  min-height: 40px;
+  border: 0;
+  border-radius: 0.5rem;
+  background: transparent;
+  color: var(--ink);
+  font-weight: 650;
+}
+.bank-upload-mode-tabs button.active {
+  background: var(--surface);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.12);
 }
 .bank-upload-dialog .bank-upload {
   border: 0;
@@ -2920,6 +2959,7 @@ td span {
   display: flex;
   align-items: center;
   gap: 0.5rem;
+  margin-bottom: 0.5rem;
 }
 .practice-form-row input {
   min-width: 0;
@@ -4175,6 +4215,16 @@ dialog {
   .bank-heading > svg {
     width: 24px;
   }
+  .bank-upload-actions {
+    width: 100%;
+    margin-left: 0;
+  }
+  .bank-upload-actions button {
+    flex: 1 1 140px;
+  }
+  .bank-upload-mode-tabs {
+    grid-template-columns: 1fr;
+  }
   .bank-library-grid {
     grid-template-columns: minmax(0, 1fr);
     gap: 1.4rem;
@@ -4240,6 +4290,34 @@ dialog {
   }
 }
 
+/* Compact shared button sizing across all screens and features. */
+button {
+  font-size: 0.82rem;
+  padding: 0.45rem 0.65rem;
+}
+.link,
+.primary,
+.secondary,
+.review-btn {
+  min-height: 40px;
+  padding: 0.45rem 0.75rem;
+}
+.icon,
+.themes button,
+.count,
+.number,
+.option,
+.filters button,
+.bank-topic,
+.bank-tag {
+  padding: 0.35rem 0.55rem;
+}
+.icon,
+.themes button {
+  min-width: 36px;
+  min-height: 36px;
+}
+
 @media (prefers-reduced-motion: reduce) {
   .review-table-scroll,
   .bank-topic-list {
@@ -4253,6 +4331,25 @@ dialog {
   .bank-result,
   .bank-summary {
     padding: 1.25rem;
+  }
+  .bank-heading {
+    align-items: flex-start;
+  }
+  .bank-heading > div {
+    flex-basis: calc(100% - 44px);
+  }
+  .bank-upload-open {
+    width: 100%;
+    margin-left: 0;
+  }
+  .bank-upload-dialog {
+    width: calc(100% - 1rem);
+  }
+  .bank-upload-dialog-content {
+    padding: 1rem;
+  }
+  .bank-upload-mode-tabs {
+    grid-template-columns: 1fr;
   }
   .bank-library-grid {
     grid-template-columns: 1fr;

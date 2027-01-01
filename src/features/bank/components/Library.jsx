@@ -130,6 +130,7 @@ export function Library() {
   const [readingFiles, setReadingFiles] = useState(false);
   const [catalogLoading, setCatalogLoading] = useState(true);
   const [uploadOpen, setUploadOpen] = useState(false);
+  const [uploadMode, setUploadMode] = useState("upload");
   const [copyStatus, setCopyStatus] = useState("");
   const fileReadId = useRef(0);
   const pastedUploadCount = useRef(0);
@@ -392,6 +393,11 @@ export function Library() {
     (bulkSelection.topicChoice !== ADD_TOPIC ||
       !!bulkSelection.customTopic.trim());
 
+  function openUploadMode(mode) {
+    setUploadMode(mode);
+    setUploadOpen(true);
+  }
+
   return (
     <section className="glass bank-card">
       <div className="bank-heading">
@@ -399,17 +405,16 @@ export function Library() {
         <div>
           <h2>Upload</h2>
           <p>
-            Upload question-only JSON files and assign each file to a subject
-            and topic.
+            Add question banks by file, paste, or JSON format.
           </p>
         </div>
         <button
           className="primary bank-upload-open"
           type="button"
-          onClick={() => setUploadOpen(true)}
+          onClick={() => openUploadMode("upload")}
         >
           <CloudUpload size={18} />
-          Upload JSON
+          Upload
         </button>
       </div>
       <dialog
@@ -431,6 +436,36 @@ export function Library() {
               <X size={20} />
             </button>
           </div>
+          <div className="bank-upload-mode-tabs" role="tablist" aria-label="Upload mode">
+            <button
+              type="button"
+              role="tab"
+              aria-selected={uploadMode === "upload"}
+              className={uploadMode === "upload" ? "active" : ""}
+              onClick={() => setUploadMode("upload")}
+            >
+              Upload JSON
+            </button>
+            <button
+              type="button"
+              role="tab"
+              aria-selected={uploadMode === "paste"}
+              className={uploadMode === "paste" ? "active" : ""}
+              onClick={() => setUploadMode("paste")}
+            >
+              Paste JSON
+            </button>
+            <button
+              type="button"
+              role="tab"
+              aria-selected={uploadMode === "format"}
+              className={uploadMode === "format" ? "active" : ""}
+              onClick={() => setUploadMode("format")}
+            >
+              JSON Format
+            </button>
+          </div>
+          {uploadMode === "format" && (
           <details className="bank-upload-instructions" open>
             <summary>JSON format</summary>
             <div className="bank-upload-instructions-body">
@@ -471,47 +506,58 @@ export function Library() {
               </p>
             </div>
           </details>
+          )}
           <form
             id="upload-banks-panel"
             className="bank-upload"
             onSubmit={saveUpload}
           >
-            <label htmlFor="bank-file">JSON files</label>
-            <input
-              id="bank-file"
-              type="file"
-              accept=".json,application/json"
-              multiple
-              disabled={saving}
-              onChange={(event) => {
-                const files = Array.from(event.currentTarget.files || []);
-                event.currentTarget.value = "";
-                void readFiles(files);
-              }}
-            />
-            <label htmlFor="bank-paste-json">Or paste JSON</label>
-            <textarea
-              id="bank-paste-json"
-              className="bank-paste-json"
-              ref={pastedJsonRef}
-              onChange={(event) =>
-                setHasPastedJson(!!event.target.value.trim())
-              }
-              placeholder={'{\n  "questions": []\n}'}
-              spellCheck={false}
-              disabled={saving}
-            />
-            <p className="bank-hint">
-              Add pasted banks one at a time; each appears in the batch below.
-            </p>
-            <button
-              className="secondary bank-full"
-              type="button"
-              disabled={!hasPastedJson || saving}
-              onClick={addPastedJson}
-            >
-              Add pasted JSON
-            </button>
+            {uploadMode === "upload" && (
+              <>
+                <label htmlFor="bank-file">JSON files</label>
+                <input
+                  id="bank-file"
+                  type="file"
+                  accept=".json,application/json"
+                  multiple
+                  disabled={saving}
+                  onChange={(event) => {
+                    const files = Array.from(event.currentTarget.files || []);
+                    event.currentTarget.value = "";
+                    void readFiles(files);
+                  }}
+                />
+              </>
+            )}
+            {uploadMode === "paste" && (
+              <>
+                <label htmlFor="bank-paste-json">Paste JSON</label>
+                <textarea
+                  id="bank-paste-json"
+                  className="bank-paste-json"
+                  ref={pastedJsonRef}
+                  onChange={(event) =>
+                    setHasPastedJson(!!event.target.value.trim())
+                  }
+                  placeholder={'{\n  "questions": []\n}'}
+                  spellCheck={false}
+                  disabled={saving}
+                />
+                <p className="bank-hint">
+                  Add pasted banks one at a time; each appears in the batch below.
+                </p>
+                <button
+                  className="secondary bank-full"
+                  type="button"
+                  disabled={!hasPastedJson || saving}
+                  onClick={addPastedJson}
+                >
+                  Add pasted JSON
+                </button>
+              </>
+            )}
+            {uploadMode !== "format" && (
+              <>
             {catalogLoading && (
               <div className="bank-hint">
                 <Loader label="Loading subjects…" />
@@ -751,6 +797,8 @@ export function Library() {
                 "Add questions"
               )}
             </button>
+              </>
+            )}
           </form>
         </div>
       </dialog>
