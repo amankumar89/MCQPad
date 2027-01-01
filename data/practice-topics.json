@@ -2,7 +2,13 @@
   "subjects": [
     {
       "name": "Mathematics",
-      "topics": []
+      "topics": [
+        "Multiplication Tables",
+        "Squares",
+        "Cubes",
+        "Square Roots",
+        "Cube Roots"
+      ]
     },
     {
       "name": "Reasoning",
