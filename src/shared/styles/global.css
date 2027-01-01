@@ -2223,9 +2223,11 @@ td span {
   font-size: 1.25rem;
 }
 .bank-upload-mode-tabs {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 0.45rem;
+  display: flex;
+  flex-wrap: wrap;
+  width: fit-content;
+  max-width: 100%;
+  gap: 0.3rem;
   margin-top: 1rem;
   padding: 0.35rem;
   border: 1px solid var(--line);
@@ -2233,15 +2235,18 @@ td span {
   background: var(--light);
 }
 .bank-upload-mode-tabs button {
-  min-height: 40px;
+  min-height: 34px;
+  padding: 0.35rem 0.65rem;
   border: 0;
   border-radius: 0.5rem;
   background: transparent;
-  color: var(--ink);
+  color: var(--text);
   font-weight: 650;
 }
 .bank-upload-mode-tabs button.active {
-  background: var(--surface);
+  background: var(--white);
+  border: 1px solid var(--border);
+  color: var(--text);
   box-shadow: 0 1px 4px rgba(0, 0, 0, 0.12);
 }
 .bank-upload-dialog .bank-upload {
@@ -4225,9 +4230,6 @@ dialog {
   }
   .bank-upload-actions button {
     flex: 1 1 140px;
-  }
-  .bank-upload-mode-tabs {
-    grid-template-columns: 1fr;
   }
   .bank-library-grid {
     grid-template-columns: minmax(0, 1fr);
