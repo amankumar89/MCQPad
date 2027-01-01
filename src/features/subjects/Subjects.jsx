@@ -1,16 +1,17 @@
 import {BookOpenText, Layers3} from "lucide-react";
 import {SUBJECT_PRESETS} from "../../../shared/questionBankConstants.js";
+import { TailwindElement } from '../../shared/styles/tailwindComponents.js'
 
 export function Subjects({ onHome }) {
   return (
     <main className="wrap subjects-page">
-      <div className="screen-heading subjects-heading flex items-center justify-between gap-2">
+      <TailwindElement as="div" $variant="flexCenterBetweenGap2" className="screen-heading subjects-heading">
         <div>
           <h1>Subjects</h1>
           <p>Browse the subjects available in your question catalog.</p>
         </div>
         <button className="link" type="button" onClick={onHome}>Home</button>
-      </div>
+      </TailwindElement>
       <section className="subjects-panel" aria-label="Available subjects">
         <div className="subjects-summary">
           <div className="subjects-summary-icon"><Layers3 size={21}/></div>

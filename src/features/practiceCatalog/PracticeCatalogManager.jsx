@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import { ArrowDown, ArrowUp, Plus, Trash2, X } from "lucide-react";
 import { addSubject, addTopic, addTopics, mergeSubjects, moveSubject, moveTopic, parseMultipleTopicNames, removeSubject, removeTopic } from "./model.js";
 import { loadPracticeCatalog, savePracticeCatalog } from "./services/practiceCatalogApi.js";
+import { TailwindElement } from '../../shared/styles/tailwindComponents.js'
 
 export function PracticeCatalogManager() {
   const [subjects, setSubjects] = useState([]);
@@ -234,23 +235,23 @@ export function PracticeCatalogManager() {
       <dialog ref={deleteDialog} className="practice-delete-dialog" aria-labelledby="delete-topic-title"
         onCancel={() => setPendingDelete(null)} onClose={() => setPendingDelete(null)}>
         {pendingDelete && <div className="modal-inner">
-          <div className="flex items-center justify-between gap-2">
+          <TailwindElement as="div" $variant="flexCenterBetweenGap2">
             <h2 id="delete-topic-title">{pendingDelete.type === "subject" ? "Delete subject?" : "Delete topic?"}</h2>
             <button className="icon" type="button" onClick={() => setPendingDelete(null)} aria-label="Close">
               <X size={20}/>
             </button>
-          </div>
+          </TailwindElement>
           <p>
             {pendingDelete.type === "subject"
               ? `Delete ${pendingDelete.subjectName} and all its manually managed topics?`
               : `Delete ${pendingDelete.topicName} from ${pendingDelete.subjectName}?`}
           </p>
-          <div className="flex justify-end gap-3">
+          <TailwindElement as="div" $variant="flexEndGap3">
             <button className="secondary" type="button" onClick={() => setPendingDelete(null)}>Cancel</button>
             <button className="primary practice-delete-confirm" type="button" disabled={saving} onClick={confirmDelete}>
               Delete
             </button>
-          </div>
+          </TailwindElement>
         </div>}
       </dialog>
     </section>

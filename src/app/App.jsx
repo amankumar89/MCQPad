@@ -15,6 +15,7 @@ import {Subjects} from '../features/subjects/Subjects.jsx'
 import {ExamStages} from '../features/stages/ExamStages.jsx'
 import {PracticeCatalog} from '../features/practiceCatalog/PracticeCatalog.jsx'
 import {Notes} from '../features/notes/Notes.jsx'
+import { TailwindElement } from '../shared/styles/tailwindComponents.js'
 
 const modePaths = {
   home: '/',
@@ -36,22 +37,22 @@ const pathModes = Object.fromEntries(
 function Header({theme, switchTheme, openHistory}) {
   const dark = theme === 'dark'
   return <header className="mast">
-    <div className="mast-inner flex items-center justify-between">
-      <div className="brand flex items-center">
+    <TailwindElement as="div" $variant="flexCenterBetween" className="mast-inner">
+      <TailwindElement as="div" $variant="flexCenter" className="brand">
         <img src="/chakra.svg" alt="" width="39" height="39"/>
         <span>MCQ<span>Pad</span></span>
-      </div>
-      <nav aria-label="Tools" className="flex items-center">
-        <button className="link flex items-center gap-2" onClick={openHistory} aria-label="Open attempt history">
+      </TailwindElement>
+      <TailwindElement as="nav" $variant="flexCenter" aria-label="Tools">
+        <TailwindElement as="button" $variant="flexCenterGap2" className="link" onClick={openHistory} aria-label="Open attempt history">
           <History size={19}/><span>Attempt History</span>
-        </button>
+        </TailwindElement>
         <div className="divider"/>
-        <div className="themes flex items-center" role="group" aria-label="Colour theme">
+        <TailwindElement as="div" $variant="flexCenter" className="themes" role="group" aria-label="Colour theme">
           <button onClick={()=>switchTheme('light')} aria-label="Light mode" title="Light mode" aria-pressed={!dark}><Sun size={18}/></button>
           <button onClick={()=>switchTheme('dark')} aria-label="Dark mode" title="Dark mode" aria-pressed={dark}><Moon size={17}/></button>
-        </div>
-      </nav>
-    </div>
+        </TailwindElement>
+      </TailwindElement>
+    </TailwindElement>
   </header>
 }
 
@@ -79,38 +80,38 @@ function Modal({name, close, reset, leave, practicePage, savingAttempt, finishEr
     else close()
   }} onClick={e=>{if(e.target === ref.current && !savingAttempt) close()}}>
     <div className="modal-inner">
-      <div className="flex items-center justify-between gap-2">
+      <TailwindElement as="div" $variant="flexCenterBetweenGap2">
         <h2 id="dialog-title">{fresh ? 'Start a new practice?' : leaving ? 'Leave this practice?' : finishing ? 'Save this attempt?' : 'Return to practice?'}</h2>
         <button className="icon" disabled={savingAttempt} onClick={close} aria-label="Close"><X size={20}/></button>
-      </div>
+      </TailwindElement>
       {fresh ? <>
         <p>This will clear the current answers, flags and answer key. Your theme and marking settings will stay the same.</p>
-        <div className="flex justify-end gap-3">
+        <TailwindElement as="div" $variant="flexEndGap3">
           <button className="secondary" onClick={close}>Cancel</button>
           <button className="primary" onClick={reset}>Clear and start over</button>
-        </div>
+        </TailwindElement>
       </> : leaving ? <>
         <p>Leaving this practice will save your progress in this browser. Finished attempts can be saved to Attempt History.</p>
-        <div className="flex justify-end gap-3">
+        <TailwindElement as="div" $variant="flexEndGap3">
           <button className="secondary" onClick={close}>Stay here</button>
           <button className="primary" onClick={leave}>Leave practice</button>
-        </div>
+        </TailwindElement>
       </> : finishing ? <>
         <p>Save this attempt to Attempt History? The saved attempt will be shared with people who can access the configured repository.</p>
         {finishError && <p className="error" role="alert">{finishError}</p>}
         <div className="finish-actions">
           <button className="secondary finish-keep" disabled={savingAttempt} onClick={close}>Keep practicing</button>
           <button className="secondary finish-discard" disabled={savingAttempt} onClick={continueWithoutSaving}>Continue without saving</button>
-          <button className="primary finish-save w-full" disabled={savingAttempt} onClick={saveAttempt}>
+          <TailwindElement as="button" $variant="fullWidth" className="primary finish-save" disabled={savingAttempt} onClick={saveAttempt}>
             {savingAttempt ? 'Saving…' : 'Save History'}
-          </button>
+          </TailwindElement>
         </div>
       </> : returningToPractice ? <>
         <p>Your answer key will be kept. You can return here later to calculate your result.</p>
-        <div className="flex justify-end gap-3">
+        <TailwindElement as="div" $variant="flexEndGap3">
           <button className="secondary" onClick={close}>Stay here</button>
           <button className="primary" onClick={returnToPractice}>Back to practice</button>
-        </div>
+        </TailwindElement>
       </> : null}
     </div>
   </dialog>
@@ -251,9 +252,9 @@ function App() {
 
   return <>
     {!attempting && <Header theme={theme} switchTheme={changeTheme} openHistory={openHistory}/>}
-    {!saved && mode!=='practice' && <div role="alert" className="warning flex items-center justify-center gap-2">
+    {!saved && mode!=='practice' && <TailwindElement as="div" $variant="flexCenterCenterGap2" role="alert" className="warning">
       <TriangleAlert size={18}/>Browser settings or practice progress could not be saved.
-    </div>}
+    </TailwindElement>}
     <Routes>
       <Route path="/" element={<Home
         onOmrSheet={()=>navigateMode('practice')}
@@ -294,12 +295,12 @@ function App() {
     </Routes>
     <footer>
       {mode==='home' ? null : mode==='history'
-        ? <div className="flex items-center justify-center gap-2"><ShieldCheck size={17}/>Saved attempts are stored in the configured GitHub repository.</div>
-        : saved && <div className="flex items-center justify-center gap-2"><ShieldCheck size={17}/>
+        ? <TailwindElement as="div" $variant="flexCenterCenterGap2"><ShieldCheck size={17}/>Saved attempts are stored in the configured GitHub repository.</TailwindElement>
+        : saved && <TailwindElement as="div" $variant="flexCenterCenterGap2"><ShieldCheck size={17}/>
           {mode==='practice'
             ? (page==='setup'?'Choose options for an OMR Sheet.':'This practice stays open until you leave or refresh.')
             : mode==='bank' ? 'Upload and store JSON question banks.' : null}
-        </div>}
+        </TailwindElement>}
     </footer>
     {modal && <Modal name={modal} close={()=>setModal(null)} savingAttempt={savingAttempt} practicePage={page}
       finishError={finishError} saveAttempt={finishAndSave} continueWithoutSaving={continueWithoutSaving}

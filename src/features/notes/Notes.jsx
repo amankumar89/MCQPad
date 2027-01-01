@@ -1,19 +1,20 @@
 import { useState } from "react";
 import { BookOpenText } from "lucide-react";
 import { SUBJECT_PRESETS } from "../../../shared/questionBankConstants.js";
+import { TailwindElement } from '../../shared/styles/tailwindComponents.js'
 
 export function Notes({ onHome }) {
   const [selectedSubject, setSelectedSubject] = useState("");
 
   return (
     <main className="wrap practice-catalog-page">
-      <div className="screen-heading practice-catalog-heading flex items-center justify-between gap-2">
+      <TailwindElement as="div" $variant="flexCenterBetweenGap2" className="screen-heading practice-catalog-heading">
         <div>
           <h1>Notes</h1>
           <p>Choose a subject to view its notes.</p>
         </div>
         <button className="link" type="button" onClick={onHome}>Home</button>
-      </div>
+      </TailwindElement>
 
       <section className="practice-catalog-layout practice-subjects-only" aria-label="Notes by subject">
         <section className="glass practice-subject-panel" aria-label="Subjects">

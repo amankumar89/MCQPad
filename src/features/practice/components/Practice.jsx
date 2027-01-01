@@ -3,6 +3,7 @@ import { RotateCcw, CheckCheck, ChevronLeft, ChevronRight } from "lucide-react";
 import { OPTIONS, practiceAction } from "../model.js";
 import { QuestionNavigator } from "./QuestionNavigator.jsx";
 import { TimerDisplay, TimeoutModal, useAttemptTimer } from "../../../shared/AttemptTimer.jsx";
+import { TailwindElement } from '../../../shared/styles/tailwindComponents.js'
 
 export function Practice({ sheet, setSheet, reset, onFinish, onHome, paused }) {
   const { answers, config } = sheet;
@@ -40,15 +41,15 @@ export function Practice({ sheet, setSheet, reset, onFinish, onHome, paused }) {
   }, [paused, setSheet]);
   return <>
     <main className="workspace wrap">
-    <div className="screen-heading flex items-center justify-between gap-2">
+    <TailwindElement as="div" $variant="flexCenterBetweenGap2" className="screen-heading">
       <h1>OMR Sheet</h1>
-      <div className="flex items-center gap-2">
+      <TailwindElement as="div" $variant="flexCenterGap2">
         <button className="link" onClick={onHome}>Home</button>
         <button className="link" onClick={reset}><RotateCcw size={16} />Reset</button>
-      </div>
-    </div>
+      </TailwindElement>
+    </TailwindElement>
     <section className="glass omr-sheet" id="question">
-      <div className="omr-heading flex items-center justify-between gap-2">
+      <TailwindElement as="div" $variant="flexCenterBetweenGap2" className="omr-heading">
         <div>
           <h2>Select options</h2>
           <p>{answered} of {count} answered</p>
@@ -57,9 +58,9 @@ export function Practice({ sheet, setSheet, reset, onFinish, onHome, paused }) {
         <div className="omr-options" aria-hidden="true">
           {OPTIONS.map((option) => <span key={option}>{option}</span>)}
         </div>
-      </div>
+      </TailwindElement>
       <QuestionNavigator sheet={sheet} go={action} answer={answerQuestion} />
-      <div className="omr-footer flex items-center justify-between">
+      <TailwindElement as="div" $variant="flexCenterBetween" className="omr-footer">
         <button className="link" onClick={() => action("clear")} disabled={!answers[sheet.position]}>
           Clear current
         </button>
@@ -69,8 +70,8 @@ export function Practice({ sheet, setSheet, reset, onFinish, onHome, paused }) {
         <button className="secondary" onClick={() => action("next")} disabled={sheet.position === count}>
           Next<ChevronRight size={17} />
         </button>
-      </div>
-      <button className="primary finish w-full" onClick={submitAttempt}><CheckCheck size={20} />Finish practice</button>
+      </TailwindElement>
+      <TailwindElement as="button" $variant="fullWidth" className="primary finish" onClick={submitAttempt}><CheckCheck size={20} />Finish practice</TailwindElement>
     </section>
     </main>
     {expired && <TimeoutModal timer={sheet.timer} onTimerChange={updateTimer} onSubmit={submitAttempt}/>}

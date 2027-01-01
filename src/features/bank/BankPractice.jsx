@@ -11,6 +11,7 @@ import {
 } from "./model.js";
 import {listBanks, loadBank, userMessage} from "./services/banksApi.js";
 import {attemptError, createBankAttempt} from "../practice/services/attemptsApi.js";
+import { TailwindElement } from '../../shared/styles/tailwindComponents.js'
 
 export function BankPractice({onBack, initialSavedAttempt = null, practiceSelection = null}) {
   const [banks, setBanks] = useState([]);
@@ -142,10 +143,10 @@ export function BankPractice({onBack, initialSavedAttempt = null, practiceSelect
   if (page === "library") {
     return (
       <main className="wrap bank-page">
-        <div className="screen-heading flex items-center justify-between gap-2">
+        <TailwindElement as="div" $variant="flexCenterBetweenGap2" className="screen-heading">
           <h1>Practice</h1>
           <button className="link" onClick={onBack}>Home</button>
-        </div>
+        </TailwindElement>
         {error && <p className="error" role="alert">{error}</p>}
         <section className="glass bank-card">
           <div className="bank-heading">
@@ -178,10 +179,10 @@ export function BankPractice({onBack, initialSavedAttempt = null, practiceSelect
   if (page === "setup" && active) {
     return (
       <main className="wrap bank-page bank-mode">
-        <div className="screen-heading flex items-center justify-between gap-2">
+        <TailwindElement as="div" $variant="flexCenterBetweenGap2" className="screen-heading">
           <h1>Practice setup</h1>
           <button className="link" onClick={onBack}>Home</button>
-        </div>
+        </TailwindElement>
         <section className="glass bank-settings">
           <p className="bank-current">Bank: <strong>{active.name}</strong></p>
           <div className="bank-setting">
@@ -237,13 +238,13 @@ export function BankPractice({onBack, initialSavedAttempt = null, practiceSelect
     const flagged = !!quiz.flags[position];
     return (
       <main className="wrap bank-page bank-mode">
-        <div className="screen-heading flex items-center justify-between gap-2">
+        <TailwindElement as="div" $variant="flexCenterBetweenGap2" className="screen-heading">
           <h1>Practice</h1>
-          <div className="flex items-center gap-2">
+          <TailwindElement as="div" $variant="flexCenterGap2">
             <button className="link" onClick={onBack}>Home</button>
             <button className="link" onClick={finishQuiz}>Finish practice</button>
-          </div>
-        </div>
+          </TailwindElement>
+        </TailwindElement>
         <section className="glass bank-question">
           <div className="bank-question-heading">
             <h2>{currentQuestion.label || `Question ${position}`}<span> / {quiz.questions.length}</span></h2>
@@ -282,12 +283,12 @@ export function BankPractice({onBack, initialSavedAttempt = null, practiceSelect
   const result = quiz ? summarizeAttempt(quiz.questions, quiz.answers, quiz.flags) : null;
   return (
     <main className="wrap bank-page bank-mode">
-      <div className="screen-heading flex items-center justify-between gap-2">
+      <TailwindElement as="div" $variant="flexCenterBetweenGap2" className="screen-heading">
         <h1>Practice results</h1>
         <button className="primary" onClick={backToLibrary}>
           <RotateCcw size={16}/>New practice
         </button>
-      </div>
+      </TailwindElement>
       {historyStatus === "saving" && <p role="status">Saving to Attempt History…</p>}
       {historyStatus === "saved" && <p role="status">Saved to Attempt History.</p>}
       {historyStatus === "error" && <p className="error" role="alert">{historyError}</p>}

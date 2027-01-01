@@ -1,4 +1,5 @@
 import { CalendarClock, History, RotateCcw } from "lucide-react";
+import { TailwindElement } from '../../../shared/styles/tailwindComponents.js'
 
 function attemptDate(id) {
   const timestamp = Number(id.slice(0, id.indexOf("-")));
@@ -16,10 +17,10 @@ export function AttemptHistory({
 }) {
   return (
     <main className="wrap attempt-history-page">
-      <div className="screen-heading flex items-center justify-between gap-2">
+      <TailwindElement as="div" $variant="flexCenterBetweenGap2" className="screen-heading">
         <h1>Attempt History</h1>
         <button className="link" onClick={onBack}><RotateCcw size={16}/>Back to practice</button>
-      </div>
+      </TailwindElement>
       <section className="glass attempt-history-card" aria-labelledby="attempt-history-title">
         <div className="bank-heading">
           <History aria-hidden="true"/>

@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import { OPTIONS, groupQuestions, questionPage, questionPageSize } from "../model.js";
+import { TailwindElement } from '../../../shared/styles/tailwindComponents.js'
 
 export function QuestionNavigator({ sheet, go, answer }) {
   const { position, answers } = sheet;
@@ -30,9 +31,9 @@ export function QuestionNavigator({ sheet, go, answer }) {
     document.getElementById("omr-navigator")?.scrollIntoView({ block: "start" });
   };
   return <section className="omr-navigator" id="omr-navigator">
-    <div className="omr-pagination flex items-center justify-between gap-2">
+    <TailwindElement as="div" $variant="flexCenterBetweenGap2" className="omr-pagination">
       <p aria-live="polite">Questions {page.start}–{page.end} of {count}</p>
-      {page.totalPages > 1 && <div className="omr-pages flex items-center gap-2">
+      {page.totalPages > 1 && <TailwindElement as="div" $variant="flexCenterGap2" className="omr-pages">
         <button
           className="secondary"
           onClick={() => changePage(Math.max(1, page.start - pageSize))}
@@ -44,8 +45,8 @@ export function QuestionNavigator({ sheet, go, answer }) {
         <button className="secondary" onClick={() => changePage(page.end + 1)} disabled={page.end === count}>
           Next page<ChevronRight size={17} />
         </button>
-      </div>}
-    </div>
+      </TailwindElement>}
+    </TailwindElement>
     <div className="omr-rows">
       {columns.map((questions) => <div className="omr-column" key={questions[0]}>
         {questions.map((q) => <div id={"omr-question-" + q} className={"omr-row" + (position === q ? " current" : "")} key={q}>
@@ -62,15 +63,15 @@ export function QuestionNavigator({ sheet, go, answer }) {
         </div>)}
       </div>)}
     </div>
-    {count > 40 && <form onSubmit={(e) => {
+    {count > 40 && <TailwindElement as="form" $variant="flexGap2Center" onSubmit={(e) => {
       e.preventDefault();
       if (!/^[1-9]\d*$/.test(jump) || +jump > count) return;
       e.currentTarget.querySelector("input").blur();
       navigate(+jump);
-    }} className="jump flex gap-2 items-center">
+    }} className="jump">
       <label htmlFor="jump">Jump to</label>
       <input id="jump" value={jump} onChange={(e) => setJump(e.target.value)} type="text" placeholder={"1–" + count} inputMode="numeric" />
       <button className="secondary" disabled={!/^[1-9]\d*$/.test(jump) || +jump > count}>Go</button>
-    </form>}
+    </TailwindElement>}
   </section>;
 }

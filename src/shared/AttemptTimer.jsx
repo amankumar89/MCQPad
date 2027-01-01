@@ -9,6 +9,7 @@ import {
   remainingTimerMs,
   TIMER_PRESETS,
 } from "./attemptTimer.js";
+import { TailwindElement } from './styles/tailwindComponents.js'
 
 export function useAttemptTimer(timer, onTimerChange, paused = false) {
   const [now, setNow] = useState(Date.now);
@@ -116,9 +117,9 @@ export function TimeoutModal({ timer, onTimerChange, onSubmit }) {
           >+{minutes} min</button>
         ))}
       </div>
-      <button className="primary w-full" type="button" onClick={onSubmit}>
+      <TailwindElement as="button" $variant="fullWidth" className="primary" type="button" onClick={onSubmit}>
         Submit Attempt
-      </button>
+      </TailwindElement>
     </div>
   </dialog>;
 }

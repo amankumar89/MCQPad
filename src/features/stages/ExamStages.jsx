@@ -1,12 +1,13 @@
 import examStages from "../../../data/exam-stages.json";
+import { TailwindElement } from '../../shared/styles/tailwindComponents.js'
 
 export function ExamStages({ onHome }) {
   return (
     <main className="wrap">
-      <div className="screen-heading flex items-center justify-between gap-2">
+      <TailwindElement as="div" $variant="flexCenterBetweenGap2" className="screen-heading">
         <h1>Exam Stages</h1>
         <button className="link" type="button" onClick={onHome}>Home</button>
-      </div>
+      </TailwindElement>
       <section className="syllabus-exam-grid" aria-label="Exams and stages">
         {Object.entries(examStages).map(([exam, stages]) => (
           <article className="syllabus-exam-card" key={exam}>

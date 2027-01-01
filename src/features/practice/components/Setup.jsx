@@ -5,9 +5,10 @@ import {
 import { INITIAL, PRESETS, isValidConfig, markValue } from "../model.js";
 import { isValidTimerMinutes } from "../../../shared/attemptTimer.js";
 import { TimerSelector } from "../../../shared/AttemptTimer.jsx";
+import { TailwindElement } from '../../../shared/styles/tailwindComponents.js'
 
 function Banner() {
-  return <div className="banner flex items-center relative isolate">
+  return <TailwindElement as="div" $variant="flexCenterRelativeIsolate" className="banner">
     <div className="intro">
       <h1>OMR Sheet</h1>
       <p>Choose options A, B, C or D for each question. Paste the answer key at the end to get your score.</p>
@@ -24,7 +25,7 @@ function Banner() {
       <path d="M56 180C276 94 351 200 530 0" stroke="url(#saffron)" fill="none" strokeWidth="1.3"/>
     </svg>
     <img src="./answers.webp" alt="" className="board"/>
-  </div>
+  </TailwindElement>
 }
 
 const rewards = ['1', '2', '3', '4', '5']
@@ -36,10 +37,10 @@ function MarkField({reward, value, onChange}) {
   const label = reward ? 'Correct answer' : 'Incorrect answer'
   const id = reward ? 'reward' : 'penalty'
   return <div className="mark-field">
-    <label className="flex items-center gap-2" htmlFor={id}>
+    <TailwindElement as="label" $variant="flexCenterGap2" htmlFor={id}>
       {reward ? <CircleCheck className="green" size={18}/> : <CircleX className="red" size={18}/>}{label}
-    </label>
-    <div className="relative">
+    </TailwindElement>
+    <TailwindElement as="div" $variant="relative">
       <select id={id} value={custom?'custom':value} onChange={e=>{
         setCustom(e.target.value==='custom')
         onChange(e.target.value==='custom' ? '' : e.target.value)
@@ -48,7 +49,7 @@ function MarkField({reward, value, onChange}) {
         <option value="custom">Custom</option>
       </select>
       <ChevronDown size={18} className="down"/>
-    </div>
+    </TailwindElement>
     {custom && <label className="custom-mark">{reward?'Marks earned':'Marks deducted'}
       <input type="text" autoFocus inputMode="text" placeholder={reward?'e.g. 1.5':'e.g. 1/3'} value={value}
         maxLength={12} onChange={e=>onChange(e.target.value.trim())}/>
@@ -62,9 +63,9 @@ export function PracticeSetup({config, update, start, onHome}) {
   const change = patch => update({...config,...patch})
   const timerValid = isValidTimerMinutes(config.timerMinutes ?? 0)
   return <main className="setup wrap">
-    <div className="screen-heading flex justify-end">
+    <TailwindElement as="div" $variant="flexEnd" className="screen-heading">
       <button className="link" onClick={onHome}>Home</button>
-    </div>
+    </TailwindElement>
     <div className="glass">
       <Banner/>
       <form className="setup-form" onSubmit={e=>{
@@ -74,7 +75,7 @@ export function PracticeSetup({config, update, start, onHome}) {
       }}>
         <section aria-labelledby="count-label">
           <h2 id="count-label" className="section-title"><ListOrdered/>Number of questions</h2>
-          <div className="counts grid grid-cols-5">
+          <TailwindElement as="div" $variant="gridCols5" className="counts">
             {PRESETS.map(n=>{
               const active = !custom && +config.count===n
               return <button className="count" type="button" key={n} aria-pressed={active} onClick={()=>{
@@ -84,21 +85,21 @@ export function PracticeSetup({config, update, start, onHome}) {
             })}
             <button className="count custom" type="button" aria-pressed={custom}
               onClick={()=>{if(!custom) change({count:''});setCustom(true)}}><PencilLine size={17}/>Custom</button>
-          </div>
+          </TailwindElement>
           {custom && <label className="custom-count">Question count
             <input autoFocus type="text" inputMode="numeric" value={config.count} placeholder="Enter a whole number from 1 to 100,000"
               onChange={e=>change({count:e.target.value.trim()})}/>
           </label>}
         </section>
         <section className="marking" aria-labelledby="mark-label">
-          <div className="flex items-center justify-between flex-wrap gap-2">
+          <TailwindElement as="div" $variant="flexCenterBetweenWrapGap2">
             <h2 className="section-title" id="mark-label"><Target/>Marking scheme</h2>
             <span className="hint">Skipped questions get 0 marks</span>
-          </div>
-          <div className="fields grid grid-cols-2">
+          </TailwindElement>
+          <TailwindElement as="div" $variant="gridCols2" className="fields">
             <MarkField reward value={config.reward} onChange={reward=>change({reward})}/>
             <MarkField value={config.penalty} onChange={penalty=>change({penalty})}/>
-          </div>
+          </TailwindElement>
         </section>
         <TimerSelector
           value={config.timerMinutes ?? 0}
@@ -109,7 +110,7 @@ export function PracticeSetup({config, update, start, onHome}) {
         {tried && !isValidConfig(config) && <p className="error" role="alert">
           {!isValidConfig({...INITIAL,count:config.count})?'Enter a question count from 1 to 100,000.':'Use positive marks and a zero or positive penalty, up to 10,000. Decimals and fractions like 1/3 work.'}
         </p>}
-        <button type="submit" className="primary start w-full"><Play size={18} fill="currentColor" strokeWidth={1.5}/>Start practice</button>
+        <TailwindElement as="button" $variant="fullWidth" type="submit" className="primary start"><Play size={18} fill="currentColor" strokeWidth={1.5}/>Start practice</TailwindElement>
       </form>
     </div>
   </main>

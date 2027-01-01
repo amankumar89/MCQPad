@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { BookOpenText } from "lucide-react";
 import { mergeSubjects } from "./model.js";
 import { loadPracticeCatalog } from "./services/practiceCatalogApi.js";
+import { TailwindElement } from '../../shared/styles/tailwindComponents.js'
 
 export function PracticeCatalog({ onHome, onStartPractice }) {
   const [subjects, setSubjects] = useState([]);
@@ -32,13 +33,13 @@ export function PracticeCatalog({ onHome, onStartPractice }) {
 
   return (
     <main className="wrap practice-catalog-page">
-      <div className="screen-heading practice-catalog-heading flex items-center justify-between gap-2">
+      <TailwindElement as="div" $variant="flexCenterBetweenGap2" className="screen-heading practice-catalog-heading">
         <div>
           <h1>Practice</h1>
           <p>Choose a subject to view its available topics.</p>
         </div>
         <button className="link" type="button" onClick={onHome}>Home</button>
-      </div>
+      </TailwindElement>
 
       {error && <p className="error" role="alert">{error}</p>}
       {loading ? <p role="status">Loading subjects…</p> : (
