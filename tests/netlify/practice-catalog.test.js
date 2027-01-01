@@ -129,6 +129,23 @@ test("serves the cached subject-topic index without scanning bank files", async 
   ]);
 });
 
+test("rebuilds an empty subject-topic index from the catalog", async (t) => {
+  const subjects = [{ name: "Mathematics", topics: ["Algebra"] }];
+  const files = mockGitHub(t, [
+    ["data/practice-topics.json", JSON.stringify({ subjects })],
+    ["data/practice-index.json", ""],
+  ]);
+
+  const response = await request("GET");
+  const data = await response.json();
+
+  assert.equal(response.status, 200);
+  assert.deepEqual(data.subjects, subjects);
+  const rebuilt = JSON.parse(files.get("data/practice-index.json"));
+  assert.equal(rebuilt.initialized, true);
+  assert.deepEqual(rebuilt.subjects, subjects);
+});
+
 test("provides every topic from subject-only uploaded banks to the Practice catalog", async (t) => {
   mockGitHub(t, [
     ["data/practice-index.json", JSON.stringify({

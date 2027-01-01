@@ -57,13 +57,12 @@ async function loadPracticeIndex(owner, repo, branch, token) {
     readPracticeIndex(owner, repo, branch, token),
   ]);
   if (
-    stored &&
-    stored.index.initialized &&
+    stored?.index?.initialized &&
     stored.index.catalogExists === catalog.exists &&
     stored.index.catalogSha === catalog.sha
   ) return stored.index;
 
-  const scannedBankSubjects = stored?.index.initialized
+  const scannedBankSubjects = stored?.index?.initialized
     ? null
     : bankSubjectsFromSummaries(
       await listBankSummaries(owner, repo, branch, token),

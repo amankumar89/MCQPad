@@ -121,8 +121,15 @@ export async function readPracticeIndex(owner, repo, branch, token) {
   if (typeof payload?.sha !== "string" || typeof payload.content !== "string")
     throw failure("We couldn't read the subject and topic index.");
   try {
+    const content = decodeContent(payload.content);
+    if (!content.trim()) {
+      console.warn(
+        "The subject and topic index is empty; rebuilding it from saved catalog and bank data.",
+      );
+      return { index: null, sha: payload.sha };
+    }
     return {
-      index: validatePracticeIndex(JSON.parse(decodeContent(payload.content))),
+      index: validatePracticeIndex(JSON.parse(content)),
       sha: payload.sha,
     };
   } catch (error) {
