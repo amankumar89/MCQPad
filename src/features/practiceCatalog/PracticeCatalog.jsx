@@ -4,15 +4,25 @@ import { mergeSubjects } from "./model.js";
 import { loadPracticeCatalog } from "./services/practiceCatalogApi.js";
 import { BankPractice } from "../bank/BankPractice.jsx";
 import { TailwindElement } from '../../shared/styles/tailwindComponents.js'
+import { isValidTimerMinutes } from "../../shared/attemptTimer.js";
+import { TimerSelector } from "../../shared/AttemptTimer.jsx";
 
-export function PracticeCatalog({ onHome, initialSavedAttempt = null, onCloseSavedAttempt }) {
+export function PracticeCatalog({
+  onHome,
+  initialSavedAttempt = null,
+  onCloseSavedAttempt,
+  onAttemptActiveChange,
+}) {
   const [subjects, setSubjects] = useState([]);
   const [selectedSubject, setSelectedSubject] = useState("");
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState("");
   const [activePractice, setActivePractice] = useState(null);
+  const [activitySetup, setActivitySetup] = useState(null);
   const [language, setLanguage] = useState("English");
   const [order, setOrder] = useState("Sequential");
+  const [timerMinutes, setTimerMinutes] = useState(0);
+  const [timerTried, setTimerTried] = useState(false);
 
   useEffect(() => {
     let active = true;
@@ -39,6 +49,19 @@ export function PracticeCatalog({ onHome, initialSavedAttempt = null, onCloseSav
   }, [initialSavedAttempt]);
 
   const currentSubject = subjects.find((subject) => subject.name === selectedSubject);
+  const startQuiz = () => {
+    if (!isValidTimerMinutes(timerMinutes)) {
+      setTimerTried(true);
+      return;
+    }
+    setActivePractice({
+      selection: activitySetup,
+      mode: "quiz",
+      language,
+      order,
+      timerMinutes,
+    });
+  };
   if (activePractice) {
     return (
       <main className="wrap practice-catalog-page">
@@ -50,9 +73,59 @@ export function PracticeCatalog({ onHome, initialSavedAttempt = null, onCloseSav
           }}
           initialSavedAttempt={activePractice.savedAttempt || null}
           practiceSelection={activePractice.selection || null}
-          initialLanguage={language}
-          initialOrder={order}
+          activityMode={activePractice.mode}
+          initialLanguage={activePractice.language}
+          initialOrder={activePractice.order}
+          timerMinutes={activePractice.timerMinutes}
+          onAttemptActiveChange={onAttemptActiveChange}
         />
+      </main>
+    );
+  }
+
+  if (activitySetup) {
+    return (
+      <main className="wrap practice-catalog-page">
+        <TailwindElement as="div" $variant="flexCenterBetweenGap2" className="screen-heading">
+          <div>
+            <h1>Choose your practice</h1>
+            <p>{activitySetup.subjectName} · {activitySetup.topicNames.join(", ")}</p>
+          </div>
+          <button className="link" type="button" onClick={() => setActivitySetup(null)}>Back to topics</button>
+        </TailwindElement>
+        <section className="glass bank-settings practice-activity-setup" aria-labelledby="activity-choice-title">
+          <h2 id="activity-choice-title">What would you like to do?</h2>
+          <div className="practice-catalog-options">
+            <div className="bank-setting">
+              <label htmlFor="catalog-practice-language">Display language</label>
+              <select id="catalog-practice-language" value={language}
+                onChange={(event) => setLanguage(event.target.value)}>
+                <option>English</option><option>Hindi</option><option>Both</option>
+              </select>
+            </div>
+            <div className="bank-setting">
+              <label htmlFor="catalog-practice-order">Question order</label>
+              <select id="catalog-practice-order" value={order}
+                onChange={(event) => setOrder(event.target.value)}>
+                <option>Sequential</option><option>Random</option>
+              </select>
+            </div>
+          </div>
+          <TimerSelector value={timerMinutes} onChange={setTimerMinutes}
+            showError={timerTried && !isValidTimerMinutes(timerMinutes)}
+            id="catalog-practice-timer"/>
+          <p className="bank-hint">Choose Off / No Timer for an untimed quiz.</p>
+          <div className="practice-activity-actions">
+            <button className="primary" type="button" onClick={startQuiz}>Attempt Quiz</button>
+            <button className="secondary" type="button" onClick={() => setActivePractice({
+              selection: activitySetup,
+              mode: "explore",
+              language,
+              order,
+              timerMinutes: 0,
+            })}>Question Explore</button>
+          </div>
+        </section>
       </main>
     );
   }
@@ -93,29 +166,11 @@ export function PracticeCatalog({ onHome, initialSavedAttempt = null, onCloseSav
               </div>
               {currentSubject.topics.length ? (
                 <>
-                  <div className="practice-catalog-options">
-                    <div className="bank-setting">
-                      <label htmlFor="catalog-practice-language">Display language</label>
-                      <select id="catalog-practice-language" value={language}
-                        onChange={(event) => setLanguage(event.target.value)}>
-                        <option>English</option><option>Hindi</option><option>Both</option>
-                      </select>
-                    </div>
-                    <div className="bank-setting">
-                      <label htmlFor="catalog-practice-order">Question order</label>
-                      <select id="catalog-practice-order" value={order}
-                        onChange={(event) => setOrder(event.target.value)}>
-                        <option>Sequential</option><option>Random</option>
-                      </select>
-                    </div>
-                  </div>
                   <button className="bank-tag bank-tag-all bank-practice-all" type="button"
-                    aria-label={`Start practice with all topics in ${currentSubject.name}`}
-                    onClick={() => setActivePractice({
-                      selection: {
-                        subjectName: currentSubject.name,
-                        topicNames: currentSubject.topics,
-                      },
+                    aria-label={`Choose a practice activity for all topics in ${currentSubject.name}`}
+                    onClick={() => setActivitySetup({
+                      subjectName: currentSubject.name,
+                      topicNames: currentSubject.topics,
                     })}>
                     All topics
                   </button>
@@ -123,12 +178,10 @@ export function PracticeCatalog({ onHome, initialSavedAttempt = null, onCloseSav
                     {currentSubject.topics.map((topic, index) => (
                       <button key={`${topic.toLocaleLowerCase()}-${index}`}
                         className="bank-tag bank-tag-topic bank-practice-topic" type="button"
-                        aria-label={`Topic ${index + 1}: ${topic}. Start quiz`}
-                        onClick={() => setActivePractice({
-                          selection: {
-                            subjectName: currentSubject.name,
-                            topicNames: [topic],
-                          },
+                        aria-label={`Topic ${index + 1}: ${topic}. Choose a practice activity`}
+                        onClick={() => setActivitySetup({
+                          subjectName: currentSubject.name,
+                          topicNames: [topic],
                         })}>
                         <span className="bank-practice-topic-title">
                           <small className="bank-practice-topic-number">
@@ -136,7 +189,7 @@ export function PracticeCatalog({ onHome, initialSavedAttempt = null, onCloseSav
                           </small>
                           <span className="bank-text">{topic}</span>
                         </span>
-                        <small className="bank-topic-chip-count">Start quiz</small>
+                        <small className="bank-topic-chip-count">Choose activity</small>
                       </button>
                     ))}
                   </div>

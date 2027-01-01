@@ -2353,6 +2353,14 @@ td span {
   font-weight: 500;
   color: var(--hint);
 }
+.bank-attempt-actions {
+  gap: 0.65rem;
+}
+.bank-finish-button {
+  min-height: 44px;
+  padding: 0.55rem 0.9rem;
+  font-size: 0.9rem;
+}
 .bank-prompt {
   display: block;
   font-size: 1.13rem;
@@ -2397,6 +2405,49 @@ td span {
   color: var(--hint);
   font-size: 0.88rem;
   text-align: center;
+}
+.bank-explore-answer {
+  margin-top: 1.3rem;
+  color: var(--green);
+}
+.bank-save-prompt {
+  margin: 0 0 1.2rem;
+  padding: 1.25rem 1.5rem;
+}
+.bank-save-prompt-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+.bank-save-prompt-heading h2 {
+  font-size: 1.2rem;
+}
+.bank-save-prompt > p {
+  margin-top: 0.65rem;
+}
+.practice-activity-setup {
+  max-width: 720px;
+  margin-inline: auto;
+}
+.practice-activity-setup > h2 {
+  font-size: 1.35rem;
+}
+.practice-activity-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+  margin-top: 1.2rem;
+}
+.practice-activity-actions > * {
+  flex: 1 1 12rem;
+}
+.practice-activity-timer {
+  max-width: 26rem;
+  margin-top: 1.25rem;
+}
+.practice-activity-setup .timer-selector {
+  max-width: 26rem;
 }
 .bank-score {
   display: flex;

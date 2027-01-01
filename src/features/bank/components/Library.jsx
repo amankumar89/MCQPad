@@ -93,6 +93,7 @@ export function Library() {
   const [previewLoading, setPreviewLoading] = useState(false);
   const [previewError, setPreviewError] = useState("");
   const [saving, setSaving] = useState(false);
+  const [readingFiles, setReadingFiles] = useState(false);
   const [catalogLoading, setCatalogLoading] = useState(true);
   const [uploadOpen, setUploadOpen] = useState(false);
   const fileReadId = useRef(0);
@@ -164,10 +165,11 @@ export function Library() {
   }, [uploads]);
 
   async function readFiles(files) {
+    if (!files.length) return;
     const currentReadId = ++fileReadId.current;
     setUploadError("");
     setUploadSuccess("");
-    if (!files.length) return;
+    setReadingFiles(true);
     try {
       const parsedUploads = [];
       for (const file of files) {
@@ -185,6 +187,9 @@ export function Library() {
     } catch (reason) {
       if (currentReadId === fileReadId.current)
         setUploadError(userMessage(reason, "We couldn't open the selected JSON files."));
+    } finally {
+      if (currentReadId === fileReadId.current)
+        setReadingFiles(false);
     }
   }
 
@@ -239,7 +244,7 @@ export function Library() {
 
   async function saveUpload(event) {
     event.preventDefault();
-    if (!uploads.length) return;
+    if (!uploads.length || readingFiles) return;
     setSaving(true);
     setUploadError("");
     setUploadSuccess("");
@@ -273,6 +278,12 @@ export function Library() {
       setUploadSuccess(
         `Added questions from ${savedCount} question bank${savedCount === 1 ? "" : "s"}.`,
       );
+      fileReadId.current++;
+      setReadingFiles(false);
+      setUploads([]);
+      setBulkSelection({ subjectChoice: "", topicChoice: "", customTopic: "" });
+      if (pastedJsonRef.current) pastedJsonRef.current.value = "";
+      setHasPastedJson(false);
     } catch (reason) {
       setUploadError(savedCount
         ? `Added questions from ${savedCount} bank${savedCount === 1 ? "" : "s"} before the error. ${userMessage(reason, "We couldn't save these questions.")}`
@@ -338,6 +349,7 @@ export function Library() {
           <form id="upload-banks-panel" className="bank-upload" onSubmit={saveUpload}>
             <label htmlFor="bank-file">JSON files</label>
             <input id="bank-file" type="file" accept=".json,application/json" multiple
+              disabled={saving}
               onChange={(event) => {
                 const files = Array.from(event.currentTarget.files || []);
                 event.currentTarget.value = "";
@@ -346,11 +358,12 @@ export function Library() {
             <label htmlFor="bank-paste-json">Or paste JSON</label>
             <textarea id="bank-paste-json" className="bank-paste-json" ref={pastedJsonRef}
               onChange={(event) => setHasPastedJson(!!event.target.value.trim())}
-              placeholder={'{\n  "questions": []\n}'} spellCheck={false} />
+              placeholder={'{\n  "questions": []\n}'} spellCheck={false} disabled={saving} />
             <p className="bank-hint">Add pasted banks one at a time; each appears in the batch below.</p>
             <button className="secondary bank-full" type="button" disabled={!hasPastedJson || saving}
               onClick={addPastedJson}>Add pasted JSON</button>
             {catalogLoading && <p className="bank-hint" role="status">Loading subjects…</p>}
+            {readingFiles && <p className="bank-hint" role="status">Reading selected files…</p>}
             {!!uploads.length && (
               <>
                 <div className="bank-hint" role="status">
@@ -360,8 +373,11 @@ export function Library() {
                 <button className="link" type="button" disabled={saving}
                   onClick={() => {
                     fileReadId.current++;
+                    setReadingFiles(false);
                     setUploads([]);
                     setBulkSelection({ subjectChoice: "", topicChoice: "", customTopic: "" });
+                    if (pastedJsonRef.current) pastedJsonRef.current.value = "";
+                    setHasPastedJson(false);
                     setUploadError("");
                     setUploadSuccess("");
                   }}>Clear batch</button>
@@ -375,7 +391,7 @@ export function Library() {
                           subjectChoice: value,
                           topicChoice: "",
                           customTopic: "",
-                        })} disabled={catalogLoading} />
+                        })} disabled={saving || catalogLoading} />
                       <button className="secondary" type="button"
                         disabled={saving || !bulkSelection.subjectChoice}
                         onClick={applySubjectToAllUploads}>Apply subject to all</button>
@@ -388,12 +404,13 @@ export function Library() {
                           topicChoice: value,
                           customTopic: "",
                         }))}
-                        disabled={!bulkSelection.subjectChoice} addTopic />
+                        disabled={saving || !bulkSelection.subjectChoice} addTopic />
                       {bulkSelection.topicChoice === ADD_TOPIC && (
                         <div className="bank-setting">
                           <label htmlFor="upload-bulk-new-topic">New topic</label>
                           <input id="upload-bulk-new-topic" value={bulkSelection.customTopic}
                             maxLength={100}
+                            disabled={saving}
                             onChange={(event) => setBulkSelection((current) => ({
                               ...current,
                               customTopic: event.target.value,
@@ -422,19 +439,20 @@ export function Library() {
                             subjectChoice: value,
                             topicChoice: "",
                             customTopic: "",
-                          })} disabled={catalogLoading} />
+                          })} disabled={saving || catalogLoading} />
                         <SelectField id={`upload-${index}-topic`} label="Topic"
                           value={upload.topicChoice} options={availableTopics}
                           onChange={(value) => updateUpload(index, {
                             topicChoice: value,
                             customTopic: "",
                           })}
-                          disabled={!upload.subjectChoice} addTopic />
+                          disabled={saving || !upload.subjectChoice} addTopic />
                         {upload.topicChoice === ADD_TOPIC && (
                           <div className="bank-setting">
                             <label htmlFor={`upload-${index}-new-topic`}>New topic</label>
                             <input id={`upload-${index}-new-topic`} value={upload.customTopic}
                               maxLength={100}
+                              disabled={saving}
                               onChange={(event) => updateUpload(index, { customTopic: event.target.value })} />
                           </div>
                         )}
@@ -456,7 +474,7 @@ export function Library() {
             {uploadError && <p className="error" role="alert">{uploadError}</p>}
             {uploadSuccess && <p className="bank-success" role="status">{uploadSuccess}</p>}
             <button className="primary bank-save-upload" type="submit"
-              disabled={saving || catalogLoading || !uploads.length}>
+              disabled={saving || readingFiles || catalogLoading || !uploads.length}>
               {saving ? "Saving…" : "Add questions"}
             </button>
           </form>

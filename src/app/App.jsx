@@ -1,4 +1,4 @@
-import {useEffect, useRef, useState} from 'react'
+import {useCallback, useEffect, useRef, useState} from 'react'
 import {Sun, Moon, X, ShieldCheck, TriangleAlert, History} from 'lucide-react'
 import {Navigate, Route, Routes, useLocation, useNavigate} from 'react-router-dom'
 import {INITIAL, SESSION, createSession, restoreSession} from '../features/practice/model.js'
@@ -71,6 +71,7 @@ function Modal({name, close, reset, leave, practicePage, savingAttempt, finishEr
   },[])
   const fresh = name === 'reset'
   const leaving = name === 'leave'
+  const leavingBankActivity = name === 'leave-bank-activity'
   const finishing = name === 'finish'
   const returningToPractice = name === 'back-to-practice'
   return <dialog ref={ref} aria-labelledby="dialog-title" onCancel={e=>{
@@ -79,7 +80,7 @@ function Modal({name, close, reset, leave, practicePage, savingAttempt, finishEr
   }} onClick={e=>{if(e.target === ref.current && !savingAttempt) close()}}>
     <div className="modal-inner">
       <TailwindElement as="div" $variant="flexCenterBetweenGap2">
-        <h2 id="dialog-title">{fresh ? 'Start a new practice?' : leaving ? 'Leave this practice?' : finishing ? 'Save this attempt?' : 'Return to practice?'}</h2>
+        <h2 id="dialog-title">{fresh ? 'Start a new practice?' : leaving || leavingBankActivity ? 'Leave this activity?' : finishing ? 'Save this attempt?' : 'Return to practice?'}</h2>
         <button className="icon" disabled={savingAttempt} onClick={close} aria-label="Close"><X size={20}/></button>
       </TailwindElement>
       {fresh ? <>
@@ -93,6 +94,12 @@ function Modal({name, close, reset, leave, practicePage, savingAttempt, finishEr
         <TailwindElement as="div" $variant="flexEndGap3">
           <button className="secondary" onClick={close}>Stay here</button>
           <button className="primary" onClick={leave}>Leave practice</button>
+        </TailwindElement>
+      </> : leavingBankActivity ? <>
+        <p>Your current quiz answers or exploration position will be lost.</p>
+        <TailwindElement as="div" $variant="flexEndGap3">
+          <button className="secondary" onClick={close}>Stay here</button>
+          <button className="primary" onClick={leave}>Leave activity</button>
         </TailwindElement>
       </> : finishing ? <>
         <p>Save this attempt to Attempt History? The saved attempt will be shared with people who can access the configured repository.</p>
@@ -134,11 +141,17 @@ function App() {
   const [openingAttempt,setOpeningAttempt] = useState(null)
   const [savingAttempt,setSavingAttempt] = useState(false)
   const [finishError,setFinishError] = useState('')
+  const [bankAttemptActive,setBankAttemptActive] = useState(false)
   const [saved,setSaved] = useState(initialSession.available)
   const page = sheet?.page || 'setup'
 
   const navigateMode = destination => navigate(modePaths[destination] || '/')
   const switchMode = destination => {
+    if (bankAttemptActive && destination !== 'practice-catalog') {
+      setPendingMode(destination)
+      setModal('leave-bank-activity')
+      return
+    }
     if (destination !== 'practice' && mode === 'practice') {
       setPendingMode(destination)
       setModal('leave')
@@ -240,6 +253,9 @@ function App() {
     setHistoryReturnMode(mode)
     switchMode('history')
   }
+  const reportBankActivity = useCallback((active) => {
+    setBankAttemptActive(active)
+  }, [])
   const returnToPractice = () => {
     setSheet(current => current ? {...current,page:'practice'} : current)
     setModal(null)
@@ -264,7 +280,8 @@ function App() {
         onSyllabus={()=>navigateMode('syllabus')}/>} />
       <Route path="/practice/catalog" element={<PracticeCatalog onHome={goHome}
         initialSavedAttempt={savedBankAttempt}
-        onCloseSavedAttempt={()=>setSavedBankAttempt(null)}/>} />
+        onCloseSavedAttempt={()=>setSavedBankAttempt(null)}
+        onAttemptActiveChange={reportBankActivity}/>} />
       <Route path="/notes" element={<Notes onHome={goHome}/>} />
       <Route path="/subjects" element={<Subjects onHome={goHome}/>} />
       <Route path="/bank" element={<BankMode onBack={goHome}/>} />

@@ -1,9 +1,12 @@
-import {useEffect, useRef, useState} from "react";
-import {Check, ChevronLeft, ChevronRight, Flag, RotateCcw} from "lucide-react";
+import {useCallback, useEffect, useRef, useState} from "react";
+import {Check, ChevronLeft, ChevronRight, Flag, RotateCcw, X} from "lucide-react";
 import {format} from "../../shared/scoring.js";
+import {createAttemptTimer} from "../../shared/attemptTimer.js";
+import {TimerDisplay, TimeoutModal, useAttemptTimer} from "../../shared/AttemptTimer.jsx";
 import {BankText} from "./components/BankText.jsx";
 import {
   localizedText,
+  combineTopicBanks,
   findMatchingBankSummaries,
   normalizeBank,
   orderQuestions,
@@ -20,6 +23,9 @@ export function BankPractice({
   embedded = false,
   initialLanguage = "English",
   initialOrder = "Sequential",
+  activityMode = "quiz",
+  timerMinutes = 0,
+  onAttemptActiveChange,
 }) {
   const Page = embedded ? "section" : "main";
   const pageClass = embedded
@@ -37,6 +43,9 @@ export function BankPractice({
   const [page, setPage] = useState(initialSavedAttempt ? "results" : "library");
   const [historyStatus, setHistoryStatus] = useState(initialSavedAttempt ? "saved" : "");
   const [historyError, setHistoryError] = useState("");
+  const [savePrompt, setSavePrompt] = useState(false);
+  const [leavePrompt, setLeavePrompt] = useState(false);
+  const [finishPrompt, setFinishPrompt] = useState(false);
   const autoOpenedSelection = useRef("");
 
   async function refresh() {
@@ -60,15 +69,39 @@ export function BankPractice({
     if (initialSavedAttempt || !practiceSelection || loading) return;
     const key = `${practiceSelection.subjectName || ""}:${(practiceSelection.topicNames || []).join("|")}`;
     if (autoOpenedSelection.current === key) return;
-    const matches = findMatchingBankSummaries(banks, practiceSelection);
+    const matches = [...new Map(
+      findMatchingBankSummaries(banks, practiceSelection)
+        .map((item) => [item.path || item.name, item]),
+    ).values()];
     if (!matches.length) {
       autoOpenedSelection.current = key;
       setError(`No saved questions were found for ${practiceSelection.subjectName}.`);
       return;
     }
     autoOpenedSelection.current = key;
-    void chooseBank(matches[0], practiceSelection);
+    if (matches.length > 1)
+      void chooseBanks(matches, practiceSelection);
+    else
+      void chooseBank(matches[0], practiceSelection);
   }, [banks, loading, practiceSelection, initialSavedAttempt]);
+
+  async function chooseBanks(items, selection) {
+    setError("");
+    try {
+      const loaded = await Promise.all(items.map(async (item) => {
+        if (!item.path) return normalizeBank(item);
+        return normalizeBank((await loadBank(item.path)).bank);
+      }));
+      const bank = combineTopicBanks(
+        loaded,
+        loaded[0]?.category,
+        selection.subjectName,
+      );
+      await chooseBank({...bank, name:selection.subjectName}, selection);
+    } catch (reason) {
+      setError(userMessage(reason, "We couldn't open the selected questions."));
+    }
+  }
 
   async function chooseBank(item, selection = null) {
     setError("");
@@ -98,9 +131,12 @@ export function BankPractice({
         : [];
       if (desiredTopics.length && !matchingTopics.length)
         throw new Error(`No saved questions were found for ${selection.topicNames.join(", ")}.`);
-      if (matchingTopics.length)
-        startQuiz(matchingTopics.flatMap((topic) => topic.questions));
-      else
+      if (matchingTopics.length) {
+        if (activityMode === "explore")
+          startExplore(matchingTopics.flatMap((topic) => topic.questions));
+        else
+          startQuiz(matchingTopics.flatMap((topic) => topic.questions));
+      } else
         setPage("setup");
     } catch (reason) {
       setError(userMessage(reason, "We couldn't open that question bank."));
@@ -116,16 +152,46 @@ export function BankPractice({
       return;
     }
     setError("");
-    setQuiz({questions:orderQuestions(questions, order), answers:{}, flags:{}});
+    setQuiz({
+      questions:orderQuestions(questions, order),
+      answers:{},
+      flags:{},
+      timer:createAttemptTimer(timerMinutes),
+    });
     setPosition(1);
     setHistoryStatus("");
     setHistoryError("");
+    setSavePrompt(false);
     setPage("quiz");
   }
 
-  async function finishQuiz() {
+  function startExplore(questions) {
+    if (!questions?.length) {
+      setError("No questions are available for this topic yet.");
+      return;
+    }
+    setError("");
+    setQuiz({questions:orderQuestions(questions, order), answers:{}, flags:{}, timer:null});
+    setPosition(1);
+    setPage("explore");
+  }
+
+  const submitQuiz = useCallback(() => {
     if (!quiz) return;
+    setFinishPrompt(false);
     setPage("results");
+    setQuiz((current) => current ? {...current, timer:null} : current);
+    setHistoryStatus("");
+    setHistoryError("");
+    setSavePrompt(true);
+  }, [quiz]);
+
+  function requestFinish() {
+    setFinishPrompt(true);
+  }
+
+  async function saveQuizAttempt() {
+    if (!quiz) return;
     setHistoryStatus("saving");
     setHistoryError("");
     try {
@@ -135,12 +201,45 @@ export function BankPractice({
         quiz,
       });
       setHistoryStatus("saved");
+      setSavePrompt(false);
     } catch (reason) {
       setHistoryStatus("error");
       setHistoryError(attemptError(reason, "We couldn't save this quiz to Attempt History."));
     }
   }
 
+  function requestBack() {
+    if (page === "quiz" || page === "explore") setLeavePrompt(true);
+    else onBack();
+  }
+
+  function leaveActivity() {
+    setLeavePrompt(false);
+    onBack();
+  }
+
+  const updateTimer = useCallback((timer) => {
+    setQuiz((current) => current ? {...current, timer} : current);
+  }, []);
+  const {remainingMs, expired} = useAttemptTimer(
+    page === "quiz" ? quiz?.timer : null,
+    updateTimer,
+    false,
+  );
+  useEffect(() => {
+    const active = page === "quiz" || page === "explore";
+    onAttemptActiveChange?.(active);
+    return () => onAttemptActiveChange?.(false);
+  }, [onAttemptActiveChange, page]);
+  useEffect(() => {
+    if (page !== "quiz" && page !== "explore") return undefined;
+    const warnBeforeLeave = (event) => {
+      event.preventDefault();
+      event.returnValue = "";
+    };
+    window.addEventListener("beforeunload", warnBeforeLeave);
+    return () => window.removeEventListener("beforeunload", warnBeforeLeave);
+  }, [page]);
   function backToLibrary() {
     setActive(null);
     setQuiz(null);
@@ -198,7 +297,7 @@ export function BankPractice({
       <Page className={pageClass}>
         <TailwindElement as="div" $variant="flexCenterBetweenGap2" className="screen-heading">
           <h1>Practice setup</h1>
-          <button className="link" onClick={onBack}>{embedded ? "Topics" : "Home"}</button>
+          <button className="link" onClick={requestBack}>{embedded ? "Topics" : "Home"}</button>
         </TailwindElement>
         <section className="glass bank-settings">
           <p className="bank-current">Bank: <strong>{active.name}</strong></p>
@@ -264,18 +363,19 @@ export function BankPractice({
   if (page === "quiz" && quiz && currentQuestion) {
     const answer = quiz.answers[position];
     const flagged = !!quiz.flags[position];
-    return (
+    return <>
       <Page className={pageClass}>
         <TailwindElement as="div" $variant="flexCenterBetweenGap2" className="screen-heading">
           <h1>Practice</h1>
-          <TailwindElement as="div" $variant="flexCenterGap2">
-            <button className="link" onClick={onBack}>{embedded ? "Topics" : "Home"}</button>
-            <button className="link" onClick={finishQuiz}>Finish practice</button>
+          <TailwindElement as="div" $variant="flexCenterGap2" className="bank-attempt-actions">
+            <button className="link" onClick={requestBack}>{embedded ? "Topics" : "Home"}</button>
+            <button className="primary bank-finish-button" onClick={requestFinish}>Finish practice</button>
           </TailwindElement>
         </TailwindElement>
         <section className="glass bank-question">
           <div className="bank-question-heading">
             <h2>{currentQuestion.label || `Question ${position}`}<span> / {quiz.questions.length}</span></h2>
+            <TimerDisplay remainingMs={remainingMs}/>
             <button className="review-btn" aria-pressed={flagged} onClick={()=>setQuiz((current)=>{
               const flags = {...current.flags};
               if (flags[position]) delete flags[position];
@@ -301,11 +401,54 @@ export function BankPractice({
             <span>{Object.keys(quiz.answers).length} answered · {Object.keys(quiz.flags).length} marked</span>
             {position < quiz.questions.length
               ? <button className="secondary" onClick={()=>setPosition(position + 1)}>Next<ChevronRight size={17}/></button>
-              : <button className="primary" onClick={finishQuiz}>Submit practice</button>}
+              : <button className="primary" onClick={requestFinish}>Submit practice</button>}
           </div>
         </section>
       </Page>
-    );
+      {leavePrompt && <LeaveActivityDialog stay={()=>setLeavePrompt(false)} leave={leaveActivity}/>}
+      {finishPrompt && <FinishQuizDialog stay={()=>setFinishPrompt(false)} finish={submitQuiz}/>}
+      {expired && quiz.timer && <TimeoutModal
+        timer={quiz.timer}
+        onTimerChange={updateTimer}
+        onSubmit={submitQuiz}
+      />}
+    </>;
+  }
+
+  if (page === "explore" && quiz && currentQuestion) {
+    return <>
+        <Page className={pageClass}>
+          <TailwindElement as="div" $variant="flexCenterBetweenGap2" className="screen-heading">
+            <h1>Question Explore</h1>
+            <button className="link" onClick={requestBack}>{embedded ? "Topics" : "Home"}</button>
+          </TailwindElement>
+          <section className="glass bank-question">
+            <div className="bank-question-heading">
+              <h2>{currentQuestion.label || `Question ${position}`}<span> / {quiz.questions.length}</span></h2>
+            </div>
+            <BankText value={currentQuestion.text} language={language} className="bank-prompt"/>
+            <div className="bank-options" role="list" aria-label={`Options for question ${position}`}>
+              {currentQuestion.options.map((option)=>(
+                <div className="option bank-option" role="listitem" key={option.key}>
+                  <strong>{option.key}.</strong><BankText value={option.text} language={language}/>
+                  {currentQuestion.answer === option.key && <Check size={17} className="bank-check"/>}
+                </div>
+              ))}
+            </div>
+            <p className="bank-explore-answer">Correct answer: <strong>{currentQuestion.answer}</strong></p>
+            {currentQuestion.explanation && <BankText value={currentQuestion.explanation} language={language}/>}
+            <div className="bank-quiz-actions">
+              <button className="secondary" disabled={position === 1} onClick={()=>setPosition(position - 1)}>
+                <ChevronLeft size={17}/>Previous
+              </button>
+              <span>Question {position} of {quiz.questions.length}</span>
+              <button className="secondary" disabled={position === quiz.questions.length}
+                onClick={()=>setPosition(position + 1)}>Next<ChevronRight size={17}/></button>
+            </div>
+          </section>
+        </Page>
+        {leavePrompt && <LeaveActivityDialog stay={()=>setLeavePrompt(false)} leave={leaveActivity}/>}
+    </>;
   }
 
   const result = quiz ? summarizeAttempt(quiz.questions, quiz.answers, quiz.flags) : null;
@@ -317,6 +460,21 @@ export function BankPractice({
           <RotateCcw size={16}/>New practice
         </button>
       </TailwindElement>
+      {savePrompt && <section className="glass bank-save-prompt" aria-labelledby="save-bank-attempt-title">
+        <div className="bank-save-prompt-heading">
+          <h2 id="save-bank-attempt-title">Save this attempt?</h2>
+          <button className="icon" type="button" onClick={()=>setSavePrompt(false)} aria-label="Close save prompt"><X size={18}/></button>
+        </div>
+        <p>Would you like to save this quiz to Attempt History?</p>
+        {historyError && <p className="error" role="alert">{historyError}</p>}
+        <div className="practice-activity-actions">
+          <button className="primary" type="button" disabled={historyStatus === "saving"} onClick={saveQuizAttempt}>
+            {historyStatus === "saving" ? "Saving…" : "Save to Attempt History"}
+          </button>
+          <button className="secondary" type="button" disabled={historyStatus === "saving"}
+            onClick={()=>setSavePrompt(false)}>Don't save</button>
+        </div>
+      </section>}
       {historyStatus === "saving" && <p role="status">Saving to Attempt History…</p>}
       {historyStatus === "saved" && <p role="status">Saved to Attempt History.</p>}
       {historyStatus === "error" && <p className="error" role="alert">{historyError}</p>}
@@ -341,6 +499,51 @@ export function BankPractice({
           ))}
         </div>
       </section>}
+      {leavePrompt && <LeaveActivityDialog stay={()=>setLeavePrompt(false)} leave={leaveActivity}/>}
     </Page>
   );
+}
+
+function LeaveActivityDialog({stay, leave}) {
+  const ref = useRef(null);
+  useEffect(() => {
+    const dialog = ref.current;
+    dialog?.showModal();
+    return () => dialog?.close();
+  }, []);
+  return <dialog ref={ref} aria-labelledby="leave-bank-title" onCancel={(event)=>event.preventDefault()}>
+    <div className="modal-inner">
+      <div className="bank-save-prompt-heading">
+        <h2 id="leave-bank-title">Leave this activity?</h2>
+        <button className="icon" type="button" onClick={stay} aria-label="Stay in this activity"><X size={18}/></button>
+      </div>
+      <p>Your current quiz answers or exploration position will be lost.</p>
+      <div className="practice-activity-actions">
+        <button className="secondary" type="button" onClick={stay}>Stay here</button>
+        <button className="primary" type="button" onClick={leave}>Leave activity</button>
+      </div>
+    </div>
+  </dialog>;
+}
+
+function FinishQuizDialog({stay, finish}) {
+  const ref = useRef(null);
+  useEffect(() => {
+    const dialog = ref.current;
+    dialog?.showModal();
+    return () => dialog?.close();
+  }, []);
+  return <dialog ref={ref} aria-labelledby="finish-bank-title" onCancel={(event)=>{
+    event.preventDefault();
+    stay();
+  }}>
+    <div className="modal-inner">
+      <h2 id="finish-bank-title">Finish this quiz?</h2>
+      <p>Your answers will be submitted and you can review your result before choosing whether to save it.</p>
+      <div className="practice-activity-actions">
+        <button className="secondary" type="button" onClick={stay}>Continue quiz</button>
+        <button className="primary" type="button" onClick={finish}>Finish quiz</button>
+      </div>
+    </div>
+  </dialog>;
 }
