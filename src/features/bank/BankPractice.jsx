@@ -1,4 +1,4 @@
-import {useEffect, useMemo, useRef, useState} from "react";
+import {useEffect, useRef, useState} from "react";
 import {Check, ChevronLeft, ChevronRight, Flag, RotateCcw} from "lucide-react";
 import {format} from "../../shared/scoring.js";
 import {BankText} from "./components/BankText.jsx";
@@ -13,15 +13,25 @@ import {listBanks, loadBank, userMessage} from "./services/banksApi.js";
 import {attemptError, createBankAttempt} from "../practice/services/attemptsApi.js";
 import { TailwindElement } from '../../shared/styles/tailwindComponents.js'
 
-export function BankPractice({onBack, initialSavedAttempt = null, practiceSelection = null}) {
+export function BankPractice({
+  onBack,
+  initialSavedAttempt = null,
+  practiceSelection = null,
+  embedded = false,
+  initialLanguage = "English",
+  initialOrder = "Sequential",
+}) {
+  const Page = embedded ? "section" : "main";
+  const pageClass = embedded
+    ? "bank-page bank-mode bank-practice-embedded"
+    : "wrap bank-page";
   const [banks, setBanks] = useState([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState("");
   const [active, setActive] = useState(null);
-  const [language, setLanguage] = useState(initialSavedAttempt?.language || "English");
-  const [order, setOrder] = useState("Sequential");
+  const [language, setLanguage] = useState(initialSavedAttempt?.language || initialLanguage);
+  const [order, setOrder] = useState(initialOrder);
   const [subjectId, setSubjectId] = useState("");
-  const [topicIds, setTopicIds] = useState([]);
   const [quiz, setQuiz] = useState(initialSavedAttempt?.quiz || null);
   const [position, setPosition] = useState(1);
   const [page, setPage] = useState(initialSavedAttempt ? "results" : "library");
@@ -81,34 +91,32 @@ export function BankPractice({onBack, initialSavedAttempt = null, practiceSelect
       const desiredTopics = Array.isArray(selection?.topicNames)
         ? selection.topicNames.map((topic) => String(topic).trim().toLocaleLowerCase())
         : [];
-      const matchingTopicIds = desiredTopics.length
-        ? firstSubject?.topics
-          .filter((topic) => desiredTopics.includes(subjectNameKey(topic.name)))
-          .map((topic) => topic.id) || []
+      const matchingTopics = desiredTopics.length
+        ? firstSubject?.topics.filter((topic) =>
+          desiredTopics.includes(subjectNameKey(topic.name))
+        ) || []
         : [];
-      setTopicIds(matchingTopicIds.length
-        ? matchingTopicIds
-        : firstSubject?.topics.map((topic)=>topic.id) || []);
-      setPage("setup");
+      if (desiredTopics.length && !matchingTopics.length)
+        throw new Error(`No saved questions were found for ${selection.topicNames.join(", ")}.`);
+      if (matchingTopics.length)
+        startQuiz(matchingTopics.flatMap((topic) => topic.questions));
+      else
+        setPage("setup");
     } catch (reason) {
       setError(userMessage(reason, "We couldn't open that question bank."));
     }
   }
 
   const subject = active?.bank.subjects.find((item)=>item.id === subjectId);
-  const selectedQuestions = useMemo(()=>
-    subject?.topics.filter((topic)=>topicIds.includes(topic.id))
-      .flatMap((topic)=>topic.questions) || [],
-  [subject, topicIds]);
   const currentQuestion = quiz?.questions[position - 1];
 
-  function startQuiz() {
-    if (!selectedQuestions.length) {
-      setError("Choose at least one topic to start practicing.");
+  function startQuiz(questions) {
+    if (!questions?.length) {
+      setError("No questions are available for this topic yet.");
       return;
     }
     setError("");
-    setQuiz({questions:orderQuestions(selectedQuestions, order), answers:{}, flags:{}});
+    setQuiz({questions:orderQuestions(questions, order), answers:{}, flags:{}});
     setPosition(1);
     setHistoryStatus("");
     setHistoryError("");
@@ -141,6 +149,15 @@ export function BankPractice({onBack, initialSavedAttempt = null, practiceSelect
   }
 
   if (page === "library") {
+    if (embedded) {
+      return (
+        <section className="bank-practice-embedded" aria-live="polite">
+          <h2>{loading ? "Opening questions…" : "Question bank"}</h2>
+          {error && <p className="error" role="alert">{error}</p>}
+          <button className="secondary" type="button" onClick={onBack}>Back to topics</button>
+        </section>
+      );
+    }
     return (
       <main className="wrap bank-page">
         <TailwindElement as="div" $variant="flexCenterBetweenGap2" className="screen-heading">
@@ -178,38 +195,23 @@ export function BankPractice({onBack, initialSavedAttempt = null, practiceSelect
 
   if (page === "setup" && active) {
     return (
-      <main className="wrap bank-page bank-mode">
+      <Page className={pageClass}>
         <TailwindElement as="div" $variant="flexCenterBetweenGap2" className="screen-heading">
           <h1>Practice setup</h1>
-          <button className="link" onClick={onBack}>Home</button>
+          <button className="link" onClick={onBack}>{embedded ? "Topics" : "Home"}</button>
         </TailwindElement>
         <section className="glass bank-settings">
           <p className="bank-current">Bank: <strong>{active.name}</strong></p>
           <div className="bank-setting">
             <label htmlFor="practice-subject">Subject</label>
             <select id="practice-subject" value={subjectId} onChange={(event)=>{
-              const next = active.bank.subjects.find((item)=>item.id === event.target.value);
               setSubjectId(event.target.value);
-              setTopicIds(next?.topics.map((topic)=>topic.id) || []);
             }}>
               {active.bank.subjects.map((item)=><option key={item.id} value={item.id}>
                 {localizedText(item.name, language).replace("\n", " · ")}
               </option>)}
             </select>
           </div>
-          <fieldset className="bank-setting bank-topics">
-            <legend>Topics</legend>
-            <div className="bank-topic-list">
-              {subject?.topics.map((topic)=>(
-                <label className="bank-topic" key={topic.id}>
-                  <input type="checkbox" checked={topicIds.includes(topic.id)}
-                    onChange={()=>setTopicIds((current)=>current.includes(topic.id)
-                      ? current.filter((id)=>id !== topic.id) : [...current, topic.id])}/>
-                  <BankText value={topic.name} language={language}/>
-                </label>
-              ))}
-            </div>
-          </fieldset>
           <div className="bank-setting">
             <label htmlFor="practice-language">Display language</label>
             <select id="practice-language" value={language} onChange={(event)=>setLanguage(event.target.value)}>
@@ -222,14 +224,40 @@ export function BankPractice({onBack, initialSavedAttempt = null, practiceSelect
               <option>Sequential</option><option>Random</option>
             </select>
           </div>
-          <p className="bank-hint">{selectedQuestions.length} questions selected.</p>
+          <fieldset className="bank-setting bank-topics">
+            <legend>Choose a topic to start, or practice all topics</legend>
+            {subject?.topics.length ? <>
+              <button className="bank-tag bank-tag-all bank-practice-all" type="button"
+                aria-label={`Start practice with all ${subject.topics.reduce((count, topic) => count + topic.questions.length, 0)} questions across all topics`}
+                onClick={()=>startQuiz(subject.topics.flatMap((topic)=>topic.questions))}>
+                All topics · {subject.topics.reduce((count, topic) => count + topic.questions.length, 0)} questions
+              </button>
+              <div className="bank-browser-tags bank-practice-topic-tags" aria-label="Saved topics">
+                {subject.topics.map((topic, index)=>(
+                  <button className="bank-tag bank-tag-topic bank-practice-topic" type="button"
+                    key={topic.id}
+                    aria-label={`Topic ${index + 1}: ${localizedText(topic.name, language)}. Start quiz with ${topic.questions.length} questions`}
+                    onClick={()=>startQuiz(topic.questions)}>
+                    <span className="bank-practice-topic-title">
+                      <small className="bank-practice-topic-number">
+                        {String(index + 1).padStart(2, "0")}
+                      </small>
+                      <BankText value={topic.name} language={language}/>
+                    </span>
+                    <small className="bank-topic-chip-count">{topic.questions.length} questions</small>
+                  </button>
+                ))}
+              </div>
+            </> : <p className="bank-hint">No topics are available for this subject.</p>}
+          </fieldset>
           {error && <p className="error" role="alert">{error}</p>}
           <div className="bank-topic-actions">
-            <button className="secondary" onClick={backToLibrary}><ChevronLeft size={17}/>All banks</button>
-            <button className="primary" onClick={startQuiz}>Start practice</button>
+            <button className="secondary" onClick={embedded ? onBack : backToLibrary}>
+              <ChevronLeft size={17}/>{embedded ? "Topics" : "All banks"}
+            </button>
           </div>
         </section>
-      </main>
+      </Page>
     );
   }
 
@@ -237,11 +265,11 @@ export function BankPractice({onBack, initialSavedAttempt = null, practiceSelect
     const answer = quiz.answers[position];
     const flagged = !!quiz.flags[position];
     return (
-      <main className="wrap bank-page bank-mode">
+      <Page className={pageClass}>
         <TailwindElement as="div" $variant="flexCenterBetweenGap2" className="screen-heading">
           <h1>Practice</h1>
           <TailwindElement as="div" $variant="flexCenterGap2">
-            <button className="link" onClick={onBack}>Home</button>
+            <button className="link" onClick={onBack}>{embedded ? "Topics" : "Home"}</button>
             <button className="link" onClick={finishQuiz}>Finish practice</button>
           </TailwindElement>
         </TailwindElement>
@@ -276,16 +304,16 @@ export function BankPractice({onBack, initialSavedAttempt = null, practiceSelect
               : <button className="primary" onClick={finishQuiz}>Submit practice</button>}
           </div>
         </section>
-      </main>
+      </Page>
     );
   }
 
   const result = quiz ? summarizeAttempt(quiz.questions, quiz.answers, quiz.flags) : null;
   return (
-    <main className="wrap bank-page bank-mode">
+    <Page className={pageClass}>
       <TailwindElement as="div" $variant="flexCenterBetweenGap2" className="screen-heading">
         <h1>Practice results</h1>
-        <button className="primary" onClick={backToLibrary}>
+        <button className="primary" onClick={embedded ? onBack : backToLibrary}>
           <RotateCcw size={16}/>New practice
         </button>
       </TailwindElement>
@@ -313,6 +341,6 @@ export function BankPractice({onBack, initialSavedAttempt = null, practiceSelect
           ))}
         </div>
       </section>}
-    </main>
+    </Page>
   );
 }

@@ -44,7 +44,7 @@ Use this shape for each questions-only file. Bilingual text uses `{ "en": "...",
 
 New question-only uploads are stored by subject in `data/question-banks/<subject-id>.json`; each saved topic contains its unique ID, display name and appended questions. Older exam/stage question banks remain readable and are not changed by this upload flow. Subjects and manually managed topics are saved in `data/practice-topics.json`. Attempts are saved separately under `data/attempt-history/` only after the user confirms; there is no application-level attempt-count limit.
 
-In Practice, select a subject and choose one, several or all of its topics before starting a quiz. Set English, Hindi or both languages and choose sequential or random question order. Results include correct answers and explanations where provided.
+In `/practice/catalog`, choose the display language and question order, then click a colorful topic tag to start its quiz or click **All topics** to practice the subject's available topics together. The quiz opens inline without navigating to a separate bank-practice screen. Results include correct answers and explanations where provided.
 
 ## Practice subjects
 

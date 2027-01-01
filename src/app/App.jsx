@@ -9,7 +9,6 @@ import {PracticeSetup} from '../features/practice/components/Setup.jsx'
 import {AttemptHistory} from '../features/practice/components/AttemptHistory.jsx'
 import {Home} from '../features/home/Home.jsx'
 import {BankMode} from '../features/bank/BankMode.jsx'
-import {BankPractice} from '../features/bank/BankPractice.jsx'
 import {Syllabus} from '../features/syllabus/Syllabus.jsx'
 import {Subjects} from '../features/subjects/Subjects.jsx'
 import {ExamStages} from '../features/stages/ExamStages.jsx'
@@ -24,7 +23,6 @@ const modePaths = {
   notes: '/notes',
   history: '/history',
   bank: '/bank',
-  'bank-practice': '/bank/practice',
   subjects: '/subjects',
   stages: '/stages',
   syllabus: '/syllabus',
@@ -127,7 +125,6 @@ function App() {
   const [config,setConfig] = useState(()=>sheet?.config || INITIAL)
   const [theme,setTheme] = useState(document.documentElement.dataset.theme)
   const [savedBankAttempt,setSavedBankAttempt] = useState(null)
-  const [practiceSelection,setPracticeSelection] = useState(null)
   const [historyReturnMode,setHistoryReturnMode] = useState('practice')
   const [modal,setModal] = useState(null)
   const [pendingMode,setPendingMode] = useState(null)
@@ -172,7 +169,7 @@ function App() {
     window.scrollTo(0,0)
     document.title = ({
       home:'Home', practice:page==='setup'?'OMR Sheet':'OMR Sheet',
-      history:'Attempt History', bank:'Upload', 'bank-practice':'Practice',
+      history:'Attempt History', bank:'Upload',
       'practice-catalog':'Practice',
       notes:'Notes',
       subjects:'Subjects', stages:'Exam Stages', syllabus:'Syllabus',
@@ -200,7 +197,7 @@ function App() {
       const data = await loadAttempt(id)
       if (data.bankAttempt) {
         setSavedBankAttempt(data.bankAttempt)
-        navigateMode('bank-practice')
+        navigateMode('practice-catalog')
         return
       }
       if (!data.sheet) throw new Error('This saved item is not an OMR Sheet attempt.')
@@ -266,16 +263,12 @@ function App() {
         onStages={()=>navigateMode('stages')}
         onSyllabus={()=>navigateMode('syllabus')}/>} />
       <Route path="/practice/catalog" element={<PracticeCatalog onHome={goHome}
-        onStartPractice={(subjectName, topicNames)=>{
-          setSavedBankAttempt(null)
-          setPracticeSelection({subjectName, topicNames})
-          navigateMode('bank-practice')
-        }}/>} />
+        initialSavedAttempt={savedBankAttempt}
+        onCloseSavedAttempt={()=>setSavedBankAttempt(null)}/>} />
       <Route path="/notes" element={<Notes onHome={goHome}/>} />
       <Route path="/subjects" element={<Subjects onHome={goHome}/>} />
       <Route path="/bank" element={<BankMode onBack={goHome}/>} />
-      <Route path="/bank/practice" element={<BankPractice onBack={goHome}
-        initialSavedAttempt={savedBankAttempt} practiceSelection={practiceSelection}/>} />
+      <Route path="/bank/practice" element={<Navigate to="/practice/catalog" replace/>} />
       <Route path="/stages" element={<ExamStages onHome={goHome}/>} />
       <Route path="/syllabus" element={<Syllabus onHome={goHome}/>} />
       <Route path="/history" element={<AttemptHistory attempts={attempts} loading={historyLoading} error={historyError}

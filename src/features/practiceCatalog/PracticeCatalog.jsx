@@ -2,13 +2,17 @@ import { useEffect, useState } from "react";
 import { BookOpenText } from "lucide-react";
 import { mergeSubjects } from "./model.js";
 import { loadPracticeCatalog } from "./services/practiceCatalogApi.js";
+import { BankPractice } from "../bank/BankPractice.jsx";
 import { TailwindElement } from '../../shared/styles/tailwindComponents.js'
 
-export function PracticeCatalog({ onHome, onStartPractice }) {
+export function PracticeCatalog({ onHome, initialSavedAttempt = null, onCloseSavedAttempt }) {
   const [subjects, setSubjects] = useState([]);
   const [selectedSubject, setSelectedSubject] = useState("");
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState("");
+  const [activePractice, setActivePractice] = useState(null);
+  const [language, setLanguage] = useState("English");
+  const [order, setOrder] = useState("Sequential");
 
   useEffect(() => {
     let active = true;
@@ -29,7 +33,29 @@ export function PracticeCatalog({ onHome, onStartPractice }) {
     return () => { active = false; };
   }, []);
 
+  useEffect(() => {
+    if (initialSavedAttempt)
+      setActivePractice({ savedAttempt: initialSavedAttempt });
+  }, [initialSavedAttempt]);
+
   const currentSubject = subjects.find((subject) => subject.name === selectedSubject);
+  if (activePractice) {
+    return (
+      <main className="wrap practice-catalog-page">
+        <BankPractice
+          embedded
+          onBack={() => {
+            setActivePractice(null);
+            if (activePractice.savedAttempt) onCloseSavedAttempt?.();
+          }}
+          initialSavedAttempt={activePractice.savedAttempt || null}
+          practiceSelection={activePractice.selection || null}
+          initialLanguage={language}
+          initialOrder={order}
+        />
+      </main>
+    );
+  }
 
   return (
     <main className="wrap practice-catalog-page">
@@ -66,19 +92,56 @@ export function PracticeCatalog({ onHome, onStartPractice }) {
                 <span className="subjects-count"><strong>{currentSubject.topics.length}</strong> topics</span>
               </div>
               {currentSubject.topics.length ? (
-                <ol className="practice-topic-list">
-                  {currentSubject.topics.map((topic, index) => (
-                    <li key={`${topic.toLocaleLowerCase()}-${index}`}>
-                      <span className="practice-topic-number">{String(index + 1).padStart(2, "0")}</span>
-                      <span className="practice-topic-name">{topic}</span>
-                    </li>
-                  ))}
-                </ol>
+                <>
+                  <div className="practice-catalog-options">
+                    <div className="bank-setting">
+                      <label htmlFor="catalog-practice-language">Display language</label>
+                      <select id="catalog-practice-language" value={language}
+                        onChange={(event) => setLanguage(event.target.value)}>
+                        <option>English</option><option>Hindi</option><option>Both</option>
+                      </select>
+                    </div>
+                    <div className="bank-setting">
+                      <label htmlFor="catalog-practice-order">Question order</label>
+                      <select id="catalog-practice-order" value={order}
+                        onChange={(event) => setOrder(event.target.value)}>
+                        <option>Sequential</option><option>Random</option>
+                      </select>
+                    </div>
+                  </div>
+                  <button className="bank-tag bank-tag-all bank-practice-all" type="button"
+                    aria-label={`Start practice with all topics in ${currentSubject.name}`}
+                    onClick={() => setActivePractice({
+                      selection: {
+                        subjectName: currentSubject.name,
+                        topicNames: currentSubject.topics,
+                      },
+                    })}>
+                    All topics
+                  </button>
+                  <div className="bank-browser-tags bank-practice-topic-tags" aria-label="Saved topics">
+                    {currentSubject.topics.map((topic, index) => (
+                      <button key={`${topic.toLocaleLowerCase()}-${index}`}
+                        className="bank-tag bank-tag-topic bank-practice-topic" type="button"
+                        aria-label={`Topic ${index + 1}: ${topic}. Start quiz`}
+                        onClick={() => setActivePractice({
+                          selection: {
+                            subjectName: currentSubject.name,
+                            topicNames: [topic],
+                          },
+                        })}>
+                        <span className="bank-practice-topic-title">
+                          <small className="bank-practice-topic-number">
+                            {String(index + 1).padStart(2, "0")}
+                          </small>
+                          <span className="bank-text">{topic}</span>
+                        </span>
+                        <small className="bank-topic-chip-count">Start quiz</small>
+                      </button>
+                    ))}
+                  </div>
+                </>
               ) : <p className="practice-topic-empty">No topics are available for this subject yet.</p>}
-              <button className="primary practice-start-button" type="button"
-                onClick={() => onStartPractice(currentSubject.name, currentSubject.topics)}>
-                Practice saved questions
-              </button>
             </section>
           )}
         </section>

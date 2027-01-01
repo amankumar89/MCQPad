@@ -1988,6 +1988,43 @@ td span {
   border-color: var(--tag-amber-bg);
   color: var(--tag-amber-ink);
 }
+.bank-practice-all {
+  width: fit-content;
+  max-width: 100%;
+  margin-top: 0.8rem;
+}
+.bank-practice-topic-tags {
+  align-items: flex-start;
+  margin-top: 0.75rem;
+}
+.bank-practice-topic {
+  display: inline-flex;
+  flex: 0 0 auto;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.1rem;
+  width: fit-content;
+  max-width: 100%;
+  text-align: left;
+}
+.bank-practice-topic-title {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.4rem;
+  min-width: 0;
+}
+.bank-practice-topic-number {
+  flex: 0 0 auto;
+  font-size: 0.72rem;
+  font-weight: 750;
+  opacity: 0.72;
+}
+.bank-topic-chip-count {
+  font-size: 0.73rem;
+  font-weight: 500;
+  opacity: 0.78;
+  line-height: 1.2;
+}
 .bank-browser-tags[aria-label="Saved topics"]
   .bank-tag-topic:nth-child(4n + 2) {
   background: var(--tag-blue-bg);
@@ -2615,6 +2652,21 @@ td span {
 }
 .practice-catalog-heading p {
   margin-top: 0.45rem;
+}
+.practice-catalog-options {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 0.75rem;
+}
+.practice-catalog-options .bank-setting {
+  margin-top: 0.9rem;
+}
+.practice-catalog-options select {
+  width: 100%;
+}
+.bank-practice-embedded {
+  width: 100%;
+  margin-inline: auto;
 }
 .practice-form-row button {
   display: inline-flex;
