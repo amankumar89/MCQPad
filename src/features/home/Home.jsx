@@ -22,16 +22,16 @@ export function Home({
       </div>
       <div className="home-cards">
         <ModeCard
-          icon={ClipboardList}
-          title="OMR Sheet"
-          description="Practice with an answer sheet and grade your answers."
-          onClick={onOmrSheet}
-        />
-        <ModeCard
           icon={Library}
           title="Question Bank"
           description="Browse bilingual questions or upload your own JSON banks."
           onClick={onQuestionBank}
+        />
+        <ModeCard
+          icon={ClipboardList}
+          title="OMR Sheet"
+          description="Practice with an answer sheet and grade your answers."
+          onClick={onOmrSheet}
         />
         <ModeCard
           icon={History}

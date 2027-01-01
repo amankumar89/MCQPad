@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import { BookOpen, CloudUpload } from "lucide-react";
+import { BookOpen, CloudUpload, X } from "lucide-react";
 import {
   EXAM_PRESETS,
   EXAM_STAGE_PRESETS,
@@ -254,7 +254,6 @@ export function Library({
   setExams,
   loading,
   refresh,
-  loadBank,
   loadAllTopics,
   error,
 }) {
@@ -266,7 +265,6 @@ export function Library({
     customSubject: "",
     yearChoice: "",
   });
-  const [activeTab, setActiveTab] = useState("saved");
   const [uploadError, setUploadError] = useState("");
   const [uploadSuccess, setUploadSuccess] = useState("");
   const [uploadPreview, setUploadPreview] = useState([]);
@@ -283,6 +281,9 @@ export function Library({
   const [deletingExam, setDeletingExam] = useState("");
   const [examError, setExamError] = useState("");
   const fileReadId = useRef(0);
+  const uploadDialogRef = useRef(null);
+  const [uploadOpen, setUploadOpen] = useState(false);
+  const [selectedTopicIds, setSelectedTopicIds] = useState([]);
 
   const savedBanks = banks.map((bank) =>
     typeof bank === "string"
@@ -318,8 +319,29 @@ export function Library({
     : yearOptions;
   const bankExam = (bank) =>
     exams.includes(bank.category?.exam) ? bank.category.exam : OTHER_BANKS;
-  const browserExams = EXAM_PRESETS.filter((exam) =>
-    savedBanks.some((bank) => bankExam(bank) === exam),
+  const availableSubjectContexts = [...new Map(
+    savedBanks.flatMap((bank) =>
+      bankSubjectNames(bank).map((subject) => {
+        const entry = {
+          subject,
+          exam: bank.category?.exam || OTHER_BANKS,
+          stage: bank.category?.stage || "Other",
+          year: Number.isInteger(bank.year) ? String(bank.year) : NO_YEAR,
+        };
+        return [JSON.stringify(Object.values(entry)), entry];
+      }),
+    ),
+  ).values()].sort((left, right) =>
+    left.subject.localeCompare(right.subject) ||
+    left.exam.localeCompare(right.exam) ||
+    left.stage.localeCompare(right.stage) ||
+    (left.year === NO_YEAR ? 1 : right.year === NO_YEAR ? -1 : Number(right.year) - Number(left.year)),
+  );
+  const availableSubjects = [...new Set(
+    availableSubjectContexts.map((entry) => entry.subject),
+  )].sort((left, right) => left.localeCompare(right));
+  const subjectContexts = availableSubjectContexts.filter(
+    (entry) => entry.subject === browseSubject,
   );
   const examBanks = savedBanks.filter((bank) => bankExam(bank) === browseExam);
   const browserStages = (EXAM_STAGE_PRESETS[browseExam] || []).filter((stage) =>
@@ -358,7 +380,7 @@ export function Library({
       )
       .flatMap((subject) => Array.isArray(subject?.topics)
         ? subject.topics.map((topic) => ({
-          id: topic.id,
+          topicId: topic.id,
           name: sectionName(topic),
         }))
         : [],
@@ -366,7 +388,7 @@ export function Library({
     const availableTopics = topics.length
       ? topics
       : bank.category?.topic
-        ? [{ id: bank.topicId, name: bank.category.topic }]
+        ? [{ topicId: bank.topicId, name: bank.category.topic }]
         : [];
     return availableTopics.map((topic) => ({
       ...topic,
@@ -380,6 +402,13 @@ export function Library({
   const examsInUse = new Set(
     savedBanks.map((bank) => bank.category?.exam).filter(Boolean),
   );
+
+  useEffect(() => {
+    const dialog = uploadDialogRef.current;
+    if (!dialog) return;
+    if (uploadOpen && !dialog.open) dialog.showModal();
+    else if (!uploadOpen && dialog.open) dialog.close();
+  }, [uploadOpen]);
 
   useEffect(() => {
     let cancelled = false;
@@ -612,20 +641,14 @@ export function Library({
     }
   }
 
-  async function openSavedBank(bank, selection) {
+  async function openAllTopics(topicIds) {
     setLoadingSaved(true);
     try {
-      await loadBank(bank.path || bank.name, undefined, selection);
-    } finally {
-      setLoadingSaved(false);
-    }
-  }
-
-  async function openAllTopics() {
-    setLoadingSaved(true);
-    try {
+      const selectedTopics = browserTopics.filter(({ topicId }) =>
+        topicIds.includes(topicId),
+      );
       await loadAllTopics(
-        [...new Set(subjectBanks.map((bank) => bank.path).filter(Boolean))],
+        [...new Set(selectedTopics.map(({ bank }) => bank.path).filter(Boolean))],
         {
           exam:
             browseExam === OTHER_BANKS
@@ -634,10 +657,24 @@ export function Library({
           stage: subjectBanks[0]?.category?.stage || browseStage,
           subject: browseSubject,
         },
+        [...new Set(selectedTopics.map(({ topicId }) => topicId))],
       );
     } finally {
       setLoadingSaved(false);
     }
+  }
+
+  async function openSubjectQuiz() {
+    setSelectedTopicIds(browserTopics.map(({ topicId }) => topicId));
+    await openAllTopics(browserTopics.map(({ topicId }) => topicId));
+  }
+
+  function toggleSelectedTopic(topicId) {
+    setSelectedTopicIds((current) =>
+      current.includes(topicId)
+        ? current.filter((id) => id !== topicId)
+        : [...current, topicId],
+    );
   }
 
   return (
@@ -646,70 +683,65 @@ export function Library({
         <BookOpen aria-hidden="true" />
         <div>
           <h2>Question Bank</h2>
-          <p>Choose a saved bank or add a JSON question bank.</p>
+          <p>Choose a subject and topics to start a quiz.</p>
         </div>
-      </div>
-      <div
-        className="bank-library-tabs"
-        role="tablist"
-        aria-label="Question bank sections"
-      >
         <button
+          className="primary bank-upload-open"
           type="button"
-          role="tab"
-          id="saved-banks-tab"
-          aria-selected={activeTab === "saved"}
-          aria-controls="saved-banks-panel"
-          onClick={() => setActiveTab("saved")}
+          onClick={() => setUploadOpen(true)}
         >
-          Saved
-        </button>
-        <button
-          type="button"
-          role="tab"
-          id="upload-banks-tab"
-          aria-selected={activeTab === "upload"}
-          aria-controls="upload-banks-panel"
-          onClick={() => setActiveTab("upload")}
-        >
-          Upload
+          <CloudUpload size={18} />
+          Upload JSON
         </button>
       </div>
       <div className="bank-library-grid">
         <section
           id="saved-banks-panel"
-          role="tabpanel"
-          aria-labelledby="saved-banks-tab"
           tabIndex={0}
-          hidden={activeTab !== "saved"}
         >
-          <h3 id="saved-bank-title">Saved banks</h3>
-          <p className="bank-hint">Browse by exam, test, subject, and topic.</p>
-          {!loading && browserExams.length > 0 && (
+          <h3 id="saved-bank-title">Subjects</h3>
+          <p className="bank-hint">
+            Choose a subject to view its topics. Filter by exam, test and year as needed.
+          </p>
+          {!loading && availableSubjects.length > 0 && (
             <div className="bank-browser">
               {!browseExam ? (
                 <>
-                  <h4>Choose an exam</h4>
+                  <h4>Available subjects</h4>
                   <div
                     className="bank-browser-tags"
                     role="group"
-                    aria-label="Saved exams"
+                    aria-label="Available subjects"
                   >
-                    {browserExams.map((exam) => (
-                      <button
-                        className="bank-tag bank-tag-exam"
-                        key={exam}
-                        type="button"
-                        onClick={() => {
-                          setBrowseExam(exam);
-                          setBrowseStage("");
-                          setBrowseYear("");
-                          setBrowseSubject("");
-                        }}
-                      >
-                        {exam}
-                      </button>
-                    ))}
+                    {availableSubjects.map((subject) => {
+                      const contextCount = availableSubjectContexts.filter(
+                        (context) => context.subject === subject,
+                      ).length;
+                      return (
+                        <button
+                          className="bank-tag bank-tag-subject bank-subject-option"
+                          key={subject}
+                          type="button"
+                          onClick={() => {
+                            const entry = availableSubjectContexts.find(
+                              (context) => context.subject === subject,
+                            );
+                            if (!entry) return;
+                            setBrowseExam(entry.exam);
+                            setBrowseStage(entry.stage);
+                            setBrowseYear(entry.year);
+                            setBrowseSubject(subject);
+                            setSelectedTopicIds([]);
+                          }}
+                        >
+                          <strong>{subject}</strong>
+                          <small>
+                            {contextCount} exam / test / year option
+                            {contextCount === 1 ? "" : "s"}
+                          </small>
+                        </button>
+                      );
+                    })}
                   </div>
                 </>
               ) : (
@@ -726,9 +758,10 @@ export function Library({
                         setBrowseStage("");
                         setBrowseYear("");
                         setBrowseSubject("");
+                        setSelectedTopicIds([]);
                       }}
                     >
-                      Exams
+                      Subjects
                     </button>
                     <span>›</span>
                     <strong>{browseExam}</strong>
@@ -742,6 +775,7 @@ export function Library({
                             setBrowseStage("");
                             setBrowseYear("");
                             setBrowseSubject("");
+                            setSelectedTopicIds([]);
                           }}
                         >
                           {browseStage}
@@ -772,6 +806,7 @@ export function Library({
                               setBrowseStage(stage);
                               setBrowseYear("");
                               setBrowseSubject("");
+                              setSelectedTopicIds([]);
                             }}
                           >
                             {stage}
@@ -780,7 +815,7 @@ export function Library({
                       </div>
                     </>
                   )}
-                  {browseStage && (
+                  {browseStage && !browseSubject && (
                     <div className="bank-setting">
                       <h4 id="saved-bank-year-label">Filter by year</h4>
                       <div
@@ -795,6 +830,7 @@ export function Library({
                           onClick={() => {
                             setBrowseYear("");
                             setBrowseSubject("");
+                            setSelectedTopicIds([]);
                           }}
                         >
                           All years
@@ -808,6 +844,7 @@ export function Library({
                             onClick={() => {
                               setBrowseYear(year);
                               setBrowseSubject("");
+                              setSelectedTopicIds([]);
                             }}
                           >
                             {year === NO_YEAR ? "No year" : year}
@@ -829,7 +866,10 @@ export function Library({
                             className="bank-tag bank-tag-subject"
                             key={subject}
                             type="button"
-                            onClick={() => setBrowseSubject(subject)}
+                            onClick={() => {
+                              setBrowseSubject(subject);
+                              setSelectedTopicIds([]);
+                            }}
                           >
                             {subject}
                           </button>
@@ -839,42 +879,75 @@ export function Library({
                   )}
                   {browseSubject && (
                     <>
-                      <h4>Choose a topic</h4>
-                      <div
-                        className="bank-browser-tags"
-                        role="group"
-                        aria-label="Saved topics"
-                      >
+                      <h4>Topics in {browseSubject}</h4>
+                      {subjectContexts.length > 1 && (
+                        <div className="bank-setting bank-subject-context">
+                          <label htmlFor="bank-subject-context">
+                            Exam, test and year
+                          </label>
+                          <select
+                            id="bank-subject-context"
+                            value={JSON.stringify([browseExam, browseStage, browseYear])}
+                            onChange={(event) => {
+                              const context = subjectContexts.find((entry) =>
+                                JSON.stringify([entry.exam, entry.stage, entry.year]) === event.target.value,
+                              );
+                              if (!context) return;
+                              setBrowseExam(context.exam);
+                              setBrowseStage(context.stage);
+                              setBrowseYear(context.year);
+                              setSelectedTopicIds([]);
+                            }}
+                          >
+                            {subjectContexts.map((context) => (
+                              <option
+                                key={`${context.exam}-${context.stage}-${context.year}`}
+                                value={JSON.stringify([context.exam, context.stage, context.year])}
+                              >
+                                {context.exam} · {context.stage} · {context.year === NO_YEAR ? "No year" : context.year}
+                              </option>
+                            ))}
+                          </select>
+                        </div>
+                      )}
+                      <div className="bank-topic-list bank-selectable-topics">
+                        {browserTopics.map(({ name, topicId, bank }, index) => (
+                          <label
+                            className="bank-topic"
+                            key={`${bank.path || bank.name}:${topicId || name}:${index}`}
+                          >
+                            <input
+                              type="checkbox"
+                              checked={selectedTopicIds.includes(topicId)}
+                              disabled={loadingSaved || !topicId}
+                              onChange={() => toggleSelectedTopic(topicId)}
+                            />
+                            <span>{name}</span>
+                          </label>
+                        ))}
+                      </div>
+                      <p className="bank-hint" aria-live="polite">
+                        {selectedTopicIds.length} topic{selectedTopicIds.length === 1 ? "" : "s"} selected.
+                      </p>
+                      <div className="bank-topic-actions">
                         <button
-                          className="bank-tag bank-tag-all"
+                          className="secondary"
                           type="button"
-                          disabled={
-                            loadingSaved ||
-                            !subjectBanks.some((bank) => bank.path)
-                          }
-                          onClick={openAllTopics}
+                          disabled={loadingSaved || !browserTopics.length}
+                          onClick={openSubjectQuiz}
+                        >
+                          {loadingSaved ? "Loading…" : `Attempt subject (${browserTopics.length} topics)`}
+                        </button>
+                        <button
+                          className="primary"
+                          type="button"
+                          disabled={loadingSaved || !selectedTopicIds.length}
+                          onClick={() => openAllTopics(selectedTopicIds)}
                         >
                           {loadingSaved
                             ? "Loading…"
-                            : `All topics (${browserTopics.length})`}
+                            : `Attempt selected topics (${selectedTopicIds.length})`}
                         </button>
-                        {browserTopics.map(({ name, topicId, bank }) => (
-                          <button
-                            className="bank-tag bank-tag-topic"
-                            key={`${bank.path || bank.name}:${topicId || name}`}
-                            type="button"
-                            disabled={loadingSaved}
-                            onClick={() =>
-                              openSavedBank(bank, {
-                                subject: browseSubject,
-                                topic: name,
-                                topicId,
-                              })
-                            }
-                          >
-                            {name}
-                          </button>
-                        ))}
                       </div>
                     </>
                   )}
@@ -895,26 +968,145 @@ export function Library({
               {error}
             </p>
           )}
-          {!loading && !browserExams.length && !error && (
+          {!loading && !availableSubjects.length && !error && (
             <p className="bank-hint">
               No saved banks yet. Upload a JSON bank to create one.
             </p>
           )}
         </section>
-        <form
-          id="upload-banks-panel"
-          className="bank-upload"
-          role="tabpanel"
-          aria-labelledby="upload-banks-tab"
-          tabIndex={0}
-          hidden={activeTab !== "upload"}
-          onSubmit={saveUpload}
-        >
-          <h3>Upload JSON files</h3>
+      </div>
+      <dialog
+        ref={uploadDialogRef}
+        className="bank-upload-dialog"
+        aria-labelledby="bank-upload-title"
+        onClose={() => setUploadOpen(false)}
+        onCancel={() => setUploadOpen(false)}
+      >
+        <div className="bank-upload-dialog-content">
+          <div className="bank-upload-dialog-heading">
+            <h2 id="bank-upload-title">Upload question bank JSON</h2>
+            <button
+              className="icon"
+              type="button"
+              aria-label="Close upload dialog"
+              onClick={() => setUploadOpen(false)}
+            >
+              <X size={20} />
+            </button>
+          </div>
+          <details className="bank-upload-instructions" open>
+            <summary>JSON upload instructions and examples</summary>
+            <div className="bank-upload-instructions-body">
+              <p>
+                Upload one or more UTF-8 <code>.json</code> files. A file may
+                contain one topic, a list of topics for one subject, or multiple
+                subjects with their topics. After choosing files, select which
+                subjects and topics to save; all are selected by default.
+              </p>
+              <ol>
+                <li>Choose an exam and test/stage for each file.</li>
+                <li>
+                  For a topics-only or questions-only file, choose the subject.
+                  Files that already include their subject keep it from JSON.
+                </li>
+                <li>
+                  Each question needs bilingual question text, 2–4 options and
+                  one correct option letter (<code>A</code>–<code>D</code>).
+                  English and Hindi can be plain strings or{" "}
+                  <code>{'{"en":"...","hi":"..."}'}</code> objects.
+                </li>
+                <li>
+                  IDs, labels, explanations and the year tag are optional.
+                  You may select multiple files and apply shared settings to
+                  them before saving.
+                </li>
+              </ol>
+              <p>Topics-only file example (choose exam, stage and subject here):</p>
+              <pre><code>{`{
+  "topics": [
+    {
+      "name": { "en": "Algebra", "hi": "बीजगणित" },
+      "questions": [
+        {
+          "question": { "en": "What is 2 + 2?", "hi": "2 + 2 कितना है?" },
+          "options": [
+            { "key": "A", "en": "3", "hi": "३" },
+            { "key": "B", "en": "4", "hi": "४" }
+          ],
+          "answer": "B",
+          "explanation": { "en": "Add the numbers.", "hi": "संख्याओं को जोड़ें।" }
+        }
+      ]
+    }
+  ]
+}`}</code></pre>
+              <p>
+                A complete file can contain multiple subjects; each subject has
+                topics, and each topic has questions:
+              </p>
+              <pre><code>{`{
+  "subjects": [
+    {
+      "name": { "en": "Mathematics", "hi": "गणित" },
+      "topics": [
+        {
+          "name": { "en": "Algebra", "hi": "बीजगणित" },
+          "questions": [
+            {
+              "question": { "en": "What is 2 + 2?", "hi": "2 + 2 कितना है?" },
+              "options": [
+                { "en": "3", "hi": "३" },
+                { "en": "4", "hi": "४" }
+              ],
+              "answer": "B"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}`}</code></pre>
+              <p>
+                You can also upload a single <code>questions</code> array (one
+                mixed topic) or a standalone topic file. In either case, the
+                exam, stage, subject and year can be selected in the form.
+              </p>
+              <pre><code>{`{
+  "exam": "rrb-je",
+  "stage": "cbt-1",
+  "subject": { "id": "mathematics", "en": "Mathematics", "hi": "गणित" },
+  "topic": { "id": "algebra", "en": "Algebra", "hi": "बीजगणित" },
+  "questions": [
+    {
+      "title": { "en": "What is 2 + 2?", "hi": "2 + 2 कितना है?" },
+      "options": [
+        { "key": "A", "en": "3", "hi": "३" },
+        { "key": "B", "en": "4", "hi": "४" }
+      ],
+      "answers": ["B"]
+    }
+  ]
+}`}</code></pre>
+              <p>
+                Question prompts accept <code>question</code>, <code>text</code>,
+                <code>prompt</code> or <code>title</code>. The correct choice
+                accepts <code>answer</code>, <code>correctAnswer</code> or a
+                one-item <code>answers</code> array. IDs and labels are generated
+                if omitted. Explanations are optional. Each saved subject is
+                stored separately, and repeated uploads get the next numbered
+                filename. The optional year tag can filter banks later.
+              </p>
+            </div>
+          </details>
           <p className="bank-hint">
             Choose the exam, stage, subject and year separately for each file.
             Values found in a file are preselected.
           </p>
+          <form
+            id="upload-banks-panel"
+            className="bank-upload"
+            onSubmit={saveUpload}
+          >
           <details className="bank-exam-management">
             <summary>Manage exam list</summary>
             <p className="bank-hint">
@@ -1387,8 +1579,9 @@ export function Library({
                 ? `Save ${uploads.length} files to Library`
                 : "Save to Library"}
           </button>
-        </form>
-      </div>
+          </form>
+        </div>
+      </dialog>
     </section>
   );
 }

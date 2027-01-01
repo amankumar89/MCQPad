@@ -477,9 +477,12 @@ td span{vertical-align:middle}
 .bank-heading{display:flex;align-items:center;flex-wrap:wrap;gap:1rem;padding-bottom:1.4rem;border-bottom:1px solid var(--line)}
 .bank-heading>svg{width:28px;height:28px;color:var(--green)}
 .bank-heading p{margin-top:.3rem}
-.bank-library-tabs{display:flex;gap:.4rem;border-bottom:1px solid var(--line);margin-top:1.25rem}
-.bank-library-tabs button{border:0;border-bottom:2px solid transparent;background:transparent;padding:.65rem 1rem;color:var(--hint);font:inherit;font-weight:580;cursor:pointer}
-.bank-library-tabs button[aria-selected="true"]{border-bottom-color:var(--accent);color:var(--accent)}
+.bank-upload-open{margin-left:auto;display:flex;align-items:center;gap:.5rem}
+.bank-subject-option{display:grid;gap:.2rem;text-align:left}
+.bank-subject-option small{font-size:.76rem;font-weight:500;opacity:.8}
+.bank-selectable-topics{margin-top:1rem}
+.bank-topic-actions{display:flex;flex-wrap:wrap;gap:.65rem;margin-top:1rem}
+.bank-topic-actions button{flex:1 1 14rem}
 .bank-library-grid{display:block;padding-top:1.5rem}
 .bank-library-grid h3,.bank-upload>h3{font-size:1.02rem;font-weight:650;margin-bottom:.75rem}
 .bank-browser{margin-top:1rem}
@@ -513,6 +516,18 @@ td span{vertical-align:middle}
 .bank-upload-file-fields .bank-setting{min-width:0;margin-top:.85rem}
 .bank-upload-file-fields select{width:100%}
 .bank-upload-sections{border:0;border-top:1px solid var(--line);margin:1rem 0 0;padding:1rem 0 0}
+.bank-upload-dialog{width:min(980px,calc(100% - 1.5rem));max-height:92dvh}
+.bank-upload-dialog-content{padding:1.5rem}
+.bank-upload-dialog-heading{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.bank-upload-dialog-heading h2{font-size:1.25rem}
+.bank-upload-dialog .bank-upload{border:0;padding:1rem 0 0}
+.bank-upload-instructions{margin:1rem 0;border:1px solid var(--line);border-radius:.7rem;padding:.8rem}
+.bank-upload-instructions summary{font-weight:650;cursor:pointer}
+.bank-upload-instructions-body{max-height:35dvh;overflow:auto;padding-right:.3rem}
+.bank-upload-instructions-body p,.bank-upload-instructions-body li{font-size:.86rem;line-height:1.6}
+.bank-upload-instructions-body ol{padding-left:1.3rem}
+.bank-upload-instructions-body pre{overflow:auto;border-radius:.5rem;background:var(--light);padding:.8rem;font-size:.78rem}
+.bank-upload-instructions-body code{overflow-wrap:anywhere}
 .bank-upload-sections legend{font-size:.92rem;font-weight:600;padding-right:.5rem}
 .bank-upload-section-actions{display:flex;gap:1rem;margin:.25rem 0 .75rem}
 .bank-upload-subject{border-top:1px solid var(--line);padding:.75rem 0}

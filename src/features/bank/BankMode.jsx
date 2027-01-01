@@ -4,7 +4,6 @@ import {
   combineTopicBanks,
   normalizeBank,
   orderQuestions,
-  localizedText,
 } from "./model.js";
 import { createAttemptTimer } from "../../shared/attemptTimer.js";
 import { readBankAttempt, BANK_SESSION } from "./session.js";
@@ -80,36 +79,26 @@ export function BankMode({
     );
   }, [banks, error, initialTarget, loading]);
 
-  async function loadBank(name, alreadyNormalized, selection = null) {
-    setError("");
-    try {
-      const bank = alreadyNormalized
-        ? alreadyNormalized
-        : normalizeBank((await requestBank(name)).bank);
-      const selectedTopic = selection?.topicId
-        ? bank.subjects.flatMap((subject) => subject.topics)
-          .find((topic) => topic.id === selection.topicId)
-        : bank.subjects[0]?.topics[0];
-      const topicName = selectedTopic?.name;
-      const displayName = localizedText(topicName, "English") ||
-        banks.find((item) => item.path === name)?.name ||
-        name;
-      setActive({ name: displayName, bank, selection });
-      setStage("setup");
-    } catch (reason) {
-      setError(userMessage(reason, "We couldn't open that question bank. Refresh the list and try again."));
-    }
-  }
-
-  async function loadAllTopics(paths, category) {
+  async function loadAllTopics(paths, category, topicIds = null) {
     setError("");
     try {
       const banks = await Promise.all(paths.map(async (path) =>
         normalizeBank((await requestBank(path)).bank),
       ));
-      const bank = combineTopicBanks(banks, category, category.subject);
+      const combined = combineTopicBanks(banks, category, category.subject);
+      const bank = topicIds
+        ? {
+          ...combined,
+          subjects: combined.subjects.map((subject) => ({
+            ...subject,
+            topics: subject.topics.filter((topic) => topicIds.includes(topic.id)),
+          })).filter((subject) => subject.topics.length),
+        }
+        : combined;
+      if (!bank.subjects.length)
+        throw new Error("Choose at least one saved topic to start a quiz.");
       setActive({
-        name: `${category.subject} — All topics`,
+        name: `${category.subject} — ${topicIds ? "Selected topics" : "All topics"}`,
         bank,
         selection: { subject: category.subject },
       });
@@ -203,7 +192,7 @@ export function BankMode({
             <button className="link" onClick={onBack}>Home</button>
           </div>
           <Library banks={banks} exams={exams} setExams={setExams} loading={loading}
-            refresh={refresh} loadBank={loadBank} loadAllTopics={loadAllTopics} error={error} />
+            refresh={refresh} loadAllTopics={loadAllTopics} error={error} />
         </main>
       )}
       {persistenceError && <p className="error bank-persistence-error" role="alert">{persistenceError}</p>}
