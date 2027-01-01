@@ -24,7 +24,7 @@ export function Home({
         <ModeCard
           icon={Library}
           title="Question Bank"
-          description="Browse bilingual questions or upload your own JSON banks."
+          description="Upload your own bilingual JSON question banks."
           onClick={onQuestionBank}
         />
         <ModeCard
