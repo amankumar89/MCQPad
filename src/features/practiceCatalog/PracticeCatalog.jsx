@@ -1,6 +1,5 @@
 import { useEffect, useState } from "react";
 import { BookOpenText } from "lucide-react";
-import { SUBJECT_PRESETS } from "../../../shared/questionBankConstants.js";
 import { mergeSubjects } from "./model.js";
 import { loadPracticeCatalog } from "./services/practiceCatalogApi.js";
 
@@ -12,11 +11,11 @@ export function PracticeCatalog({ onHome, onStartPractice }) {
 
   useEffect(() => {
     let active = true;
-    loadPracticeCatalog().then(({ subjects: savedSubjects, bankSubjects = [] }) => {
+    loadPracticeCatalog().then(({ subjects: savedSubjects, presets = [], bankSubjects = [] }) => {
       if (!active) return;
       const merged = mergeSubjects(
         savedSubjects,
-        SUBJECT_PRESETS.map((name) => ({ name, topics: [] })),
+        presets.map((name) => ({ name, topics: [] })),
         bankSubjects,
       );
       setSubjects(merged);

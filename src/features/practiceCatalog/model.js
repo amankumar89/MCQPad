@@ -63,6 +63,47 @@ export function addTopic(subjects, subjectName, topicName) {
     : item);
 }
 
+export function parseMultipleTopicNames(value) {
+  if (typeof value !== "string" || !value.trim())
+    throw new Error("Enter topic names separated by commas.");
+  const topics = value.split(",").map((topic) => topic.trim());
+  if (topics.length < 2 || topics.some((topic) => !topic))
+    throw new Error("Use at least two topic names separated by commas, without empty names.");
+  return topics;
+}
+
+export function addTopics(subjects, subjectName, topicNames) {
+  if (!Array.isArray(topicNames) || !topicNames.length)
+    throw new Error("Choose at least one topic to add.");
+  const subject = subjects.find((item) => nameKey(item.name) === nameKey(subjectName));
+  if (!subject) throw new Error("Choose an existing subject.");
+  const topics = [...subject.topics];
+  const topicKeys = new Set(topics.map(nameKey));
+  for (const value of topicNames) {
+    const topic = normalizedName(value);
+    if (!topic) throw new Error("Every topic needs a name.");
+    const key = nameKey(topic);
+    if (!topicKeys.has(key)) {
+      topicKeys.add(key);
+      topics.push(topic);
+    }
+  }
+  return subjects.map((item) => item === subject ? { ...item, topics } : item);
+}
+
+export function removeSubject(subjects, subjectName) {
+  const key = nameKey(subjectName);
+  return subjects.filter((subject) => nameKey(subject.name) !== key);
+}
+
+export function removeTopic(subjects, subjectName, topicName) {
+  const subjectKey = nameKey(subjectName);
+  const topicKey = nameKey(topicName);
+  return subjects.map((subject) => nameKey(subject.name) === subjectKey
+    ? { ...subject, topics: subject.topics.filter((topic) => nameKey(topic) !== topicKey) }
+    : subject);
+}
+
 export function moveTopic(subjects, subjectName, index, offset) {
   const subject = subjects.find((item) => nameKey(item.name) === nameKey(subjectName));
   const destination = index + offset;

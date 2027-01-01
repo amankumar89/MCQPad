@@ -84,7 +84,7 @@ For a topics-only upload, use this shape after choosing the exam, test/stage and
 
 ## Practice subjects
 
-Practice is a read-only browser for existing subjects and their unique topics. Add subjects and topics manually from the Upload screen; upload question-bank JSON there as well. The subject/topic catalog is saved to `data/practice-topics.json` in the configured GitHub repository. Duplicate topic names within a subject are prevented.
+Practice is a read-only browser for existing subjects and their unique topics. Add subjects and topics manually from the Upload screen; upload question-bank JSON there as well. Topic entry supports a single name or multiple comma-separated names. Multiple mode requires at least two names; duplicate topic names within the selected subject are skipped. Subjects and topics without saved question banks can be deleted after confirmation. The subject/topic catalog is saved to `data/practice-topics.json` in the configured GitHub repository.
 
 ## OMR Sheet practice
 

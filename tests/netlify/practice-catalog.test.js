@@ -10,10 +10,11 @@ function githubResponse(payload, status = 200) {
   });
 }
 
-function mockGitHub(t) {
+function mockGitHub(t, extraFiles = []) {
   const files = new Map([
     ["data/index.json", JSON.stringify({})],
     ["data/exam-stages.json", JSON.stringify({})],
+    ...extraFiles,
   ]);
   const originalFetch = globalThis.fetch;
   const originalEnv = Object.fromEntries(
@@ -32,14 +33,25 @@ function mockGitHub(t) {
       files.set(path, decodeContent(JSON.parse(options.body).content));
       return githubResponse({ content: { sha: `updated-${path}` } });
     }
-    if (!files.has(path)) return githubResponse(null, 404);
     const content = files.get(path);
-    return githubResponse({
-      content: encodeContent(content),
-      encoding: "base64",
-      sha: `sha-${path}`,
-      size: Buffer.byteLength(content),
-    });
+    if (content !== undefined)
+      return githubResponse({
+        content: encodeContent(content),
+        encoding: "base64",
+        sha: `sha-${path}`,
+        size: Buffer.byteLength(content),
+      });
+    const prefix = path ? `${path.replace(/\/$/, "")}/` : "";
+    const children = new Map();
+    for (const filePath of files.keys()) {
+      if (!filePath.startsWith(prefix)) continue;
+      const remainder = filePath.slice(prefix.length);
+      const [name, ...rest] = remainder.split("/");
+      children.set(name, rest.length ? "dir" : "file");
+    }
+    return children.size
+      ? githubResponse([...children].map(([name, type]) => ({ name, type })))
+      : githubResponse(null, 404);
   };
   t.after(() => {
     globalThis.fetch = originalFetch;
@@ -72,4 +84,58 @@ test("saves the ordered subject-topic catalog under data and rejects duplicate t
     subjects: [{ name: "Mathematics", topics: ["Algebra", " algebra "] }],
   });
   assert.equal(duplicate.status, 400);
+});
+
+test("provides preset subjects until a catalog has been saved", async (t) => {
+  mockGitHub(t);
+  const response = await request("GET");
+  const data = await response.json();
+  assert.equal(response.status, 200);
+  assert.ok(data.presets.includes("Mathematics"));
+});
+
+test("keeps an empty-question subject deleted after the catalog is reloaded", async (t) => {
+  const files = mockGitHub(t, [
+    ["data/practice-topics.json", JSON.stringify({
+      subjects: [{ name: "Mathematics", topics: ["Old topic"] }],
+    })],
+  ]);
+  const removed = await request("PUT", { subjects: [] });
+  assert.equal(removed.status, 200);
+  assert.deepEqual(JSON.parse(files.get("data/practice-topics.json")), { subjects: [] });
+
+  const reloaded = await request("GET");
+  const data = await reloaded.json();
+  assert.deepEqual(data.subjects, []);
+  assert.deepEqual(data.presets, []);
+});
+
+test("rejects deletion of subjects and topics with saved bank questions", async (t) => {
+  const bankIndex = {
+    "rrb-je": {
+      "cbt-1": {
+        mathematics: {
+          algebra: {
+            path: "rrb-je/cbt-1/mathematics/algebra.json",
+            topicName: { en: "Algebra", hi: "" },
+            subjectName: { en: "Mathematics", hi: "" },
+          },
+        },
+      },
+    },
+  };
+  mockGitHub(t, [
+    ["data/index.json", JSON.stringify(bankIndex)],
+    ["data/practice-topics.json", JSON.stringify({
+      subjects: [{ name: "Mathematics", topics: ["Algebra", "Geometry"] }],
+    })],
+    ["data/rrb-je/cbt-1/mathematics/algebra.json", "{}"],
+  ]);
+  const deleteTopic = await request("PUT", {
+    subjects: [{ name: "Mathematics", topics: ["Geometry"] }],
+  });
+  assert.equal(deleteTopic.status, 409);
+
+  const deleteSubject = await request("PUT", { subjects: [] });
+  assert.equal(deleteSubject.status, 409);
 });
