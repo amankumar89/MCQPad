@@ -7,6 +7,8 @@ import { TailwindElement } from '../../shared/styles/tailwindComponents.js'
 import { isValidTimerMinutes } from "../../shared/attemptTimer.js";
 import { TimerSelector } from "../../shared/AttemptTimer.jsx";
 import { Loader } from "../../shared/Loader.jsx";
+import { findMatchingBankSummaries, normalizeBank } from "../bank/model.js";
+import { listBanks, loadBank } from "../bank/services/banksApi.js";
 
 export function PracticeCatalog({
   onHome,
@@ -27,6 +29,7 @@ export function PracticeCatalog({
   const [questionCountMode, setQuestionCountMode] = useState("all");
   const [customQuestionCount, setCustomQuestionCount] = useState("");
   const [countTried, setCountTried] = useState(false);
+  const [availableQuestionCount, setAvailableQuestionCount] = useState(0);
 
   useEffect(() => {
     let active = true;
@@ -52,12 +55,66 @@ export function PracticeCatalog({
       setActivePractice({ savedAttempt: initialSavedAttempt });
   }, [initialSavedAttempt]);
 
+  useEffect(() => {
+    let active = true;
+    if (!activitySetup) {
+      setAvailableQuestionCount(0);
+      return undefined;
+    }
+    setAvailableQuestionCount(0);
+    (async () => {
+      try {
+        const data = await listBanks();
+        if (!Array.isArray(data.banks)) return;
+        const matches = findMatchingBankSummaries(data.banks, activitySetup);
+        const uniqueMatches = [...new Map(
+          matches.map((item) => [item.path || item.name, item]),
+        ).values()];
+        const questionIds = new Set();
+        const subjectKey = activitySetup.subjectName.trim().toLocaleLowerCase();
+        const topicKeys = new Set(activitySetup.topicNames.map((name) =>
+          String(name).trim().toLocaleLowerCase()));
+        await Promise.all(uniqueMatches.map(async (item) => {
+          const loaded = item.path
+            ? normalizeBank((await loadBank(item.path)).bank)
+            : normalizeBank(item);
+          for (const subject of loaded.subjects || []) {
+            const subjectName = typeof subject.name === "object"
+              ? subject.name.en || subject.name.name || ""
+              : subject.name;
+            if (String(subjectName).trim().toLocaleLowerCase() !== subjectKey) continue;
+            for (const topic of subject.topics || []) {
+              const topicName = typeof topic.name === "object"
+                ? topic.name.en || topic.name.name || ""
+                : topic.name;
+              if (!topicKeys.has(String(topicName).trim().toLocaleLowerCase())) continue;
+              for (const question of topic.questions || []) {
+                if (question?.id) questionIds.add(question.id);
+              }
+            }
+          }
+        }));
+        if (active) setAvailableQuestionCount(questionIds.size);
+      } catch {
+        if (active) setAvailableQuestionCount(0);
+      }
+    })();
+    return () => { active = false; };
+  }, [activitySetup]);
+
   const currentSubject = subjects.find((subject) => subject.name === selectedSubject);
   const selectedQuestionCount = questionCountMode === "all"
     ? "all"
     : customQuestionCount;
+  const customCountError = questionCountMode !== "custom"
+    ? ""
+    : !/^[1-9]\d*$/.test(customQuestionCount)
+      ? "Enter a whole number greater than zero."
+      : availableQuestionCount > 0 && Number(customQuestionCount) > availableQuestionCount
+        ? `Only ${availableQuestionCount} questions are available.`
+        : "";
   const startQuiz = () => {
-    if (questionCountMode === "custom" && !/^[1-9]\d*$/.test(customQuestionCount)) {
+    if (customCountError) {
       setCountTried(true);
       return;
     }
@@ -75,7 +132,7 @@ export function PracticeCatalog({
     });
   };
   const startExplore = () => {
-    if (questionCountMode === "custom" && !/^[1-9]\d*$/.test(customQuestionCount)) {
+    if (customCountError) {
       setCountTried(true);
       return;
     }
@@ -139,25 +196,28 @@ export function PracticeCatalog({
             </div>
           </div>
           <fieldset className="practice-topic-mode practice-question-count">
-            <legend>How many questions?</legend>
-            <label>
+            <legend>Question count{availableQuestionCount > 0 && <span className="practice-total-count"> · Total: {availableQuestionCount}</span>}</legend>
+            <label className="practice-count-option">
               <input type="radio" name="practice-question-count" value="all"
                 checked={questionCountMode === "all"}
                 onChange={() => { setQuestionCountMode("all"); setCountTried(false); }}/>
-              All questions
+              <span><strong>All questions</strong><small>{availableQuestionCount ? `${availableQuestionCount} available` : "Use every available question"}</small></span>
             </label>
-            <label>
+            <label className="practice-count-option">
               <input type="radio" name="practice-question-count" value="custom"
                 checked={questionCountMode === "custom"}
                 onChange={() => setQuestionCountMode("custom")}/>
-              Custom
+              <span><strong>Custom count</strong><small>Choose a smaller set</small></span>
             </label>
             {questionCountMode === "custom" && <div className="bank-setting practice-custom-count">
               <label htmlFor="catalog-question-count">Question count</label>
-              <input id="catalog-question-count" type="text" inputMode="numeric"
-                value={customQuestionCount} placeholder="Enter a whole number"
-                onChange={(event) => setCustomQuestionCount(event.target.value.trim())}/>
-              {countTried && <p className="error" role="alert">Enter a whole number greater than zero.</p>}
+              <input id="catalog-question-count" type="number" inputMode="numeric" min="1"
+                max={availableQuestionCount || undefined} step="1"
+                value={customQuestionCount} placeholder={availableQuestionCount ? `1–${availableQuestionCount}` : "Enter a whole number"}
+                onChange={(event) => setCustomQuestionCount(event.target.value)}
+                aria-invalid={countTried && !!customCountError}/>
+              {(countTried || customCountError) && customCountError &&
+                <p className="error" role="alert">{customCountError}</p>}
             </div>}
           </fieldset>
           <TimerSelector value={timerMinutes} onChange={setTimerMinutes}

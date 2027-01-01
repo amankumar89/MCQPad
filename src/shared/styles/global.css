@@ -2970,13 +2970,58 @@ td span {
   border-top: 1px solid var(--line);
   padding-top: 1rem;
 }
+.practice-total-count {
+  display: inline;
+  margin: 0;
+  color: var(--soft);
+  font-size: 0.88rem;
+}
+.practice-total-count strong {
+  margin-left: 0.25rem;
+  color: var(--text);
+}
+.practice-question-count {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.65rem;
+}
+.practice-question-count legend {
+  grid-column: 1 / -1;
+}
+.practice-count-option {
+  min-height: 72px;
+  align-items: center;
+  gap: 0.65rem !important;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--white);
+  padding: 0.75rem;
+  cursor: pointer;
+}
+.practice-count-option:has(input:checked) {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 2px var(--accent-soft);
+}
+.practice-count-option input {
+  flex: 0 0 auto;
+}
+.practice-count-option span {
+  display: grid;
+  gap: 0.12rem;
+}
+.practice-count-option small {
+  color: var(--hint);
+  font-size: 0.76rem;
+  font-weight: 500;
+}
 .practice-question-count .practice-custom-count {
   width: 100%;
-  margin-top: 0.75rem;
+  grid-column: 1 / -1;
+  margin-top: 0.1rem;
 }
 .practice-custom-count input {
   width: 100%;
-  max-width: 20rem;
+  max-width: 28rem;
   margin-top: 0.45rem;
 }
 .practice-topic-format {
@@ -4242,6 +4287,12 @@ dialog {
   }
   .bank-score strong {
     font-size: 1.7rem;
+  }
+  .practice-question-count {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .practice-count-option {
+    min-height: 64px;
   }
 }
 
