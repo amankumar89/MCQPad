@@ -1,7 +1,7 @@
 {
   "version": 1,
   "catalogExists": true,
-  "catalogSha": "de3047195757b8e6b6249687a0492cd6707985a6",
+  "catalogSha": "6ac64fe59fa97f4422200cae89987b92099e505b",
   "subjects": [
     {
       "name": "Mathematics",
@@ -54,7 +54,9 @@
     },
     {
       "name": "Computer",
-      "topics": []
+      "topics": [
+        "Basics"
+      ]
     },
     {
       "name": "Environment",
