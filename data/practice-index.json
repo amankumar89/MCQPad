@@ -99,6 +99,11 @@
         {
           "name": "Multiplication Tables",
           "path": "question-banks/mathematics.json"
+        },
+        {
+          "name": "Mensuration Formulas",
+          "path": "question-banks/mathematics.json",
+          "updatedAt": "2027-01-01T12:42:24.497Z"
         }
       ]
     },
