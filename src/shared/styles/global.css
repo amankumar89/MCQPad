@@ -2216,6 +2216,16 @@ td span {
 .bank-upload-instructions-body ol {
   padding-left: 1.3rem;
 }
+.bank-upload-format-actions {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 0.5rem;
+}
+.bank-copy-format {
+  min-height: 34px;
+  padding: 0.35rem 0.65rem;
+  font-size: 0.75rem;
+}
 .bank-upload-instructions-body pre {
   overflow: auto;
   border-radius: 0.5rem;
