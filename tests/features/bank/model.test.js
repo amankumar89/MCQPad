@@ -1,6 +1,6 @@
 import {test} from 'node:test'
 import assert from 'node:assert/strict'
-import {combineTopicBanks, findMatchingBankSummaries, normalizeBank, orderQuestions, summarizeAttempt, localizedText, SUBJECT_PRESETS, MIXED_TOPIC, serializeTopicBank, serializeSubjectBank, topicBankPath, omitWithdrawnQuestions} from '../../../src/features/bank/model.js'
+import {combineTopicBanks, findMatchingBankSummaries, normalizeBank, orderQuestions, summarizeAttempt, localizedText, SUBJECT_PRESETS, MIXED_TOPIC, serializeQuestionTopic, serializeTopicBank, serializeSubjectBank, topicBankPath, omitWithdrawnQuestions} from '../../../src/features/bank/model.js'
 import {EXAM_PRESETS, EXAM_STAGE_PRESETS} from '../../../shared/questionBankConstants.js'
 
 test('normalizes bilingual bank text, generated IDs, labels, and option keys',()=>{
@@ -160,6 +160,37 @@ test('normalizes and serializes a standalone bilingual topic bank at its folder 
   assert.equal(topicBankPath(serialized),'rrb-je/cbt-1/mathematics/number-system.json')
   assert.deepEqual(serialized,source)
   assert.throws(()=>normalizeBank({...source,questions:[{...source.questions[0],answers:['A','B']}]}),/exactly one correct option/)
+})
+
+test('normalizes subject-only question banks and serializes a selected subject/topic assignment',()=>{
+  const uploaded=normalizeBank({
+    subjects:[{
+      name:'Mathematics',
+      topics:[{
+        name:'Algebra',
+        questions:[{
+          question:{en:'What is 2 + 2?',hi:'2 + 2 कितना है?'},
+          options:[{en:'3',hi:'३'},{en:'4',hi:'४'}],
+          answer:'B'
+        }]
+      }]
+    }]
+  })
+  const payload=serializeQuestionTopic(
+    'Mathematics',
+    'Algebra',
+    uploaded.subjects[0].topics[0].questions
+  )
+  const restored=normalizeBank({
+    subject:payload.subject,
+    topics:[{...payload.topic,questions:payload.questions}]
+  })
+
+  assert.equal(payload.subject.id,'mathematics')
+  assert.equal(payload.topic.id,'algebra')
+  assert.equal(restored.subjects[0].topics[0].name.en,'Algebra')
+  assert.equal(restored.subjects[0].topics[0].questions[0].answer,'B')
+  assert.equal(restored.subjects[0].topics[0].questions[0].text.hi,'2 + 2 कितना है?')
 })
 
 test('finds saved bank summaries for a practice subject and topic selection',()=>{

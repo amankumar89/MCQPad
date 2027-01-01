@@ -111,6 +111,44 @@ export function serializeSubjectBank(exam, stage, subject) {
   };
 }
 
+export function serializeQuestionTopic(subjectName, topicName, questions) {
+  const toLocalized = (value) => ({
+    en: value?.en || "",
+    hi: value?.hi || "",
+  });
+  const generatedId = (value, prefix) => {
+    const slug = topicBankId(value);
+    if (slug) return slug;
+    let hash = 2166136261;
+    for (const character of String(value)) {
+      hash = Math.imul(hash ^ character.codePointAt(0), 16777619);
+    }
+    return `${prefix}-${(hash >>> 0).toString(36)}`;
+  };
+  return {
+    subject: {
+      id: generatedId(subjectName, "subject"),
+      en: subjectName,
+      hi: "",
+    },
+    topic: {
+      id: generatedId(topicName, "topic"),
+      name: { en: topicName, hi: "" },
+    },
+    questions: questions.map((question) => ({
+      id: question.id,
+      label: question.label,
+      title: toLocalized(question.text),
+      options: question.options.map((option) => ({
+        key: option.key,
+        ...toLocalized(option.text),
+      })),
+      answers: [question.answer],
+      explanation: toLocalized(question.explanation),
+    })),
+  };
+}
+
 export function omitWithdrawnQuestions(input) {
   let omitted = 0;
   const visit = (value) => {
@@ -237,6 +275,28 @@ function normalizeOptions(value, path) {
 }
 
 export function normalizeBank(input, selectedCategory) {
+  if (
+    input && typeof input === "object" && !Array.isArray(input) &&
+    input.subject && typeof input.subject === "object" &&
+    !input.exam && !input.stage && Array.isArray(input.topics)
+  ) {
+    return normalizeBank({
+      subjects: [{
+        id: input.subject.id,
+        name: input.subject,
+        topics: input.topics.map((topic) => ({
+          ...topic,
+          questions: topic?.questions?.map((question) => ({
+            ...question,
+            question: question.title,
+            answer: Array.isArray(question.answers) && question.answers.length === 1
+              ? question.answers[0]
+              : undefined,
+          })),
+        })),
+      }],
+    });
+  }
   if (
     input && typeof input === "object" && !Array.isArray(input) &&
     typeof input.exam === "string" && typeof input.stage === "string" &&

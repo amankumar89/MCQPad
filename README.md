@@ -15,72 +15,36 @@ For a Git-based deployment, put the extracted MCQPad project files at the reposi
 | `GITHUB_REPO` | The repository name |
 | `GITHUB_BRANCH` | The branch where banks should be saved |
 
-Keep the token only in Netlify's environment settings; it is never included in client code. Each subject bank is saved as `data/<exam>/<stage>/<subject>/001-<subject>.json` and contains all topics for that subject. Later uploads for the same subject are saved separately as `002-<subject>.json`, `003-<subject>.json`, and so on. Existing unnumbered files remain supported and are left unchanged. Saved-bank summaries come from `data/index.json`, which is updated whenever a bank is uploaded. Keep the index in sync when manually adding, moving, or deleting bank files; the next list request also removes index entries whose files no longer exist. If the index is missing, the first list request or upload rebuilds it from existing data folders. Available exams and stages come from `data/exam-stages.json`, and removing an exam updates that catalog after confirming it has no saved banks. Restore the default exam list from the Upload screen. Subjects and manually added topics are saved in `data/practice-topics.json`. Attempts are saved separately under `data/attempt-history/` only after the user confirms; there is no application-level attempt-count limit.
+Keep the token only in Netlify's environment settings; it is never included in client code. Existing exam/stage subject banks remain under `data/<exam>/<stage>/<subject>/`; new question-only uploads are grouped by subject under `data/question-banks/<subject-id>.json`. The existing `data/index.json` continues to index legacy exam/stage banks. Subjects and manually managed topics are saved in `data/practice-topics.json`. Attempts are saved separately under `data/attempt-history/` only after the user confirms; there is no application-level attempt-count limit.
 
 ## Question Bank JSON
 
-Organize banks as **Exam → Test/stage → Subject → Topic**. The available exams are RRB-JE, RRB-NTPC Graduate, RRB-NTPC Undergraduate, RRB-ALP, RRB-Technician, RRB-Section-Controller and RRB Group D. CBT-1 and CBT-2 are available for both NTPC categories, along with the stages used by the other exams; add a custom stage, subject or topic while uploading. Question Bank opens with the saved subjects; choose a subject to select individual topics or attempt the whole subject. The Upload JSON button opens an upload dialog with JSON formats, examples and file selection.
+Question Bank practice is organized by **Subject → Topic → Questions**, independently of Exam Stages. Each uploaded JSON file contains questions only and is assigned to one subject and one topic; use separate files when questions belong to different topics. Upload one or more files, set a subject/topic per file, or set the parent selectors and apply the same assignment to all files. Subjects and existing topics come from the Practice catalog. A new topic can be added during upload; topic names are kept unique within each subject. Further files assigned to an existing subject/topic append their questions to that topic rather than creating duplicate topics.
 
-The subject choices are maintained in `data/subjects.json` in the requested display order. Custom subjects can still be added while uploading.
-
-Every subject file contains one subject and its topics. `exam`, `stage`, `subject.id` and each `topic.id` are lowercase IDs; localized names and question text are used for display. Each question has one correct answer in its `answers` array:
+Use this shape for each questions-only file. Bilingual text uses `{ "en": "...", "hi": "..." }`; plain strings are also accepted. Each question needs 2–4 options and one correct option letter (`A`–`D`):
 
 ```json
 {
-  "exam": "rrb-je",
-  "stage": "cbt-1",
-  "subject": { "id": "mathematics", "en": "Mathematics", "hi": "गणित" },
-  "topics": [
+  "questions": [
     {
-      "id": "number-system",
-      "name": { "en": "Number System", "hi": "संख्या पद्धति" },
-      "questions": [
-        {
-          "id": "je-cbt1-math-ns-001",
-          "label": "Q1",
-          "title": { "en": "What is 2 + 2?", "hi": "2 + 2 कितना है?" },
-          "options": [
-            { "key": "A", "en": "2", "hi": "२" },
-            { "key": "B", "en": "3", "hi": "३" },
-            { "key": "C", "en": "4", "hi": "४" },
-            { "key": "D", "en": "5", "hi": "५" }
-          ],
-          "answers": ["C"],
-          "explanation": { "en": "Add both values.", "hi": "दोनों संख्याओं को जोड़ें।" }
-        }
-      ]
+      "question": { "en": "What is 2 + 2?", "hi": "2 + 2 कितना है?" },
+      "options": [
+        { "en": "3", "hi": "३" },
+        { "en": "4", "hi": "४" }
+      ],
+      "answer": "B",
+      "explanation": {
+        "en": "Add the two numbers.",
+        "hi": "दोनों संख्याओं को जोड़ें।"
+      }
     }
   ]
 }
 ```
 
-The uploader accepts multiple JSON files at once; choose the exam, test/stage, subject and optional year separately for each file. Values included in a file are preselected, and files containing multiple subjects retain their own subject structure. Choose which subjects and topics in each file to save; all are selected by default, and individual topics can be included or excluded. When multiple files are selected, shared selectors can apply the exam, stage, subject or year to all applicable files; each file can still be adjusted individually afterward. Each file is processed and saved independently. A `topics` array uses the selections for that file, while nested `subjects`/`topics` files can contain one or more subjects. Each topic can contain one or more questions. All selected topics for a subject are saved together in one subject file; uploads are numbered from `001-<subject>.json` and subsequent uploads continue with the next available number. Older standalone topic files and compact `questions` uploads are still accepted and converted to this subject-file format. Add an optional year tag during upload to filter saved banks by year in the library. No `syllabus.json` files are used. Choose a saved bank by exam, test/stage, year, subject and topic; set English, Hindi or both languages and select sequential or random question order. Bank quizzes award one mark for a correct answer and zero for an incorrect or unattempted question. Results can be filtered by all, correct, incorrect, marked for review or unattempted questions, with explanations shown where provided. Text is rendered with line breaks preserved.
+New question-only uploads are stored by subject in `data/question-banks/<subject-id>.json`; each saved topic contains its unique ID, display name and appended questions. Older exam/stage question banks remain readable and are not changed by this upload flow. Subjects and manually managed topics are saved in `data/practice-topics.json`. Attempts are saved separately under `data/attempt-history/` only after the user confirms; there is no application-level attempt-count limit.
 
-For a topics-only upload, use this shape after choosing the exam, test/stage and subject in the uploader. Use `{ "en": "...", "hi": "..." }` for bilingual topic names, questions, options and explanations; plain strings are also accepted:
-
-```json
-{
-  "topics": [
-    {
-      "name": { "en": "Algebra", "hi": "बीजगणित" },
-      "questions": [
-        {
-          "question": { "en": "What is 2 + 2?", "hi": "2 + 2 कितना होता है?" },
-          "options": [
-            { "en": "3", "hi": "३" },
-            { "en": "4", "hi": "४" }
-          ],
-          "answer": "B",
-          "explanation": {
-            "en": "Add the two numbers.",
-            "hi": "दोनों संख्याओं को जोड़ें।"
-          }
-        }
-      ]
-    }
-  ]
-}
-```
+In Practice, select a subject and choose one, several or all of its topics before starting a quiz. Set English, Hindi or both languages and choose sequential or random question order. Results include correct answers and explanations where provided.
 
 ## Practice subjects
 

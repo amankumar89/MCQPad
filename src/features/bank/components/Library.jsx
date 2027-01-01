@@ -1,122 +1,89 @@
-import {useEffect, useRef, useState} from "react";
-import {CloudUpload, X} from "lucide-react";
+import { useEffect, useRef, useState } from "react";
+import { CloudUpload, X } from "lucide-react";
+import { addTopics, mergeSubjects } from "../../practiceCatalog/model.js";
 import {
-  EXAM_PRESETS,
-  EXAM_STAGE_PRESETS,
-  SUBJECT_PRESETS,
-  localizedText,
   normalizeBank,
-  omitWithdrawnQuestions,
-  serializeSubjectBank,
+  serializeQuestionTopic,
 } from "../model.js";
-import {previewBank, saveBank, userMessage} from "../services/banksApi.js";
-import {applyUploadChoice, CREATE_NEW_SUBJECT} from "../uploadSelection.js";
+import {
+  appendQuestionTopic,
+  previewBank,
+  userMessage,
+} from "../services/banksApi.js";
+import {
+  loadPracticeCatalog,
+  savePracticeCatalog,
+} from "../../practiceCatalog/services/practiceCatalogApi.js";
 
-const CREATE_NEW = CREATE_NEW_SUBJECT;
+const ADD_TOPIC = "__add_topic__";
 
-function orderedUnique(values) {
-  return [...new Set(values.filter((value) => typeof value === "string" && value.trim()))];
+function topicOptions(subjects, subjectName) {
+  return subjects.find((subject) => subject.name === subjectName)?.topics || [];
 }
 
-function CategoryField({id, label, value, onChange, options, newLabel, customValue, onCustomChange, disabled}) {
-  return (
-    <div className="bank-setting">
-      <label htmlFor={id}>{label}</label>
-      <select id={id} value={value} onChange={(event)=>onChange(event.target.value)} disabled={disabled}>
-        <option value="">Choose {label.toLowerCase()}</option>
-        {options.map((option)=><option key={option} value={option}>{option}</option>)}
-        {newLabel && <option value={CREATE_NEW}>{newLabel}</option>}
-      </select>
-      {newLabel && value === CREATE_NEW && (
-        <input className="bank-custom-value" type="text" value={customValue}
-          onChange={(event)=>onCustomChange(event.target.value)}
-          placeholder={newLabel.replace(/^Add /, "Enter ")} maxLength={80}/>
-      )}
-    </div>
+function prepareQuestionTopic(upload) {
+  const topicName = upload.topicChoice === ADD_TOPIC
+    ? upload.customTopic.trim()
+    : upload.topicChoice;
+  if (!upload.subjectChoice)
+    throw new Error(`Choose a subject for ${upload.name}.`);
+  if (!topicName)
+    throw new Error(`Choose or add a topic for ${upload.name}.`);
+
+  const normalized = normalizeBank({
+    subjects: [{
+      name: upload.subjectChoice,
+      topics: [{ name: topicName, questions: upload.questions }],
+    }],
+  });
+  const topic = normalized.subjects[0].topics[0];
+  return serializeQuestionTopic(
+    upload.subjectChoice,
+    topicName,
+    topic.questions,
   );
-}
-
-function prepareUploadBanks(upload) {
-  let normalized;
-  let exam = upload.examChoice;
-  let stage = upload.stageChoice;
-  const selectedSubject = upload.subjectChoice === CREATE_NEW
-    ? upload.customSubject.trim()
-    : upload.subjectChoice;
-
-  if (upload.layout === "topic" || upload.layout === "subject") {
-    normalized = normalizeBank(upload.content);
-    if (!selectedSubject)
-      throw new Error("Choose a subject for each selected bank file.");
-    normalized.subjects = normalized.subjects.map((subject) =>
-      localizedText(subject.name, "English") === selectedSubject
-        ? subject
-        : {...subject, name: {en:selectedSubject, hi:""}},
-    );
-  } else {
-    if (!exam || !stage)
-      throw new Error(`Choose an exam and test for ${upload.name}.`);
-    const category = {exam, stage};
-    if (upload.layout === "questions" || upload.layout === "topics") {
-      if (!selectedSubject)
-        throw new Error(`Choose a subject for ${upload.name}.`);
-      category.subject = selectedSubject;
-    }
-    normalized = normalizeBank(upload.content, category);
-  }
-  if (!exam || !stage)
-    throw new Error(`Choose an exam and test for ${upload.name}.`);
-  return normalized.subjects.map((subject)=>({
-    content: serializeSubjectBank(exam, stage, subject),
-    yearChoice: upload.yearChoice,
-  }));
 }
 
 async function parseUploadFile(file) {
   const parsed = JSON.parse(await file.text());
-  const omittedQuestions = omitWithdrawnQuestions(parsed);
-  let layout;
-  if (parsed && typeof parsed.exam === "string" && typeof parsed.stage === "string" &&
-      parsed.subject && Array.isArray(parsed.topics)) layout = "subject";
-  else if (parsed && typeof parsed.exam === "string" && typeof parsed.stage === "string" &&
-      parsed.subject && parsed.topic && Array.isArray(parsed.questions)) layout = "topic";
-  else if (Array.isArray(parsed?.questions)) layout = "questions";
-  else if (Array.isArray(parsed?.topics)) layout = "topics";
-  else layout = "subjects";
-
-  let normalized;
-  if (layout === "topic" || layout === "subject" || layout === "subjects")
-    normalized = normalizeBank(parsed);
-  if (layout === "questions" && parsed.questions.length === 0)
-    throw new Error("Add at least one question to this file.");
-  if (layout === "topics" && parsed.topics.length === 0)
-    throw new Error("Add at least one topic to this file.");
-
-  const category = normalized?.category || parsed?.category || {};
-  const embeddedSubject = layout === "topic" || layout === "subject"
-    ? normalized?.category?.subject
-    : typeof category.subject === "string" ? category.subject : category.subject?.en || "";
-
+  if (
+    !parsed ||
+    typeof parsed !== "object" ||
+    Array.isArray(parsed) ||
+    !Array.isArray(parsed.questions) ||
+    !parsed.questions.length
+  ) throw new Error("Provide a JSON object with a non-empty questions array.");
   return {
-    content: parsed,
-    layout,
-    omittedQuestions,
     name: file.name,
-    examChoice: category.exam || "",
-    stageChoice: category.stage || "",
-    subjectChoice: layout === "subjects" ? "" : embeddedSubject,
-    customSubject: "",
-    yearChoice: Number.isInteger(parsed?.year) ? String(parsed.year) : "",
-    subjectNames: layout === "subjects"
-      ? normalized.subjects.map((subject)=>localizedText(subject.name, "English"))
-      : [],
+    questions: parsed.questions,
+    subjectChoice: "",
+    topicChoice: "",
+    customTopic: "",
   };
+}
+
+function SelectField({ id, label, value, options, onChange, disabled = false, addTopic = false }) {
+  return (
+    <div className="bank-setting">
+      <label htmlFor={id}>{label}</label>
+      <select id={id} value={value} onChange={(event) => onChange(event.target.value)} disabled={disabled}>
+        <option value="">Choose {label.toLowerCase()}</option>
+        {options.map((option) => (
+          <option key={option} value={option}>{option}</option>
+        ))}
+        {addTopic && <option value={ADD_TOPIC}>Add a new topic</option>}
+      </select>
+    </div>
+  );
 }
 
 export function Library() {
   const [uploads, setUploads] = useState([]);
+  const [subjects, setSubjects] = useState([]);
   const [bulkSelection, setBulkSelection] = useState({
-    examChoice:"", stageChoice:"", subjectChoice:"", customSubject:"", yearChoice:"",
+    subjectChoice: "",
+    topicChoice: "",
+    customTopic: "",
   });
   const [uploadError, setUploadError] = useState("");
   const [uploadSuccess, setUploadSuccess] = useState("");
@@ -124,61 +91,78 @@ export function Library() {
   const [previewLoading, setPreviewLoading] = useState(false);
   const [previewError, setPreviewError] = useState("");
   const [saving, setSaving] = useState(false);
+  const [catalogLoading, setCatalogLoading] = useState(true);
   const [uploadOpen, setUploadOpen] = useState(false);
   const fileReadId = useRef(0);
   const uploadDialogRef = useRef(null);
 
-  const currentYear = new Date().getFullYear();
-  const yearOptions = Array.from(
-    {length: currentYear - 1999 + 1},
-    (_, index)=>String(currentYear + 1 - index),
-  );
-  const bulkExamOptions = orderedUnique([...EXAM_PRESETS, bulkSelection.examChoice]);
-  const bulkStageOptions = orderedUnique([
-    ...Object.values(EXAM_STAGE_PRESETS).flat(),
-    ...uploads.map((upload)=>upload.stageChoice),
-    bulkSelection.stageChoice,
-  ]);
-  const bulkSubjectOptions = orderedUnique([
-    ...SUBJECT_PRESETS,
-    ...uploads.map((upload)=>upload.subjectChoice === CREATE_NEW ? "" : upload.subjectChoice),
-    bulkSelection.subjectChoice === CREATE_NEW ? "" : bulkSelection.subjectChoice,
-  ]);
+  useEffect(() => {
+    let active = true;
+    loadPracticeCatalog()
+      .then(({ subjects: savedSubjects, presets = [], bankSubjects = [] }) => {
+        if (active) {
+          setSubjects(mergeSubjects(
+            savedSubjects,
+            presets.map((name) => ({ name, topics: [] })),
+            bankSubjects,
+          ));
+        }
+      })
+      .catch((reason) => {
+        if (active) setUploadError(userMessage(reason, "We couldn't load subjects and topics."));
+      })
+      .finally(() => {
+        if (active) setCatalogLoading(false);
+      });
+    return () => { active = false; };
+  }, []);
 
-  useEffect(()=>{
+  useEffect(() => {
     const dialog = uploadDialogRef.current;
     if (!dialog) return;
     if (uploadOpen && !dialog.open) dialog.showModal();
     else if (!uploadOpen && dialog.open) dialog.close();
   }, [uploadOpen]);
 
-  useEffect(()=>{
+  useEffect(() => {
     let cancelled = false;
     setUploadPreview([]);
     setPreviewError("");
-    if (!uploads.length) {
+    if (!uploads.length || uploads.some((upload) =>
+      !upload.subjectChoice ||
+      !upload.topicChoice ||
+      (upload.topicChoice === ADD_TOPIC && !upload.customTopic.trim())
+    )) {
       setPreviewLoading(false);
-      return ()=>{cancelled=true};
+      return () => { cancelled = true; };
     }
-    let subjectBanks;
+
+    let banks;
     try {
-      subjectBanks = uploads.flatMap((upload)=>prepareUploadBanks(upload));
+      banks = uploads.map(prepareQuestionTopic);
     } catch {
       setPreviewLoading(false);
-      return ()=>{cancelled=true};
+      return () => { cancelled = true; };
     }
     setPreviewLoading(true);
-    Promise.all(subjectBanks.map(({content})=>previewBank(content).then(({path})=>path)))
-      .then((paths)=>{if (!cancelled) setUploadPreview(paths)})
-      .catch((reason)=>{if (!cancelled) setPreviewError(userMessage(reason, "We couldn't preview the saved filenames."));})
-      .finally(()=>{if (!cancelled) setPreviewLoading(false)});
-    return ()=>{cancelled=true};
+    Promise.all(banks.map((bank) => previewBank(bank).then(({ path }) => path)))
+      .then((paths) => {
+        if (!cancelled) setUploadPreview([...new Set(paths)]);
+      })
+      .catch((reason) => {
+        if (!cancelled)
+          setPreviewError(userMessage(reason, "We couldn't preview the saved locations."));
+      })
+      .finally(() => {
+        if (!cancelled) setPreviewLoading(false);
+      });
+    return () => { cancelled = true; };
   }, [uploads]);
 
   async function readFiles(files) {
     const currentReadId = ++fileReadId.current;
     setUploads([]);
-    setBulkSelection({examChoice:"", stageChoice:"", subjectChoice:"", customSubject:"", yearChoice:""});
+    setBulkSelection({ subjectChoice: "", topicChoice: "", customTopic: "" });
     setUploadError("");
     setUploadSuccess("");
     if (!files.length) return;
@@ -190,19 +174,11 @@ export function Library() {
         } catch (reason) {
           const message = reason instanceof SyntaxError
             ? "This file isn't valid JSON. Please check it and try again."
-            : userMessage(reason, "We couldn't open this file. Please choose a UTF-8 JSON file.");
+            : userMessage(reason, "Provide a JSON object with a questions array.");
           throw new Error(`${file.name}: ${message}`);
         }
       }
-      if (currentReadId !== fileReadId.current) return;
-      setUploads(parsedUploads);
-      setBulkSelection({
-        examChoice: parsedUploads[0]?.examChoice || "",
-        stageChoice: parsedUploads[0]?.stageChoice || "",
-        subjectChoice: parsedUploads[0]?.subjectChoice || "",
-        customSubject: "",
-        yearChoice: parsedUploads[0]?.yearChoice || "",
-      });
+      if (currentReadId === fileReadId.current) setUploads(parsedUploads);
     } catch (reason) {
       if (currentReadId === fileReadId.current)
         setUploadError(userMessage(reason, "We couldn't open the selected JSON files."));
@@ -210,15 +186,20 @@ export function Library() {
   }
 
   function updateUpload(index, updates) {
-    setUploads((current)=>current.map((upload, uploadIndex)=>
-      uploadIndex === index ? {...upload, ...updates} : upload,
+    setUploads((current) => current.map((upload, uploadIndex) =>
+      uploadIndex === index ? { ...upload, ...updates } : upload,
     ));
   }
 
-  function applyToAllUploads(field) {
-    setUploads((current)=>applyUploadChoice(
-      current, field, bulkSelection[field], bulkSelection.customSubject,
-    ));
+  function applyToAllUploads() {
+    setUploads((current) => current.map((upload) => ({
+      ...upload,
+      subjectChoice: bulkSelection.subjectChoice,
+      topicChoice: bulkSelection.topicChoice,
+      customTopic: bulkSelection.topicChoice === ADD_TOPIC
+        ? bulkSelection.customTopic
+        : "",
+    })));
   }
 
   async function saveUpload(event) {
@@ -229,159 +210,183 @@ export function Library() {
     setUploadSuccess("");
     let savedCount = 0;
     try {
-      const subjectBanks = uploads.flatMap((upload)=>prepareUploadBanks(upload));
-      if (!subjectBanks.length)
-        throw new Error("Add at least one topic before saving these files.");
-      for (const bank of subjectBanks) {
-        const content = bank.yearChoice
-          ? {...bank.content, year:Number(bank.yearChoice)}
-          : bank.content;
-        await saveBank(content);
+      const banks = uploads.map(prepareQuestionTopic);
+      const newTopicsBySubject = new Map();
+      for (const upload of uploads) {
+        if (upload.topicChoice !== ADD_TOPIC) continue;
+        const names = newTopicsBySubject.get(upload.subjectChoice) || [];
+        names.push(upload.customTopic.trim());
+        newTopicsBySubject.set(upload.subjectChoice, names);
+      }
+      if (newTopicsBySubject.size) {
+        const catalog = await loadPracticeCatalog();
+        let nextSubjects = mergeSubjects(
+          catalog.subjects,
+          (catalog.presets || []).map((name) => ({ name, topics: [] })),
+          catalog.bankSubjects || [],
+        );
+        for (const [subjectName, topicNames] of newTopicsBySubject)
+          nextSubjects = addTopics(nextSubjects, subjectName, topicNames);
+        const { subjects: savedSubjects } = await savePracticeCatalog(nextSubjects);
+        setSubjects(mergeSubjects(nextSubjects, savedSubjects));
+      }
+
+      for (const bank of banks) {
+        await appendQuestionTopic(bank);
         savedCount++;
       }
       setUploadSuccess(
-        `${savedCount} bank file${savedCount === 1 ? "" : "s"} saved successfully.`,
+        `Added questions from ${savedCount} JSON file${savedCount === 1 ? "" : "s"}.`,
       );
     } catch (reason) {
       setUploadError(savedCount
-        ? `Saved ${savedCount} bank file${savedCount === 1 ? "" : "s"} before the error. ${userMessage(reason, "We couldn't save these question banks.")}`
-        : userMessage(reason, "We couldn't save these question banks."));
+        ? `Added questions from ${savedCount} file${savedCount === 1 ? "" : "s"} before the error. ${userMessage(reason, "We couldn't save these questions.")}`
+        : userMessage(reason, "We couldn't save these questions."));
     } finally {
       setSaving(false);
     }
   }
 
+  const bulkTopics = topicOptions(subjects, bulkSelection.subjectChoice);
+
   return (
     <section className="glass bank-card">
       <div className="bank-heading">
-        <CloudUpload aria-hidden="true"/>
+        <CloudUpload aria-hidden="true" />
         <div>
           <h2>Upload</h2>
-          <p>Upload bilingual JSON question banks.</p>
+          <p>Upload question-only JSON files and assign each file to a subject and topic.</p>
         </div>
-        <button className="primary bank-upload-open" type="button" onClick={()=>setUploadOpen(true)}>
-          <CloudUpload size={18}/>Upload JSON
+        <button className="primary bank-upload-open" type="button" onClick={() => setUploadOpen(true)}>
+          <CloudUpload size={18} />Upload JSON
         </button>
       </div>
       <dialog ref={uploadDialogRef} className="bank-upload-dialog" aria-labelledby="bank-upload-title"
-        onClose={()=>setUploadOpen(false)} onCancel={()=>setUploadOpen(false)}>
+        onClose={() => setUploadOpen(false)} onCancel={() => setUploadOpen(false)}>
         <div className="bank-upload-dialog-content">
           <div className="bank-upload-dialog-heading">
-            <h2 id="bank-upload-title">Upload question bank JSON</h2>
-            <button className="icon" type="button" aria-label="Close upload dialog" onClick={()=>setUploadOpen(false)}>
-              <X size={20}/>
+            <h2 id="bank-upload-title">Upload question JSON</h2>
+            <button className="icon" type="button" aria-label="Close upload dialog" onClick={() => setUploadOpen(false)}>
+              <X size={20} />
             </button>
           </div>
           <details className="bank-upload-instructions" open>
-            <summary>JSON upload instructions and examples</summary>
+            <summary>JSON format</summary>
             <div className="bank-upload-instructions-body">
-              <p>Upload one or more UTF-8 <code>.json</code> files containing topics or subjects with questions.</p>
-              <ol>
-                <li>Choose an exam and test/stage for each file.</li>
-                <li>Choose the subject for topics-only or questions-only files.</li>
-                <li>Each question needs 2–4 options and one correct option letter (<code>A</code>–<code>D</code>).</li>
-              </ol>
+              <p>Each UTF-8 <code>.json</code> file contains a single <code>questions</code> array and is assigned to one subject and one topic. Use separate files for questions from different topics.</p>
+              <pre><code>{`{
+  "questions": [
+    {
+      "question": { "en": "What is 2 + 2?", "hi": "2 + 2 कितना है?" },
+      "options": [
+        { "en": "3", "hi": "३" },
+        { "en": "4", "hi": "४" }
+      ],
+      "answer": "B",
+      "explanation": {
+        "en": "Add the two numbers.",
+        "hi": "दोनों संख्याओं को जोड़ें।"
+      }
+    }
+  ]
+}`}</code></pre>
+              <p>Each question needs 2–4 options and one correct option letter (<code>A</code>–<code>D</code>). Plain English strings are also accepted.</p>
             </div>
           </details>
           <form id="upload-banks-panel" className="bank-upload" onSubmit={saveUpload}>
-            <label htmlFor="bank-file">JSON file</label>
+            <label htmlFor="bank-file">JSON files</label>
             <input id="bank-file" type="file" accept=".json,application/json" multiple
-              onChange={(event)=>readFiles(Array.from(event.target.files || []))}/>
+              onChange={(event) => readFiles(Array.from(event.target.files || []))} />
+            {catalogLoading && <p className="bank-hint" role="status">Loading subjects…</p>}
             {!!uploads.length && (
-              <div className="bank-hint" role="status">
-                <p>{uploads.length} JSON file{uploads.length === 1 ? "" : "s"} selected:</p>
-                <ul>{uploads.map((upload,index)=><li key={`${upload.name}-${index}`}>{upload.name}</li>)}</ul>
-              </div>
-            )}
-            {uploads.length > 1 && (
-              <section className="bank-upload-bulk" aria-label="Shared upload settings">
-                <h4>Apply a setting to multiple files</h4>
-                <div className="bank-upload-bulk-fields">
-                  <div className="bank-upload-bulk-field">
-                    <CategoryField id="upload-bulk-exam" label="Exam" value={bulkSelection.examChoice}
-                      onChange={(value)=>setBulkSelection((current)=>({...current, examChoice:value, stageChoice:"", subjectChoice:"", customSubject:""}))}
-                      options={bulkExamOptions}/>
-                    <button className="secondary" type="button" disabled={saving || !bulkSelection.examChoice}
-                      onClick={()=>applyToAllUploads("examChoice")}>Apply exam to all</button>
-                  </div>
-                  <div className="bank-upload-bulk-field">
-                    <CategoryField id="upload-bulk-stage" label="Test / stage" value={bulkSelection.stageChoice}
-                      onChange={(value)=>setBulkSelection((current)=>({...current, stageChoice:value, subjectChoice:"", customSubject:""}))}
-                      options={bulkStageOptions} disabled={!bulkSelection.examChoice}/>
-                    <button className="secondary" type="button" disabled={saving || !bulkSelection.stageChoice}
-                      onClick={()=>applyToAllUploads("stageChoice")}>Apply stage to all</button>
-                  </div>
-                  <div className="bank-upload-bulk-field">
-                    <CategoryField id="upload-bulk-subject" label="Subject" value={bulkSelection.subjectChoice}
-                      onChange={(value)=>setBulkSelection((current)=>({...current, subjectChoice:value, ...(value===CREATE_NEW?{}:{customSubject:""})}))}
-                      options={bulkSubjectOptions} newLabel="Add a new subject"
-                      customValue={bulkSelection.customSubject}
-                      onCustomChange={(value)=>setBulkSelection((current)=>({...current, customSubject:value}))}/>
-                    <button className="secondary" type="button" disabled={saving || !bulkSelection.subjectChoice}
-                      onClick={()=>applyToAllUploads("subjectChoice")}>Apply subject to all</button>
-                  </div>
-                  <div className="bank-upload-bulk-field">
-                    <div className="bank-setting">
-                      <label htmlFor="upload-bulk-year">Year</label>
-                      <select id="upload-bulk-year" value={bulkSelection.yearChoice}
-                        onChange={(event)=>setBulkSelection((current)=>({...current, yearChoice:event.target.value}))}>
-                        <option value="">No year</option>
-                        {yearOptions.map((year)=><option key={year} value={year}>{year}</option>)}
-                      </select>
-                    </div>
-                    <button className="secondary" type="button" disabled={saving}
-                      onClick={()=>applyToAllUploads("yearChoice")}>Apply year to all</button>
-                  </div>
+              <>
+                <div className="bank-hint" role="status">
+                  <p>{uploads.length} JSON file{uploads.length === 1 ? "" : "s"} selected:</p>
+                  <ul>{uploads.map((upload, index) => <li key={`${upload.name}-${index}`}>{upload.name}</li>)}</ul>
                 </div>
-              </section>
-            )}
-            {uploads.map((upload,index)=>(
-              <section className="bank-upload-file" key={`${upload.name}-${index}`}>
-                <h3>{upload.name}</h3>
-                {upload.layout === "subjects" && (
-                  <p className="bank-hint">Subjects in this file: {upload.subjectNames.join(", ")}</p>
-                )}
-                <div className="bank-upload-file-fields">
-                  {upload.layout !== "subject" && upload.layout !== "topic" && (
-                    <CategoryField id={`upload-${index}-exam`} label="Exam" value={upload.examChoice}
-                      onChange={(value)=>updateUpload(index,{examChoice:value,stageChoice:"",subjectChoice:"",customSubject:""})}
-                      options={EXAM_PRESETS}/>
-                  )}
-                  {upload.layout !== "subject" && upload.layout !== "topic" && (
-                    <CategoryField id={`upload-${index}-stage`} label="Test / stage" value={upload.stageChoice}
-                      onChange={(value)=>updateUpload(index,{stageChoice:value})}
-                      options={Object.values(EXAM_STAGE_PRESETS).flat()} disabled={!upload.examChoice}/>
-                  )}
-                  {(upload.layout === "questions" || upload.layout === "topics") && (
-                    <CategoryField id={`upload-${index}-subject`} label="Subject" value={upload.subjectChoice}
-                      onChange={(value)=>updateUpload(index,{subjectChoice:value,customSubject:""})}
-                      options={SUBJECT_PRESETS} newLabel="Add a new subject"
-                      customValue={upload.customSubject}
-                      onCustomChange={(value)=>updateUpload(index,{customSubject:value})}/>
-                  )}
-                  <div className="bank-setting">
-                    <label htmlFor={`upload-${index}-year`}>Year</label>
-                    <select id={`upload-${index}-year`} value={upload.yearChoice}
-                      onChange={(event)=>updateUpload(index,{yearChoice:event.target.value})}>
-                      <option value="">No year</option>
-                      {yearOptions.map((year)=><option key={year} value={year}>{year}</option>)}
-                    </select>
+                <section className="bank-upload-bulk" aria-label="Apply selections to all JSON files">
+                  <h4>Apply to all JSON files</h4>
+                  <div className="bank-upload-bulk-fields">
+                    <SelectField id="upload-bulk-subject" label="Subject"
+                      value={bulkSelection.subjectChoice} options={subjects.map((subject) => subject.name)}
+                      onChange={(value) => setBulkSelection({
+                        subjectChoice: value,
+                        topicChoice: "",
+                        customTopic: "",
+                      })} disabled={catalogLoading} />
+                    <SelectField id="upload-bulk-topic" label="Topic"
+                      value={bulkSelection.topicChoice} options={bulkTopics}
+                      onChange={(value) => setBulkSelection((current) => ({
+                        ...current,
+                        topicChoice: value,
+                        customTopic: "",
+                      }))}
+                      disabled={!bulkSelection.subjectChoice} addTopic />
+                    {bulkSelection.topicChoice === ADD_TOPIC && (
+                      <div className="bank-setting">
+                        <label htmlFor="upload-bulk-new-topic">New topic</label>
+                        <input id="upload-bulk-new-topic" value={bulkSelection.customTopic}
+                          maxLength={100}
+                          onChange={(event) => setBulkSelection((current) => ({
+                            ...current,
+                            customTopic: event.target.value,
+                          }))} />
+                      </div>
+                    )}
+                    <button className="secondary bank-full" type="button" disabled={saving ||
+                      !bulkSelection.subjectChoice || !bulkSelection.topicChoice ||
+                      (bulkSelection.topicChoice === ADD_TOPIC && !bulkSelection.customTopic.trim())}
+                      onClick={applyToAllUploads}>Apply to all</button>
                   </div>
-                </div>
-              </section>
-            ))}
+                </section>
+                {uploads.map((upload, index) => {
+                  const availableTopics = topicOptions(subjects, upload.subjectChoice);
+                  return (
+                    <section className="bank-upload-file" key={`${upload.name}-${index}`}>
+                      <h3>{upload.name}</h3>
+                      <div className="bank-upload-file-fields">
+                        <SelectField id={`upload-${index}-subject`} label="Subject"
+                          value={upload.subjectChoice} options={subjects.map((subject) => subject.name)}
+                          onChange={(value) => updateUpload(index, {
+                            subjectChoice: value,
+                            topicChoice: "",
+                            customTopic: "",
+                          })} disabled={catalogLoading} />
+                        <SelectField id={`upload-${index}-topic`} label="Topic"
+                          value={upload.topicChoice} options={availableTopics}
+                          onChange={(value) => updateUpload(index, {
+                            topicChoice: value,
+                            customTopic: "",
+                          })}
+                          disabled={!upload.subjectChoice} addTopic />
+                        {upload.topicChoice === ADD_TOPIC && (
+                          <div className="bank-setting">
+                            <label htmlFor={`upload-${index}-new-topic`}>New topic</label>
+                            <input id={`upload-${index}-new-topic`} value={upload.customTopic}
+                              maxLength={100}
+                              onChange={(event) => updateUpload(index, { customTopic: event.target.value })} />
+                          </div>
+                        )}
+                        <p className="bank-hint">{upload.questions.length} question{upload.questions.length === 1 ? "" : "s"}</p>
+                      </div>
+                    </section>
+                  );
+                })}
+              </>
+            )}
             {uploadPreview.length > 0 && (
               <div className="bank-hint" role="status">
-                <p>Save locations</p>
-                <ul>{uploadPreview.map((path)=><li key={path}><code>{path}</code></li>)}</ul>
+                <p>Saved subject files</p>
+                <ul>{uploadPreview.map((path) => <li key={path}><code>{path}</code></li>)}</ul>
               </div>
             )}
             {previewLoading && <p className="bank-hint" role="status">Preparing save locations…</p>}
             {previewError && <p className="error" role="alert">{previewError}</p>}
             {uploadError && <p className="error" role="alert">{uploadError}</p>}
             {uploadSuccess && <p className="bank-success" role="status">{uploadSuccess}</p>}
-            <button className="primary bank-save-upload" type="submit" disabled={saving || !uploads.length}>
-              {saving ? "Saving…" : "Save question bank"}
+            <button className="primary bank-save-upload" type="submit"
+              disabled={saving || catalogLoading || !uploads.length}>
+              {saving ? "Saving…" : "Add questions"}
             </button>
           </form>
         </div>

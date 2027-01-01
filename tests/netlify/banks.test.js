@@ -67,6 +67,21 @@ const subjectBank = {
     },
   ],
 };
+const questionOnlyTopic = {
+  subject: { id: "mathematics", en: "Mathematics", hi: "" },
+  topic: { id: "algebra", name: { en: "Algebra", hi: "" } },
+  questions: [{
+    id: "question-1",
+    label: "Q1",
+    title: { en: "What is 2 + 2?", hi: "2 + 2 कितना है?" },
+    options: [
+      { key: "A", en: "3", hi: "३" },
+      { key: "B", en: "4", hi: "४" },
+    ],
+    answers: ["B"],
+    explanation: { en: "", hi: "" },
+  }],
+};
 
 function githubResponse(payload, status = 200) {
   return new Response(payload === null ? null : JSON.stringify(payload), {
@@ -216,7 +231,12 @@ test("checks indexed bank files without fetching their question content", async 
   assert.equal(data.banks[0].year, 2024);
   assert.deepEqual(
     requests.map(({ path }) => path).sort(),
-    ["data/exam-stages.json", "data/index.json", "data/rrb-je/cbt-1/mathematics"],
+    [
+      "data/exam-stages.json",
+      "data/index.json",
+      "data/question-banks",
+      "data/rrb-je/cbt-1/mathematics",
+    ],
   );
 });
 
@@ -443,6 +463,70 @@ test("uploads, indexes, lists, and loads a bank", async (t) => {
   );
   assert.equal(loaded.status, 200);
   assert.deepEqual((await loaded.json()).bank, bank);
+});
+
+test("appends questions into one unique subject/topic bank without exam-stage metadata", async (t) => {
+  const files = createFiles();
+  const requests = githubMock(files, t);
+
+  const first = await requestBankFunction("", "POST", {
+    action: "append-topic",
+    bank: questionOnlyTopic,
+  });
+  assert.equal(first.status, 201);
+  assert.equal((await first.json()).path, "question-banks/mathematics.json");
+
+  const secondTopicQuestions = {
+    ...questionOnlyTopic,
+    topic: { ...questionOnlyTopic.topic, id: "algebra-alternate" },
+    questions: [{
+      ...questionOnlyTopic.questions[0],
+      title: { en: "What is 3 + 2?", hi: "3 + 2 कितना है?" },
+    }],
+  };
+  const second = await requestBankFunction("", "POST", {
+    action: "append-topic",
+    bank: secondTopicQuestions,
+  });
+  assert.equal(second.status, 201);
+  assert.equal((await second.json()).questionCount, 2);
+
+  const saved = JSON.parse(files.get("data/question-banks/mathematics.json"));
+  assert.equal(saved.topics.length, 1);
+  assert.equal(saved.topics[0].name.en, "Algebra");
+  assert.deepEqual(saved.topics[0].questions.map((question) => question.id), [
+    "question-1",
+    "question-2",
+  ]);
+  assert.deepEqual(saved.topics[0].questions.map((question) => question.label), [
+    "Q1",
+    "Q2",
+  ]);
+  const slugCollision = await requestBankFunction("", "POST", {
+    action: "append-topic",
+    bank: {
+      ...questionOnlyTopic,
+      topic: { ...questionOnlyTopic.topic, name: { en: "Algebra Basics", hi: "" } },
+    },
+  });
+  assert.equal(slugCollision.status, 201);
+  const withDistinctTopic = JSON.parse(files.get("data/question-banks/mathematics.json"));
+  assert.deepEqual(withDistinctTopic.topics.map((topic) => topic.id), [
+    "algebra",
+    "algebra-2",
+  ]);
+  assert.equal(requests.some(({ path }) => path === "data/exam-stages.json"), false);
+
+  const listing = await requestBankFunction("?action=list");
+  const banks = (await listing.json()).banks;
+  assert.equal(banks.length, 1);
+  assert.equal(banks[0].category.subject, "Mathematics");
+  assert.equal(banks[0].subjects[0].topics.length, 2);
+
+  const loaded = await requestBankFunction(
+    "?action=load&path=question-banks%2Fmathematics.json",
+  );
+  assert.deepEqual((await loaded.json()).bank, withDistinctTopic);
 });
 
 test("refuses to remove an exam with banks in its data folders", async (t) => {

@@ -102,10 +102,12 @@ function bankSubjects(banks) {
       if (!name) continue;
       const key = name.toLocaleLowerCase();
       const current = subjects.get(key) || { name, topics: [] };
-      const topic = subject.topics?.[0]?.name?.en?.trim();
-      if (topic && !current.topics.some((item) =>
-        item.toLocaleLowerCase() === topic.toLocaleLowerCase()))
-        current.topics.push(topic);
+      for (const entry of subject.topics || []) {
+        const topic = entry.name?.en?.trim();
+        if (topic && !current.topics.some((item) =>
+          item.toLocaleLowerCase() === topic.toLocaleLowerCase()))
+          current.topics.push(topic);
+      }
       subjects.set(key, current);
     }
   }

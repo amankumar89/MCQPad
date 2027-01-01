@@ -1,6 +1,7 @@
 import { EXAM_PRESETS } from "../../shared/questionBankConstants.js";
 import {
   createBank,
+  appendQuestionTopic,
   getExams,
   listBankSummaries,
   loadBank,
@@ -70,6 +71,12 @@ export default async function handler(request) {
       }
       if (!body.bank || typeof body.bank !== "object")
         return json({ error: "That file doesn't contain a topic question bank. Please choose a JSON bank and try again." }, 400);
+      if (body.action === "append-topic") {
+        const result = await appendQuestionTopic(owner, repo, branch, token, body.bank);
+        return json({ saved: true, ...result }, 201);
+      }
+      if (body.action === "preview" && !body.bank.exam && !body.bank.stage)
+        return json({ path: await previewBank(owner, repo, branch, token, body.bank) });
       const exam = body.bank.exam;
       const exams = await getExams(owner, repo, branch, token);
       const examName = EXAM_PRESETS.find((value) => value.toLowerCase().replace(/[^a-z0-9]+/g, "-") === exam);

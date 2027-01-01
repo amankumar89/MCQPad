@@ -36,6 +36,14 @@ export async function saveBank(bank) {
   }));
 }
 
+export async function appendQuestionTopic(bank) {
+  return readResponse(await fetch(API, {
+    method: "POST",
+    headers: { "content-type": "application/json" },
+    body: JSON.stringify({ action: "append-topic", bank }),
+  }));
+}
+
 export async function previewBank(bank) {
   return readResponse(await fetch(API, {
     method: "POST",

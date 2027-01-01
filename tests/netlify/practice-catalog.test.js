@@ -94,6 +94,48 @@ test("provides preset subjects until a catalog has been saved", async (t) => {
   assert.ok(data.presets.includes("Mathematics"));
 });
 
+test("provides every topic from subject-only uploaded banks to the Practice catalog", async (t) => {
+  mockGitHub(t, [
+    ["data/question-banks/mathematics.json", JSON.stringify({
+      subject: { id: "mathematics", en: "Mathematics", hi: "" },
+      topics: [
+        {
+          id: "algebra",
+          name: { en: "Algebra", hi: "" },
+          questions: [{
+            id: "q1",
+            label: "Q1",
+            title: { en: "Question", hi: "" },
+            options: [{ key: "A", en: "Yes", hi: "" }, { key: "B", en: "No", hi: "" }],
+            answers: ["A"],
+            explanation: { en: "", hi: "" },
+          }],
+        },
+        {
+          id: "geometry",
+          name: { en: "Geometry", hi: "" },
+          questions: [{
+            id: "q2",
+            label: "Q1",
+            title: { en: "Question", hi: "" },
+            options: [{ key: "A", en: "Yes", hi: "" }, { key: "B", en: "No", hi: "" }],
+            answers: ["A"],
+            explanation: { en: "", hi: "" },
+          }],
+        },
+      ],
+    })],
+  ]);
+  const response = await request("GET");
+  const data = await response.json();
+
+  assert.equal(response.status, 200);
+  assert.deepEqual(data.bankSubjects, [{
+    name: "Mathematics",
+    topics: ["Algebra", "Geometry"],
+  }]);
+});
+
 test("keeps an empty-question subject deleted after the catalog is reloaded", async (t) => {
   const files = mockGitHub(t, [
     ["data/practice-topics.json", JSON.stringify({
