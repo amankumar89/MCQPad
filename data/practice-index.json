@@ -116,6 +116,16 @@
           "path": "question-banks/reasoning.json"
         }
       ]
+    },
+    {
+      "name": "Computer",
+      "topics": [
+        {
+          "name": "Basics",
+          "path": "question-banks/computer.json",
+          "updatedAt": "2027-01-01T14:55:58.552Z"
+        }
+      ]
     }
   ]
 }
