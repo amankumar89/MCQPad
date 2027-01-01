@@ -431,7 +431,7 @@ export function BankPractice({
             <BankText value={currentQuestion.text} language={language} className="bank-prompt"/>
             <div className="bank-options" role="list" aria-label={`Options for question ${position}`}>
               {currentQuestion.options.map((option)=>(
-                <div className="option bank-option" role="listitem" key={option.key}>
+                <div className={`option bank-option${currentQuestion.answer === option.key ? " bank-option-correct" : ""}`} role="listitem" key={option.key}>
                   <strong>{option.key}.</strong><BankText value={option.text} language={language}/>
                   {currentQuestion.answer === option.key && <Check size={17} className="bank-check"/>}
                 </div>
