@@ -249,7 +249,9 @@ function App() {
       {mode==='home' ? null : mode==='history'
         ? <div className="flex items-center justify-center gap-2"><ShieldCheck size={17}/>Saved attempts are stored in the configured GitHub repository.</div>
         : saved && <div className="flex items-center justify-center gap-2"><ShieldCheck size={17}/>
-          {mode==='practice' ? (page==='setup'?'Choose options for an OMR Sheet.':'This practice stays open until you leave or refresh.') : null}
+          {mode==='practice'
+            ? (page==='setup'?'Choose options for an OMR Sheet.':'This practice stays open until you leave or refresh.')
+            : mode==='bank' ? 'Select a subject and topics to start a quiz.' : null}
         </div>}
     </footer>
     {modal && <Modal name={modal} close={()=>setModal(null)} savingAttempt={savingAttempt} practicePage={page}
