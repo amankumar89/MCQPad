@@ -3713,6 +3713,755 @@
           }
         }
       ]
+    },
+    {
+      "id": "history-of-computer",
+      "name": {
+        "en": "History of Computer",
+        "hi": ""
+      },
+      "questions": [
+        {
+          "id": "question-1",
+          "label": "Q1",
+          "title": {
+            "en": "Which ancient counting device is considered the earliest mechanical aid for arithmetic?",
+            "hi": "किस प्राचीन गणना यंत्र को अंकगणित के लिए सबसे प्रारंभिक यांत्रिक सहायता माना जाता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Abacus",
+              "hi": "अबेकस"
+            },
+            {
+              "key": "B",
+              "en": "Slide Rule",
+              "hi": "स्लाइड रूल"
+            },
+            {
+              "key": "C",
+              "en": "Pascaline",
+              "hi": "पास्कलाइन"
+            },
+            {
+              "key": "D",
+              "en": "Difference Engine",
+              "hi": "डिफरेंस इंजन"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "The Abacus originated in Mesopotamia/China around 2400 BCE–500 BCE and uses beads on rods for addition and subtraction.",
+            "hi": "अबेकस की उत्पत्ति मेसोपोटामिया/चीन में हुई थी और इसमें जोड़-घटाव के लिए छड़ों पर मोतियों का उपयोग होता है।"
+          }
+        },
+        {
+          "id": "question-2",
+          "label": "Q2",
+          "title": {
+            "en": "Who invented the 'Pascaline', one of the first mechanical adding machines, in 1642?",
+            "hi": "1642 में पहली यांत्रिक जोड़ने वाली मशीनों में से एक 'पास्कलाइन' का आविष्कार किसने किया था?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Gottfried Wilhelm Leibniz",
+              "hi": "गॉटफ्राइड विल्हेम लाइबनिज़"
+            },
+            {
+              "key": "B",
+              "en": "Blaise Pascal",
+              "hi": "ब्लेज़ पास्कल"
+            },
+            {
+              "key": "C",
+              "en": "Charles Babbage",
+              "hi": "चार्ल्स बैबेज"
+            },
+            {
+              "key": "D",
+              "en": "Herman Hollerith",
+              "hi": "हर्मन होलेरिथ"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "French mathematician Blaise Pascal built the Pascaline (arithmetic machine) to perform addition and subtraction.",
+            "hi": "फ्रांसीसी गणितज्ञ ब्लेज़ पास्कल ने जोड़ और घटाव करने के लिए पास्कलाइन (अंकगणितीय मशीन) बनाई थी।"
+          }
+        },
+        {
+          "id": "question-3",
+          "label": "Q3",
+          "title": {
+            "en": "Which mechanical calculator introduced by Gottfried Wilhelm Leibniz in 1694 could multiply and divide?",
+            "hi": "1694 में गॉटफ्राइड विल्हेम लाइबनिज़ द्वारा प्रस्तुत किस यांत्रिक कैलकुलेटर में गुणा और भाग करने की क्षमता थी?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Stepped Reckoner",
+              "hi": "स्टेप्ड रेकनर"
+            },
+            {
+              "key": "B",
+              "en": "Analytical Engine",
+              "hi": "एनालिटिकल इंजन"
+            },
+            {
+              "key": "C",
+              "en": "Napier's Bones",
+              "hi": "नेपियर की हड्डियाँ"
+            },
+            {
+              "key": "D",
+              "en": "Jacquard Loom",
+              "hi": "जैकार्ड लूम"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Leibniz's Stepped Reckoner (Leibniz Wheel) improved on Pascal's calculator by supporting multiplication and division.",
+            "hi": "लाइबनिज़ का स्टेप्ड रेकनर (लाइबनिज़ व्हील) पास्कल के कैलकुलेटर से आगे बढ़कर गुणा और भाग का समर्थन करता था।"
+          }
+        },
+        {
+          "id": "question-4",
+          "label": "Q4",
+          "title": {
+            "en": "Which 1801 invention used punched cards to control weaving patterns and inspired stored programs?",
+            "hi": "1801 के किस आविष्कार ने बुनाई के पैटर्न को नियंत्रित करने के लिए पंच कार्ड का उपयोग किया और संग्रहीत प्रोग्रामों को प्रेरित किया?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Tabulating Machine",
+              "hi": "टैब्युलेटिंग मशीन"
+            },
+            {
+              "key": "B",
+              "en": "Jacquard Loom",
+              "hi": "जैकार्ड लूम"
+            },
+            {
+              "key": "C",
+              "en": "Mark I",
+              "hi": "मार्क I"
+            },
+            {
+              "key": "D",
+              "en": "Z3",
+              "hi": "Z3"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Joseph Marie Jacquard's loom used punched cards, directly influencing Babbage and early computing.",
+            "hi": "जोसेफ मैरी जैकार्ड के लूम ने पंच कार्ड का उपयोग किया, जिसने बैबेज और प्रारंभिक कंप्यूटिंग को प्रभावित किया।"
+          }
+        },
+        {
+          "id": "question-5",
+          "label": "Q5",
+          "title": {
+            "en": "What was the primary purpose of Charles Babbage's Difference Engine (1822)?",
+            "hi": "चार्ल्स बैबेज के डिफरेंस इंजन (1822) का मुख्य उद्देश्य क्या था?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Playing chess",
+              "hi": "शतरंज खेलना"
+            },
+            {
+              "key": "B",
+              "en": "Tabulating polynomial functions automatically",
+              "hi": "बहुपद फलनों की स्वचालित सारणी बनाना"
+            },
+            {
+              "key": "C",
+              "en": "Sending telegraph signals",
+              "hi": "टेलीग्राफ सिग्नल भेजना"
+            },
+            {
+              "key": "D",
+              "en": "Rendering 3D graphics",
+              "hi": "3D ग्राफिक्स रेंडर करना"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "The Difference Engine was designed to compute and tabulate mathematical tables without human error.",
+            "hi": "डिफरेंस इंजन को बिना मानवीय त्रुटि के गणितीय तालिकाओं की गणना और सारणीकरण के लिए डिज़ाइन किया गया था।"
+          }
+        },
+        {
+          "id": "question-6",
+          "label": "Q6",
+          "title": {
+            "en": "Which features made Charles Babbage's Analytical Engine (1837) the blueprint of modern computers?",
+            "hi": "चार्ल्स बैबेज के एनालिटिकल इंजन (1837) की किन विशेषताओं ने इसे आधुनिक कंप्यूटरों का ब्लूप्रिंट बनाया?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Vacuum tubes and RAM",
+              "hi": "वैक्यूम ट्यूब और RAM"
+            },
+            {
+              "key": "B",
+              "en": "Store (memory), Mill (CPU), punched cards, and conditional branching",
+              "hi": "स्टोर (मेमोरी), मिल (CPU), पंच कार्ड और कंडीशनल ब्रांचिंग"
+            },
+            {
+              "key": "C",
+              "en": "Transistors and BIOS",
+              "hi": "ट्रांजिस्टर और BIOS"
+            },
+            {
+              "key": "D",
+              "en": "Magnetic tape and GUI",
+              "hi": "मैग्नेटिक टेप और GUI"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "The Analytical Engine separated memory (Store) and processing (Mill) and supported programmability.",
+            "hi": "एनालिटिकल इंजन ने मेमोरी (स्टोर) और प्रोसेसिंग (मिल) को अलग किया और प्रोग्रामेबिलिटी का समर्थन किया।"
+          }
+        },
+        {
+          "id": "question-7",
+          "label": "Q7",
+          "title": {
+            "en": "Who used punched-card tabulating machines to process the 1890 U.S. Census and later founded IBM's predecessor?",
+            "hi": "1890 की अमेरिकी जनगणना को संसाधित करने के लिए पंच-कार्ड टैब्युलेटिंग मशीनों का उपयोग किसने किया और बाद में IBM के पूर्ववर्ती की स्थापना की?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Herman Hollerith",
+              "hi": "हर्मन होलेरिथ"
+            },
+            {
+              "key": "B",
+              "en": "Howard Aiken",
+              "hi": "हावर्ड ऐकेन"
+            },
+            {
+              "key": "C",
+              "en": "John Atanasoff",
+              "hi": "जॉन अतानासॉफ"
+            },
+            {
+              "key": "D",
+              "en": "Konrad Zuse",
+              "hi": "कोनराड ज़्यूस"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Herman Hollerith's Tabulating Machine Company later merged to form IBM (International Business Machines).",
+            "hi": "हर्मन होलेरिथ की टैब्युलेटिंग मशीन कंपनी बाद में विलय होकर IBM बनी।"
+          }
+        },
+        {
+          "id": "question-8",
+          "label": "Q8",
+          "title": {
+            "en": "Which machine, completed in 1944 with Harvard University and IBM, was an electromechanical computer?",
+            "hi": "हार्वर्ड विश्वविद्यालय और IBM के सहयोग से 1944 में पूरी हुई कौन सी मशीन एक इलेक्ट्रोमैकेनिकल कंप्यूटर थी?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "ENIAC",
+              "hi": "ENIAC"
+            },
+            {
+              "key": "B",
+              "en": "Harvard Mark I (ASCC)",
+              "hi": "हार्वर्ड मार्क I (ASCC)"
+            },
+            {
+              "key": "C",
+              "en": "EDVAC",
+              "hi": "EDVAC"
+            },
+            {
+              "key": "D",
+              "en": "UNIVAC I",
+              "hi": "UNIVAC I"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Harvard Mark I (Automatic Sequence Controlled Calculator) used relays and switches rather than pure electronics.",
+            "hi": "हार्वर्ड मार्क I में शुद्ध इलेक्ट्रॉनिक्स के बजाय रिले और स्विच का उपयोग किया गया था।"
+          }
+        },
+        {
+          "id": "question-9",
+          "label": "Q9",
+          "title": {
+            "en": "Which computer is widely recognized as the first electronic general-purpose Turing-complete digital computer (1945)?",
+            "hi": "किस कंप्यूटर को व्यापक रूप से पहला इलेक्ट्रॉनिक सामान्य-उद्देश्य वाला ट्यूरिंग-पूर्ण डिजिटल कंप्यूटर (1945) माना जाता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "ENIAC",
+              "hi": "ENIAC"
+            },
+            {
+              "key": "B",
+              "en": "Colossus",
+              "hi": "कोलोसस"
+            },
+            {
+              "key": "C",
+              "en": "ABC Computer",
+              "hi": "ABC कंप्यूटर"
+            },
+            {
+              "key": "D",
+              "en": "Altair 8800",
+              "hi": "अल्टेयर 8800"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "ENIAC (Electronic Numerical Integrator and Computer) was built at UPenn by Eckert and Mauchly.",
+            "hi": "ENIAC को UPenn में एकर्ट और मॉचली द्वारा बनाया गया था।"
+          }
+        },
+        {
+          "id": "question-10",
+          "label": "Q10",
+          "title": {
+            "en": "Which architecture proposed by John von Neumann (1945) stores both data and instructions in the same memory?",
+            "hi": "जॉन वॉन न्यूमैन (1945) द्वारा प्रस्तावित किस आर्किटेक्चर में डेटा और निर्देश दोनों को एक ही मेमोरी में संग्रहीत किया जाता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Harvard Architecture",
+              "hi": "हार्वर्ड आर्किटेक्चर"
+            },
+            {
+              "key": "B",
+              "en": "Von Neumann Architecture",
+              "hi": "वॉन न्यूमैन आर्किटेक्चर"
+            },
+            {
+              "key": "C",
+              "en": "RISC Architecture",
+              "hi": "RISC आर्किटेक्चर"
+            },
+            {
+              "key": "D",
+              "en": "Quantum Architecture",
+              "hi": "क्वांटम आर्किटेक्चर"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "The stored-program concept allows programs to be modified in memory without rewiring hardware.",
+            "hi": "संग्रहीत-प्रोग्राम अवधारणा हार्डवेयर को दोबारा वायरिंग किए बिना मेमोरी में प्रोग्राम बदलने की अनुमति देती है।"
+          }
+        },
+        {
+          "id": "question-11",
+          "label": "Q11",
+          "title": {
+            "en": "Which was the first commercial computer delivered to a business client (U.S. Census Bureau) in 1951?",
+            "hi": "1951 में किसी व्यावसायिक ग्राहक (अमेरिकी जनगणना ब्यूरो) को दिया गया पहला वाणिज्यिक कंप्यूटर कौन सा था?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "IBM 701",
+              "hi": "IBM 701"
+            },
+            {
+              "key": "B",
+              "en": "UNIVAC I",
+              "hi": "UNIVAC I"
+            },
+            {
+              "key": "C",
+              "en": "EDSAC",
+              "hi": "EDSAC"
+            },
+            {
+              "key": "D",
+              "en": "PDP-1",
+              "hi": "PDP-1"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "UNIVAC I (Universal Automatic Computer I) was designed by Eckert and Mauchly and famously predicted the 1952 U.S. election.",
+            "hi": "UNIVAC I को एकर्ट और मॉचली ने डिज़ाइन किया था और इसने 1952 के अमेरिकी चुनाव की भविष्यवाणी की थी।"
+          }
+        },
+        {
+          "id": "question-12",
+          "label": "Q12",
+          "title": {
+            "en": "Which early British computer (1949) was one of the first practical stored-program computers to run a program?",
+            "hi": "प्रोग्राम चलाने वाले पहले व्यावहारिक संग्रहीत-प्रोग्राम कंप्यूटरों में से एक, 1949 का प्रारंभिक ब्रिटिश कंप्यूटर कौन सा था?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "EDSAC",
+              "hi": "EDSAC"
+            },
+            {
+              "key": "B",
+              "en": "ENIAC",
+              "hi": "ENIAC"
+            },
+            {
+              "key": "C",
+              "en": "Cray-1",
+              "hi": "क्रे-1"
+            },
+            {
+              "key": "D",
+              "en": "Altair 8800",
+              "hi": "अल्टेयर 8800"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "EDSAC (Electronic Delay Storage Automatic Calculator) was built at Cambridge under Maurice Wilkes.",
+            "hi": "EDSAC को कैम्ब्रिज में मौरिस विल्क्स के नेतृत्व में बनाया गया था।"
+          }
+        },
+        {
+          "id": "question-13",
+          "label": "Q13",
+          "title": {
+            "en": "Which invention at Bell Labs (1947) enabled second-generation computers and earned Bardeen, Brattain, and Shockley a Nobel Prize?",
+            "hi": "बेल लैब्स (1947) के किस आविष्कार ने द्वितीय पीढ़ी के कंप्यूटरों को सक्षम किया और बार्डीन, ब्रैटन व शॉकली को नोबेल पुरस्कार दिलाया?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Vacuum Tube",
+              "hi": "वैक्यूम ट्यूब"
+            },
+            {
+              "key": "B",
+              "en": "Point-Contact Transistor",
+              "hi": "पॉइंट-कॉन्टैक्ट ट्रांजिस्टर"
+            },
+            {
+              "key": "C",
+              "en": "Microprocessor",
+              "hi": "माइक्रोप्रोसेसर"
+            },
+            {
+              "key": "D",
+              "en": "Optical Fiber",
+              "hi": "ऑप्टिकल फाइबर"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Transistors replaced bulky vacuum tubes, reducing heat, power consumption, and size.",
+            "hi": "ट्रांजिस्टर ने भारी वैक्यूम ट्यूबों का स्थान लिया, जिससे गर्मी, बिजली की खपत और आकार कम हुआ।"
+          }
+        },
+        {
+          "id": "question-14",
+          "label": "Q14",
+          "title": {
+            "en": "Who co-invented the Integrated Circuit (IC) in 1958–1959, ushering in third-generation computers?",
+            "hi": "1958–1959 में इंटीग्रेटेड सर्किट (IC) का सह-आविष्कार किसने किया, जिससे तृतीय पीढ़ी के कंप्यूटरों की शुरुआत हुई?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Jack Kilby and Robert Noyce",
+              "hi": "जैक किल्बी और रॉबर्ट नॉइस"
+            },
+            {
+              "key": "B",
+              "en": "Steve Jobs and Steve Wozniak",
+              "hi": "स्टीव जॉब्स और स्टीव वोज्नियाक"
+            },
+            {
+              "key": "C",
+              "en": "Ken Thompson and Dennis Ritchie",
+              "hi": "केन थॉम्पसन और डेनिस रिची"
+            },
+            {
+              "key": "D",
+              "en": "Vint Cerf and Bob Kahn",
+              "hi": "विंट सर्फ और बॉब कान"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Kilby (Texas Instruments) and Noyce (Fairchild) independently developed monolithic IC concepts.",
+            "hi": "किल्बी और नॉइस ने स्वतंत्र रूप से मोनोलिथिक IC की अवधारणाएँ विकसित कीं।"
+          }
+        },
+        {
+          "id": "question-15",
+          "label": "Q15",
+          "title": {
+            "en": "Which 1971 chip is recognized as the world's first commercial single-chip microprocessor?",
+            "hi": "1971 की किस चिप को दुनिया का पहला वाणिज्यिक सिंगल-चिप माइक्रोप्रोसेसर माना जाता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Intel 8086",
+              "hi": "इंटेल 8086"
+            },
+            {
+              "key": "B",
+              "en": "Intel 4004",
+              "hi": "इंटेल 4004"
+            },
+            {
+              "key": "C",
+              "en": "MOS 6502",
+              "hi": "MOS 6502"
+            },
+            {
+              "key": "D",
+              "en": "Zilog Z80",
+              "hi": "ज़िलॉग Z80"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "The Intel 4004 was a 4-bit CPU designed by Federico Faggin, Ted Hoff, and Stanley Mazor.",
+            "hi": "इंटेल 4004 एक 4-बिट CPU था जिसे फेडरिको फैगिन, टेड हॉफ और स्टेनली मेज़ोर ने डिज़ाइन किया था।"
+          }
+        },
+        {
+          "id": "question-16",
+          "label": "Q16",
+          "title": {
+            "en": "Which 1975 microcomputer sparked the personal computer revolution and used BASIC?",
+            "hi": "1975 के किस माइक्रोकंप्यूटर ने पर्सनल कंप्यूटर क्रांति की शुरुआत की और BASIC का उपयोग किया?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Altair 8800",
+              "hi": "अल्टेयर 8800"
+            },
+            {
+              "key": "B",
+              "en": "IBM PC",
+              "hi": "IBM PC"
+            },
+            {
+              "key": "C",
+              "en": "Macintosh",
+              "hi": "मैकइंटॉश"
+            },
+            {
+              "key": "D",
+              "en": "Commodore 64",
+              "hi": "कमोडोर 64"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Altair 8800 featured on Popular Electronics inspired Bill Gates and Paul Allen to write Altair BASIC (Microsoft's first product).",
+            "hi": "अल्टेयर 8800 ने बिल गेट्स और पॉल एलन को अल्टेयर BASIC लिखने के लिए प्रेरित किया।"
+          }
+        },
+        {
+          "id": "question-17",
+          "label": "Q17",
+          "title": {
+            "en": "Which supercomputer (1976), designed by Seymour Cray, pioneered vector processing?",
+            "hi": "सेमोर क्रे द्वारा डिज़ाइन किए गए किस सुपरकंप्यूटर (1976) ने वेक्टर प्रोसेसिंग की शुरुआत की?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Cray-1",
+              "hi": "क्रे-1"
+            },
+            {
+              "key": "B",
+              "en": "PARAM 8000",
+              "hi": "परम 8000"
+            },
+            {
+              "key": "C",
+              "en": "Deep Blue",
+              "hi": "डीप ब्लू"
+            },
+            {
+              "key": "D",
+              "en": "IBM System/360",
+              "hi": "IBM सिस्टम/360"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Cray-1 became one of the most successful and iconic supercomputers of the late 1970s.",
+            "hi": "क्रे-1 1970 के दशक के अंत के सबसे सफल और प्रतिष्ठित सुपरकंप्यूटरों में से एक बना।"
+          }
+        },
+        {
+          "id": "question-18",
+          "label": "Q18",
+          "title": {
+            "en": "Which computer family (announced in 1964) introduced byte-addressable architecture and backward compatibility across models?",
+            "hi": "किस कंप्यूटर परिवार (1964 में घोषित) ने बाइट-एड्रेसेबल आर्किटेक्चर और मॉडलों के बीच बैकवर्ड संगतता की शुरुआत की?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "IBM System/360",
+              "hi": "IBM सिस्टम/360"
+            },
+            {
+              "key": "B",
+              "en": "DEC PDP-8",
+              "hi": "DEC PDP-8"
+            },
+            {
+              "key": "C",
+              "en": "Apple II",
+              "hi": "एप्पल II"
+            },
+            {
+              "key": "D",
+              "en": "ENIAC",
+              "hi": "ENIAC"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "IBM System/360 unified scientific and commercial computing under a single architecture.",
+            "hi": "IBM सिस्टम/360 ने एक ही आर्किटेक्चर के तहत वैज्ञानिक और व्यावसायिक कंप्यूटिंग को एकीकृत किया।"
+          }
+        },
+        {
+          "id": "question-19",
+          "label": "Q19",
+          "title": {
+            "en": "Which generation of computers is associated with VLSI microprocessors and personal computers?",
+            "hi": "कंप्यूटर की कौन सी पीढ़ी VLSI माइक्रोप्रोसेसर और पर्सनल कंप्यूटर से जुड़ी है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Second Generation",
+              "hi": "द्वितीय पीढ़ी"
+            },
+            {
+              "key": "B",
+              "en": "Third Generation",
+              "hi": "तृतीय पीढ़ी"
+            },
+            {
+              "key": "C",
+              "en": "Fourth Generation",
+              "hi": "चतुर्थ पीढ़ी"
+            },
+            {
+              "key": "D",
+              "en": "First Generation",
+              "hi": "प्रथम पीढ़ी"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Fourth-generation computers (1970s–present) use Very Large Scale Integration (VLSI) and ULSI chips.",
+            "hi": "चतुर्थ पीढ़ी के कंप्यूटर VLSI और ULSI चिप्स का उपयोग करते हैं।"
+          }
+        },
+        {
+          "id": "question-20",
+          "label": "Q20",
+          "title": {
+            "en": "Which generation of computers focuses on ULSI, AI, natural language processing, and quantum computing?",
+            "hi": "कंप्यूटर की कौन सी पीढ़ी ULSI, AI, प्राकृतिक भाषा प्रसंस्करण और क्वांटम कंप्यूटिंग पर केंद्रित है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Third Generation",
+              "hi": "तृतीय पीढ़ी"
+            },
+            {
+              "key": "B",
+              "en": "Fourth Generation",
+              "hi": "चतुर्थ पीढ़ी"
+            },
+            {
+              "key": "C",
+              "en": "Fifth Generation",
+              "hi": "पाँचवीं पीढ़ी"
+            },
+            {
+              "key": "D",
+              "en": "Second Generation",
+              "hi": "द्वितीय पीढ़ी"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Fifth-generation computing emphasizes parallel processing, AI, and emerging hardware paradigms.",
+            "hi": "पाँचवीं पीढ़ी की कंप्यूटिंग समानांतर प्रसंस्करण, AI और उभरती हार्डवेयर प्रणालियों पर जोर देती है।"
+          }
+        }
+      ]
     }
   ]
 }
