@@ -53,6 +53,7 @@ export function BankPractice({
   const [leavePrompt, setLeavePrompt] = useState(false);
   const [finishPrompt, setFinishPrompt] = useState(false);
   const [reviewFilter, setReviewFilter] = useState("All");
+  const [openingSelection, setOpeningSelection] = useState(!!practiceSelection && !initialSavedAttempt);
   const autoOpenedSelection = useRef("");
 
   async function refresh() {
@@ -83,6 +84,7 @@ export function BankPractice({
     if (!matches.length) {
       autoOpenedSelection.current = key;
       setError(`No saved questions were found for ${practiceSelection.subjectName}.`);
+      setOpeningSelection(false);
       return;
     }
     autoOpenedSelection.current = key;
@@ -107,6 +109,7 @@ export function BankPractice({
       await chooseBank({...bank, name:selection.subjectName}, selection);
     } catch (reason) {
       setError(userMessage(reason, "We couldn't open the selected questions."));
+      setOpeningSelection(false);
     }
   }
 
@@ -143,10 +146,13 @@ export function BankPractice({
           startExplore(matchingTopics.flatMap((topic) => topic.questions));
         else
           startQuiz(matchingTopics.flatMap((topic) => topic.questions));
-      } else
+      } else {
+        setOpeningSelection(false);
         setPage("setup");
+      }
     } catch (reason) {
       setError(userMessage(reason, "We couldn't open that question bank."));
+      setOpeningSelection(false);
     }
   }
 
@@ -156,14 +162,17 @@ export function BankPractice({
   function startQuiz(questions) {
     if (!questions?.length) {
       setError("No questions are available for this topic yet.");
+      setOpeningSelection(false);
       return;
     }
     setError("");
+    setOpeningSelection(false);
     let selected;
     try {
       selected = selectQuestions(questions, initialQuestionCount, order);
     } catch (reason) {
       setError(reason instanceof Error ? reason.message : "Choose a valid question count.");
+      setOpeningSelection(false);
       setPage("setup");
       return;
     }
@@ -184,14 +193,17 @@ export function BankPractice({
   function startExplore(questions) {
     if (!questions?.length) {
       setError("No questions are available for this topic yet.");
+      setOpeningSelection(false);
       return;
     }
     setError("");
+    setOpeningSelection(false);
     let selected;
     try {
       selected = selectQuestions(questions, initialQuestionCount, order);
     } catch (reason) {
       setError(reason instanceof Error ? reason.message : "Choose a valid question count.");
+      setOpeningSelection(false);
       setPage("setup");
       return;
     }
@@ -271,15 +283,21 @@ export function BankPractice({
     void refresh();
   }
 
+  if (embedded && (openingSelection || (loading && practiceSelection))) {
+    return (
+      <section className="bank-practice-embedded" aria-live="polite">
+        <Loader label="Opening questions…" />
+      </section>
+    );
+  }
+
   if (page === "library") {
     if (embedded) {
       return (
         <section className="bank-practice-embedded" aria-live="polite">
-          {loading ? (
-            <Loader label="Opening questions…" />
-          ) : error ? (
-            <p className="error" role="alert">{error}</p>
-          ) : null}
+          {(loading || openingSelection) && <Loader label="Opening questions…" />}
+          {!loading && !openingSelection && error &&
+            <p className="error" role="alert">{error}</p>}
         </section>
       );
     }
