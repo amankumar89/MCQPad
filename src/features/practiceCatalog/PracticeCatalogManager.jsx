@@ -154,7 +154,7 @@ export function PracticeCatalogManager() {
                       onClick={() => reorderSubject(index, -1)} aria-label={`Move ${subject.name} up`}><ArrowUp size={16}/></button>
                     <button className="icon" type="button" disabled={saving || index === subjects.length - 1}
                       onClick={() => reorderSubject(index, 1)} aria-label={`Move ${subject.name} down`}><ArrowDown size={16}/></button>
-                    <button className="icon" type="button" disabled={saving || subjectHasQuestions(subject.name)}
+                    <button className="icon danger-action" type="button" disabled={saving || subjectHasQuestions(subject.name)}
                       title={subjectHasQuestions(subject.name) ? "Can't delete a subject with saved questions." : `Delete ${subject.name}`}
                       onClick={() => setPendingDelete({ type: "subject", subjectName: subject.name })}
                       aria-label={subjectHasQuestions(subject.name)
@@ -214,7 +214,7 @@ export function PracticeCatalogManager() {
                           onClick={() => reorderTopic(index, -1)} aria-label={`Move ${topic} up`}><ArrowUp size={17}/></button>
                         <button className="icon" type="button" disabled={saving || index === currentSubject.topics.length - 1}
                           onClick={() => reorderTopic(index, 1)} aria-label={`Move ${topic} down`}><ArrowDown size={17}/></button>
-                        <button className="icon" type="button" disabled={saving || topicHasQuestions(currentSubject.name, topic)}
+                        <button className="icon danger-action" type="button" disabled={saving || topicHasQuestions(currentSubject.name, topic)}
                           title={topicHasQuestions(currentSubject.name, topic) ? "Can't delete a topic with saved questions." : `Delete ${topic}`}
                           onClick={() => setPendingDelete({
                             type: "topic",
@@ -249,7 +249,7 @@ export function PracticeCatalogManager() {
           </p>
           <TailwindElement as="div" $variant="flexEndGap3">
             <button className="secondary" type="button" onClick={() => setPendingDelete(null)}>Cancel</button>
-            <button className="primary practice-delete-confirm" type="button" disabled={saving} onClick={confirmDelete}>
+            <button className="primary danger-action practice-delete-confirm" type="button" disabled={saving} onClick={confirmDelete}>
               Delete
             </button>
           </TailwindElement>

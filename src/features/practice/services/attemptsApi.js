@@ -46,6 +46,18 @@ export async function updateAttempt(id, sheet) {
   }));
 }
 
+export async function deleteAttempt(id) {
+  return readResponse(await fetch(`${API}?id=${encodeURIComponent(id)}`, {
+    method: "DELETE",
+  }));
+}
+
+export async function clearAttempts() {
+  return readResponse(await fetch(`${API}?action=clear`, {
+    method: "DELETE",
+  }));
+}
+
 export function attemptError(reason, fallback) {
   if (reason instanceof TypeError)
     return `${fallback} Check your connection and try again.`;

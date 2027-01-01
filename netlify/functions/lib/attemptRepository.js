@@ -140,3 +140,34 @@ export async function updateAttempt(owner, repo, branch, token, id, sheet) {
   if (!response.ok) throw storageFailure();
   return id;
 }
+
+export async function deleteAttempt(owner, repo, branch, token, id) {
+  const url = apiUrl(owner, repo, branch, attemptPath(id));
+  const { sha } = await readAttempt(owner, repo, branch, token, id);
+  const { response } = await githubRequest(url, token, {
+    method: "DELETE",
+    headers: { "content-type": "application/json" },
+    body: JSON.stringify({
+      message: "Delete practice attempt",
+      sha,
+      branch,
+    }),
+  });
+  if (!response.ok) throw storageFailure();
+  return id;
+}
+
+export async function clearAttempts(owner, repo, branch, token) {
+  const attempts = await listAttempts(owner, repo, branch, token);
+  const results = await mapLimit(attempts, 3, async ({ id }) => {
+    try {
+      await deleteAttempt(owner, repo, branch, token, id);
+      return null;
+    } catch (error) {
+      return error;
+    }
+  });
+  const failureResult = results.find(Boolean);
+  if (failureResult) throw failureResult;
+  return attempts.length;
+}

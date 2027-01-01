@@ -1,6 +1,8 @@
 import { restoreSession } from "../../src/features/practice/model.js";
 import {
   createAttempt,
+  clearAttempts,
+  deleteAttempt,
   isAttemptId,
   listAttempts,
   loadAttempt,
@@ -166,6 +168,18 @@ export default async function handler(request) {
       if (!sheet)
         return json({ error: "That practice attempt is invalid. Please return to the answer sheet and try again." }, 400);
       await updateAttempt(owner, repo, branch, token, id, sheet);
+      return json({ id });
+    }
+
+    if (request.method === "DELETE") {
+      if (url.searchParams.get("action") === "clear") {
+        const deleted = await clearAttempts(owner, repo, branch, token);
+        return json({ deleted });
+      }
+      const id = url.searchParams.get("id");
+      if (!isAttemptId(id))
+        return json({ error: "Choose a valid saved attempt." }, 400);
+      await deleteAttempt(owner, repo, branch, token, id);
       return json({ id });
     }
 

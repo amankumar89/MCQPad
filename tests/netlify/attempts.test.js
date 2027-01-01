@@ -178,6 +178,66 @@ test("updates a saved attempt using the current GitHub content SHA", async (t) =
   assert.deepEqual(JSON.parse(decodeContent(update.content)), completed);
 });
 
+test("deletes a saved attempt using the current GitHub content SHA", async (t) => {
+  const id = "1766480000000-12345678-1234-4234-8234-123456789abc";
+  const path = `/contents/data/attempt-history/${new Date(Number(id.slice(0, 13))).toISOString().slice(0, 10).replace(/-/g, "/")}/${id.slice(14).replace(/-/g, "").slice(0, 2)}/${id}.json`;
+  let deletion;
+  configureAttemptFunction(t, async (url, options = {}) => {
+    assert.ok(new URL(url).pathname.endsWith(path));
+    if (options.method === "DELETE") {
+      deletion = JSON.parse(options.body);
+      return githubResponse({ commit: { sha: "delete-commit" } });
+    }
+    return githubResponse({ content: encodeContent(JSON.stringify(sheet)), sha: "current-sha" });
+  });
+
+  const response = await requestAttempt(`?id=${id}`, "DELETE");
+  assert.equal(response.status, 200);
+  assert.deepEqual(await response.json(), { id });
+  assert.deepEqual(deletion, {
+    message: "Delete practice attempt",
+    sha: "current-sha",
+    branch: "main",
+  });
+});
+
+test("clears every listed attempt and reports the number deleted", async (t) => {
+  const ids = [
+    "1766480000000-12345678-1234-4234-8234-123456789abc",
+    "1766480000001-12345678-1234-4234-8234-123456789abd",
+  ];
+  const [year, month, day] = new Date(Number(ids[0].slice(0, 13))).toISOString().slice(0, 10).split("-");
+  const shard = ids[0].slice(14).replace(/-/g, "").slice(0, 2);
+  const root = "/contents/data/attempt-history";
+  const deleted = [];
+  configureAttemptFunction(t, async (url, options = {}) => {
+    const path = new URL(url).pathname;
+    if (options.method === "DELETE") {
+      const body = JSON.parse(options.body);
+      assert.equal(body.branch, "main");
+      assert.equal(body.sha, `sha-${path.split("/").at(-1).replace(/\.json$/, "").slice(-4)}`);
+      deleted.push(path.split("/").at(-1).replace(/\.json$/, ""));
+      return githubResponse({ commit: { sha: "delete-commit" } });
+    }
+    if (path.endsWith(root)) return githubResponse([{ name: year, type: "dir" }]);
+    if (path.endsWith(`${root}/${year}`)) return githubResponse([{ name: month, type: "dir" }]);
+    if (path.endsWith(`${root}/${year}/${month}`)) return githubResponse([{ name: day, type: "dir" }]);
+    if (path.endsWith(`${root}/${year}/${month}/${day}`)) return githubResponse([{ name: shard, type: "dir" }]);
+    if (path.endsWith(`${root}/${year}/${month}/${day}/${shard}`))
+      return githubResponse(ids.map((id) => ({ name: `${id}.json`, type: "file" })));
+    if (ids.some((id) => path.endsWith(`/${id}.json`))) {
+      const id = path.split("/").at(-1).replace(/\.json$/, "");
+      return githubResponse({ content: encodeContent(JSON.stringify(sheet)), sha: `sha-${id.slice(-4)}` });
+    }
+    assert.fail(`Unexpected GitHub request: ${url}`);
+  });
+
+  const response = await requestAttempt("?action=clear", "DELETE");
+  assert.equal(response.status, 200);
+  assert.deepEqual(await response.json(), { deleted: 2 });
+  assert.deepEqual(deleted.sort(), [...ids].sort());
+});
+
 test("accepts completed attempts without an answer key", async (t) => {
   let written;
   configureAttemptFunction(t, async (_url, options = {}) => {
@@ -204,4 +264,6 @@ test("rejects invalid attempt data and malformed IDs before GitHub access", asyn
   assert.equal(invalidBankAttempt.status, 400);
   const invalidId = await requestAttempt("?action=load&id=../secrets");
   assert.equal(invalidId.status, 400);
+  const invalidDeleteId = await requestAttempt("?id=../secrets", "DELETE");
+  assert.equal(invalidDeleteId.status, 400);
 });

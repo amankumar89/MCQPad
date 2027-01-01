@@ -2,7 +2,7 @@ import {useCallback, useEffect, useRef, useState} from 'react'
 import {Sun, Moon, X, ShieldCheck, TriangleAlert, History} from 'lucide-react'
 import {Navigate, Route, Routes, useLocation, useNavigate} from 'react-router-dom'
 import {INITIAL, SESSION, createSession, restoreSession} from '../features/practice/model.js'
-import {attemptError, createAttempt, listAttempts, loadAttempt, updateAttempt} from '../features/practice/services/attemptsApi.js'
+import {attemptError, clearAttempts, createAttempt, deleteAttempt, listAttempts, loadAttempt, updateAttempt} from '../features/practice/services/attemptsApi.js'
 import {Practice} from '../features/practice/components/Practice.jsx'
 import {AnswerKey, Results} from '../features/practice/components/Grading.jsx'
 import {PracticeSetup} from '../features/practice/components/Setup.jsx'
@@ -140,6 +140,8 @@ function App() {
   const [historyLoading,setHistoryLoading] = useState(false)
   const [historyError,setHistoryError] = useState('')
   const [openingAttempt,setOpeningAttempt] = useState(null)
+  const [deletingAttempt,setDeletingAttempt] = useState(null)
+  const [clearingAttempts,setClearingAttempts] = useState(false)
   const [savingAttempt,setSavingAttempt] = useState(false)
   const [finishError,setFinishError] = useState('')
   const [bankAttemptActive,setBankAttemptActive] = useState(false)
@@ -223,6 +225,38 @@ function App() {
       setOpeningAttempt(null)
     }
   }
+  async function deleteSavedAttempt(id) {
+    setDeletingAttempt(id)
+    setHistoryError('')
+    try {
+      await deleteAttempt(id)
+      setAttempts(current => current.filter(attempt => attempt.id !== id))
+    } catch (reason) {
+      setHistoryError(attemptError(reason, "We couldn't delete that saved attempt."))
+    } finally {
+      setDeletingAttempt(null)
+    }
+  }
+  async function clearSavedAttempts() {
+    setClearingAttempts(true)
+    setHistoryError('')
+    try {
+      await clearAttempts()
+      setAttempts([])
+    } catch (reason) {
+      const deleteError = attemptError(reason, "We couldn't clear Attempt History.")
+      try {
+        const data = await listAttempts()
+        if (!Array.isArray(data.attempts)) throw new Error("We couldn't read saved attempts.")
+        setAttempts(data.attempts)
+        setHistoryError(deleteError)
+      } catch (refreshReason) {
+        setHistoryError(`${deleteError} ${attemptError(refreshReason, "We couldn't refresh Attempt History.")}`)
+      }
+    } finally {
+      setClearingAttempts(false)
+    }
+  }
   function continueWithoutSaving() {
     if (!sheet) return
     const {githubAttemptId,...unsaved}=sheet
@@ -290,7 +324,9 @@ function App() {
       <Route path="/stages" element={<ExamStages onHome={goHome}/>} />
       <Route path="/syllabus" element={<Syllabus onHome={goHome}/>} />
       <Route path="/history" element={<AttemptHistory attempts={attempts} loading={historyLoading} error={historyError}
-        opening={openingAttempt} onBack={()=>navigateMode(historyReturnMode)} onOpen={openSavedAttempt}
+        opening={openingAttempt} deleting={deletingAttempt} clearing={clearingAttempts}
+        onBack={()=>navigateMode(historyReturnMode)} onOpen={openSavedAttempt}
+        onDelete={deleteSavedAttempt} onClearAll={clearSavedAttempts}
         onRefresh={refreshAttempts}/>} />
       <Route path="/practice" element={<>
         {page==='setup' && <PracticeSetup config={config} update={setConfig}
