@@ -2490,6 +2490,3706 @@
             "en": "Z is at position 26. Its opposite is at 27 − 26 = 1, which is A.",
             "hi": "Z का स्थान २६ है। विपरीत अक्षर का स्थान २७ − २६ = १ है, जहाँ A आता है।"
           }
+        },
+        {
+          "id": "question-68",
+          "label": "Q68",
+          "title": {
+            "en": "Which pair does “Complex” recall?",
+            "hi": "“Complex” से कौन-सी जोड़ी याद आती है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "K ↔ P",
+              "hi": "K ↔ P"
+            },
+            {
+              "key": "B",
+              "en": "C ↔ X",
+              "hi": "C ↔ X"
+            },
+            {
+              "key": "C",
+              "en": "L ↔ O",
+              "hi": "L ↔ O"
+            },
+            {
+              "key": "D",
+              "en": "I ↔ R",
+              "hi": "I ↔ R"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "The cue highlights C ↔ X.",
+            "hi": "इस संकेत में C ↔ X की जोड़ी छिपी है।"
+          }
+        },
+        {
+          "id": "question-69",
+          "label": "Q69",
+          "title": {
+            "en": "Which letter is at position 26?",
+            "hi": "A को १ गिनें। स्थान २६ पर कौन-सा अक्षर है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Z",
+              "hi": "Z"
+            },
+            {
+              "key": "B",
+              "en": "Q",
+              "hi": "Q"
+            },
+            {
+              "key": "C",
+              "en": "V",
+              "hi": "V"
+            },
+            {
+              "key": "D",
+              "en": "U",
+              "hi": "U"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Position 26 is Z.",
+            "hi": "स्थान २६ पर Z है।"
+          }
+        },
+        {
+          "id": "question-70",
+          "label": "Q70",
+          "title": {
+            "en": "Which letter is opposite J?",
+            "hi": "J का विपरीत अक्षर कौन-सा है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Q",
+              "hi": "Q"
+            },
+            {
+              "key": "B",
+              "en": "X",
+              "hi": "X"
+            },
+            {
+              "key": "C",
+              "en": "G",
+              "hi": "G"
+            },
+            {
+              "key": "D",
+              "en": "B",
+              "hi": "B"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "27 − 10 = 17, the position of Q.",
+            "hi": "२७ − १० = १७, जो Q का स्थान है।"
+          }
+        },
+        {
+          "id": "question-71",
+          "label": "Q71",
+          "title": {
+            "en": "What is the position of N’s opposite?",
+            "hi": "N के विपरीत अक्षर का स्थान क्या है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "9",
+              "hi": "९"
+            },
+            {
+              "key": "B",
+              "en": "12",
+              "hi": "१२"
+            },
+            {
+              "key": "C",
+              "en": "13",
+              "hi": "१३"
+            },
+            {
+              "key": "D",
+              "en": "18",
+              "hi": "१८"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "N = 14, so its opposite is at 27 − 14 = 13.",
+            "hi": "N = १४, इसलिए विपरीत अक्षर का स्थान २७ − १४ = १३ है।"
+          }
+        },
+        {
+          "id": "question-72",
+          "label": "Q72",
+          "title": {
+            "en": "Which letter is at position 24?",
+            "hi": "A को १ गिनें। स्थान २४ पर कौन-सा अक्षर है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "X",
+              "hi": "X"
+            },
+            {
+              "key": "B",
+              "en": "D",
+              "hi": "D"
+            },
+            {
+              "key": "C",
+              "en": "L",
+              "hi": "L"
+            },
+            {
+              "key": "D",
+              "en": "A",
+              "hi": "A"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Position 24 is X.",
+            "hi": "स्थान २४ पर X है।"
+          }
+        },
+        {
+          "id": "question-73",
+          "label": "Q73",
+          "title": {
+            "en": "Which letter is opposite H?",
+            "hi": "H का विपरीत अक्षर कौन-सा है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Y",
+              "hi": "Y"
+            },
+            {
+              "key": "B",
+              "en": "O",
+              "hi": "O"
+            },
+            {
+              "key": "C",
+              "en": "W",
+              "hi": "W"
+            },
+            {
+              "key": "D",
+              "en": "S",
+              "hi": "S"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "27 − 8 = 19, the position of S.",
+            "hi": "२७ − ८ = १९, जो S का स्थान है।"
+          }
+        },
+        {
+          "id": "question-74",
+          "label": "Q74",
+          "title": {
+            "en": "What is the position of W’s opposite?",
+            "hi": "W के विपरीत अक्षर का स्थान क्या है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "3",
+              "hi": "३"
+            },
+            {
+              "key": "B",
+              "en": "2",
+              "hi": "२"
+            },
+            {
+              "key": "C",
+              "en": "4",
+              "hi": "४"
+            },
+            {
+              "key": "D",
+              "en": "7",
+              "hi": "७"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "W = 23, so its opposite is at 27 − 23 = 4.",
+            "hi": "W = २३, इसलिए विपरीत अक्षर का स्थान २७ − २३ = ४ है।"
+          }
+        },
+        {
+          "id": "question-75",
+          "label": "Q75",
+          "title": {
+            "en": "Encode KEY using opposite letters.",
+            "hi": "विपरीत अक्षरों से KEY का कूट बनाएँ।"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "BVP",
+              "hi": "BVP"
+            },
+            {
+              "key": "B",
+              "en": "KEY",
+              "hi": "KEY"
+            },
+            {
+              "key": "C",
+              "en": "PVB",
+              "hi": "PVB"
+            },
+            {
+              "key": "D",
+              "en": "KVB",
+              "hi": "KVB"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "K → P, E → V, Y → B.",
+            "hi": "K → P, E → V, Y → B।"
+          }
+        },
+        {
+          "id": "question-76",
+          "label": "Q76",
+          "title": {
+            "en": "Which pair does “A to Z” recall?",
+            "hi": "“A to Z” से कौन-सी जोड़ी याद आती है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "K ↔ P",
+              "hi": "K ↔ P"
+            },
+            {
+              "key": "B",
+              "en": "J ↔ Q",
+              "hi": "J ↔ Q"
+            },
+            {
+              "key": "C",
+              "en": "B ↔ Y",
+              "hi": "B ↔ Y"
+            },
+            {
+              "key": "D",
+              "en": "A ↔ Z",
+              "hi": "A ↔ Z"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "The cue highlights A ↔ Z.",
+            "hi": "इस संकेत में A ↔ Z की जोड़ी छिपी है।"
+          }
+        },
+        {
+          "id": "question-77",
+          "label": "Q77",
+          "title": {
+            "en": "Which pair does “Love” recall?",
+            "hi": "“Love” से कौन-सी जोड़ी याद आती है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "M ↔ N",
+              "hi": "M ↔ N"
+            },
+            {
+              "key": "B",
+              "en": "G ↔ T",
+              "hi": "G ↔ T"
+            },
+            {
+              "key": "C",
+              "en": "L ↔ O",
+              "hi": "L ↔ O"
+            },
+            {
+              "key": "D",
+              "en": "I ↔ R",
+              "hi": "I ↔ R"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "The cue highlights L ↔ O.",
+            "hi": "इस संकेत में L ↔ O की जोड़ी छिपी है।"
+          }
+        },
+        {
+          "id": "question-78",
+          "label": "Q78",
+          "title": {
+            "en": "What is the position of P’s opposite?",
+            "hi": "P के विपरीत अक्षर का स्थान क्या है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "9",
+              "hi": "९"
+            },
+            {
+              "key": "B",
+              "en": "12",
+              "hi": "१२"
+            },
+            {
+              "key": "C",
+              "en": "11",
+              "hi": "११"
+            },
+            {
+              "key": "D",
+              "en": "8",
+              "hi": "८"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "P = 16, so its opposite is at 27 − 16 = 11.",
+            "hi": "P = १६, इसलिए विपरीत अक्षर का स्थान २७ − १६ = ११ है।"
+          }
+        },
+        {
+          "id": "question-79",
+          "label": "Q79",
+          "title": {
+            "en": "Which letter is opposite M?",
+            "hi": "M का विपरीत अक्षर कौन-सा है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "P",
+              "hi": "P"
+            },
+            {
+              "key": "B",
+              "en": "N",
+              "hi": "N"
+            },
+            {
+              "key": "C",
+              "en": "W",
+              "hi": "W"
+            },
+            {
+              "key": "D",
+              "en": "I",
+              "hi": "I"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "27 − 13 = 14, the position of N.",
+            "hi": "२७ − १३ = १४, जो N का स्थान है।"
+          }
+        },
+        {
+          "id": "question-80",
+          "label": "Q80",
+          "title": {
+            "en": "Which pair does “Honey Singh” recall?",
+            "hi": "“Honey Singh” से कौन-सी जोड़ी याद आती है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "C ↔ X",
+              "hi": "C ↔ X"
+            },
+            {
+              "key": "B",
+              "en": "A ↔ Z",
+              "hi": "A ↔ Z"
+            },
+            {
+              "key": "C",
+              "en": "B ↔ Y",
+              "hi": "B ↔ Y"
+            },
+            {
+              "key": "D",
+              "en": "H ↔ S",
+              "hi": "H ↔ S"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "The cue highlights H ↔ S.",
+            "hi": "इस संकेत में H ↔ S की जोड़ी छिपी है।"
+          }
+        },
+        {
+          "id": "question-81",
+          "label": "Q81",
+          "title": {
+            "en": "Encode GEM using opposite letters.",
+            "hi": "विपरीत अक्षरों से GEM का कूट बनाएँ।"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "TVN",
+              "hi": "TVN"
+            },
+            {
+              "key": "B",
+              "en": "NVT",
+              "hi": "NVT"
+            },
+            {
+              "key": "C",
+              "en": "GVN",
+              "hi": "GVN"
+            },
+            {
+              "key": "D",
+              "en": "GEM",
+              "hi": "GEM"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "G → T, E → V, M → N.",
+            "hi": "G → T, E → V, M → N।"
+          }
+        },
+        {
+          "id": "question-82",
+          "label": "Q82",
+          "title": {
+            "en": "Move 2 forward from M. What is the opposite of the new letter?",
+            "hi": "M से २ स्थान आगे बढ़ें। नए अक्षर का विपरीत क्या है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Z",
+              "hi": "Z"
+            },
+            {
+              "key": "B",
+              "en": "P",
+              "hi": "P"
+            },
+            {
+              "key": "C",
+              "en": "L",
+              "hi": "L"
+            },
+            {
+              "key": "D",
+              "en": "Y",
+              "hi": "Y"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "M + 2 places = O. Its opposite is L.",
+            "hi": "M से २ स्थान आगे O है। उसका विपरीत L है।"
+          }
+        },
+        {
+          "id": "question-83",
+          "label": "Q83",
+          "title": {
+            "en": "What is the position of R’s opposite?",
+            "hi": "R के विपरीत अक्षर का स्थान क्या है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "7",
+              "hi": "७"
+            },
+            {
+              "key": "B",
+              "en": "9",
+              "hi": "९"
+            },
+            {
+              "key": "C",
+              "en": "11",
+              "hi": "११"
+            },
+            {
+              "key": "D",
+              "en": "12",
+              "hi": "१२"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "R = 18, so its opposite is at 27 − 18 = 9.",
+            "hi": "R = १८, इसलिए विपरीत अक्षर का स्थान २७ − १८ = ९ है।"
+          }
+        },
+        {
+          "id": "question-84",
+          "label": "Q84",
+          "title": {
+            "en": "What is the position of X’s opposite?",
+            "hi": "X के विपरीत अक्षर का स्थान क्या है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "3",
+              "hi": "३"
+            },
+            {
+              "key": "B",
+              "en": "6",
+              "hi": "६"
+            },
+            {
+              "key": "C",
+              "en": "7",
+              "hi": "७"
+            },
+            {
+              "key": "D",
+              "en": "2",
+              "hi": "२"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "X = 24, so its opposite is at 27 − 24 = 3.",
+            "hi": "X = २४, इसलिए विपरीत अक्षर का स्थान २७ − २४ = ३ है।"
+          }
+        },
+        {
+          "id": "question-85",
+          "label": "Q85",
+          "title": {
+            "en": "Which letter is at position 6?",
+            "hi": "A को १ गिनें। स्थान ६ पर कौन-सा अक्षर है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "F",
+              "hi": "F"
+            },
+            {
+              "key": "B",
+              "en": "S",
+              "hi": "S"
+            },
+            {
+              "key": "C",
+              "en": "X",
+              "hi": "X"
+            },
+            {
+              "key": "D",
+              "en": "M",
+              "hi": "M"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Position 6 is F.",
+            "hi": "स्थान ६ पर F है।"
+          }
+        },
+        {
+          "id": "question-86",
+          "label": "Q86",
+          "title": {
+            "en": "Decode DRM using opposite letters.",
+            "hi": "विपरीत अक्षरों से DRM का मूल शब्द निकालें।"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "NIW",
+              "hi": "NIW"
+            },
+            {
+              "key": "B",
+              "en": "DRM",
+              "hi": "DRM"
+            },
+            {
+              "key": "C",
+              "en": "WIN",
+              "hi": "WIN"
+            },
+            {
+              "key": "D",
+              "en": "DIN",
+              "hi": "DIN"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "D → W, R → I, M → N.",
+            "hi": "D → W, R → I, M → N।"
+          }
+        },
+        {
+          "id": "question-87",
+          "label": "Q87",
+          "title": {
+            "en": "Decode NRC using opposite letters.",
+            "hi": "विपरीत अक्षरों से NRC का मूल शब्द निकालें।"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "NRC",
+              "hi": "NRC"
+            },
+            {
+              "key": "B",
+              "en": "MRX",
+              "hi": "MRX"
+            },
+            {
+              "key": "C",
+              "en": "MIX",
+              "hi": "MIX"
+            },
+            {
+              "key": "D",
+              "en": "NIX",
+              "hi": "NIX"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "N → M, R → I, C → X.",
+            "hi": "N → M, R → I, C → X।"
+          }
+        },
+        {
+          "id": "question-88",
+          "label": "Q88",
+          "title": {
+            "en": "Which pair does “Even” recall?",
+            "hi": "“Even” से कौन-सी जोड़ी याद आती है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "A ↔ Z",
+              "hi": "A ↔ Z"
+            },
+            {
+              "key": "B",
+              "en": "I ↔ R",
+              "hi": "I ↔ R"
+            },
+            {
+              "key": "C",
+              "en": "E ↔ V",
+              "hi": "E ↔ V"
+            },
+            {
+              "key": "D",
+              "en": "K ↔ P",
+              "hi": "K ↔ P"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "The cue highlights E ↔ V.",
+            "hi": "इस संकेत में E ↔ V की जोड़ी छिपी है।"
+          }
+        },
+        {
+          "id": "question-89",
+          "label": "Q89",
+          "title": {
+            "en": "Move 1 forward from S. What is the opposite of the new letter?",
+            "hi": "S से १ स्थान आगे बढ़ें। नए अक्षर का विपरीत क्या है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "U",
+              "hi": "U"
+            },
+            {
+              "key": "B",
+              "en": "G",
+              "hi": "G"
+            },
+            {
+              "key": "C",
+              "en": "Z",
+              "hi": "Z"
+            },
+            {
+              "key": "D",
+              "en": "Q",
+              "hi": "Q"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "S + 1 places = T. Its opposite is G.",
+            "hi": "S से १ स्थान आगे T है। उसका विपरीत G है।"
+          }
+        },
+        {
+          "id": "question-90",
+          "label": "Q90",
+          "title": {
+            "en": "Encode HAT using opposite letters.",
+            "hi": "विपरीत अक्षरों से HAT का कूट बनाएँ।"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "SZG",
+              "hi": "SZG"
+            },
+            {
+              "key": "B",
+              "en": "SAG",
+              "hi": "SAG"
+            },
+            {
+              "key": "C",
+              "en": "GZS",
+              "hi": "GZS"
+            },
+            {
+              "key": "D",
+              "en": "HZG",
+              "hi": "HZG"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "H → S, A → Z, T → G.",
+            "hi": "H → S, A → Z, T → G।"
+          }
+        },
+        {
+          "id": "question-91",
+          "label": "Q91",
+          "title": {
+            "en": "Which pair does “Moon” recall?",
+            "hi": "“Moon” से कौन-सी जोड़ी याद आती है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "G ↔ T",
+              "hi": "G ↔ T"
+            },
+            {
+              "key": "B",
+              "en": "C ↔ X",
+              "hi": "C ↔ X"
+            },
+            {
+              "key": "C",
+              "en": "M ↔ N",
+              "hi": "M ↔ N"
+            },
+            {
+              "key": "D",
+              "en": "F ↔ U",
+              "hi": "F ↔ U"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "The cue highlights M ↔ N.",
+            "hi": "इस संकेत में M ↔ N की जोड़ी छिपी है।"
+          }
+        },
+        {
+          "id": "question-92",
+          "label": "Q92",
+          "title": {
+            "en": "Which letter is at position 8?",
+            "hi": "A को १ गिनें। स्थान ८ पर कौन-सा अक्षर है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "J",
+              "hi": "J"
+            },
+            {
+              "key": "B",
+              "en": "W",
+              "hi": "W"
+            },
+            {
+              "key": "C",
+              "en": "H",
+              "hi": "H"
+            },
+            {
+              "key": "D",
+              "en": "L",
+              "hi": "L"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Position 8 is H.",
+            "hi": "स्थान ८ पर H है।"
+          }
+        },
+        {
+          "id": "question-93",
+          "label": "Q93",
+          "title": {
+            "en": "Which letter is opposite L?",
+            "hi": "L का विपरीत अक्षर कौन-सा है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "B",
+              "hi": "B"
+            },
+            {
+              "key": "B",
+              "en": "A",
+              "hi": "A"
+            },
+            {
+              "key": "C",
+              "en": "N",
+              "hi": "N"
+            },
+            {
+              "key": "D",
+              "en": "O",
+              "hi": "O"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "27 − 12 = 15, the position of O.",
+            "hi": "२७ − १२ = १५, जो O का स्थान है।"
+          }
+        },
+        {
+          "id": "question-94",
+          "label": "Q94",
+          "title": {
+            "en": "Which letter is opposite I?",
+            "hi": "I का विपरीत अक्षर कौन-सा है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "R",
+              "hi": "R"
+            },
+            {
+              "key": "B",
+              "en": "B",
+              "hi": "B"
+            },
+            {
+              "key": "C",
+              "en": "I",
+              "hi": "I"
+            },
+            {
+              "key": "D",
+              "en": "S",
+              "hi": "S"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "27 − 9 = 18, the position of R.",
+            "hi": "२७ − ९ = १८, जो R का स्थान है।"
+          }
+        },
+        {
+          "id": "question-95",
+          "label": "Q95",
+          "title": {
+            "en": "Move 3 forward from P. What is the opposite of the new letter?",
+            "hi": "P से ३ स्थान आगे बढ़ें। नए अक्षर का विपरीत क्या है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "C",
+              "hi": "C"
+            },
+            {
+              "key": "B",
+              "en": "N",
+              "hi": "N"
+            },
+            {
+              "key": "C",
+              "en": "D",
+              "hi": "D"
+            },
+            {
+              "key": "D",
+              "en": "H",
+              "hi": "H"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "P + 3 places = S. Its opposite is H.",
+            "hi": "P से ३ स्थान आगे S है। उसका विपरीत H है।"
+          }
+        },
+        {
+          "id": "question-96",
+          "label": "Q96",
+          "title": {
+            "en": "Which pair does “Doodh Wala” recall?",
+            "hi": "“Doodh Wala” से कौन-सी जोड़ी याद आती है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "C ↔ X",
+              "hi": "C ↔ X"
+            },
+            {
+              "key": "B",
+              "en": "D ↔ W",
+              "hi": "D ↔ W"
+            },
+            {
+              "key": "C",
+              "en": "B ↔ Y",
+              "hi": "B ↔ Y"
+            },
+            {
+              "key": "D",
+              "en": "L ↔ O",
+              "hi": "L ↔ O"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "The cue highlights D ↔ W.",
+            "hi": "इस संकेत में D ↔ W की जोड़ी छिपी है।"
+          }
+        },
+        {
+          "id": "question-97",
+          "label": "Q97",
+          "title": {
+            "en": "Which letter is opposite C?",
+            "hi": "C का विपरीत अक्षर कौन-सा है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "J",
+              "hi": "J"
+            },
+            {
+              "key": "B",
+              "en": "V",
+              "hi": "V"
+            },
+            {
+              "key": "C",
+              "en": "X",
+              "hi": "X"
+            },
+            {
+              "key": "D",
+              "en": "Y",
+              "hi": "Y"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "27 − 3 = 24, the position of X.",
+            "hi": "२७ − ३ = २४, जो X का स्थान है।"
+          }
+        },
+        {
+          "id": "question-98",
+          "label": "Q98",
+          "title": {
+            "en": "What is the position of U’s opposite?",
+            "hi": "U के विपरीत अक्षर का स्थान क्या है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "4",
+              "hi": "४"
+            },
+            {
+              "key": "B",
+              "en": "6",
+              "hi": "६"
+            },
+            {
+              "key": "C",
+              "en": "2",
+              "hi": "२"
+            },
+            {
+              "key": "D",
+              "en": "10",
+              "hi": "१०"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "U = 21, so its opposite is at 27 − 21 = 6.",
+            "hi": "U = २१, इसलिए विपरीत अक्षर का स्थान २७ − २१ = ६ है।"
+          }
+        },
+        {
+          "id": "question-99",
+          "label": "Q99",
+          "title": {
+            "en": "Decode ORK using opposite letters.",
+            "hi": "विपरीत अक्षरों से ORK का मूल शब्द निकालें।"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "PIL",
+              "hi": "PIL"
+            },
+            {
+              "key": "B",
+              "en": "LIP",
+              "hi": "LIP"
+            },
+            {
+              "key": "C",
+              "en": "ORK",
+              "hi": "ORK"
+            },
+            {
+              "key": "D",
+              "en": "OIP",
+              "hi": "OIP"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "O → L, R → I, K → P.",
+            "hi": "O → L, R → I, K → P।"
+          }
+        },
+        {
+          "id": "question-100",
+          "label": "Q100",
+          "title": {
+            "en": "What is the position of O’s opposite?",
+            "hi": "O के विपरीत अक्षर का स्थान क्या है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "10",
+              "hi": "१०"
+            },
+            {
+              "key": "B",
+              "en": "9",
+              "hi": "९"
+            },
+            {
+              "key": "C",
+              "en": "12",
+              "hi": "१२"
+            },
+            {
+              "key": "D",
+              "en": "15",
+              "hi": "१५"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "O = 15, so its opposite is at 27 − 15 = 12.",
+            "hi": "O = १५, इसलिए विपरीत अक्षर का स्थान २७ − १५ = १२ है।"
+          }
+        },
+        {
+          "id": "question-101",
+          "label": "Q101",
+          "title": {
+            "en": "What is the position of T’s opposite?",
+            "hi": "T के विपरीत अक्षर का स्थान क्या है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "3",
+              "hi": "३"
+            },
+            {
+              "key": "B",
+              "en": "7",
+              "hi": "७"
+            },
+            {
+              "key": "C",
+              "en": "10",
+              "hi": "१०"
+            },
+            {
+              "key": "D",
+              "en": "2",
+              "hi": "२"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "T = 20, so its opposite is at 27 − 20 = 7.",
+            "hi": "T = २०, इसलिए विपरीत अक्षर का स्थान २७ − २० = ७ है।"
+          }
+        },
+        {
+          "id": "question-102",
+          "label": "Q102",
+          "title": {
+            "en": "What is M’s alphabet position?",
+            "hi": "M का वर्णमाला में स्थान क्या है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "12",
+              "hi": "१२"
+            },
+            {
+              "key": "B",
+              "en": "13",
+              "hi": "१३"
+            },
+            {
+              "key": "C",
+              "en": "10",
+              "hi": "१०"
+            },
+            {
+              "key": "D",
+              "en": "8",
+              "hi": "८"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Counting from A = 1 gives M = 13.",
+            "hi": "A = १ से गिनने पर M = १३ मिलता है।"
+          }
+        },
+        {
+          "id": "question-103",
+          "label": "Q103",
+          "title": {
+            "en": "Move 1 forward from K. What is the opposite of the new letter?",
+            "hi": "K से १ स्थान आगे बढ़ें। नए अक्षर का विपरीत क्या है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "O",
+              "hi": "O"
+            },
+            {
+              "key": "B",
+              "en": "H",
+              "hi": "H"
+            },
+            {
+              "key": "C",
+              "en": "Z",
+              "hi": "Z"
+            },
+            {
+              "key": "D",
+              "en": "E",
+              "hi": "E"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "K + 1 places = L. Its opposite is O.",
+            "hi": "K से १ स्थान आगे L है। उसका विपरीत O है।"
+          }
+        },
+        {
+          "id": "question-104",
+          "label": "Q104",
+          "title": {
+            "en": "Which letter is opposite A?",
+            "hi": "A का विपरीत अक्षर कौन-सा है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "R",
+              "hi": "R"
+            },
+            {
+              "key": "B",
+              "en": "Z",
+              "hi": "Z"
+            },
+            {
+              "key": "C",
+              "en": "G",
+              "hi": "G"
+            },
+            {
+              "key": "D",
+              "en": "E",
+              "hi": "E"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "27 − 1 = 26, the position of Z.",
+            "hi": "२७ − १ = २६, जो Z का स्थान है।"
+          }
+        },
+        {
+          "id": "question-105",
+          "label": "Q105",
+          "title": {
+            "en": "What is the position of Z’s opposite?",
+            "hi": "Z के विपरीत अक्षर का स्थान क्या है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "3",
+              "hi": "३"
+            },
+            {
+              "key": "B",
+              "en": "6",
+              "hi": "६"
+            },
+            {
+              "key": "C",
+              "en": "2",
+              "hi": "२"
+            },
+            {
+              "key": "D",
+              "en": "1",
+              "hi": "१"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Z = 26, so its opposite is at 27 − 26 = 1.",
+            "hi": "Z = २६, इसलिए विपरीत अक्षर का स्थान २७ − २६ = १ है।"
+          }
+        },
+        {
+          "id": "question-106",
+          "label": "Q106",
+          "title": {
+            "en": "What is O’s alphabet position?",
+            "hi": "O का वर्णमाला में स्थान क्या है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "15",
+              "hi": "१५"
+            },
+            {
+              "key": "B",
+              "en": "18",
+              "hi": "१८"
+            },
+            {
+              "key": "C",
+              "en": "10",
+              "hi": "१०"
+            },
+            {
+              "key": "D",
+              "en": "16",
+              "hi": "१६"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Counting from A = 1 gives O = 15.",
+            "hi": "A = १ से गिनने पर O = १५ मिलता है।"
+          }
+        },
+        {
+          "id": "question-107",
+          "label": "Q107",
+          "title": {
+            "en": "Which EJOTY letter is nearest to Z?",
+            "hi": "Z के सबसे निकट कौन-सा EJOTY अक्षर है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "T",
+              "hi": "T"
+            },
+            {
+              "key": "B",
+              "en": "J",
+              "hi": "J"
+            },
+            {
+              "key": "C",
+              "en": "Y",
+              "hi": "Y"
+            },
+            {
+              "key": "D",
+              "en": "O",
+              "hi": "O"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Y is one place before Z.",
+            "hi": "Y, Z से एक स्थान पहले आता है।"
+          }
+        },
+        {
+          "id": "question-108",
+          "label": "Q108",
+          "title": {
+            "en": "Move 3 forward from W. What is the opposite of the new letter?",
+            "hi": "W से ३ स्थान आगे बढ़ें। नए अक्षर का विपरीत क्या है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "A",
+              "hi": "A"
+            },
+            {
+              "key": "B",
+              "en": "W",
+              "hi": "W"
+            },
+            {
+              "key": "C",
+              "en": "P",
+              "hi": "P"
+            },
+            {
+              "key": "D",
+              "en": "J",
+              "hi": "J"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "W + 3 places = Z. Its opposite is A.",
+            "hi": "W से ३ स्थान आगे Z है। उसका विपरीत A है।"
+          }
+        },
+        {
+          "id": "question-109",
+          "label": "Q109",
+          "title": {
+            "en": "What is C’s alphabet position?",
+            "hi": "C का वर्णमाला में स्थान क्या है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "3",
+              "hi": "३"
+            },
+            {
+              "key": "B",
+              "en": "2",
+              "hi": "२"
+            },
+            {
+              "key": "C",
+              "en": "1",
+              "hi": "१"
+            },
+            {
+              "key": "D",
+              "en": "8",
+              "hi": "८"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Counting from A = 1 gives C = 3.",
+            "hi": "A = १ से गिनने पर C = ३ मिलता है।"
+          }
+        },
+        {
+          "id": "question-110",
+          "label": "Q110",
+          "title": {
+            "en": "Decode XFK using opposite letters.",
+            "hi": "विपरीत अक्षरों से XFK का मूल शब्द निकालें।"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "XUP",
+              "hi": "XUP"
+            },
+            {
+              "key": "B",
+              "en": "CFP",
+              "hi": "CFP"
+            },
+            {
+              "key": "C",
+              "en": "CUP",
+              "hi": "CUP"
+            },
+            {
+              "key": "D",
+              "en": "PUC",
+              "hi": "PUC"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "X → C, F → U, K → P.",
+            "hi": "X → C, F → U, K → P।"
+          }
+        },
+        {
+          "id": "question-111",
+          "label": "Q111",
+          "title": {
+            "en": "What is the position of S’s opposite?",
+            "hi": "S के विपरीत अक्षर का स्थान क्या है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "8",
+              "hi": "८"
+            },
+            {
+              "key": "B",
+              "en": "6",
+              "hi": "६"
+            },
+            {
+              "key": "C",
+              "en": "5",
+              "hi": "५"
+            },
+            {
+              "key": "D",
+              "en": "11",
+              "hi": "११"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "S = 19, so its opposite is at 27 − 19 = 8.",
+            "hi": "S = १९, इसलिए विपरीत अक्षर का स्थान २७ − १९ = ८ है।"
+          }
+        },
+        {
+          "id": "question-112",
+          "label": "Q112",
+          "title": {
+            "en": "What is A’s alphabet position?",
+            "hi": "A का वर्णमाला में स्थान क्या है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "3",
+              "hi": "३"
+            },
+            {
+              "key": "B",
+              "en": "6",
+              "hi": "६"
+            },
+            {
+              "key": "C",
+              "en": "2",
+              "hi": "२"
+            },
+            {
+              "key": "D",
+              "en": "1",
+              "hi": "१"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Counting from A = 1 gives A = 1.",
+            "hi": "A = १ से गिनने पर A = १ मिलता है।"
+          }
+        },
+        {
+          "id": "question-113",
+          "label": "Q113",
+          "title": {
+            "en": "What is the position of Q’s opposite?",
+            "hi": "Q के विपरीत अक्षर का स्थान क्या है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "9",
+              "hi": "९"
+            },
+            {
+              "key": "B",
+              "en": "10",
+              "hi": "१०"
+            },
+            {
+              "key": "C",
+              "en": "7",
+              "hi": "७"
+            },
+            {
+              "key": "D",
+              "en": "5",
+              "hi": "५"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Q = 17, so its opposite is at 27 − 17 = 10.",
+            "hi": "Q = १७, इसलिए विपरीत अक्षर का स्थान २७ − १७ = १० है।"
+          }
+        },
+        {
+          "id": "question-114",
+          "label": "Q114",
+          "title": {
+            "en": "Which pair does “G.T. Road” recall?",
+            "hi": "“G.T. Road” से कौन-सी जोड़ी याद आती है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "B ↔ Y",
+              "hi": "B ↔ Y"
+            },
+            {
+              "key": "B",
+              "en": "G ↔ T",
+              "hi": "G ↔ T"
+            },
+            {
+              "key": "C",
+              "en": "E ↔ V",
+              "hi": "E ↔ V"
+            },
+            {
+              "key": "D",
+              "en": "H ↔ S",
+              "hi": "H ↔ S"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "The cue highlights G ↔ T.",
+            "hi": "इस संकेत में G ↔ T की जोड़ी छिपी है।"
+          }
+        },
+        {
+          "id": "question-115",
+          "label": "Q115",
+          "title": {
+            "en": "Decode YLC using opposite letters.",
+            "hi": "विपरीत अक्षरों से YLC का मूल शब्द निकालें।"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "YOX",
+              "hi": "YOX"
+            },
+            {
+              "key": "B",
+              "en": "BLX",
+              "hi": "BLX"
+            },
+            {
+              "key": "C",
+              "en": "XOB",
+              "hi": "XOB"
+            },
+            {
+              "key": "D",
+              "en": "BOX",
+              "hi": "BOX"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Y → B, L → O, C → X.",
+            "hi": "Y → B, L → O, C → X।"
+          }
+        },
+        {
+          "id": "question-116",
+          "label": "Q116",
+          "title": {
+            "en": "Decode YZT using opposite letters.",
+            "hi": "विपरीत अक्षरों से YZT का मूल शब्द निकालें।"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "BAG",
+              "hi": "BAG"
+            },
+            {
+              "key": "B",
+              "en": "BZG",
+              "hi": "BZG"
+            },
+            {
+              "key": "C",
+              "en": "YZT",
+              "hi": "YZT"
+            },
+            {
+              "key": "D",
+              "en": "YAG",
+              "hi": "YAG"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Y → B, Z → A, T → G.",
+            "hi": "Y → B, Z → A, T → G।"
+          }
+        },
+        {
+          "id": "question-117",
+          "label": "Q117",
+          "title": {
+            "en": "What is E’s alphabet position?",
+            "hi": "E का वर्णमाला में स्थान क्या है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "5",
+              "hi": "५"
+            },
+            {
+              "key": "B",
+              "en": "10",
+              "hi": "१०"
+            },
+            {
+              "key": "C",
+              "en": "1",
+              "hi": "१"
+            },
+            {
+              "key": "D",
+              "en": "4",
+              "hi": "४"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Counting from A = 1 gives E = 5.",
+            "hi": "A = १ से गिनने पर E = ५ मिलता है।"
+          }
+        },
+        {
+          "id": "question-118",
+          "label": "Q118",
+          "title": {
+            "en": "Move 1 forward from B. What is the opposite of the new letter?",
+            "hi": "B से १ स्थान आगे बढ़ें। नए अक्षर का विपरीत क्या है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "J",
+              "hi": "J"
+            },
+            {
+              "key": "B",
+              "en": "X",
+              "hi": "X"
+            },
+            {
+              "key": "C",
+              "en": "O",
+              "hi": "O"
+            },
+            {
+              "key": "D",
+              "en": "U",
+              "hi": "U"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "B + 1 places = C. Its opposite is X.",
+            "hi": "B से १ स्थान आगे C है। उसका विपरीत X है।"
+          }
+        },
+        {
+          "id": "question-119",
+          "label": "Q119",
+          "title": {
+            "en": "Which pair does “Father Uncle” recall?",
+            "hi": "“Father Uncle” से कौन-सी जोड़ी याद आती है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "K ↔ P",
+              "hi": "K ↔ P"
+            },
+            {
+              "key": "B",
+              "en": "F ↔ U",
+              "hi": "F ↔ U"
+            },
+            {
+              "key": "C",
+              "en": "M ↔ N",
+              "hi": "M ↔ N"
+            },
+            {
+              "key": "D",
+              "en": "L ↔ O",
+              "hi": "L ↔ O"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "The cue highlights F ↔ U.",
+            "hi": "इस संकेत में F ↔ U की जोड़ी छिपी है।"
+          }
+        },
+        {
+          "id": "question-120",
+          "label": "Q120",
+          "title": {
+            "en": "Which letter is at position 4?",
+            "hi": "A को १ गिनें। स्थान ४ पर कौन-सा अक्षर है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "K",
+              "hi": "K"
+            },
+            {
+              "key": "B",
+              "en": "L",
+              "hi": "L"
+            },
+            {
+              "key": "C",
+              "en": "N",
+              "hi": "N"
+            },
+            {
+              "key": "D",
+              "en": "D",
+              "hi": "D"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Position 4 is D.",
+            "hi": "स्थान ४ पर D है।"
+          }
+        },
+        {
+          "id": "question-121",
+          "label": "Q121",
+          "title": {
+            "en": "What is the position of Y’s opposite?",
+            "hi": "Y के विपरीत अक्षर का स्थान क्या है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "2",
+              "hi": "२"
+            },
+            {
+              "key": "B",
+              "en": "5",
+              "hi": "५"
+            },
+            {
+              "key": "C",
+              "en": "3",
+              "hi": "३"
+            },
+            {
+              "key": "D",
+              "en": "1",
+              "hi": "१"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Y = 25, so its opposite is at 27 − 25 = 2.",
+            "hi": "Y = २५, इसलिए विपरीत अक्षर का स्थान २७ − २५ = २ है।"
+          }
+        },
+        {
+          "id": "question-122",
+          "label": "Q122",
+          "title": {
+            "en": "Which letter is opposite E?",
+            "hi": "E का विपरीत अक्षर कौन-सा है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "G",
+              "hi": "G"
+            },
+            {
+              "key": "B",
+              "en": "V",
+              "hi": "V"
+            },
+            {
+              "key": "C",
+              "en": "O",
+              "hi": "O"
+            },
+            {
+              "key": "D",
+              "en": "J",
+              "hi": "J"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "27 − 5 = 22, the position of V.",
+            "hi": "२७ − ५ = २२, जो V का स्थान है।"
+          }
+        },
+        {
+          "id": "question-123",
+          "label": "Q123",
+          "title": {
+            "en": "Which letter is opposite B?",
+            "hi": "B का विपरीत अक्षर कौन-सा है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "O",
+              "hi": "O"
+            },
+            {
+              "key": "B",
+              "en": "Y",
+              "hi": "Y"
+            },
+            {
+              "key": "C",
+              "en": "R",
+              "hi": "R"
+            },
+            {
+              "key": "D",
+              "en": "K",
+              "hi": "K"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "27 − 2 = 25, the position of Y.",
+            "hi": "२७ − २ = २५, जो Y का स्थान है।"
+          }
+        },
+        {
+          "id": "question-124",
+          "label": "Q124",
+          "title": {
+            "en": "Which pair does “Kala Pani” recall?",
+            "hi": "“Kala Pani” से कौन-सी जोड़ी याद आती है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "E ↔ V",
+              "hi": "E ↔ V"
+            },
+            {
+              "key": "B",
+              "en": "K ↔ P",
+              "hi": "K ↔ P"
+            },
+            {
+              "key": "C",
+              "en": "D ↔ W",
+              "hi": "D ↔ W"
+            },
+            {
+              "key": "D",
+              "en": "C ↔ X",
+              "hi": "C ↔ X"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "The cue highlights K ↔ P.",
+            "hi": "इस संकेत में K ↔ P की जोड़ी छिपी है।"
+          }
+        },
+        {
+          "id": "question-125",
+          "label": "Q125",
+          "title": {
+            "en": "What is K’s alphabet position?",
+            "hi": "K का वर्णमाला में स्थान क्या है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "6",
+              "hi": "६"
+            },
+            {
+              "key": "B",
+              "en": "12",
+              "hi": "१२"
+            },
+            {
+              "key": "C",
+              "en": "11",
+              "hi": "११"
+            },
+            {
+              "key": "D",
+              "en": "16",
+              "hi": "१६"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Counting from A = 1 gives K = 11.",
+            "hi": "A = १ से गिनने पर K = ११ मिलता है।"
+          }
+        },
+        {
+          "id": "question-126",
+          "label": "Q126",
+          "title": {
+            "en": "Which EJOTY letter is nearest to K?",
+            "hi": "K के सबसे निकट कौन-सा EJOTY अक्षर है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Y",
+              "hi": "Y"
+            },
+            {
+              "key": "B",
+              "en": "E",
+              "hi": "E"
+            },
+            {
+              "key": "C",
+              "en": "O",
+              "hi": "O"
+            },
+            {
+              "key": "D",
+              "en": "J",
+              "hi": "J"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "J is one place before K.",
+            "hi": "J, K से एक स्थान पहले आता है।"
+          }
+        },
+        {
+          "id": "question-127",
+          "label": "Q127",
+          "title": {
+            "en": "What is I’s alphabet position?",
+            "hi": "I का वर्णमाला में स्थान क्या है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "11",
+              "hi": "११"
+            },
+            {
+              "key": "B",
+              "en": "9",
+              "hi": "९"
+            },
+            {
+              "key": "C",
+              "en": "14",
+              "hi": "१४"
+            },
+            {
+              "key": "D",
+              "en": "12",
+              "hi": "१२"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Counting from A = 1 gives I = 9.",
+            "hi": "A = १ से गिनने पर I = ९ मिलता है।"
+          }
+        },
+        {
+          "id": "question-128",
+          "label": "Q128",
+          "title": {
+            "en": "Encode RED using opposite letters.",
+            "hi": "विपरीत अक्षरों से RED का कूट बनाएँ।"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "RVW",
+              "hi": "RVW"
+            },
+            {
+              "key": "B",
+              "en": "IVW",
+              "hi": "IVW"
+            },
+            {
+              "key": "C",
+              "en": "RED",
+              "hi": "RED"
+            },
+            {
+              "key": "D",
+              "en": "IEW",
+              "hi": "IEW"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "R → I, E → V, D → W.",
+            "hi": "R → I, E → V, D → W।"
+          }
+        },
+        {
+          "id": "question-129",
+          "label": "Q129",
+          "title": {
+            "en": "Which letter is at position 20?",
+            "hi": "A को १ गिनें। स्थान २० पर कौन-सा अक्षर है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "M",
+              "hi": "M"
+            },
+            {
+              "key": "B",
+              "en": "V",
+              "hi": "V"
+            },
+            {
+              "key": "C",
+              "en": "B",
+              "hi": "B"
+            },
+            {
+              "key": "D",
+              "en": "T",
+              "hi": "T"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Position 20 is T.",
+            "hi": "स्थान २० पर T है।"
+          }
+        },
+        {
+          "id": "question-130",
+          "label": "Q130",
+          "title": {
+            "en": "Decode YFH using opposite letters.",
+            "hi": "विपरीत अक्षरों से YFH का मूल शब्द निकालें।"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "BFS",
+              "hi": "BFS"
+            },
+            {
+              "key": "B",
+              "en": "BUS",
+              "hi": "BUS"
+            },
+            {
+              "key": "C",
+              "en": "SUB",
+              "hi": "SUB"
+            },
+            {
+              "key": "D",
+              "en": "YUS",
+              "hi": "YUS"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Y → B, F → U, H → S.",
+            "hi": "Y → B, F → U, H → S।"
+          }
+        },
+        {
+          "id": "question-131",
+          "label": "Q131",
+          "title": {
+            "en": "Which pair does “Jaipur Queen” recall?",
+            "hi": "“Jaipur Queen” से कौन-सी जोड़ी याद आती है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "J ↔ Q",
+              "hi": "J ↔ Q"
+            },
+            {
+              "key": "B",
+              "en": "A ↔ Z",
+              "hi": "A ↔ Z"
+            },
+            {
+              "key": "C",
+              "en": "B ↔ Y",
+              "hi": "B ↔ Y"
+            },
+            {
+              "key": "D",
+              "en": "E ↔ V",
+              "hi": "E ↔ V"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "The cue highlights J ↔ Q.",
+            "hi": "इस संकेत में J ↔ Q की जोड़ी छिपी है।"
+          }
+        },
+        {
+          "id": "question-132",
+          "label": "Q132",
+          "title": {
+            "en": "What is S’s alphabet position?",
+            "hi": "S का वर्णमाला में स्थान क्या है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "19",
+              "hi": "१९"
+            },
+            {
+              "key": "B",
+              "en": "18",
+              "hi": "१८"
+            },
+            {
+              "key": "C",
+              "en": "20",
+              "hi": "२०"
+            },
+            {
+              "key": "D",
+              "en": "23",
+              "hi": "२३"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Counting from A = 1 gives S = 19.",
+            "hi": "A = १ से गिनने पर S = १९ मिलता है।"
+          }
+        },
+        {
+          "id": "question-133",
+          "label": "Q133",
+          "title": {
+            "en": "Which letter is at position 16?",
+            "hi": "A को १ गिनें। स्थान १६ पर कौन-सा अक्षर है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "H",
+              "hi": "H"
+            },
+            {
+              "key": "B",
+              "en": "P",
+              "hi": "P"
+            },
+            {
+              "key": "C",
+              "en": "I",
+              "hi": "I"
+            },
+            {
+              "key": "D",
+              "en": "Q",
+              "hi": "Q"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Position 16 is P.",
+            "hi": "स्थान १६ पर P है।"
+          }
+        },
+        {
+          "id": "question-134",
+          "label": "Q134",
+          "title": {
+            "en": "Which pair does “Indian Railway” recall?",
+            "hi": "“Indian Railway” से कौन-सी जोड़ी याद आती है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "E ↔ V",
+              "hi": "E ↔ V"
+            },
+            {
+              "key": "B",
+              "en": "L ↔ O",
+              "hi": "L ↔ O"
+            },
+            {
+              "key": "C",
+              "en": "J ↔ Q",
+              "hi": "J ↔ Q"
+            },
+            {
+              "key": "D",
+              "en": "I ↔ R",
+              "hi": "I ↔ R"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "The cue highlights I ↔ R.",
+            "hi": "इस संकेत में I ↔ R की जोड़ी छिपी है।"
+          }
+        },
+        {
+          "id": "question-135",
+          "label": "Q135",
+          "title": {
+            "en": "Decode HPB using opposite letters.",
+            "hi": "विपरीत अक्षरों से HPB का मूल शब्द निकालें।"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "YKS",
+              "hi": "YKS"
+            },
+            {
+              "key": "B",
+              "en": "SKY",
+              "hi": "SKY"
+            },
+            {
+              "key": "C",
+              "en": "SPY",
+              "hi": "SPY"
+            },
+            {
+              "key": "D",
+              "en": "HPB",
+              "hi": "HPB"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "H → S, P → K, B → Y.",
+            "hi": "H → S, P → K, B → Y।"
+          }
+        },
+        {
+          "id": "question-136",
+          "label": "Q136",
+          "title": {
+            "en": "Decode MVG using opposite letters.",
+            "hi": "विपरीत अक्षरों से MVG का मूल शब्द निकालें।"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "NET",
+              "hi": "NET"
+            },
+            {
+              "key": "B",
+              "en": "MET",
+              "hi": "MET"
+            },
+            {
+              "key": "C",
+              "en": "NVT",
+              "hi": "NVT"
+            },
+            {
+              "key": "D",
+              "en": "MVG",
+              "hi": "MVG"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "M → N, V → E, G → T.",
+            "hi": "M → N, V → E, G → T।"
+          }
+        },
+        {
+          "id": "question-137",
+          "label": "Q137",
+          "title": {
+            "en": "Which letter is at position 18?",
+            "hi": "A को १ गिनें। स्थान १८ पर कौन-सा अक्षर है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "K",
+              "hi": "K"
+            },
+            {
+              "key": "B",
+              "en": "A",
+              "hi": "A"
+            },
+            {
+              "key": "C",
+              "en": "E",
+              "hi": "E"
+            },
+            {
+              "key": "D",
+              "en": "R",
+              "hi": "R"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Position 18 is R.",
+            "hi": "स्थान १८ पर R है।"
+          }
+        },
+        {
+          "id": "question-138",
+          "label": "Q138",
+          "title": {
+            "en": "What is Y’s alphabet position?",
+            "hi": "Y का वर्णमाला में स्थान क्या है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "23",
+              "hi": "२३"
+            },
+            {
+              "key": "B",
+              "en": "21",
+              "hi": "२१"
+            },
+            {
+              "key": "C",
+              "en": "25",
+              "hi": "२५"
+            },
+            {
+              "key": "D",
+              "en": "22",
+              "hi": "२२"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Counting from A = 1 gives Y = 25.",
+            "hi": "A = १ से गिनने पर Y = २५ मिलता है।"
+          }
+        },
+        {
+          "id": "question-139",
+          "label": "Q139",
+          "title": {
+            "en": "Which letter is at position 12?",
+            "hi": "A को १ गिनें। स्थान १२ पर कौन-सा अक्षर है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "H",
+              "hi": "H"
+            },
+            {
+              "key": "B",
+              "en": "D",
+              "hi": "D"
+            },
+            {
+              "key": "C",
+              "en": "I",
+              "hi": "I"
+            },
+            {
+              "key": "D",
+              "en": "L",
+              "hi": "L"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Position 12 is L.",
+            "hi": "स्थान १२ पर L है।"
+          }
+        },
+        {
+          "id": "question-140",
+          "label": "Q140",
+          "title": {
+            "en": "Encode BAT using opposite letters.",
+            "hi": "विपरीत अक्षरों से BAT का कूट बनाएँ।"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "BZG",
+              "hi": "BZG"
+            },
+            {
+              "key": "B",
+              "en": "YAG",
+              "hi": "YAG"
+            },
+            {
+              "key": "C",
+              "en": "YZG",
+              "hi": "YZG"
+            },
+            {
+              "key": "D",
+              "en": "BAT",
+              "hi": "BAT"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "B → Y, A → Z, T → G.",
+            "hi": "B → Y, A → Z, T → G।"
+          }
+        },
+        {
+          "id": "question-141",
+          "label": "Q141",
+          "title": {
+            "en": "Which letter is opposite F?",
+            "hi": "F का विपरीत अक्षर कौन-सा है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Z",
+              "hi": "Z"
+            },
+            {
+              "key": "B",
+              "en": "U",
+              "hi": "U"
+            },
+            {
+              "key": "C",
+              "en": "B",
+              "hi": "B"
+            },
+            {
+              "key": "D",
+              "en": "H",
+              "hi": "H"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "27 − 6 = 21, the position of U.",
+            "hi": "२७ − ६ = २१, जो U का स्थान है।"
+          }
+        },
+        {
+          "id": "question-142",
+          "label": "Q142",
+          "title": {
+            "en": "Encode TOP using opposite letters.",
+            "hi": "विपरीत अक्षरों से TOP का कूट बनाएँ।"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "KLG",
+              "hi": "KLG"
+            },
+            {
+              "key": "B",
+              "en": "TLK",
+              "hi": "TLK"
+            },
+            {
+              "key": "C",
+              "en": "TOP",
+              "hi": "TOP"
+            },
+            {
+              "key": "D",
+              "en": "GLK",
+              "hi": "GLK"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "T → G, O → L, P → K.",
+            "hi": "T → G, O → L, P → K।"
+          }
+        },
+        {
+          "id": "question-143",
+          "label": "Q143",
+          "title": {
+            "en": "Encode PEN using opposite letters.",
+            "hi": "विपरीत अक्षरों से PEN का कूट बनाएँ।"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "MVK",
+              "hi": "MVK"
+            },
+            {
+              "key": "B",
+              "en": "PVM",
+              "hi": "PVM"
+            },
+            {
+              "key": "C",
+              "en": "KVM",
+              "hi": "KVM"
+            },
+            {
+              "key": "D",
+              "en": "PEN",
+              "hi": "PEN"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "P → K, E → V, N → M.",
+            "hi": "P → K, E → V, N → M।"
+          }
+        },
+        {
+          "id": "question-144",
+          "label": "Q144",
+          "title": {
+            "en": "Encode DOG using opposite letters.",
+            "hi": "विपरीत अक्षरों से DOG का कूट बनाएँ।"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "WLT",
+              "hi": "WLT"
+            },
+            {
+              "key": "B",
+              "en": "DLT",
+              "hi": "DLT"
+            },
+            {
+              "key": "C",
+              "en": "WOT",
+              "hi": "WOT"
+            },
+            {
+              "key": "D",
+              "en": "TLW",
+              "hi": "TLW"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "D → W, O → L, G → T.",
+            "hi": "D → W, O → L, G → T।"
+          }
+        },
+        {
+          "id": "question-145",
+          "label": "Q145",
+          "title": {
+            "en": "Which letter is opposite K?",
+            "hi": "K का विपरीत अक्षर कौन-सा है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Z",
+              "hi": "Z"
+            },
+            {
+              "key": "B",
+              "en": "P",
+              "hi": "P"
+            },
+            {
+              "key": "C",
+              "en": "O",
+              "hi": "O"
+            },
+            {
+              "key": "D",
+              "en": "U",
+              "hi": "U"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "27 − 11 = 16, the position of P.",
+            "hi": "२७ − ११ = १६, जो P का स्थान है।"
+          }
+        },
+        {
+          "id": "question-146",
+          "label": "Q146",
+          "title": {
+            "en": "Move 1 forward from D. What is the opposite of the new letter?",
+            "hi": "D से १ स्थान आगे बढ़ें। नए अक्षर का विपरीत क्या है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "L",
+              "hi": "L"
+            },
+            {
+              "key": "B",
+              "en": "M",
+              "hi": "M"
+            },
+            {
+              "key": "C",
+              "en": "V",
+              "hi": "V"
+            },
+            {
+              "key": "D",
+              "en": "F",
+              "hi": "F"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "D + 1 places = E. Its opposite is V.",
+            "hi": "D से १ स्थान आगे E है। उसका विपरीत V है।"
+          }
+        },
+        {
+          "id": "question-147",
+          "label": "Q147",
+          "title": {
+            "en": "What is Q’s alphabet position?",
+            "hi": "Q का वर्णमाला में स्थान क्या है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "15",
+              "hi": "१५"
+            },
+            {
+              "key": "B",
+              "en": "21",
+              "hi": "२१"
+            },
+            {
+              "key": "C",
+              "en": "18",
+              "hi": "१८"
+            },
+            {
+              "key": "D",
+              "en": "17",
+              "hi": "१७"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Counting from A = 1 gives Q = 17.",
+            "hi": "A = १ से गिनने पर Q = १७ मिलता है।"
+          }
+        },
+        {
+          "id": "question-148",
+          "label": "Q148",
+          "title": {
+            "en": "Which EJOTY letter is nearest to P?",
+            "hi": "P के सबसे निकट कौन-सा EJOTY अक्षर है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "J",
+              "hi": "J"
+            },
+            {
+              "key": "B",
+              "en": "E",
+              "hi": "E"
+            },
+            {
+              "key": "C",
+              "en": "Y",
+              "hi": "Y"
+            },
+            {
+              "key": "D",
+              "en": "O",
+              "hi": "O"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "O is one place before P.",
+            "hi": "O, P से एक स्थान पहले आता है।"
+          }
+        },
+        {
+          "id": "question-149",
+          "label": "Q149",
+          "title": {
+            "en": "What is U’s alphabet position?",
+            "hi": "U का वर्णमाला में स्थान क्या है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "19",
+              "hi": "१९"
+            },
+            {
+              "key": "B",
+              "en": "25",
+              "hi": "२५"
+            },
+            {
+              "key": "C",
+              "en": "21",
+              "hi": "२१"
+            },
+            {
+              "key": "D",
+              "en": "17",
+              "hi": "१७"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Counting from A = 1 gives U = 21.",
+            "hi": "A = १ से गिनने पर U = २१ मिलता है।"
+          }
+        },
+        {
+          "id": "question-150",
+          "label": "Q150",
+          "title": {
+            "en": "Which letter is opposite G?",
+            "hi": "G का विपरीत अक्षर कौन-सा है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "B",
+              "hi": "B"
+            },
+            {
+              "key": "B",
+              "en": "S",
+              "hi": "S"
+            },
+            {
+              "key": "C",
+              "en": "T",
+              "hi": "T"
+            },
+            {
+              "key": "D",
+              "en": "K",
+              "hi": "K"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "27 − 7 = 20, the position of T.",
+            "hi": "२७ − ७ = २०, जो T का स्थान है।"
+          }
+        },
+        {
+          "id": "question-151",
+          "label": "Q151",
+          "title": {
+            "en": "Which letter is at position 22?",
+            "hi": "A को १ गिनें। स्थान २२ पर कौन-सा अक्षर है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "V",
+              "hi": "V"
+            },
+            {
+              "key": "B",
+              "en": "G",
+              "hi": "G"
+            },
+            {
+              "key": "C",
+              "en": "E",
+              "hi": "E"
+            },
+            {
+              "key": "D",
+              "en": "W",
+              "hi": "W"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Position 22 is V.",
+            "hi": "स्थान २२ पर V है।"
+          }
+        },
+        {
+          "id": "question-152",
+          "label": "Q152",
+          "title": {
+            "en": "Which letter is at position 2?",
+            "hi": "A को १ गिनें। स्थान २ पर कौन-सा अक्षर है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Y",
+              "hi": "Y"
+            },
+            {
+              "key": "B",
+              "en": "S",
+              "hi": "S"
+            },
+            {
+              "key": "C",
+              "en": "P",
+              "hi": "P"
+            },
+            {
+              "key": "D",
+              "en": "B",
+              "hi": "B"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Position 2 is B.",
+            "hi": "स्थान २ पर B है।"
+          }
+        },
+        {
+          "id": "question-153",
+          "label": "Q153",
+          "title": {
+            "en": "Which letter is at position 14?",
+            "hi": "A को १ गिनें। स्थान १४ पर कौन-सा अक्षर है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "V",
+              "hi": "V"
+            },
+            {
+              "key": "B",
+              "en": "M",
+              "hi": "M"
+            },
+            {
+              "key": "C",
+              "en": "U",
+              "hi": "U"
+            },
+            {
+              "key": "D",
+              "en": "N",
+              "hi": "N"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Position 14 is N.",
+            "hi": "स्थान १४ पर N है।"
+          }
+        },
+        {
+          "id": "question-154",
+          "label": "Q154",
+          "title": {
+            "en": "Encode FAN using opposite letters.",
+            "hi": "विपरीत अक्षरों से FAN का कूट बनाएँ।"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "UZM",
+              "hi": "UZM"
+            },
+            {
+              "key": "B",
+              "en": "MZU",
+              "hi": "MZU"
+            },
+            {
+              "key": "C",
+              "en": "UAM",
+              "hi": "UAM"
+            },
+            {
+              "key": "D",
+              "en": "FZM",
+              "hi": "FZM"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "F → U, A → Z, N → M.",
+            "hi": "F → U, A → Z, N → M।"
+          }
+        },
+        {
+          "id": "question-155",
+          "label": "Q155",
+          "title": {
+            "en": "What is the position of V’s opposite?",
+            "hi": "V के विपरीत अक्षर का स्थान क्या है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "3",
+              "hi": "३"
+            },
+            {
+              "key": "B",
+              "en": "9",
+              "hi": "९"
+            },
+            {
+              "key": "C",
+              "en": "6",
+              "hi": "६"
+            },
+            {
+              "key": "D",
+              "en": "5",
+              "hi": "५"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "V = 22, so its opposite is at 27 − 22 = 5.",
+            "hi": "V = २२, इसलिए विपरीत अक्षर का स्थान २७ − २२ = ५ है।"
+          }
+        },
+        {
+          "id": "question-156",
+          "label": "Q156",
+          "title": {
+            "en": "What is G’s alphabet position?",
+            "hi": "G का वर्णमाला में स्थान क्या है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "6",
+              "hi": "६"
+            },
+            {
+              "key": "B",
+              "en": "10",
+              "hi": "१०"
+            },
+            {
+              "key": "C",
+              "en": "2",
+              "hi": "२"
+            },
+            {
+              "key": "D",
+              "en": "7",
+              "hi": "७"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Counting from A = 1 gives G = 7.",
+            "hi": "A = १ से गिनने पर G = ७ मिलता है।"
+          }
+        },
+        {
+          "id": "question-157",
+          "label": "Q157",
+          "title": {
+            "en": "Encode JAM using opposite letters.",
+            "hi": "विपरीत अक्षरों से JAM का कूट बनाएँ।"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "QZN",
+              "hi": "QZN"
+            },
+            {
+              "key": "B",
+              "en": "JAM",
+              "hi": "JAM"
+            },
+            {
+              "key": "C",
+              "en": "QAN",
+              "hi": "QAN"
+            },
+            {
+              "key": "D",
+              "en": "NZQ",
+              "hi": "NZQ"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "J → Q, A → Z, M → N.",
+            "hi": "J → Q, A → Z, M → N।"
+          }
+        },
+        {
+          "id": "question-158",
+          "label": "Q158",
+          "title": {
+            "en": "What is W’s alphabet position?",
+            "hi": "W का वर्णमाला में स्थान क्या है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "19",
+              "hi": "१९"
+            },
+            {
+              "key": "B",
+              "en": "26",
+              "hi": "२६"
+            },
+            {
+              "key": "C",
+              "en": "20",
+              "hi": "२०"
+            },
+            {
+              "key": "D",
+              "en": "23",
+              "hi": "२३"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Counting from A = 1 gives W = 23.",
+            "hi": "A = १ से गिनने पर W = २३ मिलता है।"
+          }
+        },
+        {
+          "id": "question-159",
+          "label": "Q159",
+          "title": {
+            "en": "Move 3 forward from H. What is the opposite of the new letter?",
+            "hi": "H से ३ स्थान आगे बढ़ें। नए अक्षर का विपरीत क्या है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "P",
+              "hi": "P"
+            },
+            {
+              "key": "B",
+              "en": "E",
+              "hi": "E"
+            },
+            {
+              "key": "C",
+              "en": "L",
+              "hi": "L"
+            },
+            {
+              "key": "D",
+              "en": "Q",
+              "hi": "Q"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "H + 3 places = K. Its opposite is P.",
+            "hi": "H से ३ स्थान आगे K है। उसका विपरीत P है।"
+          }
+        },
+        {
+          "id": "question-160",
+          "label": "Q160",
+          "title": {
+            "en": "Which pair does “Boy” recall?",
+            "hi": "“Boy” से कौन-सी जोड़ी याद आती है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "G ↔ T",
+              "hi": "G ↔ T"
+            },
+            {
+              "key": "B",
+              "en": "J ↔ Q",
+              "hi": "J ↔ Q"
+            },
+            {
+              "key": "C",
+              "en": "B ↔ Y",
+              "hi": "B ↔ Y"
+            },
+            {
+              "key": "D",
+              "en": "D ↔ W",
+              "hi": "D ↔ W"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "The cue highlights B ↔ Y.",
+            "hi": "इस संकेत में B ↔ Y की जोड़ी छिपी है।"
+          }
+        },
+        {
+          "id": "question-161",
+          "label": "Q161",
+          "title": {
+            "en": "Which EJOTY letter is nearest to F?",
+            "hi": "F के सबसे निकट कौन-सा EJOTY अक्षर है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "J",
+              "hi": "J"
+            },
+            {
+              "key": "B",
+              "en": "Y",
+              "hi": "Y"
+            },
+            {
+              "key": "C",
+              "en": "E",
+              "hi": "E"
+            },
+            {
+              "key": "D",
+              "en": "O",
+              "hi": "O"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "E is one place before F.",
+            "hi": "E, F से एक स्थान पहले आता है।"
+          }
+        },
+        {
+          "id": "question-162",
+          "label": "Q162",
+          "title": {
+            "en": "Which EJOTY letter is nearest to U?",
+            "hi": "U के सबसे निकट कौन-सा EJOTY अक्षर है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "T",
+              "hi": "T"
+            },
+            {
+              "key": "B",
+              "en": "J",
+              "hi": "J"
+            },
+            {
+              "key": "C",
+              "en": "O",
+              "hi": "O"
+            },
+            {
+              "key": "D",
+              "en": "E",
+              "hi": "E"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "T is one place before U.",
+            "hi": "T, U से एक स्थान पहले आता है।"
+          }
+        },
+        {
+          "id": "question-163",
+          "label": "Q163",
+          "title": {
+            "en": "Move 2 forward from E. What is the opposite of the new letter?",
+            "hi": "E से २ स्थान आगे बढ़ें। नए अक्षर का विपरीत क्या है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "L",
+              "hi": "L"
+            },
+            {
+              "key": "B",
+              "en": "U",
+              "hi": "U"
+            },
+            {
+              "key": "C",
+              "en": "J",
+              "hi": "J"
+            },
+            {
+              "key": "D",
+              "en": "T",
+              "hi": "T"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "E + 2 places = G. Its opposite is T.",
+            "hi": "E से २ स्थान आगे G है। उसका विपरीत T है।"
+          }
+        },
+        {
+          "id": "question-164",
+          "label": "Q164",
+          "title": {
+            "en": "Which letter is opposite D?",
+            "hi": "D का विपरीत अक्षर कौन-सा है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "I",
+              "hi": "I"
+            },
+            {
+              "key": "B",
+              "en": "H",
+              "hi": "H"
+            },
+            {
+              "key": "C",
+              "en": "W",
+              "hi": "W"
+            },
+            {
+              "key": "D",
+              "en": "N",
+              "hi": "N"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "27 − 4 = 23, the position of W.",
+            "hi": "२७ − ४ = २३, जो W का स्थान है।"
+          }
+        },
+        {
+          "id": "question-165",
+          "label": "Q165",
+          "title": {
+            "en": "Decode HFM using opposite letters.",
+            "hi": "विपरीत अक्षरों से HFM का मूल शब्द निकालें।"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "HUN",
+              "hi": "HUN"
+            },
+            {
+              "key": "B",
+              "en": "SFN",
+              "hi": "SFN"
+            },
+            {
+              "key": "C",
+              "en": "HFM",
+              "hi": "HFM"
+            },
+            {
+              "key": "D",
+              "en": "SUN",
+              "hi": "SUN"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "H → S, F → U, M → N.",
+            "hi": "H → S, F → U, M → N।"
+          }
+        },
+        {
+          "id": "question-166",
+          "label": "Q166",
+          "title": {
+            "en": "Which letter is at position 10?",
+            "hi": "A को १ गिनें। स्थान १० पर कौन-सा अक्षर है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "I",
+              "hi": "I"
+            },
+            {
+              "key": "B",
+              "en": "P",
+              "hi": "P"
+            },
+            {
+              "key": "C",
+              "en": "G",
+              "hi": "G"
+            },
+            {
+              "key": "D",
+              "en": "J",
+              "hi": "J"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Position 10 is J.",
+            "hi": "स्थान १० पर J है।"
+          }
+        },
+        {
+          "id": "question-167",
+          "label": "Q167",
+          "title": {
+            "en": "Move 2 forward from V. What is the opposite of the new letter?",
+            "hi": "V से २ स्थान आगे बढ़ें। नए अक्षर का विपरीत क्या है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "E",
+              "hi": "E"
+            },
+            {
+              "key": "B",
+              "en": "C",
+              "hi": "C"
+            },
+            {
+              "key": "C",
+              "en": "S",
+              "hi": "S"
+            },
+            {
+              "key": "D",
+              "en": "B",
+              "hi": "B"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "V + 2 places = X. Its opposite is C.",
+            "hi": "V से २ स्थान आगे X है। उसका विपरीत C है।"
+          }
         }
       ]
     }
