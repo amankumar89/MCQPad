@@ -549,8 +549,10 @@ export function BankPractice({
           ))}
         </div>
         <div className="bank-review-list">
-          {reviewRows.map((row)=>(
-            <article className={`bank-review-row bank-review-row-${row.status.toLowerCase()}${row.flagged ? " bank-review-row-flagged" : ""}`} key={row.q}>
+          {reviewRows.map((row)=>{
+            const selectedOption = row.question.options.find((option) => option.key === row.answer);
+            const correctOption = row.question.options.find((option) => option.key === row.expected);
+            return <article className={`bank-review-row bank-review-row-${row.status.toLowerCase()}${row.flagged ? " bank-review-row-flagged" : ""}`} key={row.q}>
               <div className="bank-review-heading">
                 <h3>{row.question.label || `Question ${row.q}`}</h3>
                 <span className={`bank-review-status ${row.status === "Correct" ? "green" : row.status === "Incorrect" ? "red" : "muted"}`}>
@@ -563,11 +565,14 @@ export function BankPractice({
               <BankText value={row.question.text} language={language}/>
               <p>Your answer: <strong className={row.status === "Correct" ? "green" : row.status === "Incorrect" ? "red" : "muted"}>
                 {row.answer || "Not answered"}
+                {selectedOption && <> — <BankText value={selectedOption.text} language={language}/></>}
               </strong></p>
-              {row.status !== "Correct" && <p>Correct answer: <strong className="green">{row.expected}</strong></p>}
+              <p>Correct answer: <strong className="green">
+                {row.expected}{correctOption && <> — <BankText value={correctOption.text} language={language}/></>}
+              </strong></p>
               {row.question.explanation && <BankText value={row.question.explanation} language={language}/>}
-            </article>
-          ))}
+            </article>;
+          })}
           {!reviewRows.length && <p className="bank-review-empty">No questions match this filter.</p>}
         </div>
       </section>}
