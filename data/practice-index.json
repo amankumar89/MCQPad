@@ -98,7 +98,8 @@
         },
         {
           "name": "Multiplication Tables",
-          "path": "question-banks/mathematics.json"
+          "path": "question-banks/mathematics.json",
+          "updatedAt": "2027-01-01T13:03:07.903Z"
         },
         {
           "name": "Mensuration Formulas",
