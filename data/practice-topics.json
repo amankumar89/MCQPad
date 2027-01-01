@@ -6,7 +6,9 @@
     },
     {
       "name": "Reasoning",
-      "topics": []
+      "topics": [
+        "Basics"
+      ]
     },
     {
       "name": "Physics",
