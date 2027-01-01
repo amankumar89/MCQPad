@@ -12148,6 +12148,496 @@
           }
         }
       ]
+    },
+    {
+      "id": "mensuration-formulas",
+      "name": {
+        "en": "Mensuration Formulas",
+        "hi": ""
+      },
+      "questions": [
+        {
+          "id": "question-1",
+          "label": "Q1",
+          "title": {
+            "en": "What is the diameter of a circle in terms of its radius (r)?",
+            "hi": "किसी वृत्त का व्यास उसकी त्रिज्या (r) के पद में क्या होता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "d = r",
+              "hi": "d = r"
+            },
+            {
+              "key": "B",
+              "en": "d = 2r",
+              "hi": "d = 2r"
+            },
+            {
+              "key": "C",
+              "en": "d = r/2",
+              "hi": "d = r/2"
+            },
+            {
+              "key": "D",
+              "en": "d = r²",
+              "hi": "d = r²"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "The diameter is twice the radius, so d = 2r.",
+            "hi": "व्यास त्रिज्या का दोगुना होता है, इसलिए d = 2r।"
+          }
+        },
+        {
+          "id": "question-2",
+          "label": "Q2",
+          "title": {
+            "en": "What is the radius of a circle in terms of its diameter (d)?",
+            "hi": "किसी वृत्त की त्रिज्या उसके व्यास (d) के पद में क्या होती है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "r = d",
+              "hi": "r = d"
+            },
+            {
+              "key": "B",
+              "en": "r = 2d",
+              "hi": "r = 2d"
+            },
+            {
+              "key": "C",
+              "en": "r = d/2",
+              "hi": "r = d/2"
+            },
+            {
+              "key": "D",
+              "en": "r = d²",
+              "hi": "r = d²"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "The radius is half of the diameter, so r = d/2.",
+            "hi": "त्रिज्या व्यास की आधी होती है, इसलिए r = d/2।"
+          }
+        },
+        {
+          "id": "question-3",
+          "label": "Q3",
+          "title": {
+            "en": "What is the circumference of a circle with radius r?",
+            "hi": "त्रिज्या r वाले वृत्त की परिधि क्या होती है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "C = πr²",
+              "hi": "C = πr²"
+            },
+            {
+              "key": "B",
+              "en": "C = 2πr",
+              "hi": "C = 2πr"
+            },
+            {
+              "key": "C",
+              "en": "C = πr",
+              "hi": "C = πr"
+            },
+            {
+              "key": "D",
+              "en": "C = 2r",
+              "hi": "C = 2r"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Circumference is C = 2πr (or πd).",
+            "hi": "परिधि C = 2πr (या πd) होती है।"
+          }
+        },
+        {
+          "id": "question-4",
+          "label": "Q4",
+          "title": {
+            "en": "What is the area of a circle with radius r?",
+            "hi": "त्रिज्या r वाले वृत्त का क्षेत्रफल क्या होता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "A = 2πr",
+              "hi": "A = 2πr"
+            },
+            {
+              "key": "B",
+              "en": "A = πr",
+              "hi": "A = πr"
+            },
+            {
+              "key": "C",
+              "en": "A = πr²",
+              "hi": "A = πr²"
+            },
+            {
+              "key": "D",
+              "en": "A = πd",
+              "hi": "A = πd"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "The area of a circle is A = πr².",
+            "hi": "वृत्त का क्षेत्रफल A = πr² होता है।"
+          }
+        },
+        {
+          "id": "question-5",
+          "label": "Q5",
+          "title": {
+            "en": "What is the circumference of a circle in terms of its diameter d?",
+            "hi": "किसी वृत्त की परिधि उसके व्यास d के पद में क्या होती है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "C = πd",
+              "hi": "C = πd"
+            },
+            {
+              "key": "B",
+              "en": "C = 2πd",
+              "hi": "C = 2πd"
+            },
+            {
+              "key": "C",
+              "en": "C = πd²",
+              "hi": "C = πd²"
+            },
+            {
+              "key": "D",
+              "en": "C = d/2",
+              "hi": "C = d/2"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Since C = 2πr and d = 2r, we get C = πd.",
+            "hi": "चूँकि C = 2πr और d = 2r, इसलिए C = πd होता है।"
+          }
+        },
+        {
+          "id": "question-6",
+          "label": "Q6",
+          "title": {
+            "en": "What is the area of a circle in terms of its diameter d?",
+            "hi": "किसी वृत्त का क्षेत्रफल उसके व्यास d के पद में क्या होता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "A = πd²",
+              "hi": "A = πd²"
+            },
+            {
+              "key": "B",
+              "en": "A = πd²/4",
+              "hi": "A = πd²/4"
+            },
+            {
+              "key": "C",
+              "en": "A = πd/2",
+              "hi": "A = πd/2"
+            },
+            {
+              "key": "D",
+              "en": "A = 2πd²",
+              "hi": "A = 2πd²"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Substituting r = d/2 into A = πr² gives A = πd²/4.",
+            "hi": "A = πr² में r = d/2 रखने पर A = πd²/4 प्राप्त होता है।"
+          }
+        },
+        {
+          "id": "question-7",
+          "label": "Q7",
+          "title": {
+            "en": "What is the arc length of a circle for a central angle θ (in degrees)?",
+            "hi": "केंद्रीय कोण θ (डिग्री में) के लिए वृत्त की चाप लंबाई क्या होती है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "L = (θ/360°) × 2πr",
+              "hi": "L = (θ/360°) × 2πr"
+            },
+            {
+              "key": "B",
+              "en": "L = (θ/180°) × πr",
+              "hi": "L = (θ/180°) × πr"
+            },
+            {
+              "key": "C",
+              "en": "L = θ × πr²",
+              "hi": "L = θ × πr²"
+            },
+            {
+              "key": "D",
+              "en": "L = (θ/360°) × πr²",
+              "hi": "L = (θ/360°) × πr²"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Arc length is a fraction of the circumference: L = (θ/360°) × 2πr.",
+            "hi": "चाप लंबाई परिधि का एक भाग होती है: L = (θ/360°) × 2πr।"
+          }
+        },
+        {
+          "id": "question-8",
+          "label": "Q8",
+          "title": {
+            "en": "What is the area of a sector with central angle θ (in degrees)?",
+            "hi": "केंद्रीय कोण θ (डिग्री में) वाले त्रिज्यखंड का क्षेत्रफल क्या होता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "A = (θ/360°) × 2πr",
+              "hi": "A = (θ/360°) × 2πr"
+            },
+            {
+              "key": "B",
+              "en": "A = (θ/360°) × πr²",
+              "hi": "A = (θ/360°) × πr²"
+            },
+            {
+              "key": "C",
+              "en": "A = (θ/180°) × πr²",
+              "hi": "A = (θ/180°) × πr²"
+            },
+            {
+              "key": "D",
+              "en": "A = θ × πr",
+              "hi": "A = θ × πr"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Sector area is a fraction of the total area: A = (θ/360°) × πr².",
+            "hi": "त्रिज्यखंड का क्षेत्रफल कुल क्षेत्रफल का एक भाग होता है: A = (θ/360°) × πr²।"
+          }
+        },
+        {
+          "id": "question-9",
+          "label": "Q9",
+          "title": {
+            "en": "What is the perimeter of a semicircle of radius r?",
+            "hi": "त्रिज्या r वाले अर्धवृत्त का परिमाप क्या होता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "πr",
+              "hi": "πr"
+            },
+            {
+              "key": "B",
+              "en": "2πr",
+              "hi": "2πr"
+            },
+            {
+              "key": "C",
+              "en": "πr + 2r",
+              "hi": "πr + 2r"
+            },
+            {
+              "key": "D",
+              "en": "πr²/2",
+              "hi": "πr²/2"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Perimeter of a semicircle = curved arc (πr) + diameter (2r) = πr + 2r.",
+            "hi": "अर्धवृत्त का परिमाप = वक्र चाप (πr) + व्यास (2r) = πr + 2r।"
+          }
+        },
+        {
+          "id": "question-10",
+          "label": "Q10",
+          "title": {
+            "en": "What is the area of a semicircle of radius r?",
+            "hi": "त्रिज्या r वाले अर्धवृत्त का क्षेत्रफल क्या होता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "πr²",
+              "hi": "πr²"
+            },
+            {
+              "key": "B",
+              "en": "(1/2)πr²",
+              "hi": "(1/2)πr²"
+            },
+            {
+              "key": "C",
+              "en": "2πr²",
+              "hi": "2πr²"
+            },
+            {
+              "key": "D",
+              "en": "πr",
+              "hi": "πr"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "A semicircle is half of a circle, so its area is (1/2)πr².",
+            "hi": "अर्धवृत्त वृत्त का आधा होता है, इसलिए इसका क्षेत्रफल (1/2)πr² है।"
+          }
+        },
+        {
+          "id": "question-11",
+          "label": "Q11",
+          "title": {
+            "en": "What is the area of an annulus with outer radius R and inner radius r?",
+            "hi": "बाहरी त्रिज्या R और आंतरिक त्रिज्या r वाले वलय (एन्युलस) का क्षेत्रफल क्या होता है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "π(R² + r²)",
+              "hi": "π(R² + r²)"
+            },
+            {
+              "key": "B",
+              "en": "π(R² − r²)",
+              "hi": "π(R² − r²)"
+            },
+            {
+              "key": "C",
+              "en": "2π(R − r)",
+              "hi": "2π(R − r)"
+            },
+            {
+              "key": "D",
+              "en": "π(R − r)²",
+              "hi": "π(R − r)²"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Annulus area = area of outer circle − area of inner circle = πR² − πr² = π(R² − r²).",
+            "hi": "वलय का क्षेत्रफल = बाहरी वृत्त का क्षेत्रफल − आंतरिक वृत्त का क्षेत्रफल = πR² − πr² = π(R² − r²)।"
+          }
+        },
+        {
+          "id": "question-12",
+          "label": "Q12",
+          "title": {
+            "en": "If the radius of a circle is 7 cm, what is its circumference? (Take π = 22/7)",
+            "hi": "यदि किसी वृत्त की त्रिज्या 7 cm है, तो उसकी परिधि क्या होगी? (π = 22/7 लें)"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "22 cm",
+              "hi": "22 cm"
+            },
+            {
+              "key": "B",
+              "en": "44 cm",
+              "hi": "44 cm"
+            },
+            {
+              "key": "C",
+              "en": "154 cm",
+              "hi": "154 cm"
+            },
+            {
+              "key": "D",
+              "en": "49 cm",
+              "hi": "49 cm"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "C = 2πr = 2 × (22/7) × 7 = 44 cm.",
+            "hi": "C = 2πr = 2 × (22/7) × 7 = 44 cm।"
+          }
+        },
+        {
+          "id": "question-13",
+          "label": "Q13",
+          "title": {
+            "en": "If the radius of a circle is 7 cm, what is its area? (Take π = 22/7)",
+            "hi": "यदि किसी वृत्त की त्रिज्या 7 cm है, तो उसका क्षेत्रफल क्या होगा? (π = 22/7 लें)"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "44 cm²",
+              "hi": "44 cm²"
+            },
+            {
+              "key": "B",
+              "en": "154 cm²",
+              "hi": "154 cm²"
+            },
+            {
+              "key": "C",
+              "en": "22 cm²",
+              "hi": "22 cm²"
+            },
+            {
+              "key": "D",
+              "en": "308 cm²",
+              "hi": "308 cm²"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "A = πr² = (22/7) × 7 × 7 = 154 cm².",
+            "hi": "A = πr² = (22/7) × 7 × 7 = 154 cm²।"
+          }
+        }
+      ]
     }
   ]
 }
