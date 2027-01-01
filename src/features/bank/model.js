@@ -415,6 +415,25 @@ export function localizedText(value, language) {
   return language === "Hindi" ? hi : en;
 }
 
+export function findMatchingBankSummaries(banks, selection) {
+  if (!Array.isArray(banks) || !selection?.subjectName) return [];
+  const nameKey = (value) => typeof value === "string"
+    ? value.trim().toLocaleLowerCase()
+    : "";
+  const subjectKey = nameKey(selection.subjectName);
+  const subjectBanks = banks.filter((bank) =>
+    nameKey(bank?.category?.subject || localizedText(bank?.subjects?.[0]?.name, "English")) === subjectKey
+  );
+  const topicNames = Array.isArray(selection.topicNames)
+    ? selection.topicNames.map(nameKey).filter(Boolean)
+    : [];
+  if (!topicNames.length) return subjectBanks;
+  const topicBanks = subjectBanks.filter((bank) =>
+    topicNames.includes(nameKey(bank?.category?.topic))
+  );
+  return topicBanks.length ? topicBanks : subjectBanks;
+}
+
 export function combineTopicBanks(banks, category, subjectName) {
   const subjects = banks.flatMap((bank) => bank.subjects)
     .filter((subject) => localizedText(subject.name, "English") === subjectName);

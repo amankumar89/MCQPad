@@ -1,9 +1,10 @@
-import {useEffect, useMemo, useState} from "react";
+import {useEffect, useMemo, useRef, useState} from "react";
 import {Check, ChevronLeft, ChevronRight, Flag, RotateCcw} from "lucide-react";
 import {format} from "../../shared/scoring.js";
 import {BankText} from "./components/BankText.jsx";
 import {
   localizedText,
+  findMatchingBankSummaries,
   normalizeBank,
   orderQuestions,
   summarizeAttempt,
@@ -11,7 +12,7 @@ import {
 import {listBanks, loadBank, userMessage} from "./services/banksApi.js";
 import {attemptError, createBankAttempt} from "../practice/services/attemptsApi.js";
 
-export function BankPractice({onBack, initialSavedAttempt = null}) {
+export function BankPractice({onBack, initialSavedAttempt = null, practiceSelection = null}) {
   const [banks, setBanks] = useState([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState("");
@@ -25,6 +26,7 @@ export function BankPractice({onBack, initialSavedAttempt = null}) {
   const [page, setPage] = useState(initialSavedAttempt ? "results" : "library");
   const [historyStatus, setHistoryStatus] = useState(initialSavedAttempt ? "saved" : "");
   const [historyError, setHistoryError] = useState("");
+  const autoOpenedSelection = useRef("");
 
   async function refresh() {
     setLoading(true);
@@ -43,7 +45,21 @@ export function BankPractice({onBack, initialSavedAttempt = null}) {
 
   useEffect(()=>{void refresh()}, []);
 
-  async function chooseBank(item) {
+  useEffect(()=>{
+    if (initialSavedAttempt || !practiceSelection || loading) return;
+    const key = `${practiceSelection.subjectName || ""}:${(practiceSelection.topicNames || []).join("|")}`;
+    if (autoOpenedSelection.current === key) return;
+    const matches = findMatchingBankSummaries(banks, practiceSelection);
+    if (!matches.length) {
+      autoOpenedSelection.current = key;
+      setError(`No saved questions were found for ${practiceSelection.subjectName}.`);
+      return;
+    }
+    autoOpenedSelection.current = key;
+    void chooseBank(matches[0], practiceSelection);
+  }, [banks, loading, practiceSelection, initialSavedAttempt]);
+
+  async function chooseBank(item, selection = null) {
     setError("");
     try {
       let bank;
@@ -53,9 +69,25 @@ export function BankPractice({onBack, initialSavedAttempt = null}) {
         bank = normalizeBank(item);
       }
       setActive({bank, name:item.name || item.category?.subject || item.path});
-      const firstSubject = bank.subjects[0];
+      const subjectNameKey = (value) => localizedText(value, "English").trim().toLocaleLowerCase();
+      const desiredSubject = selection?.subjectName;
+      const firstSubject = desiredSubject
+        ? bank.subjects.find((item) =>
+          subjectNameKey(item.name) === String(desiredSubject).trim().toLocaleLowerCase()
+        ) || bank.subjects[0]
+        : bank.subjects[0];
       setSubjectId(firstSubject?.id || "");
-      setTopicIds(firstSubject?.topics.map((topic)=>topic.id) || []);
+      const desiredTopics = Array.isArray(selection?.topicNames)
+        ? selection.topicNames.map((topic) => String(topic).trim().toLocaleLowerCase())
+        : [];
+      const matchingTopicIds = desiredTopics.length
+        ? firstSubject?.topics
+          .filter((topic) => desiredTopics.includes(subjectNameKey(topic.name)))
+          .map((topic) => topic.id) || []
+        : [];
+      setTopicIds(matchingTopicIds.length
+        ? matchingTopicIds
+        : firstSubject?.topics.map((topic)=>topic.id) || []);
       setPage("setup");
     } catch (reason) {
       setError(userMessage(reason, "We couldn't open that question bank."));

@@ -1,6 +1,6 @@
 import {test} from 'node:test'
 import assert from 'node:assert/strict'
-import {combineTopicBanks, normalizeBank, orderQuestions, summarizeAttempt, localizedText, SUBJECT_PRESETS, MIXED_TOPIC, serializeTopicBank, serializeSubjectBank, topicBankPath, omitWithdrawnQuestions} from '../../../src/features/bank/model.js'
+import {combineTopicBanks, findMatchingBankSummaries, normalizeBank, orderQuestions, summarizeAttempt, localizedText, SUBJECT_PRESETS, MIXED_TOPIC, serializeTopicBank, serializeSubjectBank, topicBankPath, omitWithdrawnQuestions} from '../../../src/features/bank/model.js'
 import {EXAM_PRESETS, EXAM_STAGE_PRESETS} from '../../../shared/questionBankConstants.js'
 
 test('normalizes bilingual bank text, generated IDs, labels, and option keys',()=>{
@@ -160,6 +160,26 @@ test('normalizes and serializes a standalone bilingual topic bank at its folder 
   assert.equal(topicBankPath(serialized),'rrb-je/cbt-1/mathematics/number-system.json')
   assert.deepEqual(serialized,source)
   assert.throws(()=>normalizeBank({...source,questions:[{...source.questions[0],answers:['A','B']}]}),/exactly one correct option/)
+})
+
+test('finds saved bank summaries for a practice subject and topic selection',()=>{
+  const banks=[
+    {path:'a.json',category:{subject:'Mathematics',topic:'Algebra'}},
+    {path:'g.json',category:{subject:'Mathematics',topic:'Geometry'}},
+    {path:'r.json',category:{subject:'Reasoning',topic:'Analogy'}},
+  ]
+  assert.deepEqual(
+    findMatchingBankSummaries(banks,{subjectName:' mathematics ',topicNames:['Geometry']}).map(bank=>bank.path),
+    ['g.json']
+  )
+  assert.deepEqual(
+    findMatchingBankSummaries(banks,{subjectName:'Mathematics',topicNames:['Number System']}).map(bank=>bank.path),
+    ['a.json','g.json']
+  )
+  assert.deepEqual(
+    findMatchingBankSummaries(banks,{subjectName:'Reasoning',topicNames:[]}).map(bank=>bank.path),
+    ['r.json']
+  )
 })
 
 test('combines saved topic banks into all topics for one subject',()=>{

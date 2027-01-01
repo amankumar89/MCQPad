@@ -126,6 +126,7 @@ function App() {
   const [config,setConfig] = useState(()=>sheet?.config || INITIAL)
   const [theme,setTheme] = useState(document.documentElement.dataset.theme)
   const [savedBankAttempt,setSavedBankAttempt] = useState(null)
+  const [practiceSelection,setPracticeSelection] = useState(null)
   const [historyReturnMode,setHistoryReturnMode] = useState('practice')
   const [modal,setModal] = useState(null)
   const [pendingMode,setPendingMode] = useState(null)
@@ -264,11 +265,16 @@ function App() {
         onStages={()=>navigateMode('stages')}
         onSyllabus={()=>navigateMode('syllabus')}/>} />
       <Route path="/practice/catalog" element={<PracticeCatalog onHome={goHome}
-        onStartPractice={()=>{setSavedBankAttempt(null);navigateMode('bank-practice')}}/>} />
+        onStartPractice={(subjectName, topicNames)=>{
+          setSavedBankAttempt(null)
+          setPracticeSelection({subjectName, topicNames})
+          navigateMode('bank-practice')
+        }}/>} />
       <Route path="/notes" element={<Notes onHome={goHome}/>} />
       <Route path="/subjects" element={<Subjects onHome={goHome}/>} />
       <Route path="/bank" element={<BankMode onBack={goHome}/>} />
-      <Route path="/bank/practice" element={<BankPractice onBack={goHome} initialSavedAttempt={savedBankAttempt}/>} />
+      <Route path="/bank/practice" element={<BankPractice onBack={goHome}
+        initialSavedAttempt={savedBankAttempt} practiceSelection={practiceSelection}/>} />
       <Route path="/stages" element={<ExamStages onHome={goHome}/>} />
       <Route path="/syllabus" element={<Syllabus onHome={goHome}/>} />
       <Route path="/history" element={<AttemptHistory attempts={attempts} loading={historyLoading} error={historyError}

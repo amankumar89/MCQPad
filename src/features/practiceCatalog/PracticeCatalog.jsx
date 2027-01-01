@@ -74,7 +74,8 @@ export function PracticeCatalog({ onHome, onStartPractice }) {
                   ))}
                 </ol>
               ) : <p className="practice-topic-empty">No topics are available for this subject yet.</p>}
-              <button className="primary practice-start-button" type="button" onClick={onStartPractice}>
+              <button className="primary practice-start-button" type="button"
+                onClick={() => onStartPractice(currentSubject.name, currentSubject.topics)}>
                 Practice saved questions
               </button>
             </section>
