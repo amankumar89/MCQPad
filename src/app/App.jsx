@@ -33,11 +33,11 @@ const pathModes = Object.fromEntries(
   Object.entries(modePaths).map(([mode, path]) => [path, mode]),
 )
 
-function Header({theme, switchTheme, openHistory}) {
+function Header({theme, switchTheme, openHistory, onHome}) {
   const dark = theme === 'dark'
   return <header className="mast">
     <TailwindElement as="div" $variant="flexCenterBetween" className="mast-inner">
-      <TailwindElement as="div" $variant="flexCenter" className="brand">
+      <TailwindElement as="button" type="button" $variant="flexCenter" className="brand" onClick={onHome}>
         <img src="/chakra.svg" alt="" width="39" height="39"/>
         <span>MCQ<span>Pad</span></span>
       </TailwindElement>
@@ -265,7 +265,7 @@ function App() {
   const controls = {sheet,setSheet,reset:()=>setModal('reset')}
 
   return <>
-    {!attempting && <Header theme={theme} switchTheme={changeTheme} openHistory={openHistory}/>}
+    {!attempting && <Header theme={theme} switchTheme={changeTheme} openHistory={openHistory} onHome={goHome}/>}
     {!saved && mode!=='practice' && <TailwindElement as="div" $variant="flexCenterCenterGap2" role="alert" className="warning">
       <TriangleAlert size={18}/>Browser settings or practice progress could not be saved.
     </TailwindElement>}
