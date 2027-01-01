@@ -1,0 +1,44 @@
+{
+  "subjects": [
+    {
+      "name": "Reasoning",
+      "topics": []
+    },
+    {
+      "name": "Mathematics",
+      "topics": []
+    },
+    {
+      "name": "Physics",
+      "topics": []
+    },
+    {
+      "name": "Chemistry",
+      "topics": []
+    },
+    {
+      "name": "Biology",
+      "topics": []
+    },
+    {
+      "name": "Computer",
+      "topics": []
+    },
+    {
+      "name": "Environment",
+      "topics": []
+    },
+    {
+      "name": "Static GK",
+      "topics": []
+    },
+    {
+      "name": "Current Affairs",
+      "topics": []
+    },
+    {
+      "name": "Electronics",
+      "topics": []
+    }
+  ]
+}
