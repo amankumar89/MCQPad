@@ -125,6 +125,11 @@
           "name": "Basics",
           "path": "question-banks/computer.json",
           "updatedAt": "2027-01-01T14:55:58.552Z"
+        },
+        {
+          "name": "History of Computer",
+          "path": "question-banks/computer.json",
+          "updatedAt": "2027-01-01T15:23:54.592Z"
         }
       ]
     }
