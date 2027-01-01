@@ -149,6 +149,18 @@ export function serializeQuestionTopic(subjectName, topicName, questions) {
   };
 }
 
+export function parseQuestionOnlyJson(value) {
+  const parsed = JSON.parse(value);
+  if (
+    !parsed ||
+    typeof parsed !== "object" ||
+    Array.isArray(parsed) ||
+    !Array.isArray(parsed.questions) ||
+    !parsed.questions.length
+  ) throw new Error("Provide a JSON object with a non-empty questions array.");
+  return parsed.questions;
+}
+
 export function omitWithdrawnQuestions(input) {
   let omitted = 0;
   const visit = (value) => {

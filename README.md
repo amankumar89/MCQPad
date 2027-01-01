@@ -19,7 +19,7 @@ Keep the token only in Netlify's environment settings; it is never included in c
 
 ## Question Bank JSON
 
-Question Bank practice is organized by **Subject → Topic → Questions**, independently of Exam Stages. Each uploaded JSON file contains questions only and is assigned to one subject and one topic; use separate files when questions belong to different topics. Upload one or more files, set a subject/topic per file, or set the parent selectors and apply the same assignment to all files. Subjects and existing topics come from the Practice catalog. A new topic can be added during upload; topic names are kept unique within each subject. Further files assigned to an existing subject/topic append their questions to that topic rather than creating duplicate topics.
+Question Bank practice is organized by **Subject → Topic → Questions**, independently of Exam Stages. Each uploaded JSON file contains questions only and is assigned to one subject and one topic; use separate files when questions belong to different topics. Upload one or more files, paste JSON banks one at a time, set a subject/topic per bank, or set the parent selectors and apply the same assignment to all banks. Files and pasted banks can be mixed in the same batch. Subjects and existing topics come from the Practice catalog. A new topic can be added during upload; topic names are kept unique within each subject. Further banks assigned to an existing subject/topic append their questions to that topic rather than creating duplicate topics.
 
 Use this shape for each questions-only file. Bilingual text uses `{ "en": "...", "hi": "..." }`; plain strings are also accepted. Each question needs 2–4 options and one correct option letter (`A`–`D`):
 

@@ -1,6 +1,6 @@
 import {test} from 'node:test'
 import assert from 'node:assert/strict'
-import {combineTopicBanks, findMatchingBankSummaries, normalizeBank, orderQuestions, summarizeAttempt, localizedText, SUBJECT_PRESETS, MIXED_TOPIC, serializeQuestionTopic, serializeTopicBank, serializeSubjectBank, topicBankPath, omitWithdrawnQuestions} from '../../../src/features/bank/model.js'
+import {combineTopicBanks, findMatchingBankSummaries, normalizeBank, orderQuestions, parseQuestionOnlyJson, summarizeAttempt, localizedText, SUBJECT_PRESETS, MIXED_TOPIC, serializeQuestionTopic, serializeTopicBank, serializeSubjectBank, topicBankPath, omitWithdrawnQuestions} from '../../../src/features/bank/model.js'
 import {EXAM_PRESETS, EXAM_STAGE_PRESETS} from '../../../shared/questionBankConstants.js'
 
 test('normalizes bilingual bank text, generated IDs, labels, and option keys',()=>{
@@ -25,6 +25,14 @@ test('normalizes bilingual bank text, generated IDs, labels, and option keys',()
   assert.equal(localizedText(undefined,'Both'),'')
   assert.equal(localizedText({en:null,hi:undefined},'Both'),'')
   assert.equal(localizedText('plain text','Both'),'plain text')
+})
+
+test('parses pasted question-only JSON and rejects empty or wrong-shaped banks',()=>{
+  const questions=[{question:'What is 2 + 2?',options:['3','4'],answer:'B'}]
+  assert.deepEqual(parseQuestionOnlyJson(JSON.stringify({questions})),questions)
+  assert.throws(()=>parseQuestionOnlyJson(JSON.stringify({questions:[]})),/non-empty questions array/)
+  assert.throws(()=>parseQuestionOnlyJson(JSON.stringify({topics:[]})),/non-empty questions array/)
+  assert.throws(()=>parseQuestionOnlyJson('not json'),SyntaxError)
 })
 
 test('omits only unanswered questions explicitly marked as dropped by RRB',()=>{

@@ -3,6 +3,7 @@ import { CloudUpload, X } from "lucide-react";
 import { addTopics, mergeSubjects } from "../../practiceCatalog/model.js";
 import {
   normalizeBank,
+  parseQuestionOnlyJson,
   serializeQuestionTopic,
 } from "../model.js";
 import {
@@ -44,22 +45,22 @@ function prepareQuestionTopic(upload) {
   );
 }
 
-async function parseUploadFile(file) {
-  const parsed = JSON.parse(await file.text());
-  if (
-    !parsed ||
-    typeof parsed !== "object" ||
-    Array.isArray(parsed) ||
-    !Array.isArray(parsed.questions) ||
-    !parsed.questions.length
-  ) throw new Error("Provide a JSON object with a non-empty questions array.");
+function createUpload(name, questions) {
   return {
-    name: file.name,
-    questions: parsed.questions,
+    name,
+    questions,
     subjectChoice: "",
     topicChoice: "",
     customTopic: "",
   };
+}
+
+function parseQuestionJson(value, name) {
+  return createUpload(name, parseQuestionOnlyJson(value));
+}
+
+async function parseUploadFile(file) {
+  return parseQuestionJson(await file.text(), file.name);
 }
 
 function SelectField({ id, label, value, options, onChange, disabled = false, addTopic = false }) {
@@ -87,6 +88,7 @@ export function Library() {
   });
   const [uploadError, setUploadError] = useState("");
   const [uploadSuccess, setUploadSuccess] = useState("");
+  const [pastedJson, setPastedJson] = useState("");
   const [uploadPreview, setUploadPreview] = useState([]);
   const [previewLoading, setPreviewLoading] = useState(false);
   const [previewError, setPreviewError] = useState("");
@@ -94,6 +96,7 @@ export function Library() {
   const [catalogLoading, setCatalogLoading] = useState(true);
   const [uploadOpen, setUploadOpen] = useState(false);
   const fileReadId = useRef(0);
+  const pastedUploadCount = useRef(0);
   const uploadDialogRef = useRef(null);
 
   useEffect(() => {
@@ -161,8 +164,6 @@ export function Library() {
 
   async function readFiles(files) {
     const currentReadId = ++fileReadId.current;
-    setUploads([]);
-    setBulkSelection({ subjectChoice: "", topicChoice: "", customTopic: "" });
     setUploadError("");
     setUploadSuccess("");
     if (!files.length) return;
@@ -178,10 +179,27 @@ export function Library() {
           throw new Error(`${file.name}: ${message}`);
         }
       }
-      if (currentReadId === fileReadId.current) setUploads(parsedUploads);
+      if (currentReadId === fileReadId.current)
+        setUploads((current) => [...current, ...parsedUploads]);
     } catch (reason) {
       if (currentReadId === fileReadId.current)
         setUploadError(userMessage(reason, "We couldn't open the selected JSON files."));
+    }
+  }
+
+  function addPastedJson() {
+    setUploadError("");
+    setUploadSuccess("");
+    try {
+      const uploadNumber = pastedUploadCount.current + 1;
+      const upload = parseQuestionJson(pastedJson, `Pasted JSON ${uploadNumber}`);
+      pastedUploadCount.current = uploadNumber;
+      setUploads((current) => [...current, upload]);
+      setPastedJson("");
+    } catch (reason) {
+      setUploadError(reason instanceof SyntaxError
+        ? "This isn't valid JSON. Check the pasted text and try again."
+        : userMessage(reason, "Provide a JSON object with a questions array."));
     }
   }
 
@@ -236,11 +254,11 @@ export function Library() {
         savedCount++;
       }
       setUploadSuccess(
-        `Added questions from ${savedCount} JSON file${savedCount === 1 ? "" : "s"}.`,
+        `Added questions from ${savedCount} question bank${savedCount === 1 ? "" : "s"}.`,
       );
     } catch (reason) {
       setUploadError(savedCount
-        ? `Added questions from ${savedCount} file${savedCount === 1 ? "" : "s"} before the error. ${userMessage(reason, "We couldn't save these questions.")}`
+        ? `Added questions from ${savedCount} bank${savedCount === 1 ? "" : "s"} before the error. ${userMessage(reason, "We couldn't save these questions.")}`
         : userMessage(reason, "We couldn't save these questions."));
     } finally {
       setSaving(false);
@@ -296,16 +314,35 @@ export function Library() {
           <form id="upload-banks-panel" className="bank-upload" onSubmit={saveUpload}>
             <label htmlFor="bank-file">JSON files</label>
             <input id="bank-file" type="file" accept=".json,application/json" multiple
-              onChange={(event) => readFiles(Array.from(event.target.files || []))} />
+              onChange={(event) => {
+                const files = Array.from(event.currentTarget.files || []);
+                event.currentTarget.value = "";
+                void readFiles(files);
+              }} />
+            <label htmlFor="bank-paste-json">Or paste JSON</label>
+            <textarea id="bank-paste-json" className="bank-paste-json"
+              value={pastedJson} onChange={(event) => setPastedJson(event.target.value)}
+              placeholder={'{\n  "questions": []\n}'} spellCheck={false} />
+            <p className="bank-hint">Add pasted banks one at a time; each appears in the batch below.</p>
+            <button className="secondary bank-full" type="button" disabled={!pastedJson.trim() || saving}
+              onClick={addPastedJson}>Add pasted JSON</button>
             {catalogLoading && <p className="bank-hint" role="status">Loading subjects…</p>}
             {!!uploads.length && (
               <>
                 <div className="bank-hint" role="status">
-                  <p>{uploads.length} JSON file{uploads.length === 1 ? "" : "s"} selected:</p>
+                  <p>{uploads.length} question bank{uploads.length === 1 ? "" : "s"} ready:</p>
                   <ul>{uploads.map((upload, index) => <li key={`${upload.name}-${index}`}>{upload.name}</li>)}</ul>
                 </div>
-                <section className="bank-upload-bulk" aria-label="Apply selections to all JSON files">
-                  <h4>Apply to all JSON files</h4>
+                <button className="link" type="button" disabled={saving}
+                  onClick={() => {
+                    fileReadId.current++;
+                    setUploads([]);
+                    setBulkSelection({ subjectChoice: "", topicChoice: "", customTopic: "" });
+                    setUploadError("");
+                    setUploadSuccess("");
+                  }}>Clear batch</button>
+                <section className="bank-upload-bulk" aria-label="Apply selections to all question banks">
+                  <h4>Apply to all question banks</h4>
                   <div className="bank-upload-bulk-fields">
                     <SelectField id="upload-bulk-subject" label="Subject"
                       value={bulkSelection.subjectChoice} options={subjects.map((subject) => subject.name)}
