@@ -2,7 +2,7 @@
   "version": 1,
   "initialized": true,
   "catalogExists": true,
-  "catalogSha": "6ac64fe59fa97f4422200cae89987b92099e505b",
+  "catalogSha": "da6dda5b61695dc779d3a04ea42a5f86af158c97",
   "subjects": [
     {
       "name": "Mathematics",
@@ -56,7 +56,8 @@
     {
       "name": "Computer",
       "topics": [
-        "Basics"
+        "Basics",
+        "History of Computer"
       ]
     },
     {
