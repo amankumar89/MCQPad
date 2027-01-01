@@ -51,7 +51,9 @@
     },
     {
       "name": "Computer",
-      "topics": []
+      "topics": [
+        "Basics"
+      ]
     },
     {
       "name": "Environment",
