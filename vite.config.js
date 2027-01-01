@@ -74,7 +74,7 @@ export default defineConfig(({ command, mode }) => {
   }
 
   return {
-    base: './',
+    base: '/',
     plugins: [react(), tailwindcss(), localNetlifyFunctions()],
   }
 })

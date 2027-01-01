@@ -1,5 +1,6 @@
 import {useEffect, useRef, useState} from 'react'
 import {Sun, Moon, X, ShieldCheck, TriangleAlert, History} from 'lucide-react'
+import {Navigate, Route, Routes, useLocation, useNavigate} from 'react-router-dom'
 import {INITIAL, SESSION, createSession, restoreSession} from '../features/practice/model.js'
 import {attemptError, createAttempt, listAttempts, loadAttempt, updateAttempt} from '../features/practice/services/attemptsApi.js'
 import {Practice} from '../features/practice/components/Practice.jsx'
@@ -13,12 +14,27 @@ import {Syllabus} from '../features/syllabus/Syllabus.jsx'
 import {Subjects} from '../features/subjects/Subjects.jsx'
 import {ExamStages} from '../features/stages/ExamStages.jsx'
 
+const modePaths = {
+  home: '/',
+  practice: '/practice',
+  history: '/history',
+  bank: '/bank',
+  'bank-practice': '/bank/practice',
+  subjects: '/subjects',
+  stages: '/stages',
+  syllabus: '/syllabus',
+}
+
+const pathModes = Object.fromEntries(
+  Object.entries(modePaths).map(([mode, path]) => [path, mode]),
+)
+
 function Header({theme, switchTheme, openHistory}) {
   const dark = theme === 'dark'
   return <header className="mast">
     <div className="mast-inner flex items-center justify-between">
       <div className="brand flex items-center">
-        <img src="./chakra.svg" alt="" width="39" height="39"/>
+        <img src="/chakra.svg" alt="" width="39" height="39"/>
         <span>MCQ<span>Pad</span></span>
       </div>
       <nav aria-label="Tools" className="flex items-center">
@@ -97,11 +113,14 @@ function Modal({name, close, reset, leave, practicePage, savingAttempt, finishEr
 }
 
 function App() {
+  const location = useLocation()
+  const navigate = useNavigate()
+  const normalizedPath = location.pathname.replace(/\/+$/, '') || '/'
+  const mode = pathModes[normalizedPath] || 'home'
   const [initialSession] = useState(readCurrentSession)
   const [sheet,setSheet] = useState(initialSession.sheet)
   const [config,setConfig] = useState(()=>sheet?.config || INITIAL)
   const [theme,setTheme] = useState(document.documentElement.dataset.theme)
-  const [mode,setMode] = useState('home')
   const [savedBankAttempt,setSavedBankAttempt] = useState(null)
   const [historyReturnMode,setHistoryReturnMode] = useState('practice')
   const [modal,setModal] = useState(null)
@@ -115,13 +134,14 @@ function App() {
   const [saved,setSaved] = useState(initialSession.available)
   const page = sheet?.page || 'setup'
 
+  const navigateMode = destination => navigate(modePaths[destination] || '/')
   const switchMode = destination => {
     if (destination !== 'practice' && mode === 'practice') {
       setPendingMode(destination)
       setModal('leave')
       return
     }
-    setMode(destination)
+    navigateMode(destination)
   }
   const goHome = () => switchMode('home')
   const changeTheme = t => {
@@ -150,7 +170,6 @@ function App() {
       subjects:'Subjects', stages:'Exam Stages', syllabus:'Syllabus',
     }[mode])+' · MCQPad'
   },[page,mode])
-
   async function refreshAttempts() {
     setHistoryLoading(true)
     setHistoryError('')
@@ -173,12 +192,12 @@ function App() {
       const data = await loadAttempt(id)
       if (data.bankAttempt) {
         setSavedBankAttempt(data.bankAttempt)
-        setMode('bank-practice')
+        navigateMode('bank-practice')
         return
       }
       if (!data.sheet) throw new Error('This saved item is not an OMR Sheet attempt.')
       setSheet({...data.sheet,githubAttemptId:data.id})
-      setMode('practice')
+      navigateMode('practice')
     } catch (reason) {
       setHistoryError(attemptError(reason, "We couldn't open that saved attempt."))
     } finally {
@@ -228,33 +247,35 @@ function App() {
     {!saved && mode!=='practice' && <div role="alert" className="warning flex items-center justify-center gap-2">
       <TriangleAlert size={18}/>Browser settings or practice progress could not be saved.
     </div>}
-    {mode==='home' && <Home
-      onOmrSheet={()=>setMode('practice')}
-      onBankPractice={()=>{setSavedBankAttempt(null);setMode('bank-practice')}}
-      onUploadQuestion={()=>setMode('bank')}
-      onHistory={()=>{setHistoryReturnMode('home');setMode('history')}}
-      onSubjects={()=>setMode('subjects')}
-      onStages={()=>setMode('stages')}
-      onSyllabus={()=>setMode('syllabus')}/>}
-    {mode==='subjects' && <Subjects onHome={goHome}/>}
-    {mode==='bank' && <BankMode onBack={goHome}/>}
-    {mode==='bank-practice' && <BankPractice onBack={goHome} initialSavedAttempt={savedBankAttempt}/>}
-    {mode==='stages' && <ExamStages onHome={goHome}/>}
-    {mode==='syllabus' && <Syllabus onHome={goHome}/>}
-    {mode==='history' ? <AttemptHistory attempts={attempts} loading={historyLoading} error={historyError}
-      opening={openingAttempt} onBack={()=>setMode(historyReturnMode)} onOpen={openSavedAttempt}
-      onRefresh={refreshAttempts}/> : <>
-      {mode==='practice' && <>
+    <Routes>
+      <Route path="/" element={<Home
+        onOmrSheet={()=>navigateMode('practice')}
+        onBankPractice={()=>{setSavedBankAttempt(null);navigateMode('bank-practice')}}
+        onUploadQuestion={()=>navigateMode('bank')}
+        onHistory={()=>{setHistoryReturnMode('home');navigateMode('history')}}
+        onSubjects={()=>navigateMode('subjects')}
+        onStages={()=>navigateMode('stages')}
+        onSyllabus={()=>navigateMode('syllabus')}/>} />
+      <Route path="/subjects" element={<Subjects onHome={goHome}/>} />
+      <Route path="/bank" element={<BankMode onBack={goHome}/>} />
+      <Route path="/bank/practice" element={<BankPractice onBack={goHome} initialSavedAttempt={savedBankAttempt}/>} />
+      <Route path="/stages" element={<ExamStages onHome={goHome}/>} />
+      <Route path="/syllabus" element={<Syllabus onHome={goHome}/>} />
+      <Route path="/history" element={<AttemptHistory attempts={attempts} loading={historyLoading} error={historyError}
+        opening={openingAttempt} onBack={()=>navigateMode(historyReturnMode)} onOpen={openSavedAttempt}
+        onRefresh={refreshAttempts}/>} />
+      <Route path="/practice" element={<>
         {page==='setup' && <PracticeSetup config={config} update={setConfig}
-          start={()=>{setSheet(createSession(config));setMode('practice')}}
+          start={()=>{setSheet(createSession(config));navigateMode('practice')}}
           onHome={goHome}/>}
         {page==='practice' && <Practice {...controls} onHome={goHome}
           onFinish={()=>{setFinishError('');setModal('finish')}} paused={!!modal}/>}
         {page==='key' && <AnswerKey {...controls} onHome={goHome} onComplete={completePractice}
           onBackToPractice={()=>setModal('back-to-practice')}/>}
         {page==='results' && <Results {...controls} onHome={goHome}/>}
-      </>}
-    </>}
+      </>} />
+      <Route path="*" element={<Navigate to="/" replace/>} />
+    </Routes>
     <footer>
       {mode==='home' ? null : mode==='history'
         ? <div className="flex items-center justify-center gap-2"><ShieldCheck size={17}/>Saved attempts are stored in the configured GitHub repository.</div>
@@ -266,7 +287,7 @@ function App() {
     </footer>
     {modal && <Modal name={modal} close={()=>setModal(null)} savingAttempt={savingAttempt} practicePage={page}
       finishError={finishError} saveAttempt={finishAndSave} continueWithoutSaving={continueWithoutSaving}
-      reset={()=>{setSheet(null);setModal(null)}} leave={()=>{setMode(pendingMode);setPendingMode(null);setModal(null)}}
+      reset={()=>{setSheet(null);setModal(null)}} leave={()=>{navigateMode(pendingMode);setPendingMode(null);setModal(null)}}
       returnToPractice={returnToPractice}/>}
   </>
 }

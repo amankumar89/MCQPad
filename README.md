@@ -130,6 +130,8 @@ The app uses localStorage on the current browser and website for the current she
 
 Use Node 22.12 or newer in the Node 22 line, or Node 24. The project uses React, Vite, Tailwind CSS, Lucide icons and a self-hosted Inter font.
 
+Screen navigation uses React Router in a single-page app, so moving between screens does not reload the document. Routes can be opened or refreshed directly; the Netlify rewrite serves the app entry point for those paths.
+
 ```sh
 npm ci
 npm test
