@@ -19,6 +19,11 @@ import {
 import {
   applyUploadChoice,
   CREATE_NEW_SUBJECT,
+  isUploadSubjectSelected,
+  isUploadTopicSelected,
+  selectAllUploadSections,
+  toggleUploadSubject,
+  toggleUploadTopic,
 } from "../uploadSelection.js";
 
 const CREATE_NEW = CREATE_NEW_SUBJECT;
@@ -58,6 +63,20 @@ function bankSubjectNames(bank) {
   ]);
 }
 
+function getUploadSubjects(upload) {
+  if (upload.layout !== "questions" && upload.layout !== "topics")
+    return normalizeBank(upload.content).subjects;
+  const subject = upload.subjectChoice === CREATE_NEW
+    ? upload.customSubject.trim()
+    : upload.subjectChoice;
+  if (!upload.examChoice || !upload.stageChoice || !subject) return [];
+  return normalizeBank(upload.content, {
+    exam: upload.examChoice,
+    stage: upload.stageChoice,
+    subject,
+  }).subjects;
+}
+
 function prepareUploadBanks(upload) {
   let normalized;
   let exam;
@@ -91,10 +110,19 @@ function prepareUploadBanks(upload) {
   }
   if (!exam || !stage)
     throw new Error(`Choose an exam and test for ${upload.name}.`);
-  return normalized.subjects.map((subject) => ({
-    content: serializeSubjectBank(exam, stage, subject),
-    yearChoice: upload.yearChoice,
-  }));
+  const selectedSubjects = normalized.subjects.filter((subject) =>
+    isUploadSubjectSelected(upload, subject.id),
+  );
+  return selectedSubjects.flatMap((subject) => {
+    const topics = subject.topics.filter((topic) =>
+      isUploadTopicSelected(upload, subject.id, topic.id),
+    );
+    if (!topics.length) return [];
+    return [{
+      content: serializeSubjectBank(exam, stage, { ...subject, topics }),
+      yearChoice: upload.yearChoice,
+    }];
+  });
 }
 
 async function parseUploadFile(file) {
@@ -531,6 +559,12 @@ export function Library({
     setUploads((current) =>
       applyUploadChoice(current, field, bulkSelection[field], bulkSelection.customSubject),
     );
+  }
+
+  function updateSectionSelection(index, update) {
+    setUploads((current) => current.map((upload, uploadIndex) =>
+      uploadIndex === index ? update(upload) : upload,
+    ));
   }
 
   async function saveUpload(event) {
@@ -1093,6 +1127,7 @@ export function Library({
             </section>
           )}
           {uploads.map((upload, index) => {
+            const uploadSubjects = getUploadSubjects(upload);
             const fileExamOptions = orderedUnique([
               ...examOptions,
               upload.examChoice,
@@ -1195,6 +1230,89 @@ export function Library({
                   <p className="bank-hint">
                     Subjects in this file: {upload.subjectNames.join(", ")}
                   </p>
+                )}
+                {uploadSubjects.length > 0 && (
+                  <fieldset className="bank-upload-sections">
+                    <legend>Select subjects and topics to save</legend>
+                    <div className="bank-upload-section-actions">
+                      <button
+                        className="link"
+                        type="button"
+                        disabled={saving}
+                        onClick={() => updateSectionSelection(
+                          index,
+                          (current) => selectAllUploadSections(
+                            current,
+                            true,
+                            uploadSubjects,
+                          ),
+                        )}
+                      >
+                        Select all
+                      </button>
+                      <button
+                        className="link"
+                        type="button"
+                        disabled={saving}
+                        onClick={() => updateSectionSelection(
+                          index,
+                          (current) => selectAllUploadSections(
+                            current,
+                            false,
+                            uploadSubjects,
+                          ),
+                        )}
+                      >
+                        Clear all
+                      </button>
+                    </div>
+                    {uploadSubjects.map((subject) => (
+                      <div className="bank-upload-subject" key={subject.id}>
+                        <label className="bank-upload-subject-choice">
+                          <input
+                            type="checkbox"
+                            checked={isUploadSubjectSelected(upload, subject.id)}
+                            disabled={saving}
+                            onChange={() => updateSectionSelection(
+                              index,
+                              (current) => toggleUploadSubject(
+                                current,
+                                subject.id,
+                                uploadSubjects,
+                              ),
+                            )}
+                          />
+                          <strong>{localizedText(subject.name, "Both")}</strong>
+                        </label>
+                        <div className="bank-upload-topic-choices">
+                          {subject.topics.map((topic) => (
+                            <label key={topic.id}>
+                              <input
+                                type="checkbox"
+                                checked={isUploadTopicSelected(upload, subject.id, topic.id)}
+                                disabled={saving || !isUploadSubjectSelected(upload, subject.id)}
+                                onChange={() => updateSectionSelection(
+                                  index,
+                                  (current) => toggleUploadTopic(
+                                    current,
+                                    subject.id,
+                                    topic.id,
+                                    uploadSubjects,
+                                  ),
+                                )}
+                              />
+                              <span>
+                                {localizedText(topic.name, "Both")}
+                                <small>
+                                  {topic.questions.length} question{topic.questions.length === 1 ? "" : "s"}
+                                </small>
+                              </span>
+                            </label>
+                          ))}
+                        </div>
+                      </div>
+                    ))}
+                  </fieldset>
                 )}
               </section>
             );
