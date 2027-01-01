@@ -214,10 +214,22 @@ export function Library() {
     ));
   }
 
-  function applyToAllUploads() {
+  function applySubjectToAllUploads() {
     setUploads((current) => current.map((upload) => ({
       ...upload,
       subjectChoice: bulkSelection.subjectChoice,
+      topicChoice: upload.subjectChoice === bulkSelection.subjectChoice
+        ? upload.topicChoice
+        : "",
+      customTopic: upload.subjectChoice === bulkSelection.subjectChoice
+        ? upload.customTopic
+        : "",
+    })));
+  }
+
+  function applyTopicToAllUploads() {
+    setUploads((current) => current.map((upload) => ({
+      ...upload,
       topicChoice: bulkSelection.topicChoice,
       customTopic: bulkSelection.topicChoice === ADD_TOPIC
         ? bulkSelection.customTopic
@@ -271,6 +283,13 @@ export function Library() {
   }
 
   const bulkTopics = topicOptions(subjects, bulkSelection.subjectChoice);
+  const allUploadsUseBulkSubject = uploads.every((upload) =>
+    upload.subjectChoice === bulkSelection.subjectChoice
+  );
+  const canApplyTopicToAll = !!bulkSelection.subjectChoice &&
+    !!bulkSelection.topicChoice &&
+    allUploadsUseBulkSubject &&
+    (bulkSelection.topicChoice !== ADD_TOPIC || !!bulkSelection.customTopic.trim());
 
   return (
     <section className="glass bank-card">
@@ -347,39 +366,49 @@ export function Library() {
                     setUploadSuccess("");
                   }}>Clear batch</button>
                 <section className="bank-upload-bulk" aria-label="Apply selections to all question banks">
-                  <h4>Apply to all question banks</h4>
+                  <h4>Apply Subject and Topic to all question banks</h4>
                   <div className="bank-upload-bulk-fields">
-                    <SelectField id="upload-bulk-subject" label="Subject"
-                      value={bulkSelection.subjectChoice} options={subjects.map((subject) => subject.name)}
-                      onChange={(value) => setBulkSelection({
-                        subjectChoice: value,
-                        topicChoice: "",
-                        customTopic: "",
-                      })} disabled={catalogLoading} />
-                    <SelectField id="upload-bulk-topic" label="Topic"
-                      value={bulkSelection.topicChoice} options={bulkTopics}
-                      onChange={(value) => setBulkSelection((current) => ({
-                        ...current,
-                        topicChoice: value,
-                        customTopic: "",
-                      }))}
-                      disabled={!bulkSelection.subjectChoice} addTopic />
-                    {bulkSelection.topicChoice === ADD_TOPIC && (
-                      <div className="bank-setting">
-                        <label htmlFor="upload-bulk-new-topic">New topic</label>
-                        <input id="upload-bulk-new-topic" value={bulkSelection.customTopic}
-                          maxLength={100}
-                          onChange={(event) => setBulkSelection((current) => ({
-                            ...current,
-                            customTopic: event.target.value,
-                          }))} />
-                      </div>
-                    )}
-                    <button className="secondary bank-full" type="button" disabled={saving ||
-                      !bulkSelection.subjectChoice || !bulkSelection.topicChoice ||
-                      (bulkSelection.topicChoice === ADD_TOPIC && !bulkSelection.customTopic.trim())}
-                      onClick={applyToAllUploads}>Apply to all</button>
+                    <div className="bank-upload-bulk-field">
+                      <SelectField id="upload-bulk-subject" label="Subject"
+                        value={bulkSelection.subjectChoice} options={subjects.map((subject) => subject.name)}
+                        onChange={(value) => setBulkSelection({
+                          subjectChoice: value,
+                          topicChoice: "",
+                          customTopic: "",
+                        })} disabled={catalogLoading} />
+                      <button className="secondary" type="button"
+                        disabled={saving || !bulkSelection.subjectChoice}
+                        onClick={applySubjectToAllUploads}>Apply subject to all</button>
+                    </div>
+                    <div className="bank-upload-bulk-field">
+                      <SelectField id="upload-bulk-topic" label="Topic"
+                        value={bulkSelection.topicChoice} options={bulkTopics}
+                        onChange={(value) => setBulkSelection((current) => ({
+                          ...current,
+                          topicChoice: value,
+                          customTopic: "",
+                        }))}
+                        disabled={!bulkSelection.subjectChoice} addTopic />
+                      {bulkSelection.topicChoice === ADD_TOPIC && (
+                        <div className="bank-setting">
+                          <label htmlFor="upload-bulk-new-topic">New topic</label>
+                          <input id="upload-bulk-new-topic" value={bulkSelection.customTopic}
+                            maxLength={100}
+                            onChange={(event) => setBulkSelection((current) => ({
+                              ...current,
+                              customTopic: event.target.value,
+                            }))} />
+                        </div>
+                      )}
+                      <button className="secondary" type="button"
+                        disabled={saving || !canApplyTopicToAll}
+                        onClick={applyTopicToAllUploads}>Apply topic to all</button>
+                    </div>
                   </div>
+                  {!allUploadsUseBulkSubject && bulkSelection.subjectChoice &&
+                    <p className="bank-hint" role="status">
+                      Apply the selected subject to all banks before applying one topic to all.
+                    </p>}
                 </section>
                 {uploads.map((upload, index) => {
                   const availableTopics = topicOptions(subjects, upload.subjectChoice);
