@@ -2,7 +2,28 @@
   "subjects": [
     {
       "name": "Mathematics",
-      "topics": []
+      "topics": [
+        "Analogy (सादृश्यता)",
+        "Classification (वर्गीकरण)",
+        "Letter and Alpha-numeric Series (अक्षर एवं अक्षर-अंक शृंखला)",
+        "Number Series (संख्या शृंखला)",
+        "Coding-Decoding (कूटलेखन-कूटवाचन)",
+        "Mathematical Operations (गणितीय संक्रियाएँ)",
+        "Alphabet and Number Test (वर्णमाला और संख्या परीक्षण)",
+        "Blood Relations (रक्त संबंध)",
+        "Direction and Distance (दिशा और दूरी)",
+        "Order and Ranking (क्रम और रैंकिंग)",
+        "Seating Arrangement (बैठक व्यवस्था)",
+        "Puzzles (पहेलियाँ)",
+        "Syllogism and Statements (न्यायवाक्य और कथन)",
+        "Data Sufficiency (आँकड़ों की पर्याप्तता)",
+        "Venn Diagram (वेन आरेख)",
+        "\"Clock",
+        "Calendar",
+        "Figures (घड़ी",
+        "कैलेंडर",
+        "आकृतियाँ)\""
+      ]
     },
     {
       "name": "Reasoning",
