@@ -7,6 +7,7 @@ import {AnswerKey, Results} from '../features/practice/components/Grading.jsx'
 import {PracticeSetup} from '../features/practice/components/Setup.jsx'
 import {AttemptHistory} from '../features/practice/components/AttemptHistory.jsx'
 import {Home} from '../features/home/Home.jsx'
+import {BankMode} from '../features/bank/BankMode.jsx'
 import {Syllabus} from '../features/syllabus/Syllabus.jsx'
 import {Subjects} from '../features/subjects/Subjects.jsx'
 import {ExamStages} from '../features/stages/ExamStages.jsx'
@@ -143,7 +144,7 @@ function App() {
     window.scrollTo(0,0)
     document.title = ({
       home:'Home', practice:page==='setup'?'OMR Sheet':'OMR Sheet',
-      history:'Attempt History', subjects:'Subjects', stages:'Exam Stages', syllabus:'Syllabus',
+      history:'Attempt History', bank:'Question Bank', subjects:'Subjects', stages:'Exam Stages', syllabus:'Syllabus',
     }[mode])+' · MCQPad'
   },[page,mode])
 
@@ -221,11 +222,13 @@ function App() {
     </div>}
     {mode==='home' && <Home
       onOmrSheet={()=>setMode('practice')}
+      onQuestionBank={()=>setMode('bank')}
       onHistory={()=>{setHistoryReturnMode('home');setMode('history')}}
       onSubjects={()=>setMode('subjects')}
       onStages={()=>setMode('stages')}
       onSyllabus={()=>setMode('syllabus')}/>}
     {mode==='subjects' && <Subjects onHome={goHome}/>}
+    {mode==='bank' && <BankMode onBack={goHome}/>}
     {mode==='stages' && <ExamStages onHome={goHome}/>}
     {mode==='syllabus' && <Syllabus onHome={goHome}/>}
     {mode==='history' ? <AttemptHistory attempts={attempts} loading={historyLoading} error={historyError}

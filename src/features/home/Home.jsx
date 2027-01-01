@@ -11,7 +11,9 @@ function ModeCard({ icon: Icon, title, description, metadata, onClick }) {
   );
 }
 
-export function Home({ onOmrSheet, onHistory, onSubjects, onStages, onSyllabus }) {
+export function Home({
+  onOmrSheet, onQuestionBank, onHistory, onSubjects, onStages, onSyllabus,
+}) {
   return (
     <main className="wrap home-page">
       <div className="home-heading">
@@ -24,6 +26,12 @@ export function Home({ onOmrSheet, onHistory, onSubjects, onStages, onSyllabus }
           title="OMR Sheet"
           description="Practice with an answer sheet and grade your answers."
           onClick={onOmrSheet}
+        />
+        <ModeCard
+          icon={Library}
+          title="Question Bank"
+          description="Browse bilingual questions or upload your own JSON banks."
+          onClick={onQuestionBank}
         />
         <ModeCard
           icon={History}
