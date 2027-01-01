@@ -10,7 +10,7 @@ function githubResponse(payload, status = 200) {
   });
 }
 
-function mockGitHub(t, extraFiles = []) {
+function mockGitHub(t, extraFiles = [], requests = []) {
   const files = new Map([
     ["data/index.json", JSON.stringify({})],
     ["data/exam-stages.json", JSON.stringify({})],
@@ -29,6 +29,7 @@ function mockGitHub(t, extraFiles = []) {
   });
   globalThis.fetch = async (url, options = {}) => {
     const path = decodeURIComponent(new URL(url).pathname.split("/contents/")[1] || "");
+    requests.push({ path, method: options.method || "GET" });
     if (options.method === "PUT") {
       files.set(path, decodeContent(JSON.parse(options.body).content));
       return githubResponse({ content: { sha: `updated-${path}` } });
@@ -79,6 +80,7 @@ test("saves the ordered subject-topic catalog under data and rejects duplicate t
   const saved = await request("PUT", { subjects });
   assert.equal(saved.status, 200);
   assert.deepEqual(JSON.parse(files.get("data/practice-topics.json")), { subjects });
+  assert.deepEqual(JSON.parse(files.get("data/practice-index.json")).subjects, subjects);
 
   const duplicate = await request("PUT", {
     subjects: [{ name: "Mathematics", topics: ["Algebra", " algebra "] }],
@@ -94,8 +96,49 @@ test("provides preset subjects until a catalog has been saved", async (t) => {
   assert.ok(data.presets.includes("Mathematics"));
 });
 
+test("serves the cached subject-topic index without scanning bank files", async (t) => {
+  const subjects = [{ name: "Mathematics", topics: ["Algebra"] }];
+  const requests = [];
+  mockGitHub(t, [
+    ["data/practice-topics.json", JSON.stringify({ subjects })],
+    ["data/practice-index.json", JSON.stringify({
+      version: 1,
+      initialized: true,
+      catalogExists: true,
+      catalogSha: "sha-data/practice-topics.json",
+      subjects,
+      bankSubjects: [{
+        name: "Mathematics",
+        topics: [{ name: "Geometry", path: "question-banks/mathematics.json" }],
+      }],
+    })],
+  ], requests);
+
+  const response = await request("GET");
+  const data = await response.json();
+
+  assert.equal(response.status, 200);
+  assert.deepEqual(data.subjects, subjects);
+  assert.deepEqual(data.bankSubjects, [{
+    name: "Mathematics",
+    topics: ["Geometry"],
+  }]);
+  assert.deepEqual(requests.map(({ path }) => path).sort(), [
+    "data/practice-index.json",
+    "data/practice-topics.json",
+  ]);
+});
+
 test("provides every topic from subject-only uploaded banks to the Practice catalog", async (t) => {
   mockGitHub(t, [
+    ["data/practice-index.json", JSON.stringify({
+      version: 1,
+      initialized: false,
+      catalogExists: false,
+      catalogSha: null,
+      subjects: [],
+      bankSubjects: [],
+    })],
     ["data/question-banks/mathematics.json", JSON.stringify({
       subject: { id: "mathematics", en: "Mathematics", hi: "" },
       topics: [

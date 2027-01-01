@@ -15,7 +15,7 @@ For a Git-based deployment, put the extracted MCQPad project files at the reposi
 | `GITHUB_REPO` | The repository name |
 | `GITHUB_BRANCH` | The branch where banks should be saved |
 
-Keep the token only in Netlify's environment settings; it is never included in client code. Existing exam/stage subject banks remain under `data/<exam>/<stage>/<subject>/`; new question-only uploads are grouped by subject under `data/question-banks/<subject-id>.json`. The existing `data/index.json` continues to index legacy exam/stage banks. Subjects and manually managed topics are saved in `data/practice-topics.json`. Attempts are saved separately under `data/attempt-history/` only after the user confirms; there is no application-level attempt-count limit.
+Keep the token only in Netlify's environment settings; it is never included in client code. Existing exam/stage subject banks remain under `data/<exam>/<stage>/<subject>/`; new question-only uploads are grouped by subject under `data/question-banks/<subject-id>.json`. The existing `data/index.json` continues to index legacy exam/stage banks. Subjects and manually managed topics are saved in `data/practice-topics.json`; `data/practice-index.json` caches their catalog and saved-question topics for faster loading. The practice index is initialized from existing bank data when first needed, then updated when subjects/topics are changed or questions are uploaded. Attempts are saved separately under `data/attempt-history/` only after the user confirms; there is no application-level attempt-count limit.
 
 ## Question Bank JSON
 

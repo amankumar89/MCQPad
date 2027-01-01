@@ -27,12 +27,39 @@ test("exam, stage, subject and bank data use the existing catalogs and folders",
   const index = JSON.parse(
     fs.readFileSync(new URL("index.json", DATA), "utf8"),
   );
+  const practiceCatalog = JSON.parse(
+    fs.readFileSync(new URL("practice-topics.json", DATA), "utf8"),
+  );
+  const practiceIndex = JSON.parse(
+    fs.readFileSync(new URL("practice-index.json", DATA), "utf8"),
+  );
   const bankFiles = allJsonFiles(DATA.pathname).filter((file) =>
     path.relative(DATA.pathname, file).split(path.sep).length === 4,
   );
 
   assert.ok(Object.keys(examStages).length > 0);
   assert.ok(subjects.length > 0);
+  assert.equal(practiceIndex.version, 1);
+  assert.equal(practiceIndex.initialized, true);
+  assert.deepEqual(practiceIndex.subjects, practiceCatalog.subjects);
+  const practiceBankSubjects = fs.readdirSync(new URL("question-banks/", DATA))
+    .filter((name) => name.endsWith(".json"))
+    .map((name) => JSON.parse(fs.readFileSync(
+      new URL(`question-banks/${name}`, DATA),
+      "utf8",
+    )))
+    .map((bank) => ({
+      name: bank.subject.en,
+      topics: bank.topics.map(({ name: topicName }) => topicName.en).sort(),
+    }))
+    .sort((a, b) => a.name.localeCompare(b.name));
+  assert.deepEqual(
+    practiceIndex.bankSubjects.map(({ name, topics: entries }) => ({
+      name,
+      topics: entries.map(({ name: topicName }) => topicName).sort(),
+    })).sort((a, b) => a.name.localeCompare(b.name)),
+    practiceBankSubjects,
+  );
   const indexedPaths = [...new Set(
     Object.values(index).flatMap((stages) =>
       Object.values(stages).flatMap((subjectsById) =>

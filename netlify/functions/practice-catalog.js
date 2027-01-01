@@ -2,15 +2,21 @@ import { SUBJECT_PRESETS } from "../../shared/questionBankConstants.js";
 import { listBankSummaries } from "./lib/bankRepository.js";
 import {
   apiUrl,
-  decodeContent,
   encodeContent,
   githubError,
   githubRequest,
 } from "./lib/githubClient.js";
+import {
+  bankSubjectsForResponse,
+  bankSubjectsFromSummaries,
+  mergeBankSubjects,
+  readPracticeCatalog,
+  readPracticeIndex,
+  updatePracticeIndex,
+  validateCatalogSubjects,
+} from "./lib/practiceIndex.js";
 
 const CATALOG_PATH = "data/practice-topics.json";
-const MAX_SUBJECTS = 300;
-const MAX_TOPICS_PER_SUBJECT = 1000;
 
 function json(body, status = 200) {
   return new Response(JSON.stringify(body), {
@@ -21,56 +27,6 @@ function json(body, status = 200) {
 
 function failure(message, status = 502) {
   return Object.assign(new Error(message), { status });
-}
-
-function validateSubjects(subjects) {
-  if (!Array.isArray(subjects) || subjects.length > MAX_SUBJECTS)
-    throw failure("Provide a valid subject list.", 400);
-  const subjectNames = new Set();
-  return subjects.map((subject) => {
-    const name = typeof subject?.name === "string" ? subject.name.trim() : "";
-    if (!name || name.length > 80 || !Array.isArray(subject.topics) ||
-      subject.topics.length > MAX_TOPICS_PER_SUBJECT)
-      throw failure("Every subject needs a name and a valid topic list.", 400);
-    const subjectKey = name.toLocaleLowerCase();
-    if (subjectNames.has(subjectKey))
-      throw failure("Subject names can't be duplicated.", 400);
-    subjectNames.add(subjectKey);
-    const topicNames = new Set();
-    const topics = subject.topics.map((topic) => {
-      if (typeof topic !== "string" || !topic.trim() || topic.trim().length > 100)
-        throw failure(`Every topic in ${name} needs a valid name.`, 400);
-      const topicName = topic.trim();
-      const key = topicName.toLocaleLowerCase();
-      if (topicNames.has(key))
-        throw failure(`Topics can't be duplicated inside ${name}.`, 400);
-      topicNames.add(key);
-      return topicName;
-    });
-    return { name, topics };
-  });
-}
-
-async function readCatalog(owner, repo, branch, token) {
-  const { response, payload } = await githubRequest(
-    apiUrl(owner, repo, branch, CATALOG_PATH),
-    token,
-  );
-  if (response.status === 404) return { subjects: [], sha: null, exists: false };
-  if (!response.ok) throw githubError(payload, 502);
-  if (typeof payload?.sha !== "string" || typeof payload.content !== "string")
-    throw failure("We couldn't read the Practice catalog.");
-  try {
-    const catalog = JSON.parse(decodeContent(payload.content));
-    try {
-      return { subjects: validateSubjects(catalog.subjects), sha: payload.sha, exists: true };
-    } catch {
-      throw failure("The Practice catalog data is invalid. Please contact the site administrator.");
-    }
-  } catch (error) {
-    if (error.status) throw error;
-    throw failure("The Practice catalog can't be opened. Please contact the site administrator.");
-  }
 }
 
 async function writeCatalog(owner, repo, branch, token, subjects, sha) {
@@ -92,26 +48,51 @@ async function writeCatalog(owner, repo, branch, token, subjects, sha) {
     const error = githubError(payload, response.status);
     throw error;
   }
+  return payload?.content?.sha || null;
 }
 
-function bankSubjects(banks) {
-  const subjects = new Map();
-  for (const bank of banks) {
-    for (const subject of bank.subjects || []) {
-      const name = subject.name?.en?.trim();
-      if (!name) continue;
-      const key = name.toLocaleLowerCase();
-      const current = subjects.get(key) || { name, topics: [] };
-      for (const entry of subject.topics || []) {
-        const topic = entry.name?.en?.trim();
-        if (topic && !current.topics.some((item) =>
-          item.toLocaleLowerCase() === topic.toLocaleLowerCase()))
-          current.topics.push(topic);
+async function loadPracticeIndex(owner, repo, branch, token) {
+  const [catalog, stored] = await Promise.all([
+    readPracticeCatalog(owner, repo, branch, token),
+    readPracticeIndex(owner, repo, branch, token),
+  ]);
+  if (
+    stored &&
+    stored.index.initialized &&
+    stored.index.catalogExists === catalog.exists &&
+    stored.index.catalogSha === catalog.sha
+  ) return stored.index;
+
+  const scannedBankSubjects = stored?.index.initialized
+    ? null
+    : bankSubjectsFromSummaries(
+      await listBankSummaries(owner, repo, branch, token),
+    );
+  const initialize = async () => ({
+    version: 1,
+    initialized: true,
+    catalogExists: catalog.exists,
+    catalogSha: catalog.sha,
+    subjects: catalog.subjects,
+    bankSubjects: scannedBankSubjects ||
+      bankSubjectsFromSummaries(await listBankSummaries(owner, repo, branch, token)),
+  });
+  return updatePracticeIndex(
+    owner,
+    repo,
+    branch,
+    token,
+    initialize,
+    (index) => {
+      index.catalogExists = catalog.exists;
+      index.catalogSha = catalog.sha;
+      index.subjects = catalog.subjects;
+      if (scannedBankSubjects) {
+        mergeBankSubjects(index, scannedBankSubjects);
+        index.initialized = true;
       }
-      subjects.set(key, current);
-    }
-  }
-  return [...subjects.values()];
+    },
+  );
 }
 
 function validateBankSubjectDeletions(subjects, savedBankSubjects) {
@@ -138,14 +119,11 @@ export default async function handler(request) {
 
   try {
     if (request.method === "GET") {
-      const [catalog, banks] = await Promise.all([
-        readCatalog(owner, repo, branch, token),
-        listBankSummaries(owner, repo, branch, token),
-      ]);
+      const index = await loadPracticeIndex(owner, repo, branch, token);
       return json({
-        subjects: catalog.subjects,
-        presets: catalog.exists ? [] : SUBJECT_PRESETS,
-        bankSubjects: bankSubjects(banks),
+        subjects: index.subjects,
+        presets: index.catalogExists ? [] : SUBJECT_PRESETS,
+        bankSubjects: bankSubjectsForResponse(index.bankSubjects),
       });
     }
     if (request.method === "PUT") {
@@ -155,13 +133,38 @@ export default async function handler(request) {
       } catch {
         return json({ error: "We couldn't read the Practice catalog update." }, 400);
       }
-      const subjects = validateSubjects(body?.subjects);
-      const catalog = await readCatalog(owner, repo, branch, token);
-      const savedBankSubjects = bankSubjects(
-        await listBankSummaries(owner, repo, branch, token),
-      );
+      const subjects = validateCatalogSubjects(body?.subjects);
+      const index = await loadPracticeIndex(owner, repo, branch, token);
+      const savedBankSubjects = bankSubjectsForResponse(index.bankSubjects);
       validateBankSubjectDeletions(subjects, savedBankSubjects);
-      await writeCatalog(owner, repo, branch, token, subjects, catalog.sha);
+      const catalog = await readPracticeCatalog(owner, repo, branch, token);
+      const catalogSha = await writeCatalog(
+        owner,
+        repo,
+        branch,
+        token,
+        subjects,
+        catalog.sha,
+      );
+      await updatePracticeIndex(
+        owner,
+        repo,
+        branch,
+        token,
+        async () => ({
+          version: 1,
+          initialized: true,
+          catalogExists: true,
+          catalogSha,
+          subjects,
+          bankSubjects: index.bankSubjects,
+        }),
+        (nextIndex) => {
+          nextIndex.catalogExists = true;
+          nextIndex.catalogSha = catalogSha;
+          nextIndex.subjects = subjects;
+        },
+      );
       return json({ saved: true, subjects });
     }
     return json({ error: "We couldn't complete that request. Please try again." }, 405);

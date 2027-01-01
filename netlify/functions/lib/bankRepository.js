@@ -10,6 +10,12 @@ import {
   githubError,
   githubRequest,
 } from "./githubClient.js";
+import {
+  bankSubjectsFromSummaries,
+  mergeBankTopics,
+  readPracticeCatalog,
+  updatePracticeIndex,
+} from "./practiceIndex.js";
 
 const EXAM_STAGES_PATH = "data/exam-stages.json";
 const INDEX_PATH = "data/index.json";
@@ -592,6 +598,48 @@ export async function listBankSummaries(owner, repo, branch, token) {
     .sort((a, b) => a.path.localeCompare(b.path));
 }
 
+async function updatePracticeBankIndex(
+  owner,
+  repo,
+  branch,
+  token,
+  subject,
+  topics,
+  path,
+) {
+  const catalog = await readPracticeCatalog(owner, repo, branch, token);
+  const initialize = async () => ({
+    version: 1,
+    initialized: true,
+    catalogExists: catalog.exists,
+    catalogSha: catalog.sha,
+    subjects: catalog.subjects,
+    bankSubjects: bankSubjectsFromSummaries(
+      await listBankSummaries(owner, repo, branch, token),
+    ),
+  });
+  try {
+    await updatePracticeIndex(
+      owner,
+      repo,
+      branch,
+      token,
+      initialize,
+      (index) => {
+        index.catalogExists = catalog.exists;
+        index.catalogSha = catalog.sha;
+        index.subjects = catalog.subjects;
+        mergeBankTopics(index, subject, topics, path);
+      },
+    );
+  } catch (error) {
+    throw failure(
+      `The questions were saved, but the subject and topic index couldn't be updated. ${error.message}`,
+      502,
+    );
+  }
+}
+
 export async function getExams(owner, repo, branch, token) {
   const { examStages } = await readExamStages(owner, repo, branch, token);
   return Object.keys(examStages);
@@ -780,6 +828,15 @@ export async function appendQuestionTopic(owner, repo, branch, token, bank) {
     },
   );
   if (!response.ok) throw githubError(payload, 502);
+  await updatePracticeBankIndex(
+    owner,
+    repo,
+    branch,
+    token,
+    subject,
+    [savedTopic],
+    path,
+  );
   return { path, topic: savedTopic.name.en, questionCount: savedTopic.questions.length };
 }
 
@@ -894,6 +951,15 @@ async function createSubjectBank(owner, repo, branch, token, bank) {
   if (!response.ok) throw githubError(payload, 502);
 
   await updateBankIndex(owner, repo, branch, token, savedBank, path);
+  await updatePracticeBankIndex(
+    owner,
+    repo,
+    branch,
+    token,
+    savedBank.subject,
+    savedBank.topics,
+    path,
+  );
   return path;
 }
 
@@ -976,5 +1042,14 @@ export async function createBank(owner, repo, branch, token, bank) {
   if (!response.ok) throw githubError(payload, 502);
 
   await updateBankIndex(owner, repo, branch, token, bank, path);
+  await updatePracticeBankIndex(
+    owner,
+    repo,
+    branch,
+    token,
+    bank.subject,
+    [{ name: bank.topic }],
+    path,
+  );
   return path;
 }

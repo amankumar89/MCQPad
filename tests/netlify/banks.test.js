@@ -421,6 +421,12 @@ test("saves subject banks and versions repeated uploads by scanning folder conte
   assert.equal(indexedTopics["algebra-upload-002"].path, nextSubjectPath);
   assert.equal(indexedTopics["geometry-upload-002"].path, nextSubjectPath);
   assert.equal(indexedTopics.algebra.year, 2023);
+  const practiceIndex = JSON.parse(files.get("data/practice-index.json"));
+  assert.deepEqual(
+    practiceIndex.bankSubjects[0].topics.map(({ name }) => name).sort(),
+    ["Algebra", "Geometry"],
+  );
+  assert.ok(practiceIndex.bankSubjects[0].topics.every(({ updatedAt }) => updatedAt));
 
   const listing = await requestBankFunction("?action=list");
   const listed = await listing.json();
@@ -451,6 +457,10 @@ test("uploads, indexes, lists, and loads a bank", async (t) => {
   assert.equal(
     JSON.parse(files.get("data/index.json"))["rrb-je"]["cbt-1"].mathematics["number-system"].path,
     topicPath,
+  );
+  assert.equal(
+    JSON.parse(files.get("data/practice-index.json")).bankSubjects[0].topics[0].name,
+    "Number System",
   );
 
   const listing = await requestBankFunction("?action=list");
@@ -515,6 +525,14 @@ test("appends questions into one unique subject/topic bank without exam-stage me
     "algebra",
     "algebra-2",
   ]);
+  const practiceIndex = JSON.parse(files.get("data/practice-index.json"));
+  assert.deepEqual(
+    practiceIndex.bankSubjects[0].topics.map(({ name }) => name),
+    ["Algebra", "Algebra Basics"],
+  );
+  assert.ok(practiceIndex.bankSubjects[0].topics.every(({ updatedAt }) => updatedAt));
+  assert.ok(requests.some(({ path, method }) =>
+    path === "data/practice-index.json" && method === "PUT"));
   assert.equal(requests.some(({ path }) => path === "data/exam-stages.json"), false);
 
   const listing = await requestBankFunction("?action=list");
