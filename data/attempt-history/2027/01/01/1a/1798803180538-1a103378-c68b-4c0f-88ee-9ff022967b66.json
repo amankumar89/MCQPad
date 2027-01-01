@@ -1,0 +1,656 @@
+{
+  "type": "bank",
+  "title": "Reasoning",
+  "language": "English",
+  "quiz": {
+    "questions": [
+      {
+        "id": "question-1",
+        "label": "Q1",
+        "text": {
+          "en": "Which letter comes immediately after J in the EJOTY memory sequence?",
+          "hi": "EJOTY स्मरण क्रम में J के ठीक बाद कौन-सा अक्षर आता है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "text": {
+              "en": "N",
+              "hi": "N"
+            }
+          },
+          {
+            "key": "B",
+            "text": {
+              "en": "O",
+              "hi": "O"
+            }
+          },
+          {
+            "key": "C",
+            "text": {
+              "en": "P",
+              "hi": "P"
+            }
+          },
+          {
+            "key": "D",
+            "text": {
+              "en": "T",
+              "hi": "T"
+            }
+          }
+        ],
+        "answer": "B",
+        "explanation": {
+          "en": "E, J, O, T and Y occupy positions 5, 10, 15, 20 and 25. J is followed by O in this sequence.",
+          "hi": "E, J, O, T और Y क्रमशः ५वें, १०वें, १५वें, २०वें और २५वें स्थान पर हैं। इस क्रम में J के बाद O आता है।"
+        }
+      },
+      {
+        "id": "question-2",
+        "label": "Q2",
+        "text": {
+          "en": "The EJOTY cue gives T = 20. What is the position of R in the English alphabet?",
+          "hi": "EJOTY सूत्र के अनुसार T का स्थान २० है। अंग्रेज़ी वर्णमाला में R का स्थान क्या है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "text": {
+              "en": "17",
+              "hi": "१७"
+            }
+          },
+          {
+            "key": "B",
+            "text": {
+              "en": "19",
+              "hi": "१९"
+            }
+          },
+          {
+            "key": "C",
+            "text": {
+              "en": "18",
+              "hi": "१८"
+            }
+          },
+          {
+            "key": "D",
+            "text": {
+              "en": "22",
+              "hi": "२२"
+            }
+          }
+        ],
+        "answer": "C",
+        "explanation": {
+          "en": "Counting back from T gives S = 19 and R = 18.",
+          "hi": "T से पीछे गिनने पर S का स्थान १९ और R का स्थान १८ मिलता है।"
+        }
+      },
+      {
+        "id": "question-3",
+        "label": "Q3",
+        "text": {
+          "en": "When A pairs with Z, B with Y, and so on, which letter is opposite F?",
+          "hi": "यदि A का विपरीत Z है, B का विपरीत Y है और यही क्रम आगे चलता है, तो F का विपरीत अक्षर कौन-सा है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "text": {
+              "en": "T",
+              "hi": "T"
+            }
+          },
+          {
+            "key": "B",
+            "text": {
+              "en": "V",
+              "hi": "V"
+            }
+          },
+          {
+            "key": "C",
+            "text": {
+              "en": "S",
+              "hi": "S"
+            }
+          },
+          {
+            "key": "D",
+            "text": {
+              "en": "U",
+              "hi": "U"
+            }
+          }
+        ],
+        "answer": "D",
+        "explanation": {
+          "en": "F is sixth from the start. Its opposite, U, is sixth from the end.",
+          "hi": "F आरंभ से छठा अक्षर है। इसका विपरीत U अंत से छठा अक्षर है।"
+        }
+      },
+      {
+        "id": "question-4",
+        "label": "Q4",
+        "text": {
+          "en": "A letter is 11th from the left in the English alphabet. What is the position of its opposite, also counted from the left?",
+          "hi": "अंग्रेज़ी वर्णमाला में एक अक्षर बाएँ से ११वें स्थान पर है। उसके विपरीत अक्षर का स्थान भी बाएँ से गिनें, तो वह क्या होगा?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "text": {
+              "en": "16",
+              "hi": "१६"
+            }
+          },
+          {
+            "key": "B",
+            "text": {
+              "en": "15",
+              "hi": "१५"
+            }
+          },
+          {
+            "key": "C",
+            "text": {
+              "en": "17",
+              "hi": "१७"
+            }
+          },
+          {
+            "key": "D",
+            "text": {
+              "en": "18",
+              "hi": "१८"
+            }
+          }
+        ],
+        "answer": "A",
+        "explanation": {
+          "en": "The positions of opposite letters add up to 27. The required position is 27 − 11 = 16.",
+          "hi": "विपरीत अक्षरों की स्थान संख्याओं का योग २७ होता है। इसलिए दूसरा अक्षर २७ − ११ = १६वें स्थान पर है।"
+        }
+      },
+      {
+        "id": "question-5",
+        "label": "Q5",
+        "text": {
+          "en": "Which memory cue uses the initials I and R to recall the pair I ↔ R?",
+          "hi": "किस संकेत के दोनों अंग्रेज़ी शब्दों के शुरुआती अक्षर I और R हैं, जिनसे I ↔ R की जोड़ी याद रहती है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "text": {
+              "en": "Honey Singh",
+              "hi": "Honey Singh (हनी सिंह)"
+            }
+          },
+          {
+            "key": "B",
+            "text": {
+              "en": "Indian Railway",
+              "hi": "Indian Railway (इंडियन रेलवे)"
+            }
+          },
+          {
+            "key": "C",
+            "text": {
+              "en": "Jaipur Queen",
+              "hi": "Jaipur Queen (जयपुर क्वीन)"
+            }
+          },
+          {
+            "key": "D",
+            "text": {
+              "en": "Kala Pani",
+              "hi": "Kala Pani (काला पानी)"
+            }
+          }
+        ],
+        "answer": "B",
+        "explanation": {
+          "en": "Indian begins with I and Railway begins with R. Their positions are 9 and 18, which add up to 27.",
+          "hi": "Indian का पहला अक्षर I और Railway का पहला अक्षर R है। इनके स्थानों का योग ९ + १८ = २७ है।"
+        }
+      },
+      {
+        "id": "question-6",
+        "label": "Q6",
+        "text": {
+          "en": "Which opposite-letter pair does the memory cue “Complex” help you recall?",
+          "hi": "“Complex” शब्द से विपरीत अक्षरों की कौन-सी जोड़ी याद रखने में मदद मिलती है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "text": {
+              "en": "C ↔ W",
+              "hi": "C ↔ W"
+            }
+          },
+          {
+            "key": "B",
+            "text": {
+              "en": "D ↔ X",
+              "hi": "D ↔ X"
+            }
+          },
+          {
+            "key": "C",
+            "text": {
+              "en": "C ↔ X",
+              "hi": "C ↔ X"
+            }
+          },
+          {
+            "key": "D",
+            "text": {
+              "en": "M ↔ P",
+              "hi": "M ↔ P"
+            }
+          }
+        ],
+        "answer": "C",
+        "explanation": {
+          "en": "Complex starts with C and ends with X. Their positions are 3 and 24, which add up to 27.",
+          "hi": "Complex का पहला अक्षर C और अंतिम अक्षर X है। इनके स्थानों का योग ३ + २४ = २७ है।"
+        }
+      },
+      {
+        "id": "question-7",
+        "label": "Q7",
+        "text": {
+          "en": "Which opposite-letter pair is matched incorrectly?",
+          "hi": "विपरीत अक्षरों की कौन-सी जोड़ी गलत है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "text": {
+              "en": "B ↔ Y",
+              "hi": "B ↔ Y"
+            }
+          },
+          {
+            "key": "B",
+            "text": {
+              "en": "D ↔ W",
+              "hi": "D ↔ W"
+            }
+          },
+          {
+            "key": "C",
+            "text": {
+              "en": "G ↔ T",
+              "hi": "G ↔ T"
+            }
+          },
+          {
+            "key": "D",
+            "text": {
+              "en": "K ↔ Q",
+              "hi": "K ↔ Q"
+            }
+          }
+        ],
+        "answer": "D",
+        "explanation": {
+          "en": "K = 11 and Q = 17 add up to 28. The correct partner of K is P, since 11 + 16 = 27.",
+          "hi": "K और Q के स्थानों का योग ११ + १७ = २८ है। K का सही विपरीत P है, क्योंकि ११ + १६ = २७ होता है।"
+        }
+      },
+      {
+        "id": "question-8",
+        "label": "Q8",
+        "text": {
+          "en": "If each letter in CAT is replaced by its opposite and the order is preserved, what is the code?",
+          "hi": "यदि CAT के प्रत्येक अक्षर को उसके विपरीत अक्षर से बदलें और क्रम वही रखें, तो कूट क्या होगा?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "text": {
+              "en": "XZG",
+              "hi": "XZG"
+            }
+          },
+          {
+            "key": "B",
+            "text": {
+              "en": "XAG",
+              "hi": "XAG"
+            }
+          },
+          {
+            "key": "C",
+            "text": {
+              "en": "WZG",
+              "hi": "WZG"
+            }
+          },
+          {
+            "key": "D",
+            "text": {
+              "en": "GZX",
+              "hi": "GZX"
+            }
+          }
+        ],
+        "answer": "A",
+        "explanation": {
+          "en": "C becomes X, A becomes Z, and T becomes G. Reading them in order gives XZG.",
+          "hi": "C की जगह X, A की जगह Z और T की जगह G आता है। उसी क्रम में पढ़ने पर XZG मिलता है।"
+        }
+      },
+      {
+        "id": "question-9",
+        "label": "Q9",
+        "text": {
+          "en": "A word was encoded by replacing each letter with its opposite. If the code is IZRO, what was the original word?",
+          "hi": "एक शब्द के प्रत्येक अक्षर को उसके विपरीत अक्षर से बदलने पर IZRO मिला। मूल शब्द क्या था?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "text": {
+              "en": "ROAD",
+              "hi": "ROAD"
+            }
+          },
+          {
+            "key": "B",
+            "text": {
+              "en": "RAIL",
+              "hi": "RAIL"
+            }
+          },
+          {
+            "key": "C",
+            "text": {
+              "en": "TAIL",
+              "hi": "TAIL"
+            }
+          },
+          {
+            "key": "D",
+            "text": {
+              "en": "RAIN",
+              "hi": "RAIN"
+            }
+          }
+        ],
+        "answer": "B",
+        "explanation": {
+          "en": "The same substitution decodes the word. I → R, Z → A, R → I and O → L give RAIL.",
+          "hi": "मूल शब्द पाने के लिए फिर से विपरीत अक्षर लें। I → R, Z → A, R → I और O → L से RAIL मिलता है।"
+        }
+      },
+      {
+        "id": "question-10",
+        "label": "Q10",
+        "text": {
+          "en": "Which two letters are both consecutive in the English alphabet and opposite to each other?",
+          "hi": "कौन-से दो अक्षर अंग्रेज़ी वर्णमाला में लगातार आते हैं और एक-दूसरे के विपरीत भी हैं?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "text": {
+              "en": "L and M",
+              "hi": "L और M"
+            }
+          },
+          {
+            "key": "B",
+            "text": {
+              "en": "N and O",
+              "hi": "N और O"
+            }
+          },
+          {
+            "key": "C",
+            "text": {
+              "en": "M and N",
+              "hi": "M और N"
+            }
+          },
+          {
+            "key": "D",
+            "text": {
+              "en": "O and P",
+              "hi": "O और P"
+            }
+          }
+        ],
+        "answer": "C",
+        "explanation": {
+          "en": "M and N occupy positions 13 and 14. These positions differ by 1 and add up to 27.",
+          "hi": "M और N के स्थान १३ और १४ हैं। इनका अंतर १ है और योग २७ है।"
+        }
+      },
+      {
+        "id": "question-11",
+        "label": "Q11",
+        "text": {
+          "en": "The positions of a letter and its opposite differ by 9. Which of the two letters comes first in the alphabet?",
+          "hi": "एक अक्षर और उसके विपरीत अक्षर की स्थान संख्याओं का अंतर ९ है। दोनों में से कौन-सा अक्षर वर्णमाला में पहले आता है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "text": {
+              "en": "H",
+              "hi": "H"
+            }
+          },
+          {
+            "key": "B",
+            "text": {
+              "en": "J",
+              "hi": "J"
+            }
+          },
+          {
+            "key": "C",
+            "text": {
+              "en": "K",
+              "hi": "K"
+            }
+          },
+          {
+            "key": "D",
+            "text": {
+              "en": "I",
+              "hi": "I"
+            }
+          }
+        ],
+        "answer": "D",
+        "explanation": {
+          "en": "The two positions have a sum of 27 and a difference of 9. The smaller position is (27 − 9) ÷ 2 = 9, which corresponds to I.",
+          "hi": "दोनों स्थान संख्याओं का योग २७ और अंतर ९ है। छोटी स्थान संख्या (२७ − ९) ÷ २ = ९ है। नौवाँ अक्षर I है।"
+        }
+      },
+      {
+        "id": "question-12",
+        "label": "Q12",
+        "text": {
+          "en": "Start at J, move three places forward, then take the opposite of the letter you reach. Which letter do you get?",
+          "hi": "J से तीन स्थान आगे बढ़ें। जिस अक्षर पर पहुँचें, उसका विपरीत लें। कौन-सा अक्षर मिलेगा?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "text": {
+              "en": "N",
+              "hi": "N"
+            }
+          },
+          {
+            "key": "B",
+            "text": {
+              "en": "M",
+              "hi": "M"
+            }
+          },
+          {
+            "key": "C",
+            "text": {
+              "en": "P",
+              "hi": "P"
+            }
+          },
+          {
+            "key": "D",
+            "text": {
+              "en": "Q",
+              "hi": "Q"
+            }
+          }
+        ],
+        "answer": "A",
+        "explanation": {
+          "en": "The three steps are J → K → L → M. The opposite of M is N.",
+          "hi": "तीन कदम हैं J → K → L → M। M का विपरीत अक्षर N है।"
+        }
+      },
+      {
+        "id": "question-13",
+        "label": "Q13",
+        "text": {
+          "en": "Which statements are correct?\nI. Replacing a letter with its opposite twice returns the original letter.\nII. For every letter in EJOTY, the position of its opposite is a multiple of 5.",
+          "hi": "कौन-से कथन सही हैं?\nI. किसी अक्षर का विपरीत लें और फिर उस नए अक्षर का विपरीत लें, तो मूल अक्षर मिलता है।\nII. EJOTY के प्रत्येक अक्षर के विपरीत अक्षर की स्थान संख्या ५ का गुणज है।"
+        },
+        "options": [
+          {
+            "key": "A",
+            "text": {
+              "en": "II only",
+              "hi": "केवल II"
+            }
+          },
+          {
+            "key": "B",
+            "text": {
+              "en": "Both I and II",
+              "hi": "I और II दोनों"
+            }
+          },
+          {
+            "key": "C",
+            "text": {
+              "en": "I only",
+              "hi": "केवल I"
+            }
+          },
+          {
+            "key": "D",
+            "text": {
+              "en": "Neither I nor II",
+              "hi": "न तो I और न ही II"
+            }
+          }
+        ],
+        "answer": "C",
+        "explanation": {
+          "en": "Each opposite-letter pair works in both directions, so I is true. E pairs with V at position 22. Since 22 is not a multiple of 5, II is false.",
+          "hi": "हर जोड़ी में दोनों अक्षर एक-दूसरे के विपरीत हैं, इसलिए कथन I सही है। E का विपरीत V है, जिसका स्थान २२ है। २२ संख्या ५ का गुणज नहीं है, इसलिए कथन II गलत है।"
+        }
+      },
+      {
+        "id": "question-14",
+        "label": "Q14",
+        "text": {
+          "en": "The letter positions in a three-letter word add up to 24. What will their sum be after each letter is replaced by its opposite?",
+          "hi": "तीन अक्षरों वाले एक शब्द में अक्षरों की स्थान संख्याओं का योग २४ है। प्रत्येक अक्षर को उसके विपरीत अक्षर से बदलने पर नई स्थान संख्याओं का योग कितना होगा?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "text": {
+              "en": "54",
+              "hi": "५४"
+            }
+          },
+          {
+            "key": "B",
+            "text": {
+              "en": "57",
+              "hi": "५७"
+            }
+          },
+          {
+            "key": "C",
+            "text": {
+              "en": "60",
+              "hi": "६०"
+            }
+          },
+          {
+            "key": "D",
+            "text": {
+              "en": "51",
+              "hi": "५१"
+            }
+          }
+        ],
+        "answer": "B",
+        "explanation": {
+          "en": "Each original letter and its opposite contribute 27 together. For three pairs the total is 81. Subtracting the original sum gives 81 − 24 = 57.",
+          "hi": "हर मूल अक्षर और उसके विपरीत अक्षर के स्थानों का योग २७ है। तीन जोड़ियों का कुल योग ८१ होगा। इसमें से मूल योग घटाने पर ८१ − २४ = ५७ मिलता है।"
+        }
+      },
+      {
+        "id": "question-15",
+        "label": "Q15",
+        "text": {
+          "en": "To form a code, replace each letter with its opposite and then reverse the order of the resulting letters. How is MAP coded?",
+          "hi": "कूट बनाने के लिए पहले प्रत्येक अक्षर को उसके विपरीत अक्षर से बदलें। फिर प्राप्त अक्षरों का क्रम उलट दें। MAP का कूट क्या होगा?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "text": {
+              "en": "NZK",
+              "hi": "NZK"
+            }
+          },
+          {
+            "key": "B",
+            "text": {
+              "en": "PAM",
+              "hi": "PAM"
+            }
+          },
+          {
+            "key": "C",
+            "text": {
+              "en": "KZM",
+              "hi": "KZM"
+            }
+          },
+          {
+            "key": "D",
+            "text": {
+              "en": "KZN",
+              "hi": "KZN"
+            }
+          }
+        ],
+        "answer": "D",
+        "explanation": {
+          "en": "Replacing M, A and P with their opposites gives NZK. Reversing NZK gives KZN.",
+          "hi": "M, A और P को उनके विपरीत अक्षरों से बदलने पर NZK मिलता है। NZK का क्रम उलटने पर KZN मिलता है।"
+        }
+      }
+    ],
+    "answers": {},
+    "flags": {}
+  }
+}
