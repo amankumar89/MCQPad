@@ -3,7 +3,7 @@ import { BookOpenText } from "lucide-react";
 import { SUBJECT_PRESETS } from "../../../shared/questionBankConstants.js";
 
 export function Notes({ onHome }) {
-  const [selectedSubject, setSelectedSubject] = useState(SUBJECT_PRESETS[0] || "");
+  const [selectedSubject, setSelectedSubject] = useState("");
 
   return (
     <main className="wrap practice-catalog-page">
@@ -29,14 +29,17 @@ export function Notes({ onHome }) {
           </div>
         </section>
 
-        {selectedSubject && (
-          <section className="glass practice-topic-panel" aria-label={`${selectedSubject} notes`}>
-            <div className="practice-topic-heading">
-              <div><span className="subjects-eyebrow">Selected subject</span><h2>{selectedSubject}</h2></div>
+        <section className="glass practice-topic-panel" aria-label="Subject notes">
+          <div className="practice-topic-heading">
+            <div>
+              <span className="subjects-eyebrow">{selectedSubject ? "Selected subject" : "Notes"}</span>
+              <h2>{selectedSubject || "Select a subject"}</h2>
             </div>
-            <p className="practice-topic-empty">No notes have been added for this subject yet.</p>
-          </section>
-        )}
+          </div>
+          <p className="practice-topic-empty">
+            {selectedSubject ? "No notes found for this subject." : "Choose a subject to view its notes."}
+          </p>
+        </section>
       </section>
     </main>
   );
