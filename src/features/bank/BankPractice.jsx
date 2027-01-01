@@ -15,6 +15,7 @@ import {
 import {listBanks, loadBank, userMessage} from "./services/banksApi.js";
 import {attemptError, createBankAttempt} from "../practice/services/attemptsApi.js";
 import { TailwindElement } from '../../shared/styles/tailwindComponents.js'
+import { Loader } from "../../shared/Loader.jsx";
 
 export function BankPractice({
   onBack,
@@ -251,7 +252,8 @@ export function BankPractice({
     if (embedded) {
       return (
         <section className="bank-practice-embedded" aria-live="polite">
-          <h2>{loading ? "Opening questions…" : "Question bank"}</h2>
+          <h2>Question bank</h2>
+          {loading && <Loader label="Opening questions…" />}
           {error && <p className="error" role="alert">{error}</p>}
           <button className="secondary" type="button" onClick={onBack}>Back to topics</button>
         </section>
@@ -271,10 +273,10 @@ export function BankPractice({
               <p>Select a saved bank to choose subjects and topics.</p>
             </div>
             <button className="link bank-refresh" type="button" onClick={refresh} disabled={loading}>
-              {loading ? "Loading…" : "Refresh"}
+              {loading ? <Loader size="small" label="Loading…" /> : "Refresh"}
             </button>
           </div>
-          {loading ? <p role="status">Loading saved question banks…</p> :
+          {loading ? <Loader label="Loading saved question banks…" /> :
             banks.length ? <div className="bank-browser-tags" aria-label="Saved question banks">
               {banks.map((item)=>(
                 <button className="bank-tag bank-tag-subject" type="button"
@@ -469,13 +471,14 @@ export function BankPractice({
         {historyError && <p className="error" role="alert">{historyError}</p>}
         <div className="practice-activity-actions">
           <button className="primary" type="button" disabled={historyStatus === "saving"} onClick={saveQuizAttempt}>
-            {historyStatus === "saving" ? "Saving…" : "Save to Attempt History"}
+            {historyStatus === "saving"
+              ? <Loader size="small" color="var(--btn-ink)" label="Saving…" />
+              : "Save to Attempt History"}
           </button>
           <button className="secondary" type="button" disabled={historyStatus === "saving"}
             onClick={()=>setSavePrompt(false)}>Don't save</button>
         </div>
       </section>}
-      {historyStatus === "saving" && <p role="status">Saving to Attempt History…</p>}
       {historyStatus === "saved" && <p role="status">Saved to Attempt History.</p>}
       {historyStatus === "error" && <p className="error" role="alert">{historyError}</p>}
       {result && <section className="glass bank-result">

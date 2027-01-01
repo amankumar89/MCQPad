@@ -1,5 +1,6 @@
 import { CalendarClock, History, RotateCcw } from "lucide-react";
 import { TailwindElement } from '../../../shared/styles/tailwindComponents.js'
+import { Loader } from "../../../shared/Loader.jsx";
 
 function attemptDate(id) {
   const timestamp = Number(id.slice(0, id.indexOf("-")));
@@ -31,7 +32,7 @@ export function AttemptHistory({
         </div>
         {error && <p className="error" role="alert">{error}</p>}
         {loading ? (
-          <p className="attempt-history-empty" role="status">Loading saved attempts…</p>
+          <p className="attempt-history-empty"><Loader label="Loading saved attempts…" /></p>
         ) : attempts.length ? (
           <ol className="attempt-history-list">
             {attempts.map(({ id }) => (
@@ -41,7 +42,7 @@ export function AttemptHistory({
                   <span><CalendarClock size={15}/>{attemptDate(id)}</span>
                 </div>
                 <button className="secondary" disabled={!!opening} onClick={() => onOpen(id)}>
-                  {opening === id ? "Opening…" : "Open attempt"}
+                  {opening === id ? <Loader size="small" label="Opening…" /> : "Open attempt"}
                 </button>
               </li>
             ))}

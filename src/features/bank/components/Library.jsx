@@ -15,6 +15,7 @@ import {
   loadPracticeCatalog,
   savePracticeCatalog,
 } from "../../practiceCatalog/services/practiceCatalogApi.js";
+import { Loader } from "../../../shared/Loader.jsx";
 
 const ADD_TOPIC = "__add_topic__";
 
@@ -362,8 +363,8 @@ export function Library() {
             <p className="bank-hint">Add pasted banks one at a time; each appears in the batch below.</p>
             <button className="secondary bank-full" type="button" disabled={!hasPastedJson || saving}
               onClick={addPastedJson}>Add pasted JSON</button>
-            {catalogLoading && <p className="bank-hint" role="status">Loading subjects…</p>}
-            {readingFiles && <p className="bank-hint" role="status">Reading selected files…</p>}
+            {catalogLoading && <div className="bank-hint"><Loader label="Loading subjects…" /></div>}
+            {readingFiles && <div className="bank-hint"><Loader label="Reading selected files…" /></div>}
             {!!uploads.length && (
               <>
                 <div className="bank-hint" role="status">
@@ -469,13 +470,13 @@ export function Library() {
                 <ul>{uploadPreview.map((path) => <li key={path}><code>{path}</code></li>)}</ul>
               </div>
             )}
-            {previewLoading && <p className="bank-hint" role="status">Preparing save locations…</p>}
+            {previewLoading && <div className="bank-hint"><Loader label="Preparing save locations…" /></div>}
             {previewError && <p className="error" role="alert">{previewError}</p>}
             {uploadError && <p className="error" role="alert">{uploadError}</p>}
             {uploadSuccess && <p className="bank-success" role="status">{uploadSuccess}</p>}
             <button className="primary bank-save-upload" type="submit"
               disabled={saving || readingFiles || catalogLoading || !uploads.length}>
-              {saving ? "Saving…" : "Add questions"}
+              {saving ? <Loader size="small" color="var(--btn-ink)" label="Saving…" /> : "Add questions"}
             </button>
           </form>
         </div>

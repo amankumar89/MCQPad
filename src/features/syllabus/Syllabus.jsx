@@ -13,6 +13,7 @@ import {
   EXAM_FILTERS,
   RRB_EXAMS,
 } from "../../data/rrbSyllabus.js";
+import { Loader } from "../../shared/Loader.jsx";
 
 function SubjectButton({ exam, stage, subject, onSelect, disabled }) {
   return (
@@ -318,7 +319,7 @@ export function Syllabus({ onHome }) {
 
       <div className="syllabus-results" aria-live="polite">
         Showing {visibleExams.length} {visibleExams.length === 1 ? "exam" : "exams"}
-        {checkingSubject && <span> · Checking {checkingSubject} question banks…</span>}
+        {checkingSubject && <Loader size="small" label={`Checking ${checkingSubject} question banks…`} />}
       </div>
       {!visibleExams.length ? (
         <section className="syllabus-empty">

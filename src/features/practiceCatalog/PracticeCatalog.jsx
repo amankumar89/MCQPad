@@ -6,6 +6,7 @@ import { BankPractice } from "../bank/BankPractice.jsx";
 import { TailwindElement } from '../../shared/styles/tailwindComponents.js'
 import { isValidTimerMinutes } from "../../shared/attemptTimer.js";
 import { TimerSelector } from "../../shared/AttemptTimer.jsx";
+import { Loader } from "../../shared/Loader.jsx";
 
 export function PracticeCatalog({
   onHome,
@@ -141,7 +142,7 @@ export function PracticeCatalog({
       </TailwindElement>
 
       {error && <p className="error" role="alert">{error}</p>}
-      {loading ? <p role="status">Loading subjects…</p> : (
+      {loading ? <Loader label="Loading subjects…" /> : (
         <section className="practice-catalog-layout practice-subjects-only" aria-label="Practice subjects">
           <section className="glass practice-subject-panel" aria-label="Subjects">
             <h2>Subjects</h2>

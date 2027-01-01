@@ -6,6 +6,7 @@ import {
 import {parseKey, scoreSession, format} from '../model.js'
 import {Stats} from './ProgressStats.jsx'
 import { TailwindElement } from '../../../shared/styles/tailwindComponents.js'
+import { Loader } from "../../../shared/Loader.jsx";
 
 const samples = [
   ['Numbered', '1. A   2. B   3. C   4. A   5. D'],
@@ -80,8 +81,8 @@ export function AnswerKey({sheet,setSheet,onComplete,onHome,onBackToPractice}) {
       <MarkSummary config={sheet.config}/>
       {saveError && <p className="error" role="alert">{saveError}</p>}
       <TailwindElement as="button" $variant="fullWidth" className="primary" type="submit" disabled={saving || (!!parsed.error && !!sheet.key.trim())}>
-        <Calculator size={19}/>{saving ? "Saving attempt…" :
-          sheet.key.trim() ? "Calculate result" : "Continue without answer key"}
+        {saving ? <Loader size="small" color="var(--btn-ink)" label="Saving attempt…" /> :
+          <><Calculator size={19}/>{sheet.key.trim() ? "Calculate result" : "Continue without answer key"}</>}
       </TailwindElement>
       {saveError && <button className="link" type="button" onClick={()=>{
         const {githubAttemptId,...unsaved}=sheet

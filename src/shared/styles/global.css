@@ -109,6 +109,47 @@ body {
   font-size: 1rem;
   line-height: 1.5;
 }
+.loader {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: center;
+  gap: 0.65rem;
+  color: var(--loader-color, var(--accent));
+  font-size: 0.9375rem;
+}
+.loader-spinner {
+  display: block;
+  flex: none;
+  width: 1.35rem;
+  height: 1.35rem;
+  animation: loader-spin 0.8s linear infinite;
+}
+.loader-small .loader-spinner {
+  width: 1rem;
+  height: 1rem;
+  border-width: 2px;
+}
+.loader-large .loader-spinner {
+  width: 1.75rem;
+  height: 1.75rem;
+}
+.loader-full-page {
+  position: fixed;
+  z-index: 20;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  background: color-mix(in srgb, var(--bg) 82%, transparent);
+}
+@keyframes loader-spin {
+  to { transform: rotate(360deg); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .loader-spinner {
+    animation: none;
+  }
+}
 *,
 *::before,
 *::after {
@@ -2923,10 +2964,6 @@ td span {
 }
 .practice-manager-heading p {
   margin-top: 0.35rem;
-}
-.practice-manager-heading > span {
-  color: var(--hint);
-  font-size: 0.85rem;
 }
 .practice-subjects-only .practice-subject-list {
   max-height: 560px;

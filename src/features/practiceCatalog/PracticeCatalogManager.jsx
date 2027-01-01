@@ -3,6 +3,7 @@ import { ArrowDown, ArrowUp, Plus, Trash2, X } from "lucide-react";
 import { addSubject, addTopic, addTopics, mergeSubjects, moveSubject, moveTopic, parseMultipleTopicNames, removeSubject, removeTopic } from "./model.js";
 import { loadPracticeCatalog, savePracticeCatalog } from "./services/practiceCatalogApi.js";
 import { TailwindElement } from '../../shared/styles/tailwindComponents.js'
+import { Loader } from "../../shared/Loader.jsx";
 
 export function PracticeCatalogManager() {
   const [subjects, setSubjects] = useState([]);
@@ -134,11 +135,11 @@ export function PracticeCatalogManager() {
           <h2>Manage subjects and topics</h2>
           <p>Add subjects or topics manually and arrange their order.</p>
         </div>
-        {saving && <span role="status">Saving…</span>}
       </div>
+      {saving && <Loader size="small" label="Saving…" />}
       {error && <p className="error" role="alert">{error}</p>}
       {notice && <p className="practice-catalog-notice" role="status">{notice}</p>}
-      {loading ? <p role="status">Loading subjects…</p> : (
+      {loading ? <Loader label="Loading subjects…" /> : (
         <div className="practice-catalog-layout">
           <section className="practice-subject-panel" aria-label="Subjects">
             <div className="practice-subject-list">

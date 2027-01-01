@@ -15,6 +15,7 @@ import {ExamStages} from '../features/stages/ExamStages.jsx'
 import {PracticeCatalog} from '../features/practiceCatalog/PracticeCatalog.jsx'
 import {Notes} from '../features/notes/Notes.jsx'
 import { TailwindElement } from '../shared/styles/tailwindComponents.js'
+import { Loader } from "../shared/Loader.jsx";
 
 const modePaths = {
   home: '/',
@@ -107,8 +108,8 @@ function Modal({name, close, reset, leave, practicePage, savingAttempt, finishEr
         <div className="finish-actions">
           <button className="secondary finish-keep" disabled={savingAttempt} onClick={close}>Keep practicing</button>
           <button className="secondary finish-discard" disabled={savingAttempt} onClick={continueWithoutSaving}>Continue without saving</button>
-          <TailwindElement as="button" $variant="fullWidth" className="primary finish-save" disabled={savingAttempt} onClick={saveAttempt}>
-            {savingAttempt ? 'Saving…' : 'Save History'}
+          <TailwindElement as="button" $variant="fullWidth" className="primary finish-save" disabled={savingAttempt} aria-busy={savingAttempt} onClick={saveAttempt}>
+            {savingAttempt ? <Loader size="small" color="var(--btn-ink)" label="Saving…" /> : 'Save History'}
           </TailwindElement>
         </div>
       </> : returningToPractice ? <>
