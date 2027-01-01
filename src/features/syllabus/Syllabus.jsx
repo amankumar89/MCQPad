@@ -8,7 +8,6 @@ import {
   Search,
   X,
 } from "lucide-react";
-import { listBanks, userMessage } from "../bank/services/banksApi.js";
 import {
   ELECTRONICS_ALLIED_TOPICS,
   EXAM_FILTERS,
@@ -17,19 +16,14 @@ import {
 
 function SubjectButton({ exam, stage, subject, onSelect, disabled }) {
   return (
-    <button
+    <div
       className={`syllabus-subject${subject.electronics ? " electronics" : ""}`}
-      type="button"
-      disabled={disabled}
-      onClick={() => onSelect(exam, stage, subject)}
-      aria-label={`Practice subject: ${subject.name}`}
     >
       <span>{subject.name}</span>
       {Number.isInteger(subject.questions) && (
         <span className="syllabus-question-count">{subject.questions} Qs</span>
       )}
-      <span className="syllabus-practice-label">Practice</span>
-    </button>
+    </div>
   );
 }
 
@@ -58,14 +52,9 @@ function ElectronicsTopics({
       </summary>
       <div className="syllabus-topic-list">
         {topics.map((topic) => (
-          <button
-            type="button"
-            key={topic}
-            disabled={disabled}
-            onClick={() => onSelect(exam, stage, subject, topic)}
-          >
+          <span key={topic}>
             {topic}
-          </button>
+          </span>
         ))}
       </div>
     </details>
@@ -220,7 +209,7 @@ function MasterTable({ exams, onSelect, searchQuery, disabled }) {
   );
 }
 
-export function Syllabus({ onHome, onPractice }) {
+export function Syllabus({ onHome }) {
   const [filter, setFilter] = useState("all");
   const [search, setSearch] = useState("");
   const [view, setView] = useState("cards");
@@ -247,47 +236,7 @@ export function Syllabus({ onHome, onPractice }) {
     });
   }, [filter, search]);
 
-  async function selectSubject(exam, stage, subject, topic) {
-    const examId = exam.id;
-    const stageId = stage.bankId || stage.id;
-    const subjectId = subject.bankId || subject.id;
-    const prefix = `${examId}/${stageId}/${subjectId}/`;
-    const subjectName = topic || subject.name;
-    setNotice(null);
-    setCheckingSubject(subjectName);
-    try {
-      const result = await listBanks();
-      if (!Array.isArray(result.banks))
-        throw new Error("We couldn't read the saved question banks. Please refresh and try again.");
-      const paths = result.banks
-        .map((bank) => bank.path)
-        .filter((path) => typeof path === "string" && path.startsWith(prefix));
-      if (!paths.length) {
-        setNotice({
-          name: subjectName,
-          path: `data/${prefix}`,
-          message: "No JSON question banks are available in this subject folder yet.",
-        });
-        return;
-      }
-      onPractice({
-        key: prefix,
-        prefix,
-        paths,
-        displayName: subject.name,
-        topic,
-      });
-    } catch (reason) {
-      setNotice({
-        name: subjectName,
-        path: `data/${prefix}`,
-        message: userMessage(reason, "We couldn't check this subject's question bank."),
-        error: true,
-      });
-    } finally {
-      setCheckingSubject("");
-    }
-  }
+  function selectSubject() {}
 
   return (
     <main className="wrap syllabus-page">

@@ -1,4 +1,4 @@
-import { BookOpen, ClipboardList, GraduationCap, RotateCcw } from "lucide-react";
+import { ClipboardList, Library, ListChecks, GraduationCap, History } from "lucide-react";
 
 function ModeCard({ icon: Icon, title, description, metadata, onClick }) {
   return (
@@ -11,7 +11,7 @@ function ModeCard({ icon: Icon, title, description, metadata, onClick }) {
   );
 }
 
-export function Home({ resume, onResume, onQuestionBank, onOmrSheet, onSyllabus }) {
+export function Home({ onOmrSheet, onHistory, onSubjects, onStages, onSyllabus }) {
   return (
     <main className="wrap home-page">
       <div className="home-heading">
@@ -19,26 +19,29 @@ export function Home({ resume, onResume, onQuestionBank, onOmrSheet, onSyllabus 
         <p>Pick up where you left off or start practicing.</p>
       </div>
       <div className="home-cards">
-        {resume && (
-          <ModeCard
-            icon={RotateCcw}
-            title="Resume Attempt"
-            description={resume.title}
-            metadata={[resume.progress, resume.detail].filter(Boolean).join(" · ")}
-            onClick={onResume}
-          />
-        )}
-        <ModeCard
-          icon={BookOpen}
-          title="Question Bank"
-          description="Upload a JSON bank or choose a saved bank, then select subjects and topics."
-          onClick={onQuestionBank}
-        />
         <ModeCard
           icon={ClipboardList}
           title="OMR Sheet"
           description="Practice with an answer sheet and grade your answers."
           onClick={onOmrSheet}
+        />
+        <ModeCard
+          icon={History}
+          title="Attempt History"
+          description="View and reopen saved attempts."
+          onClick={onHistory}
+        />
+        <ModeCard
+          icon={Library}
+          title="Subjects"
+          description="Browse the available subjects."
+          onClick={onSubjects}
+        />
+        <ModeCard
+          icon={ListChecks}
+          title="Exam Stages"
+          description="View available exams and their stages."
+          onClick={onStages}
         />
         <ModeCard
           icon={GraduationCap}
