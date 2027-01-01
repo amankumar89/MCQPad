@@ -1,4 +1,4 @@
-import { ClipboardList, Library, ListChecks, GraduationCap, History } from "lucide-react";
+import { ClipboardList, Library, ListChecks, GraduationCap, History, NotebookPen } from "lucide-react";
 
 function ModeCard({ icon: Icon, title, description, metadata, onClick }) {
   return (
@@ -12,7 +12,7 @@ function ModeCard({ icon: Icon, title, description, metadata, onClick }) {
 }
 
 export function Home({
-  onOmrSheet, onPracticeCatalog, onUploadQuestion, onHistory, onSubjects, onStages, onSyllabus,
+  onOmrSheet, onPracticeCatalog, onNotes, onUploadQuestion, onHistory, onSubjects, onStages, onSyllabus,
 }) {
   return (
     <main className="wrap home-page">
@@ -26,6 +26,12 @@ export function Home({
           title="Practice"
           description="Browse existing subjects and their topics."
           onClick={onPracticeCatalog}
+        />
+        <ModeCard
+          icon={NotebookPen}
+          title="Notes"
+          description="Browse notes by subject."
+          onClick={onNotes}
         />
         <ModeCard
           icon={ClipboardList}

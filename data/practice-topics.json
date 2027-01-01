@@ -2,7 +2,12 @@
   "subjects": [
     {
       "name": "Mathematics",
+      "topics": []
+    },
+    {
+      "name": "Reasoning",
       "topics": [
+        "Basics",
         "Analogy (सादृश्यता)",
         "Classification (वर्गीकरण)",
         "Letter and Alpha-numeric Series (अक्षर एवं अक्षर-अंक शृंखला)",
@@ -23,12 +28,6 @@
         "Figures (घड़ी",
         "कैलेंडर",
         "आकृतियाँ)\""
-      ]
-    },
-    {
-      "name": "Reasoning",
-      "topics": [
-        "Basics"
       ]
     },
     {
