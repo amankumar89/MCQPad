@@ -566,6 +566,1930 @@
             "en": "Replacing M, A and P with their opposites gives NZK. Reversing NZK gives KZN.",
             "hi": "M, A और P को उनके विपरीत अक्षरों से बदलने पर NZK मिलता है। NZK का क्रम उलटने पर KZN मिलता है।"
           }
+        },
+        {
+          "id": "question-16",
+          "label": "Q16",
+          "title": {
+            "en": "What is the alphabet position of A?",
+            "hi": "अंग्रेज़ी वर्णमाला में A का स्थान क्या है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "2",
+              "hi": "२"
+            },
+            {
+              "key": "B",
+              "en": "5",
+              "hi": "५"
+            },
+            {
+              "key": "C",
+              "en": "4",
+              "hi": "४"
+            },
+            {
+              "key": "D",
+              "en": "1",
+              "hi": "१"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Counting from A = 1 gives A = 1.",
+            "hi": "A को १ मानकर गिनने पर A का स्थान १ है।"
+          }
+        },
+        {
+          "id": "question-17",
+          "label": "Q17",
+          "title": {
+            "en": "What is the alphabet position of B?",
+            "hi": "अंग्रेज़ी वर्णमाला में B का स्थान क्या है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "3",
+              "hi": "३"
+            },
+            {
+              "key": "B",
+              "en": "2",
+              "hi": "२"
+            },
+            {
+              "key": "C",
+              "en": "5",
+              "hi": "५"
+            },
+            {
+              "key": "D",
+              "en": "6",
+              "hi": "६"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Counting from A = 1 gives B = 2.",
+            "hi": "A को १ मानकर गिनने पर B का स्थान २ है।"
+          }
+        },
+        {
+          "id": "question-18",
+          "label": "Q18",
+          "title": {
+            "en": "What is the alphabet position of C?",
+            "hi": "अंग्रेज़ी वर्णमाला में C का स्थान क्या है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "2",
+              "hi": "२"
+            },
+            {
+              "key": "B",
+              "en": "3",
+              "hi": "३"
+            },
+            {
+              "key": "C",
+              "en": "7",
+              "hi": "७"
+            },
+            {
+              "key": "D",
+              "en": "1",
+              "hi": "१"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Counting from A = 1 gives C = 3.",
+            "hi": "A को १ मानकर गिनने पर C का स्थान ३ है।"
+          }
+        },
+        {
+          "id": "question-19",
+          "label": "Q19",
+          "title": {
+            "en": "What is the alphabet position of D?",
+            "hi": "अंग्रेज़ी वर्णमाला में D का स्थान क्या है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "8",
+              "hi": "८"
+            },
+            {
+              "key": "B",
+              "en": "4",
+              "hi": "४"
+            },
+            {
+              "key": "C",
+              "en": "2",
+              "hi": "२"
+            },
+            {
+              "key": "D",
+              "en": "1",
+              "hi": "१"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Counting from A = 1 gives D = 4.",
+            "hi": "A को १ मानकर गिनने पर D का स्थान ४ है।"
+          }
+        },
+        {
+          "id": "question-20",
+          "label": "Q20",
+          "title": {
+            "en": "What is the alphabet position of E?",
+            "hi": "अंग्रेज़ी वर्णमाला में E का स्थान क्या है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "3",
+              "hi": "३"
+            },
+            {
+              "key": "B",
+              "en": "7",
+              "hi": "७"
+            },
+            {
+              "key": "C",
+              "en": "6",
+              "hi": "६"
+            },
+            {
+              "key": "D",
+              "en": "5",
+              "hi": "५"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Counting from A = 1 gives E = 5.",
+            "hi": "A को १ मानकर गिनने पर E का स्थान ५ है।"
+          }
+        },
+        {
+          "id": "question-21",
+          "label": "Q21",
+          "title": {
+            "en": "What is the alphabet position of F?",
+            "hi": "अंग्रेज़ी वर्णमाला में F का स्थान क्या है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "5",
+              "hi": "५"
+            },
+            {
+              "key": "B",
+              "en": "6",
+              "hi": "६"
+            },
+            {
+              "key": "C",
+              "en": "4",
+              "hi": "४"
+            },
+            {
+              "key": "D",
+              "en": "3",
+              "hi": "३"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Counting from A = 1 gives F = 6.",
+            "hi": "A को १ मानकर गिनने पर F का स्थान ६ है।"
+          }
+        },
+        {
+          "id": "question-22",
+          "label": "Q22",
+          "title": {
+            "en": "What is the alphabet position of G?",
+            "hi": "अंग्रेज़ी वर्णमाला में G का स्थान क्या है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "7",
+              "hi": "७"
+            },
+            {
+              "key": "B",
+              "en": "10",
+              "hi": "१०"
+            },
+            {
+              "key": "C",
+              "en": "3",
+              "hi": "३"
+            },
+            {
+              "key": "D",
+              "en": "8",
+              "hi": "८"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Counting from A = 1 gives G = 7.",
+            "hi": "A को १ मानकर गिनने पर G का स्थान ७ है।"
+          }
+        },
+        {
+          "id": "question-23",
+          "label": "Q23",
+          "title": {
+            "en": "What is the alphabet position of H?",
+            "hi": "अंग्रेज़ी वर्णमाला में H का स्थान क्या है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "8",
+              "hi": "८"
+            },
+            {
+              "key": "B",
+              "en": "6",
+              "hi": "६"
+            },
+            {
+              "key": "C",
+              "en": "10",
+              "hi": "१०"
+            },
+            {
+              "key": "D",
+              "en": "11",
+              "hi": "११"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Counting from A = 1 gives H = 8.",
+            "hi": "A को १ मानकर गिनने पर H का स्थान ८ है।"
+          }
+        },
+        {
+          "id": "question-24",
+          "label": "Q24",
+          "title": {
+            "en": "What is the alphabet position of I?",
+            "hi": "अंग्रेज़ी वर्णमाला में I का स्थान क्या है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "9",
+              "hi": "९"
+            },
+            {
+              "key": "B",
+              "en": "8",
+              "hi": "८"
+            },
+            {
+              "key": "C",
+              "en": "6",
+              "hi": "६"
+            },
+            {
+              "key": "D",
+              "en": "10",
+              "hi": "१०"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Counting from A = 1 gives I = 9.",
+            "hi": "A को १ मानकर गिनने पर I का स्थान ९ है।"
+          }
+        },
+        {
+          "id": "question-25",
+          "label": "Q25",
+          "title": {
+            "en": "What is the alphabet position of J?",
+            "hi": "अंग्रेज़ी वर्णमाला में J का स्थान क्या है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "9",
+              "hi": "९"
+            },
+            {
+              "key": "B",
+              "en": "13",
+              "hi": "१३"
+            },
+            {
+              "key": "C",
+              "en": "10",
+              "hi": "१०"
+            },
+            {
+              "key": "D",
+              "en": "11",
+              "hi": "११"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Counting from A = 1 gives J = 10.",
+            "hi": "A को १ मानकर गिनने पर J का स्थान १० है।"
+          }
+        },
+        {
+          "id": "question-26",
+          "label": "Q26",
+          "title": {
+            "en": "What is the alphabet position of K?",
+            "hi": "अंग्रेज़ी वर्णमाला में K का स्थान क्या है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "15",
+              "hi": "१५"
+            },
+            {
+              "key": "B",
+              "en": "12",
+              "hi": "१२"
+            },
+            {
+              "key": "C",
+              "en": "11",
+              "hi": "११"
+            },
+            {
+              "key": "D",
+              "en": "8",
+              "hi": "८"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Counting from A = 1 gives K = 11.",
+            "hi": "A को १ मानकर गिनने पर K का स्थान ११ है।"
+          }
+        },
+        {
+          "id": "question-27",
+          "label": "Q27",
+          "title": {
+            "en": "What is the alphabet position of L?",
+            "hi": "अंग्रेज़ी वर्णमाला में L का स्थान क्या है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "11",
+              "hi": "११"
+            },
+            {
+              "key": "B",
+              "en": "13",
+              "hi": "१३"
+            },
+            {
+              "key": "C",
+              "en": "12",
+              "hi": "१२"
+            },
+            {
+              "key": "D",
+              "en": "14",
+              "hi": "१४"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Counting from A = 1 gives L = 12.",
+            "hi": "A को १ मानकर गिनने पर L का स्थान १२ है।"
+          }
+        },
+        {
+          "id": "question-28",
+          "label": "Q28",
+          "title": {
+            "en": "What is the alphabet position of M?",
+            "hi": "अंग्रेज़ी वर्णमाला में M का स्थान क्या है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "16",
+              "hi": "१६"
+            },
+            {
+              "key": "B",
+              "en": "13",
+              "hi": "१३"
+            },
+            {
+              "key": "C",
+              "en": "14",
+              "hi": "१४"
+            },
+            {
+              "key": "D",
+              "en": "15",
+              "hi": "१५"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Counting from A = 1 gives M = 13.",
+            "hi": "A को १ मानकर गिनने पर M का स्थान १३ है।"
+          }
+        },
+        {
+          "id": "question-29",
+          "label": "Q29",
+          "title": {
+            "en": "What is the alphabet position of N?",
+            "hi": "अंग्रेज़ी वर्णमाला में N का स्थान क्या है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "13",
+              "hi": "१३"
+            },
+            {
+              "key": "B",
+              "en": "10",
+              "hi": "१०"
+            },
+            {
+              "key": "C",
+              "en": "16",
+              "hi": "१६"
+            },
+            {
+              "key": "D",
+              "en": "14",
+              "hi": "१४"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Counting from A = 1 gives N = 14.",
+            "hi": "A को १ मानकर गिनने पर N का स्थान १४ है।"
+          }
+        },
+        {
+          "id": "question-30",
+          "label": "Q30",
+          "title": {
+            "en": "What is the alphabet position of O?",
+            "hi": "अंग्रेज़ी वर्णमाला में O का स्थान क्या है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "13",
+              "hi": "१३"
+            },
+            {
+              "key": "B",
+              "en": "11",
+              "hi": "११"
+            },
+            {
+              "key": "C",
+              "en": "17",
+              "hi": "१७"
+            },
+            {
+              "key": "D",
+              "en": "15",
+              "hi": "१५"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Counting from A = 1 gives O = 15.",
+            "hi": "A को १ मानकर गिनने पर O का स्थान १५ है।"
+          }
+        },
+        {
+          "id": "question-31",
+          "label": "Q31",
+          "title": {
+            "en": "What is the alphabet position of P?",
+            "hi": "अंग्रेज़ी वर्णमाला में P का स्थान क्या है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "16",
+              "hi": "१६"
+            },
+            {
+              "key": "B",
+              "en": "12",
+              "hi": "१२"
+            },
+            {
+              "key": "C",
+              "en": "14",
+              "hi": "१४"
+            },
+            {
+              "key": "D",
+              "en": "19",
+              "hi": "१९"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Counting from A = 1 gives P = 16.",
+            "hi": "A को १ मानकर गिनने पर P का स्थान १६ है।"
+          }
+        },
+        {
+          "id": "question-32",
+          "label": "Q32",
+          "title": {
+            "en": "What is the alphabet position of Q?",
+            "hi": "अंग्रेज़ी वर्णमाला में Q का स्थान क्या है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "14",
+              "hi": "१४"
+            },
+            {
+              "key": "B",
+              "en": "16",
+              "hi": "१६"
+            },
+            {
+              "key": "C",
+              "en": "17",
+              "hi": "१७"
+            },
+            {
+              "key": "D",
+              "en": "13",
+              "hi": "१३"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Counting from A = 1 gives Q = 17.",
+            "hi": "A को १ मानकर गिनने पर Q का स्थान १७ है।"
+          }
+        },
+        {
+          "id": "question-33",
+          "label": "Q33",
+          "title": {
+            "en": "What is the alphabet position of R?",
+            "hi": "अंग्रेज़ी वर्णमाला में R का स्थान क्या है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "16",
+              "hi": "१६"
+            },
+            {
+              "key": "B",
+              "en": "19",
+              "hi": "१९"
+            },
+            {
+              "key": "C",
+              "en": "15",
+              "hi": "१५"
+            },
+            {
+              "key": "D",
+              "en": "18",
+              "hi": "१८"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Counting from A = 1 gives R = 18.",
+            "hi": "A को १ मानकर गिनने पर R का स्थान १८ है।"
+          }
+        },
+        {
+          "id": "question-34",
+          "label": "Q34",
+          "title": {
+            "en": "What is the alphabet position of S?",
+            "hi": "अंग्रेज़ी वर्णमाला में S का स्थान क्या है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "19",
+              "hi": "१९"
+            },
+            {
+              "key": "B",
+              "en": "16",
+              "hi": "१६"
+            },
+            {
+              "key": "C",
+              "en": "21",
+              "hi": "२१"
+            },
+            {
+              "key": "D",
+              "en": "22",
+              "hi": "२२"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Counting from A = 1 gives S = 19.",
+            "hi": "A को १ मानकर गिनने पर S का स्थान १९ है।"
+          }
+        },
+        {
+          "id": "question-35",
+          "label": "Q35",
+          "title": {
+            "en": "What is the alphabet position of T?",
+            "hi": "अंग्रेज़ी वर्णमाला में T का स्थान क्या है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "23",
+              "hi": "२३"
+            },
+            {
+              "key": "B",
+              "en": "20",
+              "hi": "२०"
+            },
+            {
+              "key": "C",
+              "en": "21",
+              "hi": "२१"
+            },
+            {
+              "key": "D",
+              "en": "22",
+              "hi": "२२"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Counting from A = 1 gives T = 20.",
+            "hi": "A को १ मानकर गिनने पर T का स्थान २० है।"
+          }
+        },
+        {
+          "id": "question-36",
+          "label": "Q36",
+          "title": {
+            "en": "What is the alphabet position of U?",
+            "hi": "अंग्रेज़ी वर्णमाला में U का स्थान क्या है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "17",
+              "hi": "१७"
+            },
+            {
+              "key": "B",
+              "en": "18",
+              "hi": "१८"
+            },
+            {
+              "key": "C",
+              "en": "21",
+              "hi": "२१"
+            },
+            {
+              "key": "D",
+              "en": "19",
+              "hi": "१९"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Counting from A = 1 gives U = 21.",
+            "hi": "A को १ मानकर गिनने पर U का स्थान २१ है।"
+          }
+        },
+        {
+          "id": "question-37",
+          "label": "Q37",
+          "title": {
+            "en": "What is the alphabet position of V?",
+            "hi": "अंग्रेज़ी वर्णमाला में V का स्थान क्या है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "26",
+              "hi": "२६"
+            },
+            {
+              "key": "B",
+              "en": "22",
+              "hi": "२२"
+            },
+            {
+              "key": "C",
+              "en": "18",
+              "hi": "१८"
+            },
+            {
+              "key": "D",
+              "en": "19",
+              "hi": "१९"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Counting from A = 1 gives V = 22.",
+            "hi": "A को १ मानकर गिनने पर V का स्थान २२ है।"
+          }
+        },
+        {
+          "id": "question-38",
+          "label": "Q38",
+          "title": {
+            "en": "What is the alphabet position of W?",
+            "hi": "अंग्रेज़ी वर्णमाला में W का स्थान क्या है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "24",
+              "hi": "२४"
+            },
+            {
+              "key": "B",
+              "en": "23",
+              "hi": "२३"
+            },
+            {
+              "key": "C",
+              "en": "20",
+              "hi": "२०"
+            },
+            {
+              "key": "D",
+              "en": "25",
+              "hi": "२५"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Counting from A = 1 gives W = 23.",
+            "hi": "A को १ मानकर गिनने पर W का स्थान २३ है।"
+          }
+        },
+        {
+          "id": "question-39",
+          "label": "Q39",
+          "title": {
+            "en": "What is the alphabet position of X?",
+            "hi": "अंग्रेज़ी वर्णमाला में X का स्थान क्या है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "21",
+              "hi": "२१"
+            },
+            {
+              "key": "B",
+              "en": "20",
+              "hi": "२०"
+            },
+            {
+              "key": "C",
+              "en": "26",
+              "hi": "२६"
+            },
+            {
+              "key": "D",
+              "en": "24",
+              "hi": "२४"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Counting from A = 1 gives X = 24.",
+            "hi": "A को १ मानकर गिनने पर X का स्थान २४ है।"
+          }
+        },
+        {
+          "id": "question-40",
+          "label": "Q40",
+          "title": {
+            "en": "What is the alphabet position of Y?",
+            "hi": "अंग्रेज़ी वर्णमाला में Y का स्थान क्या है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "23",
+              "hi": "२३"
+            },
+            {
+              "key": "B",
+              "en": "22",
+              "hi": "२२"
+            },
+            {
+              "key": "C",
+              "en": "24",
+              "hi": "२४"
+            },
+            {
+              "key": "D",
+              "en": "25",
+              "hi": "२५"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Counting from A = 1 gives Y = 25.",
+            "hi": "A को १ मानकर गिनने पर Y का स्थान २५ है।"
+          }
+        },
+        {
+          "id": "question-41",
+          "label": "Q41",
+          "title": {
+            "en": "What is the alphabet position of Z?",
+            "hi": "अंग्रेज़ी वर्णमाला में Z का स्थान क्या है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "26",
+              "hi": "२६"
+            },
+            {
+              "key": "B",
+              "en": "24",
+              "hi": "२४"
+            },
+            {
+              "key": "C",
+              "en": "22",
+              "hi": "२२"
+            },
+            {
+              "key": "D",
+              "en": "25",
+              "hi": "२५"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "Counting from A = 1 gives Z = 26.",
+            "hi": "A को १ मानकर गिनने पर Z का स्थान २६ है।"
+          }
+        },
+        {
+          "id": "question-42",
+          "label": "Q42",
+          "title": {
+            "en": "Which letter is opposite A?",
+            "hi": "A का विपरीत अक्षर कौन-सा है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "C",
+              "hi": "C"
+            },
+            {
+              "key": "B",
+              "en": "Y",
+              "hi": "Y"
+            },
+            {
+              "key": "C",
+              "en": "I",
+              "hi": "I"
+            },
+            {
+              "key": "D",
+              "en": "Z",
+              "hi": "Z"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "A is at position 1. Its opposite is at 27 − 1 = 26, which is Z.",
+            "hi": "A का स्थान १ है। विपरीत अक्षर का स्थान २७ − १ = २६ है, जहाँ Z आता है।"
+          }
+        },
+        {
+          "id": "question-43",
+          "label": "Q43",
+          "title": {
+            "en": "Which letter is opposite B?",
+            "hi": "B का विपरीत अक्षर कौन-सा है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "B",
+              "hi": "B"
+            },
+            {
+              "key": "B",
+              "en": "Z",
+              "hi": "Z"
+            },
+            {
+              "key": "C",
+              "en": "C",
+              "hi": "C"
+            },
+            {
+              "key": "D",
+              "en": "Y",
+              "hi": "Y"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "B is at position 2. Its opposite is at 27 − 2 = 25, which is Y.",
+            "hi": "B का स्थान २ है। विपरीत अक्षर का स्थान २७ − २ = २५ है, जहाँ Y आता है।"
+          }
+        },
+        {
+          "id": "question-44",
+          "label": "Q44",
+          "title": {
+            "en": "Which letter is opposite C?",
+            "hi": "C का विपरीत अक्षर कौन-सा है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "V",
+              "hi": "V"
+            },
+            {
+              "key": "B",
+              "en": "X",
+              "hi": "X"
+            },
+            {
+              "key": "C",
+              "en": "G",
+              "hi": "G"
+            },
+            {
+              "key": "D",
+              "en": "H",
+              "hi": "H"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "C is at position 3. Its opposite is at 27 − 3 = 24, which is X.",
+            "hi": "C का स्थान ३ है। विपरीत अक्षर का स्थान २७ − ३ = २४ है, जहाँ X आता है।"
+          }
+        },
+        {
+          "id": "question-45",
+          "label": "Q45",
+          "title": {
+            "en": "Which letter is opposite D?",
+            "hi": "D का विपरीत अक्षर कौन-सा है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "R",
+              "hi": "R"
+            },
+            {
+              "key": "B",
+              "en": "W",
+              "hi": "W"
+            },
+            {
+              "key": "C",
+              "en": "K",
+              "hi": "K"
+            },
+            {
+              "key": "D",
+              "en": "L",
+              "hi": "L"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "D is at position 4. Its opposite is at 27 − 4 = 23, which is W.",
+            "hi": "D का स्थान ४ है। विपरीत अक्षर का स्थान २७ − ४ = २३ है, जहाँ W आता है।"
+          }
+        },
+        {
+          "id": "question-46",
+          "label": "Q46",
+          "title": {
+            "en": "Which letter is opposite E?",
+            "hi": "E का विपरीत अक्षर कौन-सा है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "V",
+              "hi": "V"
+            },
+            {
+              "key": "B",
+              "en": "L",
+              "hi": "L"
+            },
+            {
+              "key": "C",
+              "en": "J",
+              "hi": "J"
+            },
+            {
+              "key": "D",
+              "en": "A",
+              "hi": "A"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "E is at position 5. Its opposite is at 27 − 5 = 22, which is V.",
+            "hi": "E का स्थान ५ है। विपरीत अक्षर का स्थान २७ − ५ = २२ है, जहाँ V आता है।"
+          }
+        },
+        {
+          "id": "question-47",
+          "label": "Q47",
+          "title": {
+            "en": "Which letter is opposite F?",
+            "hi": "F का विपरीत अक्षर कौन-सा है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "F",
+              "hi": "F"
+            },
+            {
+              "key": "B",
+              "en": "W",
+              "hi": "W"
+            },
+            {
+              "key": "C",
+              "en": "M",
+              "hi": "M"
+            },
+            {
+              "key": "D",
+              "en": "U",
+              "hi": "U"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "F is at position 6. Its opposite is at 27 − 6 = 21, which is U.",
+            "hi": "F का स्थान ६ है। विपरीत अक्षर का स्थान २७ − ६ = २१ है, जहाँ U आता है।"
+          }
+        },
+        {
+          "id": "question-48",
+          "label": "Q48",
+          "title": {
+            "en": "Which letter is opposite G?",
+            "hi": "G का विपरीत अक्षर कौन-सा है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "I",
+              "hi": "I"
+            },
+            {
+              "key": "B",
+              "en": "T",
+              "hi": "T"
+            },
+            {
+              "key": "C",
+              "en": "C",
+              "hi": "C"
+            },
+            {
+              "key": "D",
+              "en": "P",
+              "hi": "P"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "G is at position 7. Its opposite is at 27 − 7 = 20, which is T.",
+            "hi": "G का स्थान ७ है। विपरीत अक्षर का स्थान २७ − ७ = २० है, जहाँ T आता है।"
+          }
+        },
+        {
+          "id": "question-49",
+          "label": "Q49",
+          "title": {
+            "en": "Which letter is opposite H?",
+            "hi": "H का विपरीत अक्षर कौन-सा है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "H",
+              "hi": "H"
+            },
+            {
+              "key": "B",
+              "en": "X",
+              "hi": "X"
+            },
+            {
+              "key": "C",
+              "en": "S",
+              "hi": "S"
+            },
+            {
+              "key": "D",
+              "en": "B",
+              "hi": "B"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "H is at position 8. Its opposite is at 27 − 8 = 19, which is S.",
+            "hi": "H का स्थान ८ है। विपरीत अक्षर का स्थान २७ − ८ = १९ है, जहाँ S आता है।"
+          }
+        },
+        {
+          "id": "question-50",
+          "label": "Q50",
+          "title": {
+            "en": "Which letter is opposite I?",
+            "hi": "I का विपरीत अक्षर कौन-सा है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "R",
+              "hi": "R"
+            },
+            {
+              "key": "B",
+              "en": "K",
+              "hi": "K"
+            },
+            {
+              "key": "C",
+              "en": "Y",
+              "hi": "Y"
+            },
+            {
+              "key": "D",
+              "en": "F",
+              "hi": "F"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "I is at position 9. Its opposite is at 27 − 9 = 18, which is R.",
+            "hi": "I का स्थान ९ है। विपरीत अक्षर का स्थान २७ − ९ = १८ है, जहाँ R आता है।"
+          }
+        },
+        {
+          "id": "question-51",
+          "label": "Q51",
+          "title": {
+            "en": "Which letter is opposite J?",
+            "hi": "J का विपरीत अक्षर कौन-सा है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "X",
+              "hi": "X"
+            },
+            {
+              "key": "B",
+              "en": "J",
+              "hi": "J"
+            },
+            {
+              "key": "C",
+              "en": "Q",
+              "hi": "Q"
+            },
+            {
+              "key": "D",
+              "en": "I",
+              "hi": "I"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "J is at position 10. Its opposite is at 27 − 10 = 17, which is Q.",
+            "hi": "J का स्थान १० है। विपरीत अक्षर का स्थान २७ − १० = १७ है, जहाँ Q आता है।"
+          }
+        },
+        {
+          "id": "question-52",
+          "label": "Q52",
+          "title": {
+            "en": "Which letter is opposite K?",
+            "hi": "K का विपरीत अक्षर कौन-सा है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "P",
+              "hi": "P"
+            },
+            {
+              "key": "B",
+              "en": "L",
+              "hi": "L"
+            },
+            {
+              "key": "C",
+              "en": "N",
+              "hi": "N"
+            },
+            {
+              "key": "D",
+              "en": "W",
+              "hi": "W"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "K is at position 11. Its opposite is at 27 − 11 = 16, which is P.",
+            "hi": "K का स्थान ११ है। विपरीत अक्षर का स्थान २७ − ११ = १६ है, जहाँ P आता है।"
+          }
+        },
+        {
+          "id": "question-53",
+          "label": "Q53",
+          "title": {
+            "en": "Which letter is opposite L?",
+            "hi": "L का विपरीत अक्षर कौन-सा है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "O",
+              "hi": "O"
+            },
+            {
+              "key": "B",
+              "en": "W",
+              "hi": "W"
+            },
+            {
+              "key": "C",
+              "en": "S",
+              "hi": "S"
+            },
+            {
+              "key": "D",
+              "en": "Q",
+              "hi": "Q"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "L is at position 12. Its opposite is at 27 − 12 = 15, which is O.",
+            "hi": "L का स्थान १२ है। विपरीत अक्षर का स्थान २७ − १२ = १५ है, जहाँ O आता है।"
+          }
+        },
+        {
+          "id": "question-54",
+          "label": "Q54",
+          "title": {
+            "en": "Which letter is opposite M?",
+            "hi": "M का विपरीत अक्षर कौन-सा है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "N",
+              "hi": "N"
+            },
+            {
+              "key": "B",
+              "en": "V",
+              "hi": "V"
+            },
+            {
+              "key": "C",
+              "en": "A",
+              "hi": "A"
+            },
+            {
+              "key": "D",
+              "en": "T",
+              "hi": "T"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "M is at position 13. Its opposite is at 27 − 13 = 14, which is N.",
+            "hi": "M का स्थान १३ है। विपरीत अक्षर का स्थान २७ − १३ = १४ है, जहाँ N आता है।"
+          }
+        },
+        {
+          "id": "question-55",
+          "label": "Q55",
+          "title": {
+            "en": "Which letter is opposite N?",
+            "hi": "N का विपरीत अक्षर कौन-सा है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "U",
+              "hi": "U"
+            },
+            {
+              "key": "B",
+              "en": "X",
+              "hi": "X"
+            },
+            {
+              "key": "C",
+              "en": "M",
+              "hi": "M"
+            },
+            {
+              "key": "D",
+              "en": "Q",
+              "hi": "Q"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "N is at position 14. Its opposite is at 27 − 14 = 13, which is M.",
+            "hi": "N का स्थान १४ है। विपरीत अक्षर का स्थान २७ − १४ = १३ है, जहाँ M आता है।"
+          }
+        },
+        {
+          "id": "question-56",
+          "label": "Q56",
+          "title": {
+            "en": "Which letter is opposite O?",
+            "hi": "O का विपरीत अक्षर कौन-सा है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "I",
+              "hi": "I"
+            },
+            {
+              "key": "B",
+              "en": "V",
+              "hi": "V"
+            },
+            {
+              "key": "C",
+              "en": "D",
+              "hi": "D"
+            },
+            {
+              "key": "D",
+              "en": "L",
+              "hi": "L"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "O is at position 15. Its opposite is at 27 − 15 = 12, which is L.",
+            "hi": "O का स्थान १५ है। विपरीत अक्षर का स्थान २७ − १५ = १२ है, जहाँ L आता है।"
+          }
+        },
+        {
+          "id": "question-57",
+          "label": "Q57",
+          "title": {
+            "en": "Which letter is opposite P?",
+            "hi": "P का विपरीत अक्षर कौन-सा है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "R",
+              "hi": "R"
+            },
+            {
+              "key": "B",
+              "en": "K",
+              "hi": "K"
+            },
+            {
+              "key": "C",
+              "en": "B",
+              "hi": "B"
+            },
+            {
+              "key": "D",
+              "en": "X",
+              "hi": "X"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "P is at position 16. Its opposite is at 27 − 16 = 11, which is K.",
+            "hi": "P का स्थान १६ है। विपरीत अक्षर का स्थान २७ − १६ = ११ है, जहाँ K आता है।"
+          }
+        },
+        {
+          "id": "question-58",
+          "label": "Q58",
+          "title": {
+            "en": "Which letter is opposite Q?",
+            "hi": "Q का विपरीत अक्षर कौन-सा है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "D",
+              "hi": "D"
+            },
+            {
+              "key": "B",
+              "en": "Q",
+              "hi": "Q"
+            },
+            {
+              "key": "C",
+              "en": "J",
+              "hi": "J"
+            },
+            {
+              "key": "D",
+              "en": "P",
+              "hi": "P"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "Q is at position 17. Its opposite is at 27 − 17 = 10, which is J.",
+            "hi": "Q का स्थान १७ है। विपरीत अक्षर का स्थान २७ − १७ = १० है, जहाँ J आता है।"
+          }
+        },
+        {
+          "id": "question-59",
+          "label": "Q59",
+          "title": {
+            "en": "Which letter is opposite R?",
+            "hi": "R का विपरीत अक्षर कौन-सा है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "I",
+              "hi": "I"
+            },
+            {
+              "key": "B",
+              "en": "G",
+              "hi": "G"
+            },
+            {
+              "key": "C",
+              "en": "C",
+              "hi": "C"
+            },
+            {
+              "key": "D",
+              "en": "X",
+              "hi": "X"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "R is at position 18. Its opposite is at 27 − 18 = 9, which is I.",
+            "hi": "R का स्थान १८ है। विपरीत अक्षर का स्थान २७ − १८ = ९ है, जहाँ I आता है।"
+          }
+        },
+        {
+          "id": "question-60",
+          "label": "Q60",
+          "title": {
+            "en": "Which letter is opposite S?",
+            "hi": "S का विपरीत अक्षर कौन-सा है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "Y",
+              "hi": "Y"
+            },
+            {
+              "key": "B",
+              "en": "J",
+              "hi": "J"
+            },
+            {
+              "key": "C",
+              "en": "H",
+              "hi": "H"
+            },
+            {
+              "key": "D",
+              "en": "U",
+              "hi": "U"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "S is at position 19. Its opposite is at 27 − 19 = 8, which is H.",
+            "hi": "S का स्थान १९ है। विपरीत अक्षर का स्थान २७ − १९ = ८ है, जहाँ H आता है।"
+          }
+        },
+        {
+          "id": "question-61",
+          "label": "Q61",
+          "title": {
+            "en": "Which letter is opposite T?",
+            "hi": "T का विपरीत अक्षर कौन-सा है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "B",
+              "hi": "B"
+            },
+            {
+              "key": "B",
+              "en": "K",
+              "hi": "K"
+            },
+            {
+              "key": "C",
+              "en": "G",
+              "hi": "G"
+            },
+            {
+              "key": "D",
+              "en": "Z",
+              "hi": "Z"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "T is at position 20. Its opposite is at 27 − 20 = 7, which is G.",
+            "hi": "T का स्थान २० है। विपरीत अक्षर का स्थान २७ − २० = ७ है, जहाँ G आता है।"
+          }
+        },
+        {
+          "id": "question-62",
+          "label": "Q62",
+          "title": {
+            "en": "Which letter is opposite U?",
+            "hi": "U का विपरीत अक्षर कौन-सा है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "J",
+              "hi": "J"
+            },
+            {
+              "key": "B",
+              "en": "R",
+              "hi": "R"
+            },
+            {
+              "key": "C",
+              "en": "G",
+              "hi": "G"
+            },
+            {
+              "key": "D",
+              "en": "F",
+              "hi": "F"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "U is at position 21. Its opposite is at 27 − 21 = 6, which is F.",
+            "hi": "U का स्थान २१ है। विपरीत अक्षर का स्थान २७ − २१ = ६ है, जहाँ F आता है।"
+          }
+        },
+        {
+          "id": "question-63",
+          "label": "Q63",
+          "title": {
+            "en": "Which letter is opposite V?",
+            "hi": "V का विपरीत अक्षर कौन-सा है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "A",
+              "hi": "A"
+            },
+            {
+              "key": "B",
+              "en": "L",
+              "hi": "L"
+            },
+            {
+              "key": "C",
+              "en": "E",
+              "hi": "E"
+            },
+            {
+              "key": "D",
+              "en": "R",
+              "hi": "R"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "V is at position 22. Its opposite is at 27 − 22 = 5, which is E.",
+            "hi": "V का स्थान २२ है। विपरीत अक्षर का स्थान २७ − २२ = ५ है, जहाँ E आता है।"
+          }
+        },
+        {
+          "id": "question-64",
+          "label": "Q64",
+          "title": {
+            "en": "Which letter is opposite W?",
+            "hi": "W का विपरीत अक्षर कौन-सा है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "D",
+              "hi": "D"
+            },
+            {
+              "key": "B",
+              "en": "I",
+              "hi": "I"
+            },
+            {
+              "key": "C",
+              "en": "H",
+              "hi": "H"
+            },
+            {
+              "key": "D",
+              "en": "E",
+              "hi": "E"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": {
+            "en": "W is at position 23. Its opposite is at 27 − 23 = 4, which is D.",
+            "hi": "W का स्थान २३ है। विपरीत अक्षर का स्थान २७ − २३ = ४ है, जहाँ D आता है।"
+          }
+        },
+        {
+          "id": "question-65",
+          "label": "Q65",
+          "title": {
+            "en": "Which letter is opposite X?",
+            "hi": "X का विपरीत अक्षर कौन-सा है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "V",
+              "hi": "V"
+            },
+            {
+              "key": "B",
+              "en": "L",
+              "hi": "L"
+            },
+            {
+              "key": "C",
+              "en": "C",
+              "hi": "C"
+            },
+            {
+              "key": "D",
+              "en": "P",
+              "hi": "P"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": {
+            "en": "X is at position 24. Its opposite is at 27 − 24 = 3, which is C.",
+            "hi": "X का स्थान २४ है। विपरीत अक्षर का स्थान २७ − २४ = ३ है, जहाँ C आता है।"
+          }
+        },
+        {
+          "id": "question-66",
+          "label": "Q66",
+          "title": {
+            "en": "Which letter is opposite Y?",
+            "hi": "Y का विपरीत अक्षर कौन-सा है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "E",
+              "hi": "E"
+            },
+            {
+              "key": "B",
+              "en": "I",
+              "hi": "I"
+            },
+            {
+              "key": "C",
+              "en": "X",
+              "hi": "X"
+            },
+            {
+              "key": "D",
+              "en": "B",
+              "hi": "B"
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": {
+            "en": "Y is at position 25. Its opposite is at 27 − 25 = 2, which is B.",
+            "hi": "Y का स्थान २५ है। विपरीत अक्षर का स्थान २७ − २५ = २ है, जहाँ B आता है।"
+          }
+        },
+        {
+          "id": "question-67",
+          "label": "Q67",
+          "title": {
+            "en": "Which letter is opposite Z?",
+            "hi": "Z का विपरीत अक्षर कौन-सा है?"
+          },
+          "options": [
+            {
+              "key": "A",
+              "en": "M",
+              "hi": "M"
+            },
+            {
+              "key": "B",
+              "en": "A",
+              "hi": "A"
+            },
+            {
+              "key": "C",
+              "en": "F",
+              "hi": "F"
+            },
+            {
+              "key": "D",
+              "en": "C",
+              "hi": "C"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": {
+            "en": "Z is at position 26. Its opposite is at 27 − 26 = 1, which is A.",
+            "hi": "Z का स्थान २६ है। विपरीत अक्षर का स्थान २७ − २६ = १ है, जहाँ A आता है।"
+          }
         }
       ]
     }
