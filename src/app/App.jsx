@@ -8,6 +8,7 @@ import {PracticeSetup} from '../features/practice/components/Setup.jsx'
 import {AttemptHistory} from '../features/practice/components/AttemptHistory.jsx'
 import {Home} from '../features/home/Home.jsx'
 import {BankMode} from '../features/bank/BankMode.jsx'
+import {BankPractice} from '../features/bank/BankPractice.jsx'
 import {Syllabus} from '../features/syllabus/Syllabus.jsx'
 import {Subjects} from '../features/subjects/Subjects.jsx'
 import {ExamStages} from '../features/stages/ExamStages.jsx'
@@ -101,6 +102,7 @@ function App() {
   const [config,setConfig] = useState(()=>sheet?.config || INITIAL)
   const [theme,setTheme] = useState(document.documentElement.dataset.theme)
   const [mode,setMode] = useState('home')
+  const [savedBankAttempt,setSavedBankAttempt] = useState(null)
   const [historyReturnMode,setHistoryReturnMode] = useState('practice')
   const [modal,setModal] = useState(null)
   const [pendingMode,setPendingMode] = useState(null)
@@ -144,7 +146,8 @@ function App() {
     window.scrollTo(0,0)
     document.title = ({
       home:'Home', practice:page==='setup'?'OMR Sheet':'OMR Sheet',
-      history:'Attempt History', bank:'Question Bank', subjects:'Subjects', stages:'Exam Stages', syllabus:'Syllabus',
+      history:'Attempt History', bank:'Upload Question', 'bank-practice':'Practice',
+      subjects:'Subjects', stages:'Exam Stages', syllabus:'Syllabus',
     }[mode])+' · MCQPad'
   },[page,mode])
 
@@ -168,6 +171,11 @@ function App() {
     setHistoryError('')
     try {
       const data = await loadAttempt(id)
+      if (data.bankAttempt) {
+        setSavedBankAttempt(data.bankAttempt)
+        setMode('bank-practice')
+        return
+      }
       if (!data.sheet) throw new Error('This saved item is not an OMR Sheet attempt.')
       setSheet({...data.sheet,githubAttemptId:data.id})
       setMode('practice')
@@ -222,13 +230,15 @@ function App() {
     </div>}
     {mode==='home' && <Home
       onOmrSheet={()=>setMode('practice')}
-      onQuestionBank={()=>setMode('bank')}
+      onBankPractice={()=>{setSavedBankAttempt(null);setMode('bank-practice')}}
+      onUploadQuestion={()=>setMode('bank')}
       onHistory={()=>{setHistoryReturnMode('home');setMode('history')}}
       onSubjects={()=>setMode('subjects')}
       onStages={()=>setMode('stages')}
       onSyllabus={()=>setMode('syllabus')}/>}
     {mode==='subjects' && <Subjects onHome={goHome}/>}
     {mode==='bank' && <BankMode onBack={goHome}/>}
+    {mode==='bank-practice' && <BankPractice onBack={goHome} initialSavedAttempt={savedBankAttempt}/>}
     {mode==='stages' && <ExamStages onHome={goHome}/>}
     {mode==='syllabus' && <Syllabus onHome={goHome}/>}
     {mode==='history' ? <AttemptHistory attempts={attempts} loading={historyLoading} error={historyError}

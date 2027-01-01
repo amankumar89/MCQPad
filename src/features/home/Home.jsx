@@ -12,7 +12,7 @@ function ModeCard({ icon: Icon, title, description, metadata, onClick }) {
 }
 
 export function Home({
-  onOmrSheet, onQuestionBank, onHistory, onSubjects, onStages, onSyllabus,
+  onOmrSheet, onBankPractice, onUploadQuestion, onHistory, onSubjects, onStages, onSyllabus,
 }) {
   return (
     <main className="wrap home-page">
@@ -23,9 +23,9 @@ export function Home({
       <div className="home-cards">
         <ModeCard
           icon={Library}
-          title="Question Bank"
-          description="Upload your own bilingual JSON question banks."
-          onClick={onQuestionBank}
+          title="Practice"
+          description="Practice with saved question banks."
+          onClick={onBankPractice}
         />
         <ModeCard
           icon={ClipboardList}
@@ -56,6 +56,12 @@ export function Home({
           title="Syllabus"
           description="Compare stages and subject-wise topics across six RRB exams."
           onClick={onSyllabus}
+        />
+        <ModeCard
+          icon={Library}
+          title="Upload Question"
+          description="Upload bilingual question banks from JSON files."
+          onClick={onUploadQuestion}
         />
       </div>
     </main>

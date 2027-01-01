@@ -256,7 +256,7 @@ export function Library() {
       <div className="bank-heading">
         <CloudUpload aria-hidden="true"/>
         <div>
-          <h2>Question Bank</h2>
+          <h2>Upload Question</h2>
           <p>Upload bilingual JSON question banks.</p>
         </div>
         <button className="primary bank-upload-open" type="button" onClick={()=>setUploadOpen(true)}>
