@@ -2,7 +2,7 @@
   "version": 1,
   "initialized": true,
   "catalogExists": true,
-  "catalogSha": "d019a069bd878dc652023c76f76555d6331333f3",
+  "catalogSha": "95f95932953d2acd87cee09d58eb8cdaca4174e0",
   "subjects": [
     {
       "name": "Mathematics",
@@ -13,6 +13,12 @@
         "Square Roots",
         "Cube Roots",
         "Mensuration Formulas"
+      ]
+    },
+    {
+      "name": "Mathematics - Calculation",
+      "topics": [
+        "Digital Sum"
       ]
     },
     {
@@ -39,12 +45,6 @@
         "Figures (घड़ी",
         "कैलेंडर",
         "आकृतियाँ)\""
-      ]
-    },
-    {
-      "name": "Mathematics - Calculation",
-      "topics": [
-        "Digital Sum"
       ]
     },
     {
