@@ -57,14 +57,14 @@
       ]
     },
     {
-      "name": "Environment",
-      "topics": []
-    },
-    {
       "name": "Mathematics - Calculation",
       "topics": [
         "Digital Sum"
       ]
+    },
+    {
+      "name": "Environment",
+      "topics": []
     },
     {
       "name": "Static GK",
