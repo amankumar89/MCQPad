@@ -42,14 +42,14 @@
       "topics": []
     },
     {
-      "name": "Chemistry",
-      "topics": []
-    },
-    {
       "name": "Mathematics - Calculation",
       "topics": [
         "Digital Sum"
       ]
+    },
+    {
+      "name": "Chemistry",
+      "topics": []
     },
     {
       "name": "Biology",
