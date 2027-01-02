@@ -74,7 +74,9 @@
     },
     {
       "name": "Mathematics - Calculation",
-      "topics": []
+      "topics": [
+        "Digital Sum"
+      ]
     }
   ]
 }
