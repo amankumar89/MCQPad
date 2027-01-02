@@ -2,7 +2,7 @@
   "version": 1,
   "initialized": true,
   "catalogExists": true,
-  "catalogSha": "6a814e480787f7b4b18c6d71efb8a77c95fae788",
+  "catalogSha": "183c2bdc85bb70f80ee4f9ad2785d41e47b739d8",
   "subjects": [
     {
       "name": "Mathematics",
@@ -46,14 +46,14 @@
       "topics": []
     },
     {
-      "name": "Chemistry",
-      "topics": []
-    },
-    {
       "name": "Mathematics - Calculation",
       "topics": [
         "Digital Sum"
       ]
+    },
+    {
+      "name": "Chemistry",
+      "topics": []
     },
     {
       "name": "Biology",
