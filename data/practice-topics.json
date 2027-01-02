@@ -46,14 +46,14 @@
       "topics": []
     },
     {
-      "name": "Biology",
-      "topics": []
-    },
-    {
       "name": "Mathematics - Calculation",
       "topics": [
         "Digital Sum"
       ]
+    },
+    {
+      "name": "Biology",
+      "topics": []
     },
     {
       "name": "Computer",
