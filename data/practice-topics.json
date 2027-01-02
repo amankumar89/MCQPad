@@ -65,14 +65,14 @@
       "topics": []
     },
     {
-      "name": "Current Affairs",
-      "topics": []
-    },
-    {
       "name": "Mathematics - Calculation",
       "topics": [
         "Digital Sum"
       ]
+    },
+    {
+      "name": "Current Affairs",
+      "topics": []
     },
     {
       "name": "Electronics",
