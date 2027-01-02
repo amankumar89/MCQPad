@@ -50,16 +50,16 @@
       "topics": []
     },
     {
+      "name": "Mathematics - Calculation",
+      "topics": [
+        "Digital Sum"
+      ]
+    },
+    {
       "name": "Computer",
       "topics": [
         "Basics",
         "History of Computer"
-      ]
-    },
-    {
-      "name": "Mathematics - Calculation",
-      "topics": [
-        "Digital Sum"
       ]
     },
     {
