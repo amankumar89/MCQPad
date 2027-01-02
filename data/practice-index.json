@@ -2,7 +2,7 @@
   "version": 1,
   "initialized": true,
   "catalogExists": true,
-  "catalogSha": "67ccc780bcd1d9aeca78e3d026c8f0779f6e3f41",
+  "catalogSha": "133b362d3bafcb1a51a9cbdb87d0056ec749c73a",
   "subjects": [
     {
       "name": "Mathematics",
@@ -61,14 +61,14 @@
       ]
     },
     {
-      "name": "Environment",
-      "topics": []
-    },
-    {
       "name": "Mathematics - Calculation",
       "topics": [
         "Digital Sum"
       ]
+    },
+    {
+      "name": "Environment",
+      "topics": []
     },
     {
       "name": "Static GK",
