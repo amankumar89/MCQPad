@@ -12,6 +12,12 @@
       ]
     },
     {
+      "name": "Mathematics - Calculation",
+      "topics": [
+        "Digital Sum"
+      ]
+    },
+    {
       "name": "Reasoning",
       "topics": [
         "Basics",
@@ -35,12 +41,6 @@
         "Figures (घड़ी",
         "कैलेंडर",
         "आकृतियाँ)\""
-      ]
-    },
-    {
-      "name": "Mathematics - Calculation",
-      "topics": [
-        "Digital Sum"
       ]
     },
     {
