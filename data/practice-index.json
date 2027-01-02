@@ -2,7 +2,7 @@
   "version": 1,
   "initialized": true,
   "catalogExists": true,
-  "catalogSha": "15020f5478b5811415832820b08663be7317a1f3",
+  "catalogSha": "67ccc780bcd1d9aeca78e3d026c8f0779f6e3f41",
   "subjects": [
     {
       "name": "Mathematics",
@@ -65,14 +65,14 @@
       "topics": []
     },
     {
-      "name": "Static GK",
-      "topics": []
-    },
-    {
       "name": "Mathematics - Calculation",
       "topics": [
         "Digital Sum"
       ]
+    },
+    {
+      "name": "Static GK",
+      "topics": []
     },
     {
       "name": "Current Affairs",
