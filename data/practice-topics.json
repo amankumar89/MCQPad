@@ -38,14 +38,14 @@
       ]
     },
     {
-      "name": "Physics",
-      "topics": []
-    },
-    {
       "name": "Mathematics - Calculation",
       "topics": [
         "Digital Sum"
       ]
+    },
+    {
+      "name": "Physics",
+      "topics": []
     },
     {
       "name": "Chemistry",
