@@ -61,14 +61,14 @@
       "topics": []
     },
     {
-      "name": "Static GK",
-      "topics": []
-    },
-    {
       "name": "Mathematics - Calculation",
       "topics": [
         "Digital Sum"
       ]
+    },
+    {
+      "name": "Static GK",
+      "topics": []
     },
     {
       "name": "Current Affairs",
