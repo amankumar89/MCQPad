@@ -2,8 +2,14 @@
   "version": 1,
   "initialized": true,
   "catalogExists": true,
-  "catalogSha": "95f95932953d2acd87cee09d58eb8cdaca4174e0",
+  "catalogSha": "5bb91b34e7bb9dcf6ed241fe788fe75b72250228",
   "subjects": [
+    {
+      "name": "Mathematics - Calculation",
+      "topics": [
+        "Digital Sum"
+      ]
+    },
     {
       "name": "Mathematics",
       "topics": [
@@ -13,12 +19,6 @@
         "Square Roots",
         "Cube Roots",
         "Mensuration Formulas"
-      ]
-    },
-    {
-      "name": "Mathematics - Calculation",
-      "topics": [
-        "Digital Sum"
       ]
     },
     {
