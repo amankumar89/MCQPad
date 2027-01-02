@@ -2,7 +2,7 @@
   "version": 1,
   "initialized": true,
   "catalogExists": true,
-  "catalogSha": "f44de841fdd709444a9c5c1ad470fda653f2f1ca",
+  "catalogSha": "ddd19b386b2874ca143c0a45c51015c6add4bab4",
   "subjects": [
     {
       "name": "Mathematics",
@@ -73,14 +73,14 @@
       "topics": []
     },
     {
-      "name": "Electronics",
-      "topics": []
-    },
-    {
       "name": "Mathematics - Calculation",
       "topics": [
         "Digital Sum"
       ]
+    },
+    {
+      "name": "Electronics",
+      "topics": []
     }
   ],
   "bankSubjects": [
