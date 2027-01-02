@@ -2,7 +2,7 @@
   "version": 1,
   "initialized": true,
   "catalogExists": true,
-  "catalogSha": "95a9613743455f0e6cc59fc93dd96ca919b716b4",
+  "catalogSha": "88d2c3b5a24e2c2dc2af98c7365cd02b9d05bc08",
   "subjects": [
     {
       "name": "Mathematics",
@@ -73,11 +73,11 @@
       "topics": []
     },
     {
-      "name": "Mathematics - Calculation",
+      "name": "Electronics",
       "topics": []
     },
     {
-      "name": "Electronics",
+      "name": "Mathematics - Calculation",
       "topics": []
     }
   ],
