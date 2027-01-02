@@ -1,6 +1,12 @@
 {
   "subjects": [
     {
+      "name": "Mathematics - Calculation",
+      "topics": [
+        "Digital Sum"
+      ]
+    },
+    {
       "name": "Mathematics",
       "topics": [
         "Multiplication Tables",
@@ -9,12 +15,6 @@
         "Square Roots",
         "Cube Roots",
         "Mensuration Formulas"
-      ]
-    },
-    {
-      "name": "Mathematics - Calculation",
-      "topics": [
-        "Digital Sum"
       ]
     },
     {
