@@ -69,14 +69,14 @@
       "topics": []
     },
     {
-      "name": "Electronics",
-      "topics": []
-    },
-    {
       "name": "Mathematics - Calculation",
       "topics": [
         "Digital Sum"
       ]
+    },
+    {
+      "name": "Electronics",
+      "topics": []
     }
   ]
 }
